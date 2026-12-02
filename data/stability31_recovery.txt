@@ -22,4 +22,3 @@
 		"set" "bsg31 interception reissued"
 		"message"
 			"text" "Orden antigua cancelada sin recompensa. Despega y vuelve a aterrizar en Caprica para aceptar la orden actualizada."
-."

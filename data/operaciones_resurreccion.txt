@@ -34,4 +34,3 @@ mission "BC Revived Cylon Continuity"
 	on complete
 		payment 165000
 		dialog "Las camaras de Vigilia responden una tras otra. Una de las voces repite la ultima orden que oyo antes de perder su cuerpo. El Nexo le transmite la hora actual y espera a que recupere la orientacion."
-ntación."

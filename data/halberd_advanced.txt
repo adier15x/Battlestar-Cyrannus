@@ -77,5 +77,3 @@
 
 "shipyard" "colonial_bsg"
 	"Colonial Halberd (Advanced)"
-l_bsg"
-	"Colonial Halberd (Advanced)"
