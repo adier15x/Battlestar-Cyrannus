@@ -1,0 +1,91 @@
+"outfit" "BC Cylon Dual Laser Turret"
+	"category" "Turrets"
+	"cost" "4500"
+	"thumbnail" "outfit/t2 weaponry/r2dual laserturret"
+	"mass" "5"
+	"outfit space" "-5"
+	"weapon capacity" "-5"
+	"turret mounts" "-1"
+	"required crew" "1"
+	"weapon"
+		"sprite" "projectile/bc_cyl_redlaser2dual"
+		"hardpoint sprite" "hardpoint/r2 laser turret"
+		"hardpoint offset" "9."
+		"sound" "bc_cyl_laser"
+		"hit effect" "blaster impact"
+		"inaccuracy" "10"
+		"turret turn" "2"
+		"velocity" "12"
+		"lifetime" "90"
+		"reload" "100"
+		"firing energy" "35"
+		"firing heat" ".9"
+		"shield damage" "116.5"
+		"hull damage" "116.5"
+		"phasing"
+	"description" "Torreta doble de escolta cylon."
+
+outfit "BC col Mining Laser Turret"
+	"display name" "Láser minero colonial"
+	category "Turrets"
+	series "Turrets"
+	index 01060
+	cost 66000
+	thumbnail "outfit/mining laser turret"
+	"mass" 18
+	"outfit space" -18
+	"weapon capacity" -18
+	"turret mounts" -1
+	"required crew" 1
+	weapon
+		sprite "projectile/mining laser"
+			"frame rate" 1
+		"hardpoint sprite" "hardpoint/bc_mining_head"
+		"hardpoint offset" 0.5 5.
+		sound "mining laser"
+		"hit effect" "beam laser impact"
+		"inaccuracy" .35
+		"turret turn" 4.4
+		"velocity" 200
+		"lifetime" 1
+		"reload" 1
+		"firing energy" 1.1
+		"firing heat" 2.1
+		"shield damage" .8
+		"hull damage" 1.4
+		"minable damage" 1.9
+		"prospecting" 1
+	"description" "Una torreta de extraccion disenada para cortar asteroides."
+
+outfit "BC cyl Mining Laser Turret"
+	"display name" "Láser minero cylon"
+	category "Turrets"
+	series "Turrets"
+	index 01060
+	cost 66000
+	thumbnail "outfit/mining laser turret"
+	"mass" 18
+	"outfit space" -18
+	"weapon capacity" -18
+	"turret mounts" -1
+	"required crew" 1
+	weapon
+		sprite "projectile/mining laser"
+			"frame rate" 1
+		"hardpoint sprite" "hardpoint/bc_mining_head"
+		"hardpoint offset" 0.5 5.
+		sound "mining laser"
+		"hit effect" "beam laser impact"
+		"inaccuracy" .35
+		"turret turn" 4.4
+		"velocity" 200
+		"lifetime" 1
+		"reload" 1
+		"firing energy" 1.1
+		"firing heat" 2.1
+		"shield damage" .8
+		"hull damage" 1.4
+		"minable damage" 1.9
+		"prospecting" 1
+	"description" "Una torreta de extraccion disenada para cortar asteroides."
+

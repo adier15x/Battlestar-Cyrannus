@@ -1,0 +1,28 @@
+NOTA DE ACTUALIZACION 36
+La seleccion actual combina AGFFA master y Mega Freight para las clases
+Deadlock. Los avisos siguientes conservan su procedencia historica.
+Consulta LICENCIAS_VISUALES_36 y LEEME_PRIMERO del ultimo parche.
+
+NOTA DE ACTUALIZACION VISUAL 35
+Las ocho clases Deadlock usan ahora sprites de Mega Freight y DAIS.
+Esta nota conserva la procedencia historica de las imagenes anteriores.
+Las atribuciones vigentes estan en LICENCIAS_VISUALES_35/PROCEDENCIA.txt.
+
+DEADLOCK VISUAL REFERENCES AND RECONSTRUCTIONS
+
+Battlestar Galactica: Deadlock was developed by Black Lab Games and published
+by Slitherine. Battlestar Galactica and original ship designs belong to their
+respective rights holders. Existing asset licenses elsewhere in this package
+do not confer rights to those original designs or reference screenshots.
+
+Reference pages (screenshots used as visual reference, not packaged):
+https://en.battlestarwiki.org/Berzerk_(Deadlock)
+https://en.battlestarwiki.org/Cerastes
+https://www.slitherine.com/game/battlestar-galactica-deadlock-reinforcement-pack
+
+The new dorsal masters are AI-assisted reconstructions generated with the
+built-in image generation tool for this personal fan project. They are not
+models extracted from Deadlock. Shape accuracy is limited by the perspective
+screenshots. Original cream/red Colonial and dark-metal Cylon palettes guide
+the render. Source prompts are retained in DEADLOCK-art-prompts.txt.
+Game-scale sprites and thumbnails were proportionally resized and padded.

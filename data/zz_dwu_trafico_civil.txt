@@ -1,0 +1,337 @@
+ship "BC DWU granelero"
+	"display name" "Granelero de bodega modular"
+	plural "Graneleros de bodega modular"
+	sprite "ship/bc_dwu_granelero"
+	thumbnail "thumbnail/bc_dwu_granelero"
+	swizzle 0
+	attributes
+		category "Heavy Freighter"
+		cost 3888000
+		mass 540
+		shields 5400
+		hull 7560
+		"required crew" 10
+		bunks 20
+		drag 12
+		"heat dissipation" .7
+		"fuel capacity" 600
+		"cargo space" 450
+		"outfit space" 250
+		"engine capacity" 100
+	outfits
+		"Red Sun Reactor"
+		"Hyperdrive"
+		"A250 Atomic Thruster"
+		"A255 Atomic Steering"
+		"Small Heat Shunt" 2
+	engine -9 102
+		zoom 1.1
+	explode "small explosion" 4
+	"description" "Las bodegas se descargan por turnos para que las gruas del muelle puedan repartir el mineral entre varios transportistas."
+
+ship "BC DWU paquetero"
+	"display name" "Paquetero de cabotaje"
+	plural "Paqueteros de cabotaje"
+	sprite "ship/bc_dwu_paquetero"
+	thumbnail "thumbnail/bc_dwu_paquetero"
+	swizzle 0
+	attributes
+		category "Light Freighter"
+		cost 720000
+		mass 100
+		shields 1000
+		hull 1400
+		"required crew" 2
+		bunks 5
+		drag 6
+		"heat dissipation" .7
+		"fuel capacity" 600
+		"cargo space" 68
+		"outfit space" 250
+		"engine capacity" 100
+	outfits
+		"Red Sun Reactor"
+		"Hyperdrive"
+		"A250 Atomic Thruster"
+		"A255 Atomic Steering"
+		"Small Heat Shunt" 2
+	engine 0 46
+		zoom 0.7
+	explode "small explosion" 4
+	"description" "Recoge sacas de correo y pequenos envios en los puertos donde un carguero grande tardaria dias en llenar su bodega."
+
+ship "BC DWU transbordador"
+	"display name" "Transbordador de línea"
+	plural "Transbordadores de línea"
+	sprite "ship/bc_dwu_transbordador"
+	thumbnail "thumbnail/bc_dwu_transbordador"
+	swizzle 0
+	attributes
+		category "Transport"
+		cost 1476000
+		mass 205
+		shields 2050
+		hull 2870
+		"required crew" 4
+		bunks 48
+		drag 7
+		"heat dissipation" .7
+		"fuel capacity" 600
+		"cargo space" 22
+		"outfit space" 250
+		"engine capacity" 100
+	outfits
+		"Red Sun Reactor"
+		"Hyperdrive"
+		"A250 Atomic Thruster"
+		"A255 Atomic Steering"
+		"Small Heat Shunt" 2
+	engine -12 67
+		zoom 0.7
+	engine 0 67
+		zoom 0.7
+	engine 12 67
+		zoom 0.7
+	explode "small explosion" 4
+	"description" "Al cambio de turno los asientos del transbordador se llenan de operarios que viajan entre los astilleros y las colonias."
+
+ship "BC DWU taller"
+	"display name" "Taller orbital móvil"
+	plural "Talleres orbitales móviles"
+	sprite "ship/bc_dwu_taller"
+	thumbnail "thumbnail/bc_dwu_taller"
+	swizzle 0
+	attributes
+		category "Light Freighter"
+		cost 1483200
+		mass 206
+		shields 2060
+		hull 2884
+		"required crew" 5
+		bunks 14
+		drag 8
+		"heat dissipation" .7
+		"fuel capacity" 600
+		"cargo space" 98
+		"outfit space" 250
+		"engine capacity" 100
+	outfits
+		"Red Sun Reactor"
+		"Hyperdrive"
+		"A250 Atomic Thruster"
+		"A255 Atomic Steering"
+		"Small Heat Shunt" 2
+	engine 0 66
+		zoom 0.7
+	explode "small explosion" 4
+	"description" "Los brazos laterales mantienen estables las secciones de casco que el taller lleva desde el deposito hasta el dique."
+
+ship "BC DWU cisterna"
+	"display name" "Cisterna de transferencia cylon"
+	plural "Cisternas de transferencia cylon"
+	sprite "ship/bc_dwu_cisterna"
+	thumbnail "thumbnail/bc_dwu_cisterna"
+	swizzle 0
+	attributes
+		category "Heavy Freighter"
+		cost 2232000
+		mass 310
+		shields 3100
+		hull 4340
+		"required crew" 4
+		bunks 8
+		drag 10
+		"heat dissipation" .7
+		"fuel capacity" 600
+		"cargo space" 240
+		"outfit space" 250
+		"engine capacity" 100
+	outfits
+		"Red Sun Reactor"
+		"Hyperdrive"
+		"A250 Atomic Thruster"
+		"A255 Atomic Steering"
+		"Small Heat Shunt" 2
+	engine -4 86
+		zoom 1.1
+	engine 4 86
+		zoom 1.1
+	explode "small explosion" 4
+	"description" "Sus conducciones de popa conectan con los depositos de refineria para transferir el producto sin descargar los tanques."
+
+ship "BC DWU enlace"
+	"display name" "Carguero de enlace cylon"
+	plural "Cargueros de enlace cylon"
+	sprite "ship/bc_dwu_enlace"
+	thumbnail "thumbnail/bc_dwu_enlace"
+	swizzle 0
+	attributes
+		category "Light Freighter"
+		cost 1620000
+		mass 225
+		shields 2250
+		hull 3150
+		"required crew" 3
+		bunks 6
+		drag 9
+		"heat dissipation" .7
+		"fuel capacity" 600
+		"cargo space" 155
+		"outfit space" 250
+		"engine capacity" 100
+	outfits
+		"Red Sun Reactor"
+		"Hyperdrive"
+		"A250 Atomic Thruster"
+		"A255 Atomic Steering"
+		"Small Heat Shunt" 2
+	engine -6 72
+		zoom 1.1
+	engine 6 72
+		zoom 1.1
+	explode "small explosion" 4
+	"description" "Los dos modulos de carga transportan piezas clasificadas entre las fundiciones cylon y sus centros de ensamblaje."
+
+planet "BC DWU intercambio"
+	"display name" "Terminal de transbordo de Caprica"
+	attributes station
+	government "BSG Colonial"
+	landscape "land/space5"
+	"description" "En el anillo de transito se cruzan los pasajeros que bajan a Caprica y las cuadrillas que esperan su conexion con Picon."
+	port
+		recharges all
+		services trading "hire crew"
+		"description" "Los andenes anuncian las ultimas plazas mientras llegan los carros del correo."
+
+planet "BC DWU mineral"
+	"display name" "Clasificadora de Tylium Steps"
+	attributes station
+	government "BSG Colonial"
+	landscape "land/space5"
+	"description" "Los dos modulos circulares separan el mineral por densidad. Un carguero puede retirar un lote mientras el siguiente pasa a la tolva."
+	port
+		recharges all
+		services trading "hire crew"
+		"description" "Un tablero de pesaje muestra que depositos tienen una carga lista para recoger."
+
+planet "BC DWU gases"
+	"display name" "Colector de gases de Ash"
+	attributes station
+	government "BSG Cylon"
+	landscape "land/space5"
+	"description" "Los colectores conducen el gas recuperado hacia una hilera de depositos de transferencia. Las cisternas se relevan junto al distribuidor."
+	port
+		recharges all
+		services trading "hire crew"
+		"description" "Los indicadores del colector senalan que lineas han terminado su ciclo de purga."
+
+planet "BC DWU escala"
+	"display name" "Escala de Needle Crossing"
+	attributes station
+	government "BSG Free Berths"
+	landscape "land/space5"
+	description "Una cooperativa de transportistas mantiene esta escala para las naves que esperan carga de regreso."
+	port
+		recharges all
+		services trading "hire crew"
+		"description" "En la cantina se anuncian pasajes libres y pequenos fletes para el proximo convoy."
+
+fleet "BC DWU pasaje"
+	government "BSG Colonial"
+	personality timid
+	cargo 2
+	commodities Food Medical
+	variant 4
+		"BC DWU transbordador"
+	variant 2
+		"BC DWU paquetero"
+	variant 1
+		"BC DWU transbordador"
+		"BC DWU paquetero"
+
+fleet "BC DWU muelle"
+	government "BSG Colonial"
+	personality timid
+	cargo 2
+	commodities Metal Equipment Industrial
+	variant 3
+		"BC DWU granelero"
+	variant 2
+		"BC DWU taller"
+	variant 1
+		"BC DWU granelero"
+		"BC DWU taller"
+
+fleet "BC DWU fronterizo"
+	government "BSG Free Berths"
+	personality timid
+	cargo 2
+	commodities Food Equipment
+	variant 4
+		"BC DWU paquetero"
+	variant 2
+		"BC DWU granelero"
+	variant 1
+		"BC DWU taller"
+		"BC DWU paquetero"
+
+fleet "BC DWU suministros"
+	government "BSG Cylon"
+	personality timid
+	cargo 2
+	commodities Metal Industrial Equipment
+	variant 3
+		"BC DWU enlace"
+	variant 2
+		"BC DWU cisterna"
+	variant 1
+		"BC DWU cisterna"
+		"BC DWU enlace"
+
+system "Caprica (BSG)"
+	add object "BC DWU intercambio"
+		sprite "planet/bc_dwu_intercambio"
+		distance 1530
+		period 430
+		offset 61
+	add fleet "BC DWU pasaje" 1750
+
+system "Tylium Steps"
+	add object "BC DWU mineral"
+		sprite "planet/bc_dwu_mineral"
+		distance 1030
+		period 430
+		offset 130
+	add fleet "BC DWU muelle" 2200
+
+system "Ash Refinery"
+	add object "BC DWU gases"
+		sprite "planet/bc_dwu_gases"
+		distance 1035
+		period 430
+		offset 215
+	add fleet "BC DWU suministros" 1950
+
+system "Needle Crossing"
+	add object "BC DWU escala"
+		sprite "planet/bc_dwu_escala"
+		distance 1470
+		period 430
+		offset 310
+	add fleet "BC DWU fronterizo" 2100
+
+system "Picon (BSG)"
+	add fleet "BC DWU pasaje" 2100
+	add fleet "BC DWU muelle" 4300
+
+system "Forgewater"
+	add fleet "BC DWU muelle" 2050
+
+system "Coldwell"
+	add fleet "BC DWU fronterizo" 2500
+
+system "Obsidian Works"
+	add fleet "BC DWU suministros" 2150
+
+system "Sector Cylon"
+	add fleet "BC DWU suministros" 2400

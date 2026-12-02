@@ -1,0 +1,12 @@
+Sprites originales de DWU-EVESHIPS, familias de EVE. Adaptación de escala para Endless Sky. El archivo fuente no incluye un documento de licencia ni créditos de autor.
+
+bc_dwu_granelero — images/units/ships/FamilyCaldari/largefreighter.png
+bc_dwu_paquetero — images/units/ships/FamilyAmarr/smallfreighter.png
+bc_dwu_transbordador — images/units/ships/FamilyGallente/passengership.png
+bc_dwu_taller — images/units/ships/FamilyCaldari/constructionship.png
+bc_dwu_cisterna — images/units/ships/FamilyMinmatar/resupplyship.png
+bc_dwu_enlace — images/units/ships/FamilyMinmatar/mediumfreighter.png
+bc_dwu_intercambio — images/units/ships/FamilyCaldari/smallspaceport.png
+bc_dwu_mineral — images/units/ships/FamilyAmarr/miningstation.png
+bc_dwu_gases — images/units/ships/FamilyMinmatar/gasminingstation.png
+bc_dwu_escala — images/units/ships/FamilyGallente/mediumspaceport.png

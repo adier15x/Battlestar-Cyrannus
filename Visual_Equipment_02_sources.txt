@@ -1,0 +1,100 @@
+BSG Light Shield Warhead | Battlestar_Cyrannus/images/outfit/concussionmissile.png | outfit/cyrannus_visual/m_bsg_light_shield_warhead
+BSG Light Shield Magazine | Battlestar_Cyrannus/images/outfit/concussionmissile.png | outfit/cyrannus_visual/m_bsg_light_shield_magazine
+BSG Light Hull Warhead | Battlestar_Cyrannus/images/outfit/concussionmissile.png | outfit/cyrannus_visual/m_bsg_light_hull_warhead
+BSG Light Hull Magazine | Battlestar_Cyrannus/images/outfit/concussionmissile.png | outfit/cyrannus_visual/m_bsg_light_hull_magazine
+BSG Medium Shield Warhead | Battlestar_Cyrannus/images/outfit/concussionmissile.png | outfit/cyrannus_visual/m_bsg_medium_shield_warhead
+BSG Medium Shield Magazine | Battlestar_Cyrannus/images/outfit/concussionmissile.png | outfit/cyrannus_visual/m_bsg_medium_shield_magazine
+BSG Medium Hull Warhead | Battlestar_Cyrannus/images/outfit/concussionmissile.png | outfit/cyrannus_visual/m_bsg_medium_hull_warhead
+BSG Medium Hull Magazine | Battlestar_Cyrannus/images/outfit/concussionmissile.png | outfit/cyrannus_visual/m_bsg_medium_hull_magazine
+BSG Heavy Shield Warhead | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_heavy_shield_warhead
+BSG Heavy Shield Magazine | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_heavy_shield_magazine
+BSG Heavy Hull Warhead | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_heavy_hull_warhead
+BSG Heavy Hull Magazine | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_heavy_hull_magazine
+BSG XL Shield Warhead | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_xl_shield_warhead
+BSG XL Shield Magazine | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_xl_shield_magazine
+BSG XL Hull Warhead | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_xl_hull_warhead
+BSG XL Hull Magazine | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_xl_hull_magazine
+BSG Nuclear Shield Warhead | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_nuclear_shield_warhead
+BSG Nuclear Shield Magazine | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_nuclear_shield_magazine
+BSG Nuclear Hull Warhead | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_nuclear_hull_warhead
+BSG Nuclear Hull Magazine | Battlestar_Cyrannus/images/outfit/protontorpedo.png | outfit/cyrannus_visual/m_bsg_nuclear_hull_magazine
+Colonial HD-70 Lightning Launcher (Shield) | boss.loot/images/outfit/tiny vls(T1).png | outfit/cyrannus_visual/m_colonial_hd_70_lightning_launcher_shield
+Colonial HD-70 Lightning Launcher (Hull) | boss.loot/images/outfit/tiny vls(T1).png | outfit/cyrannus_visual/m_colonial_hd_70_lightning_launcher_hull
+Cylon Type B Bereaver Launcher (Shield) | boss.loot/images/outfit/small vls(T1).png | outfit/cyrannus_visual/m_cylon_type_b_bereaver_launcher_shield
+Cylon Type B Bereaver Launcher (Hull) | boss.loot/images/outfit/small vls(T1).png | outfit/cyrannus_visual/m_cylon_type_b_bereaver_launcher_hull
+Colonial HD-82 Longbow Launcher (Shield) | boss.loot/images/outfit/medium vls(T1).png | outfit/cyrannus_visual/m_colonial_hd_82_longbow_launcher_shield
+Colonial HD-82 Longbow Launcher (Hull) | boss.loot/images/outfit/medium vls(T1).png | outfit/cyrannus_visual/m_colonial_hd_82_longbow_launcher_hull
+Cylon Long-Range Light Launcher (Shield) | boss.loot/images/outfit/rocket launcher(T1).png | outfit/cyrannus_visual/m_cylon_long_range_light_launcher_shield
+Cylon Long-Range Light Launcher (Hull) | boss.loot/images/outfit/rocket launcher(T1).png | outfit/cyrannus_visual/m_cylon_long_range_light_launcher_hull
+Colonial HD-96 Nova Launcher (Shield) | boss.loot/images/outfit/rocket pod(T1).png | outfit/cyrannus_visual/m_colonial_hd_96_nova_launcher_shield
+Colonial HD-96 Nova Launcher (Hull) | boss.loot/images/outfit/rocket pod(T1).png | outfit/cyrannus_visual/m_colonial_hd_96_nova_launcher_hull
+Cylon Breach Light Launcher (Shield) | boss.loot/images/outfit/torpedo launcher(T1).png | outfit/cyrannus_visual/m_cylon_breach_light_launcher_shield
+Cylon Breach Light Launcher (Hull) | boss.loot/images/outfit/torpedo launcher(T1).png | outfit/cyrannus_visual/m_cylon_breach_light_launcher_hull
+Colonial Crossbow Launcher (Shield) | boss.loot/images/outfit/torpedopod(T1).png | outfit/cyrannus_visual/m_colonial_crossbow_launcher_shield
+Colonial Crossbow Launcher (Hull) | boss.loot/images/outfit/torpedopod(T1).png | outfit/cyrannus_visual/m_colonial_crossbow_launcher_hull
+Cylon Masher Launcher (Shield) | boss.loot/images/outfit/emp torpedo bay(T1).png | outfit/cyrannus_visual/m_cylon_masher_launcher_shield
+Cylon Masher Launcher (Hull) | boss.loot/images/outfit/emp torpedo bay(T1).png | outfit/cyrannus_visual/m_cylon_masher_launcher_hull
+Colonial SIW-9M Wasp Launcher (Shield) | boss.loot/images/outfit/tiny vls(T2).png | outfit/cyrannus_visual/m_colonial_siw_9m_wasp_launcher_shield
+Colonial SIW-9M Wasp Launcher (Hull) | boss.loot/images/outfit/tiny vls(T2).png | outfit/cyrannus_visual/m_colonial_siw_9m_wasp_launcher_hull
+Cylon Type-12B Wyvern Launcher (Shield) | boss.loot/images/outfit/small vls(T2).png | outfit/cyrannus_visual/m_cylon_type_12b_wyvern_launcher_shield
+Cylon Type-12B Wyvern Launcher (Hull) | boss.loot/images/outfit/small vls(T2).png | outfit/cyrannus_visual/m_cylon_type_12b_wyvern_launcher_hull
+Colonial ASM-A9 Zephyr Launcher (Shield) | boss.loot/images/outfit/medium vls(T2).png | outfit/cyrannus_visual/m_colonial_asm_a9_zephyr_launcher_shield
+Colonial ASM-A9 Zephyr Launcher (Hull) | boss.loot/images/outfit/medium vls(T2).png | outfit/cyrannus_visual/m_colonial_asm_a9_zephyr_launcher_hull
+Cylon Type-2B Azazel Launcher (Shield) | boss.loot/images/outfit/rocket launcher(T2).png | outfit/cyrannus_visual/m_cylon_type_2b_azazel_launcher_shield
+Cylon Type-2B Azazel Launcher (Hull) | boss.loot/images/outfit/rocket launcher(T2).png | outfit/cyrannus_visual/m_cylon_type_2b_azazel_launcher_hull
+Colonial DFSR-18 Hornet Launcher (Shield) | boss.loot/images/outfit/rocket pod(T2).png | outfit/cyrannus_visual/m_colonial_dfsr_18_hornet_launcher_shield
+Colonial DFSR-18 Hornet Launcher (Hull) | boss.loot/images/outfit/rocket pod(T2).png | outfit/cyrannus_visual/m_colonial_dfsr_18_hornet_launcher_hull
+Cylon Type 9RP-C Hydra Launcher (Shield) | boss.loot/images/outfit/torpedo launcher(T2).png | outfit/cyrannus_visual/m_cylon_type_9rp_c_hydra_launcher_shield
+Cylon Type 9RP-C Hydra Launcher (Hull) | boss.loot/images/outfit/torpedo launcher(T2).png | outfit/cyrannus_visual/m_cylon_type_9rp_c_hydra_launcher_hull
+Colonial HD-M50 Thunderbolt Battery (Shield) | boss.loot/images/outfit/torpedopod(T2).png | outfit/cyrannus_visual/m_colonial_hd_m50_thunderbolt_battery_shield
+Colonial HD-M50 Thunderbolt Tube (Shield) | boss.loot/images/outfit/emp torpedo bay(T2).png | outfit/cyrannus_visual/m_colonial_hd_m50_thunderbolt_tube_shield
+Colonial HD-M50 Thunderbolt Battery (Hull) | boss.loot/images/outfit/torpedopod(T2).png | outfit/cyrannus_visual/m_colonial_hd_m50_thunderbolt_battery_hull
+Colonial HD-M50 Thunderbolt Tube (Hull) | boss.loot/images/outfit/emp torpedo bay(T2).png | outfit/cyrannus_visual/m_colonial_hd_m50_thunderbolt_tube_hull
+Cylon Medium Support Battery (Shield) | boss.loot/images/outfit/tiny vls(T3).png | outfit/cyrannus_visual/m_cylon_medium_support_battery_shield
+Cylon Medium Support Tube (Shield) | boss.loot/images/outfit/small vls(T3).png | outfit/cyrannus_visual/m_cylon_medium_support_tube_shield
+Cylon Medium Support Battery (Hull) | boss.loot/images/outfit/tiny vls(T3).png | outfit/cyrannus_visual/m_cylon_medium_support_battery_hull
+Cylon Medium Support Tube (Hull) | boss.loot/images/outfit/small vls(T3).png | outfit/cyrannus_visual/m_cylon_medium_support_tube_hull
+Colonial Mangonel Battery (Shield) | boss.loot/images/outfit/medium vls(T3).png | outfit/cyrannus_visual/m_colonial_mangonel_battery_shield
+Colonial Mangonel Tube (Shield) | boss.loot/images/outfit/rocket launcher(T3).png | outfit/cyrannus_visual/m_colonial_mangonel_tube_shield
+Colonial Mangonel Battery (Hull) | boss.loot/images/outfit/medium vls(T3).png | outfit/cyrannus_visual/m_colonial_mangonel_battery_hull
+Colonial Mangonel Tube (Hull) | boss.loot/images/outfit/rocket launcher(T3).png | outfit/cyrannus_visual/m_colonial_mangonel_tube_hull
+Cylon Punisher Battery (Shield) | boss.loot/images/outfit/rocket pod(T3).png | outfit/cyrannus_visual/m_cylon_punisher_battery_shield
+Cylon Punisher Tube (Shield) | boss.loot/images/outfit/torpedo launcher(T3).png | outfit/cyrannus_visual/m_cylon_punisher_tube_shield
+Cylon Punisher Battery (Hull) | boss.loot/images/outfit/rocket pod(T3).png | outfit/cyrannus_visual/m_cylon_punisher_battery_hull
+Cylon Punisher Tube (Hull) | boss.loot/images/outfit/torpedo launcher(T3).png | outfit/cyrannus_visual/m_cylon_punisher_tube_hull
+Colonial Heavy Missile Battery (Shield) | boss.loot/images/outfit/torpedopod(T3).png | outfit/cyrannus_visual/m_colonial_heavy_missile_battery_shield
+Colonial Heavy Missile Tube (Shield) | boss.loot/images/outfit/emp torpedo bay(T3).png | outfit/cyrannus_visual/m_colonial_heavy_missile_tube_shield
+Colonial Heavy Missile Battery (Hull) | boss.loot/images/outfit/torpedopod(T3).png | outfit/cyrannus_visual/m_colonial_heavy_missile_battery_hull
+Colonial Heavy Missile Tube (Hull) | boss.loot/images/outfit/emp torpedo bay(T3).png | outfit/cyrannus_visual/m_colonial_heavy_missile_tube_hull
+Cylon Heavy Missile Battery (Shield) | boss.loot/images/outfit/tiny vls(T1).png | outfit/cyrannus_visual/m_cylon_heavy_missile_battery_shield
+Cylon Heavy Missile Tube (Shield) | boss.loot/images/outfit/small vls(T1).png | outfit/cyrannus_visual/m_cylon_heavy_missile_tube_shield
+Cylon Heavy Missile Battery (Hull) | boss.loot/images/outfit/tiny vls(T1).png | outfit/cyrannus_visual/m_cylon_heavy_missile_battery_hull
+Cylon Heavy Missile Tube (Hull) | boss.loot/images/outfit/small vls(T1).png | outfit/cyrannus_visual/m_cylon_heavy_missile_tube_hull
+Colonial Trebuchet Battery (Shield) | boss.loot/images/outfit/medium vls(T1).png | outfit/cyrannus_visual/m_colonial_trebuchet_battery_shield
+Colonial Trebuchet Tube (Shield) | boss.loot/images/outfit/rocket launcher(T1).png | outfit/cyrannus_visual/m_colonial_trebuchet_tube_shield
+Colonial Trebuchet Battery (Hull) | boss.loot/images/outfit/medium vls(T1).png | outfit/cyrannus_visual/m_colonial_trebuchet_battery_hull
+Colonial Trebuchet Tube (Hull) | boss.loot/images/outfit/rocket launcher(T1).png | outfit/cyrannus_visual/m_colonial_trebuchet_tube_hull
+Cylon Eviscerator Battery (Shield) | boss.loot/images/outfit/rocket pod(T1).png | outfit/cyrannus_visual/m_cylon_eviscerator_battery_shield
+Cylon Eviscerator Tube (Shield) | boss.loot/images/outfit/torpedo launcher(T1).png | outfit/cyrannus_visual/m_cylon_eviscerator_tube_shield
+Cylon Eviscerator Battery (Hull) | boss.loot/images/outfit/rocket pod(T1).png | outfit/cyrannus_visual/m_cylon_eviscerator_battery_hull
+Cylon Eviscerator Tube (Hull) | boss.loot/images/outfit/torpedo launcher(T1).png | outfit/cyrannus_visual/m_cylon_eviscerator_tube_hull
+Colonial HD-X40(M) Deluge Battery (Shield) | boss.loot/images/outfit/torpedopod(T1).png | outfit/cyrannus_visual/m_colonial_hd_x40_m_deluge_battery_shield
+Colonial HD-X40(M) Deluge Tube (Shield) | boss.loot/images/outfit/emp torpedo bay(T1).png | outfit/cyrannus_visual/m_colonial_hd_x40_m_deluge_tube_shield
+Colonial HD-X40(M) Deluge Battery (Hull) | boss.loot/images/outfit/torpedopod(T1).png | outfit/cyrannus_visual/m_colonial_hd_x40_m_deluge_battery_hull
+Colonial HD-X40(M) Deluge Tube (Hull) | boss.loot/images/outfit/emp torpedo bay(T1).png | outfit/cyrannus_visual/m_colonial_hd_x40_m_deluge_tube_hull
+Cylon Saturation XL Battery (Shield) | boss.loot/images/outfit/tiny vls(T2).png | outfit/cyrannus_visual/m_cylon_saturation_xl_battery_shield
+Cylon Saturation XL Tube (Shield) | boss.loot/images/outfit/small vls(T2).png | outfit/cyrannus_visual/m_cylon_saturation_xl_tube_shield
+Cylon Saturation XL Battery (Hull) | boss.loot/images/outfit/tiny vls(T2).png | outfit/cyrannus_visual/m_cylon_saturation_xl_battery_hull
+Cylon Saturation XL Tube (Hull) | boss.loot/images/outfit/small vls(T2).png | outfit/cyrannus_visual/m_cylon_saturation_xl_tube_hull
+Colonial Pegasus Battery (Shield) | boss.loot/images/outfit/medium vls(T2).png | outfit/cyrannus_visual/m_colonial_pegasus_battery_shield
+Colonial Pegasus Tube (Shield) | boss.loot/images/outfit/rocket launcher(T2).png | outfit/cyrannus_visual/m_colonial_pegasus_tube_shield
+Colonial Pegasus Battery (Hull) | boss.loot/images/outfit/medium vls(T2).png | outfit/cyrannus_visual/m_colonial_pegasus_battery_hull
+Colonial Pegasus Tube (Hull) | boss.loot/images/outfit/rocket launcher(T2).png | outfit/cyrannus_visual/m_colonial_pegasus_tube_hull
+Cylon Basestar Battery (Shield) | boss.loot/images/outfit/rocket pod(T2).png | outfit/cyrannus_visual/m_cylon_basestar_battery_shield
+Cylon Basestar Tube (Shield) | boss.loot/images/outfit/torpedo launcher(T2).png | outfit/cyrannus_visual/m_cylon_basestar_tube_shield
+Cylon Basestar Battery (Hull) | boss.loot/images/outfit/rocket pod(T2).png | outfit/cyrannus_visual/m_cylon_basestar_battery_hull
+Cylon Basestar Tube (Hull) | boss.loot/images/outfit/torpedo launcher(T2).png | outfit/cyrannus_visual/m_cylon_basestar_tube_hull
+Colonial AC-M Nuclear Torpedo Launcher (Shield) | boss.loot/images/outfit/torpedopod(T2).png | outfit/cyrannus_visual/m_colonial_ac_m_nuclear_torpedo_launcher_shield
+Colonial AC-M Nuclear Torpedo Launcher (Hull) | boss.loot/images/outfit/torpedopod(T2).png | outfit/cyrannus_visual/m_colonial_ac_m_nuclear_torpedo_launcher_hull
+Cylon Nuclear Torpedo Launcher (Shield) | boss.loot/images/outfit/emp torpedo bay(T2).png | outfit/cyrannus_visual/m_cylon_nuclear_torpedo_launcher_shield
+Cylon Nuclear Torpedo Launcher (Hull) | boss.loot/images/outfit/emp torpedo bay(T2).png | outfit/cyrannus_visual/m_cylon_nuclear_torpedo_launcher_hull

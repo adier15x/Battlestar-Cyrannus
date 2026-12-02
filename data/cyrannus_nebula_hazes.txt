@@ -1,0 +1,1 @@
+# Los fondos regionales se declaran en living_universe.txt junto a los sistemas.

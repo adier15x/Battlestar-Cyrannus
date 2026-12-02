@@ -1,0 +1,28 @@
+NOTA DE ACTUALIZACION 36
+La seleccion actual combina AGFFA master y Mega Freight para las clases
+Deadlock. Los avisos siguientes conservan su procedencia historica.
+Consulta LICENCIAS_VISUALES_36 y LEEME_PRIMERO del ultimo parche.
+
+NOTA DE ACTUALIZACION VISUAL 35
+Las ocho clases Deadlock usan ahora sprites de Mega Freight y DAIS.
+Esta nota conserva la procedencia historica de las imagenes anteriores.
+Las atribuciones vigentes estan en LICENCIAS_VISUALES_35/PROCEDENCIA.txt.
+
+DEADLOCK SECOND-WAVE ART REFERENCES
+
+Original ship designs and Battlestar Galactica belong to their respective
+rights holders. Deadlock was developed by Black Lab Games and published by
+Slitherine. These assets are AI-assisted dorsal reconstructions for a personal
+fan project. They are not extracted original models or guaranteed exact plans.
+Reference screenshots are not included in the distribution.
+
+https://en.battlestarwiki.org/Janus
+https://en.battlestarwiki.org/Phobos
+https://en.battlestarwiki.org/Celestra_(Deadlock)
+https://en.battlestarwiki.org/Hydra
+https://en.battlestarwiki.org/Minerva_(Deadlock)
+https://en.battlestarwiki.org/Argos
+
+Generated using the built-in image-generation tool. Full prompts are in
+DEADLOCK-expansion-art-prompts.txt. Packaging preserves transparency and uses
+proportional resizing, padding and quarter-turn orientation normalization.

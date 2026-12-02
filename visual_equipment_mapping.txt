@@ -1,0 +1,54 @@
+Fang Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/fang | boss.loot/images/outfit/ballistic cannon(T1).png
+Fang-P Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/fang_p | boss.loot/images/outfit/ballistic cannon(T1).png
+Tornado Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/tornado | boss.loot/images/outfit/bimodal coilgun(T1).png
+Tornado-P Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/tornado_p | boss.loot/images/outfit/bimodal coilgun(T1).png
+Storm Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/storm | boss.loot/images/outfit/pulse cannon(T1).png
+Storm-P Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/storm_p | boss.loot/images/outfit/pulse cannon(T1).png
+Hawk Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/hawk | boss.loot/images/outfit/particle cannon(T1).png
+Hawk-P Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/hawk_p | boss.loot/images/outfit/particle cannon(T1).png
+Gopher Industrial Light Autocannon | outfit/mining laser | outfit/cyrannus_visual/gopher | boss.loot/images/outfit/mining laser(T1).png
+Aggressor Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/aggressor | boss.loot/images/outfit/irate cannon(T1).png
+Aggressor-P Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/aggressor_p | boss.loot/images/outfit/irate cannon(T1).png
+Lasher Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/lasher | boss.loot/images/outfit/choleric cannon(T1).png
+Lasher-P Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/lasher_p | boss.loot/images/outfit/choleric cannon(T1).png
+Ravager Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/ravager | boss.loot/images/outfit/plasma cannon(T1).png
+Ravager-P Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/ravager_p | boss.loot/images/outfit/plasma cannon(T1).png
+Disabler Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/disabler | boss.loot/images/outfit/ion cannon(T1).png
+Disabler-P Light Autocannon | outfit/ballistic cannon | outfit/cyrannus_visual/disabler_p | boss.loot/images/outfit/ion cannon(T1).png
+Gouger Industrial Light Autocannon | outfit/mining laser | outfit/cyrannus_visual/gouger | boss.loot/images/outfit/drag cannon(T1).png
+Saber Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/saber | boss.loot/images/outfit/ballistic turret(T1).png
+Saber-P Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/saber_p | boss.loot/images/outfit/ballistic turret(T1).png
+Claw Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/claw | boss.loot/images/outfit/bimodal coilgun turret(T1).png
+Claw-P Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/claw_p | boss.loot/images/outfit/bimodal coilgun turret(T1).png
+Hurricane Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/hurricane | boss.loot/images/outfit/pulse turret(T1).png
+Hurricane-P Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/hurricane_p | boss.loot/images/outfit/pulse turret(T1).png
+Falcon Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/falcon | boss.loot/images/outfit/proton turret(T1).png
+Falcon-P Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/falcon_p | boss.loot/images/outfit/proton turret(T1).png
+Mole Industrial Medium Cannon Battery | outfit/mining laser turret | outfit/cyrannus_visual/mole | boss.loot/images/outfit/mining laser turret(T1).png
+Mauler Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/mauler | boss.loot/images/outfit/irate turret(T1).png
+Mauler-P Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/mauler_p | boss.loot/images/outfit/irate turret(T1).png
+Biter Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/biter | boss.loot/images/outfit/choleric turret(T1).png
+Biter-P Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/biter_p | boss.loot/images/outfit/choleric turret(T1).png
+Shredder Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/shredder | boss.loot/images/outfit/plasma turret(T1).png
+Shredder-P Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/shredder_p | boss.loot/images/outfit/plasma turret(T1).png
+Slicer Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/slicer | boss.loot/images/outfit/slicer turret(T1).png
+Slicer-P Medium Cannon Battery | outfit/ballistic cannon | outfit/cyrannus_visual/slicer_p | boss.loot/images/outfit/slicer turret(T1).png
+Gutter Industrial Medium Cannon Battery | outfit/mining laser turret | outfit/cyrannus_visual/gutter | boss.loot/images/outfit/korath digger turret(T1).png
+Talon Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/talon | boss.loot/images/outfit/railgun(T1).png
+Talon-P Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/talon_p | boss.loot/images/outfit/railgun(T1).png
+Tempest Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/tempest | boss.loot/images/outfit/bombardment cannon(T1).png
+Tempest-P Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/tempest_p | boss.loot/images/outfit/bombardment cannon(T1).png
+Cyclone Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/cyclone | boss.loot/images/outfit/fusion cannon(T1).png
+Cyclone-P Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/cyclone_p | boss.loot/images/outfit/fusion cannon(T1).png
+Eagle Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/eagle | boss.loot/images/outfit/thrasher cannon(T1).png
+Eagle-P Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/eagle_p | boss.loot/images/outfit/thrasher cannon(T1).png
+Honey Badger Industrial Heavy Cannon Battery | outfit/mining laser turret | outfit/cyrannus_visual/honey_badger | boss.loot/images/outfit/mandible cannon(T1).png
+Eradicator Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/eradicator | boss.loot/images/outfit/bombardment turret(T1).png
+Eradicator-P Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/eradicator_p | boss.loot/images/outfit/bombardment turret(T1).png
+Jugulator Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/jugulator | boss.loot/images/outfit/thrasher turret(T1).png
+Jugulator-P Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/jugulator_p | boss.loot/images/outfit/thrasher turret(T1).png
+Blitzer Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/blitzer | boss.loot/images/outfit/ion hail turret(T1).png
+Blitzer-P Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/blitzer_p | boss.loot/images/outfit/ion hail turret(T1).png
+Crippler Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/crippler | boss.loot/images/outfit/inhibitor turret(T1).png
+Crippler-P Heavy Cannon Battery | outfit/railgun | outfit/cyrannus_visual/crippler_p | boss.loot/images/outfit/inhibitor turret(T1).png
+Augur Industrial Heavy Cannon Battery | outfit/mining laser turret | outfit/cyrannus_visual/augur | boss.loot/images/outfit/inhibitor cannon(T1).png

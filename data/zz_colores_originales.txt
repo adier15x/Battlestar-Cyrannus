@@ -1,0 +1,23 @@
+ship "Undertow Eclipse"
+	swizzle 0
+
+ship "Asterion Archive Dreadnought"
+	swizzle 0
+
+ship "Myrmidon Archive Dreadnought"
+	swizzle 0
+
+ship "Undertow Echo"
+	swizzle 0
+
+ship "Undertow Anchor"
+	swizzle 0
+
+ship "Undertow Leech"
+	swizzle 0
+
+ship "Undertow Husk"
+	swizzle 0
+
+ship "Undertow Maw"
+	swizzle 0
