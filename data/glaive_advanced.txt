@@ -77,9 +77,3 @@
 
 "shipyard" "colonial_bsg"
 	"Colonial Glaive (Advanced)"
- explosion" "4"
-	"final explode" "final explosion medium"
-	"swizzle" "0"
-
-"shipyard" "colonial_bsg"
-	"Colonial Glaive (Advanced)"

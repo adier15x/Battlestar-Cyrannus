@@ -39,4 +39,3 @@
 		"Compra tu nave en el astillero y presentate en Cylon Bastion para recibir la primera orden."
 			"accept"
 	"set" "bsg33 native purchase start"
-"

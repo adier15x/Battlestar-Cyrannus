@@ -63,4 +63,3 @@ fleet "BC Tylium Gas Tenders"
 	variant 1
 		"BC Colonial Gas Collector"
 		"BSG Fuel Transport"
-t"
