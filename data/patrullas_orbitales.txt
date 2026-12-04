@@ -1,6 +1,6 @@
 ship "Colonial Viper" "Colonial Viper (Guardia orbital)"
 	outfits
-		"Red Sun Reactor" "1"
+		"BSG Compact Reactor" "1"
 		"A120 Atomic Thruster" "1"
 		"A125 Atomic Steering" "1"
 		"Small Heat Shunt" "3"
@@ -10,7 +10,7 @@ ship "Colonial Viper" "Colonial Viper (Guardia orbital)"
 
 ship "Colonial Raptor" "Colonial Raptor (Enlace de patrulla)"
 	outfits
-		"Red Sun Reactor" "1"
+		"BSG Compact Reactor" "1"
 		"A120 Atomic Thruster" "1"
 		"A125 Atomic Steering" "1"
 		"Small Heat Shunt" "3"
@@ -23,7 +23,7 @@ ship "BSG Colonial Bulk Freighter" "BSG Colonial Bulk Freighter (Abastecimiento 
 	outfits
 		"R2Dual Laser Turret" "1"
 		"Hyperdrive" "1"
-		"Red Sun Reactor" "1"
+		"BSG Compact Reactor" "1"
 		"A250 Atomic Thruster" "1"
 		"A255 Atomic Steering" "1"
 		"Small Heat Shunt" "3"
@@ -64,7 +64,7 @@ fleet "BC Suministros Colonial"
 
 ship "Cylon Raider" "Cylon Raider (Guardia orbital)"
 	outfits
-		"Red Sun Reactor" "1"
+		"BSG Compact Reactor" "1"
 		"A120 Atomic Thruster" "1"
 		"A125 Atomic Steering" "1"
 		"Small Heat Shunt" "3"
@@ -74,7 +74,7 @@ ship "Cylon Raider" "Cylon Raider (Guardia orbital)"
 
 ship "Cylon Heavy Raider" "Cylon Heavy Raider (Enlace de patrulla)"
 	outfits
-		"Red Sun Reactor" "1"
+		"BSG Compact Reactor" "1"
 		"A120 Atomic Thruster" "1"
 		"A125 Atomic Steering" "1"
 		"Small Heat Shunt" "3"
@@ -87,7 +87,7 @@ ship "BSG Cylon Logistics Carrier" "BSG Cylon Logistics Carrier (Abastecimiento 
 	outfits
 		"BC Cylon Dual Laser Turret" "1"
 		"Hyperdrive" "1"
-		"Red Sun Reactor" "1"
+		"BSG Compact Reactor" "1"
 		"A250 Atomic Thruster" "1"
 		"A255 Atomic Steering" "1"
 		"Small Heat Shunt" "3"
@@ -128,7 +128,7 @@ fleet "BC Suministros Cylon"
 
 ship "BSG Passenger Shuttle" "BSG Passenger Shuttle (Servicio interorbital)"
 	outfits
-		"Red Sun Reactor" "1"
+		"BSG Compact Reactor" "1"
 		"Hyperdrive" "1"
 		"Small Heat Shunt" "3"
 		"A250 Atomic Thruster" "1"
@@ -138,7 +138,7 @@ ship "BSG Passenger Shuttle" "BSG Passenger Shuttle (Servicio interorbital)"
 
 ship "BSG Rescue Shuttle" "BSG Rescue Shuttle (Auxilio en ruta)"
 	outfits
-		"Red Sun Reactor" "1"
+		"BSG Compact Reactor" "1"
 		"Hyperdrive" "1"
 		"Small Heat Shunt" "3"
 		"A250 Atomic Thruster" "1"

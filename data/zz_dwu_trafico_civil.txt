@@ -19,7 +19,7 @@ ship "BC DWU granelero"
 		"outfit space" 250
 		"engine capacity" 100
 	outfits
-		"Red Sun Reactor"
+		"BSG Compact Reactor"
 		"Hyperdrive"
 		"A250 Atomic Thruster"
 		"A255 Atomic Steering"
@@ -50,7 +50,7 @@ ship "BC DWU paquetero"
 		"outfit space" 250
 		"engine capacity" 100
 	outfits
-		"Red Sun Reactor"
+		"BSG Compact Reactor"
 		"Hyperdrive"
 		"A250 Atomic Thruster"
 		"A255 Atomic Steering"
@@ -81,7 +81,7 @@ ship "BC DWU transbordador"
 		"outfit space" 250
 		"engine capacity" 100
 	outfits
-		"Red Sun Reactor"
+		"BSG Compact Reactor"
 		"Hyperdrive"
 		"A250 Atomic Thruster"
 		"A255 Atomic Steering"
@@ -116,7 +116,7 @@ ship "BC DWU taller"
 		"outfit space" 250
 		"engine capacity" 100
 	outfits
-		"Red Sun Reactor"
+		"BSG Compact Reactor"
 		"Hyperdrive"
 		"A250 Atomic Thruster"
 		"A255 Atomic Steering"
@@ -147,7 +147,7 @@ ship "BC DWU cisterna"
 		"outfit space" 250
 		"engine capacity" 100
 	outfits
-		"Red Sun Reactor"
+		"BSG Compact Reactor"
 		"Hyperdrive"
 		"A250 Atomic Thruster"
 		"A255 Atomic Steering"
@@ -180,7 +180,7 @@ ship "BC DWU enlace"
 		"outfit space" 250
 		"engine capacity" 100
 	outfits
-		"Red Sun Reactor"
+		"BSG Compact Reactor"
 		"Hyperdrive"
 		"A250 Atomic Thruster"
 		"A255 Atomic Steering"
