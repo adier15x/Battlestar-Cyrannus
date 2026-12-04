@@ -1,0 +1,162 @@
+test-data "Audit Press Archive"
+	category savegame
+	contents
+		pilot Auditor Wayfarer
+		date 16 11 3013
+		system "Wayfarer Hollow"
+		planet "Wayfarer Anchorage"
+		clearance
+		ship "Star Barge"
+			name "Audit Barge"
+			sprite "ship/star barge"
+			attributes
+				category "Light Freighter"
+				cost 190000
+				mass 70
+				bunks 3
+				"cargo space" 50
+				drag 2.1
+				"engine capacity" 400
+				"fuel capacity" 300
+				"heat dissipation" 0.8
+				hull 1000
+				"outfit space" 1300
+				"required crew" 1
+				shields 600
+				"turret mounts" 1
+				"weapon capacity" 200
+			outfits
+				"X1700 Ion Thruster"
+				"X1200 Ion Steering"
+				Hyperdrive
+				"Anti-Missile Turret"
+				"D14-RN Shield Generator"
+				"nGVF-BB Fuel Cell"
+				"LP036a Battery Pack"
+			crew 1
+			fuel 300
+			shields 600
+			hull 1000
+			engine -9 38 1
+			engine 9 38 1
+			turret 0 -8 "Anti-Missile Turret"
+			leak leak 60 50
+			explode "tiny explosion" 10
+			explode "small explosion" 10
+			system "Wayfarer Hollow"
+			planet "Wayfarer Anchorage"
+		account
+			credits 100000
+			score 400
+		conditions
+			"bsg31 cartography migrated" 1
+			"BSG Colonial Wayfarer Defense: offered" 1
+			"BSG Colonial Wayfarer Defense: declined" 1
+			"BSG Cylon Wayfarer Defense: done" 1
+			"bsg press record 3239626231f9 seen" 1
+			"bsg press record 3239626231f9 year" 3013
+			"BSG Colonial Lantern 06 Assault: failed" 1
+			"BSG Colonial Lantern 10 Counterstroke: active" 1
+			"BSG Cylon Lantern 06 Assault: done" 1
+			"BSG Cylon Lantern 10 Counterstroke: failed" 1
+			"BSG Colonial wayfarer Logistics Defense: active" 1
+			"BSG Cylon wayfarer Logistics Defense: done" 1
+			"BSG Colonial lantern Logistics Defense: failed" 1
+			"BSG Cylon lantern Logistics Defense: active" 1
+		visited "Wayfarer Hollow"
+		"visited planet" "Wayfarer Anchorage"
+
+test "Audit Press Archive"
+	status active
+	sequence
+		inject "Audit Press Archive"
+		call "Load First Savegame"
+		assert
+			has "flagship landed"
+		call "Depart"
+		assert
+			not "flagship landed"
+		navigate
+			"travel destination" "Wayfarer Anchorage"
+		call "Land"
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		input
+			key F12
+		assert
+			not "bsg press record 2076ad3593bc seen"
+			not "bsg press record 2076ad3593bc imported"
+			not "bsg press record 3239626231f9 imported"
+			"bsg press record 3239626231f9 year" == 3013
+			has "bsg press record ffcab3377651 seen"
+			has "bsg press record ffcab3377651 imported"
+			has "bsg press record b9bfea25b2b4 seen"
+			has "bsg press record b9bfea25b2b4 imported"
+			has "bsg press record 1a25914d6644 seen"
+			has "bsg press record 1a25914d6644 imported"
+			has "bsg press record 8344be0b8efa seen"
+			has "bsg press record 8344be0b8efa imported"
+			has "bsg press record f8577e5a6c84 seen"
+			has "bsg press record f8577e5a6c84 imported"
+			has "bsg press record c741189ac7b8 seen"
+			has "bsg press record c741189ac7b8 imported"
+			has "bsg press record 141ecc60191f seen"
+			has "bsg press record 141ecc60191f imported"
+			has "bsg press record 26e92cb64aff seen"
+			has "bsg press record 26e92cb64aff imported"

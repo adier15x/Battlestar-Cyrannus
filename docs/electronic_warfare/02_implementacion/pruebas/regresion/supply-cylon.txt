@@ -1,0 +1,80 @@
+test-data "Audit Supply Cylon Retry"
+	category savegame
+	contents
+		pilot Auditor Wayfarer
+		date 16 11 3013
+		system "Vector Quarry"
+		planet "Vector Quarry Anchorage"
+		clearance
+		"reputation with"
+			"BSG Cylon" 20
+		ship "Star Barge"
+			name "Audit Barge"
+			sprite "ship/star barge"
+			attributes
+				category "Light Freighter"
+				cost 190000
+				mass 70
+				bunks 3
+				"cargo space" 50
+				drag 2.1
+				"engine capacity" 400
+				"fuel capacity" 300
+				"heat dissipation" 0.8
+				hull 1000
+				"outfit space" 1300
+				"required crew" 1
+				shields 600
+				"turret mounts" 1
+				"weapon capacity" 200
+			outfits
+				"X1700 Ion Thruster"
+				"X1200 Ion Steering"
+				Hyperdrive
+				"Anti-Missile Turret"
+				"D14-RN Shield Generator"
+				"nGVF-BB Fuel Cell"
+				"LP036a Battery Pack"
+			crew 1
+			fuel 300
+			shields 600
+			hull 1000
+			engine -9 38 1
+			engine 9 38 1
+			turret 0 -8 "Anti-Missile Turret"
+			leak leak 60 50
+			explode "tiny explosion" 10
+			explode "small explosion" 10
+			system "Vector Quarry"
+			planet "Vector Quarry Anchorage"
+		account
+			credits 100000
+			score 400
+		conditions
+			"bsg31 cartography migrated" 1
+			"LV Cylon Supply Arc 1: offered" 1
+			"LV Cylon Supply Arc 1: failed" 1
+			"LV Cylon Supply Arc 1: aborted" 1
+		visited "Vector Quarry"
+		"visited planet" "Vector Quarry Anchorage"
+
+test "Audit Supply Cylon Retry"
+	status active
+	sequence
+		inject "Audit Supply Cylon Retry"
+		call "Load First Savegame"
+		assert
+			has "flagship landed"
+		call "Depart"
+		assert
+			not "flagship landed"
+		navigate
+			"travel destination" "Vector Quarry Anchorage"
+		call "Land"
+		input
+			key F12
+		call "Skip Mission"
+		assert
+			has "LV Cylon Supply Arc 1: active"
+			"LV Cylon Supply Arc 1: offered" == 2
+			not "LV Cylon Supply Arc 1: done"

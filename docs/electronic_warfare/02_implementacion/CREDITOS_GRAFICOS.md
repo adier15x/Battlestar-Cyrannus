@@ -1,0 +1,5 @@
+# Miniaturas de Electronic Warfare 02
+
+Las 13 parejas PNG de `images/outfit/cyrannus_ew/` proceden de Boss Loot, de zuckung y Unknown_Rawrs. Son copias idénticas de las imágenes `dun1_device_01` a `dun1_device_13`, con sus versiones `@2x`. La atribución upstream de los outfits indica generación con Gemini mediante instrucciones de andtim1. La licencia MIT suministrada por Boss Loot se conserva en el archivo existente `license_boss_loot.txt`. [Árbol fijado](https://github.com/zuckung/endless-sky-plugins/tree/bf5885148d3c6db951b0d8eeaffa6d6978a9c764/myplugins/boss.loot) · [Créditos y licencia](../../../credits_boss_loot.txt) · [Texto MIT](../../../license_boss_loot.txt)
+
+El analizador mineral colonial, el analizador mineral cylon y el proyector de impulsos remiten a las miniaturas originales de Endless Sky `asteroid scanner`, `surveillance pod` e `ion cannon`. Los dos emisores usan proyectil, audio y efecto de ion originales del motor. [Recursos de Endless Sky 0.11.4](https://github.com/endless-sky/endless-sky/tree/v0.11.4/images/outfit)

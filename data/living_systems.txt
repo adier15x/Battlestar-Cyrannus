@@ -98,6 +98,7 @@
 	"outfitter" "BSG Industrial Equipment"
 	"shipyard" "BSG Civilian Service Yard"
 	"add" "outfitter" "BSG Colonial Missile Arsenal"
+	"add" "outfitter" "BSG Colonial Electronic Systems"
 
 "planet" "BSG Drydock Moon"
 	"display name" "Luna Dique Seco"
@@ -310,6 +311,7 @@
 	"outfitter" "BSG Industrial Equipment"
 	"shipyard" "BSG Civilian Service Yard"
 	"add" "outfitter" "BSG Cylon Missile Arsenal"
+	"add" "outfitter" "BSG Cylon Electronic Systems"
 
 "planet" "BSG Bastion Rime"
 	"display name" "Escarcha de bastion"
