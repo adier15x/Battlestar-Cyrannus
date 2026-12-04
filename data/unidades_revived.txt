@@ -32,7 +32,7 @@
 	"gun" "-8.125" "-29.250" "Lasher Light Autocannon"
 		"parallel"
 	"outfits"
-		"Red Sun Reactor" "1"
+		"BSG Compact Reactor" "1"
 		"A120 Atomic Thruster" "1"
 		"A125 Atomic Steering" "1"
 		"Small Heat Shunt" "3"

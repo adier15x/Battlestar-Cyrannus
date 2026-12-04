@@ -156,7 +156,7 @@
 	"turret" "0" "24.940048" "Heavy Anti-Missile Turret"
 	"outfits"
 		"Heavy Anti-Missile Turret" "1"
-		"Red Sun Reactor" "1"
+		"BSG Compact Reactor" "1"
 		"A250 Atomic Thruster" "1"
 		"A255 Atomic Steering" "1"
 		"Small Heat Shunt" "2"

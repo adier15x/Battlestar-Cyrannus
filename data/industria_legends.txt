@@ -25,7 +25,7 @@
 		"energy capacity" "1800"
 	"turret" "0.0000" "-7.8348" "Anti-Missile Turret"
 	"outfits"
-		"Red Sun Reactor" "1"
+		"BSG Compact Reactor" "1"
 		"Hyperdrive" "1"
 		"Small Heat Shunt" "3"
 		"A250 Atomic Thruster" "1"
