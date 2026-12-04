@@ -416,7 +416,6 @@
 					"and"
 						"has" "bsg tylium rival fuel"
 						"not" "bsg tylium intercepted"
-				"bsg lv level" ">=" "3"
 		"fleet" "BSG Colonial Prototype Patrol" "6400"
 			"to" "spawn"
 				"has" "BSG Colonial Development 07: done"
