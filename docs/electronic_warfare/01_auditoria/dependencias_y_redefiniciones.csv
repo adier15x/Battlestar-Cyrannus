@@ -1,0 +1,1255 @@
+tipo,objeto,destino,fuente,estado,detalle
+Outfit original instalado,Accord Engineering Tender,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Accord Engineering Tender,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Accord Engineering Tender,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Accord Engineering Tender,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Accord Engineering Tender,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Accord Engineering Tender,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,2
+Redefinición naval,Asterion Archive Dreadnought,Asterion Archive Dreadnought,data/palimpsest.txt:99 | data/zz_colores_originales.txt:4,Acumulativa,"[{""bloques"":[""sprite"",""thumbnail"",""attributes"",""engine"",""engine"",""gun"",""gun"",""gun"",""gun"",""turret"",""turret"",""turret"",""turret"",""turret"",""outfits"",""description"",""explode"",""explode"",""explode"",""explode"",""explode"",""final explode""],""origen"":""data/palimpsest.txt:99"",""overwrite"":false},{""bloques"":[""swizzle""],""origen"":""data/zz_colores_originales.txt:4"",""overwrite"":false}]"
+Outfit original instalado,Asterion Archive Dreadnought,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Asterion Archive Dreadnought,Heavy Laser Turret,data/human/weapons.txt:343,Definido,3
+Outfit original instalado,Asterion Archive Dreadnought,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Asterion Archive Dreadnought,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Asterion Archive Dreadnought,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,8
+Outfit original instalado,Asterion Archive Dreadnought,Triple Plasma Core,data/korath/korath outfits.txt:78,Definido,2
+Outfit original instalado,BC Colonial Gas Collector,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BC Colonial Gas Collector,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BC Colonial Gas Collector,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BC Colonial Gas Collector,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BC Colonial Gas Collector,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BC DWU cisterna,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BC DWU cisterna,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BC DWU cisterna,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BC DWU cisterna,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,2
+Outfit original instalado,BC DWU enlace,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BC DWU enlace,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BC DWU enlace,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BC DWU enlace,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,2
+Outfit original instalado,BC DWU granelero,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BC DWU granelero,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BC DWU granelero,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BC DWU granelero,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,2
+Outfit original instalado,BC DWU paquetero,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BC DWU paquetero,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BC DWU paquetero,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BC DWU paquetero,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,2
+Outfit original instalado,BC DWU taller,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BC DWU taller,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BC DWU taller,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BC DWU taller,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,2
+Outfit original instalado,BC DWU transbordador,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BC DWU transbordador,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BC DWU transbordador,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BC DWU transbordador,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,2
+Outfit original instalado,BSG Colonial Bulk Freighter,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Colonial Bulk Freighter,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Colonial Bulk Freighter,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Colonial Bulk Freighter,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG Colonial Bulk Freighter (Abastecimiento local),BSG Colonial Bulk Freighter,data/patrullas_orbitales.txt:22,Resuelta,"{""attributes"":""BSG Colonial Bulk Freighter"",""descriptions"":""BSG Colonial Bulk Freighter"",""display name"":""BSG Colonial Bulk Freighter"",""engine"":""BSG Colonial Bulk Freighter"",""hardpoints"":""BSG Colonial Bulk Freighter"",""plural"":""BSG Colonial Bulk Freighter"",""sprite"":""BSG Colonial Bulk Freighter"",""thumbnail"":""BSG Colonial Bulk Freighter""}"
+Outfit original instalado,BSG Colonial Bulk Freighter (Abastecimiento local),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Colonial Bulk Freighter (Abastecimiento local),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Colonial Bulk Freighter (Abastecimiento local),Fuel Pod,data/human/outfits.txt:402,Definido,1
+Outfit original instalado,BSG Colonial Bulk Freighter (Abastecimiento local),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Colonial Bulk Freighter (Abastecimiento local),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Colonial Heavy Miner,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG Colonial Heavy Miner,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG Colonial Heavy Miner,Asteroid Scanner,data/human/outfits.txt:271,Definido,1
+Outfit original instalado,BSG Colonial Heavy Miner,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Colonial Heavy Miner,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Colonial Ore Miner,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG Colonial Ore Miner,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG Colonial Ore Miner,Asteroid Scanner,data/human/outfits.txt:271,Definido,1
+Outfit original instalado,BSG Colonial Ore Miner,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Colonial Ore Miner,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Container Carrier,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Container Carrier,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Container Carrier,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Container Carrier,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Cylon Extraction Ship,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG Cylon Extraction Ship,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG Cylon Extraction Ship,Asteroid Scanner,data/human/outfits.txt:271,Definido,1
+Outfit original instalado,BSG Cylon Extraction Ship,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Cylon Extraction Ship,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Cylon Heavy Harvester,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG Cylon Heavy Harvester,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG Cylon Heavy Harvester,Asteroid Scanner,data/human/outfits.txt:271,Definido,1
+Outfit original instalado,BSG Cylon Heavy Harvester,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Cylon Heavy Harvester,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Cylon Logistics Carrier,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Cylon Logistics Carrier,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Cylon Logistics Carrier,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Cylon Logistics Carrier,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG Cylon Logistics Carrier (Abastecimiento local),BSG Cylon Logistics Carrier,data/patrullas_orbitales.txt:86,Resuelta,"{""attributes"":""BSG Cylon Logistics Carrier"",""descriptions"":""BSG Cylon Logistics Carrier"",""display name"":""BSG Cylon Logistics Carrier"",""engine"":""BSG Cylon Logistics Carrier"",""hardpoints"":""BSG Cylon Logistics Carrier"",""plural"":""BSG Cylon Logistics Carrier"",""sprite"":""BSG Cylon Logistics Carrier"",""thumbnail"":""BSG Cylon Logistics Carrier""}"
+Outfit original instalado,BSG Cylon Logistics Carrier (Abastecimiento local),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Cylon Logistics Carrier (Abastecimiento local),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Cylon Logistics Carrier (Abastecimiento local),Fuel Pod,data/human/outfits.txt:402,Definido,1
+Outfit original instalado,BSG Cylon Logistics Carrier (Abastecimiento local),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Cylon Logistics Carrier (Abastecimiento local),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Evacuation Freighter,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Evacuation Freighter,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Evacuation Freighter,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Evacuation Freighter,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Fleet Supply Tanker,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Fleet Supply Tanker,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Fleet Supply Tanker,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG Fleet Supply Tanker,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Fleet Supply Tanker,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Fleet Tanker,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Fleet Tanker,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Fleet Tanker,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG Fleet Tanker,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Fleet Tanker,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Fuel Transport,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Fuel Transport,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Fuel Transport,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG Fuel Transport,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Fuel Transport,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Harbor Tug,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG Harbor Tug,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG Harbor Tug,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Harbor Tug,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Intercolonial Passenger Liner,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Intercolonial Passenger Liner,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Intercolonial Passenger Liner,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG Intercolonial Passenger Liner,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Intercolonial Passenger Liner,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Modular Cargo Transport,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Modular Cargo Transport,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Modular Cargo Transport,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Modular Cargo Transport,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Passenger Liner,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Passenger Liner,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Passenger Liner,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG Passenger Liner,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Passenger Liner,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Passenger Shuttle,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Passenger Shuttle,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Passenger Shuttle,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG Passenger Shuttle,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Passenger Shuttle,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG Passenger Shuttle (Servicio interorbital),BSG Passenger Shuttle,data/patrullas_orbitales.txt:129,Resuelta,"{""attributes"":""BSG Passenger Shuttle"",""descriptions"":""BSG Passenger Shuttle"",""display name"":""BSG Passenger Shuttle"",""engine"":""BSG Passenger Shuttle"",""hardpoints"":""BSG Passenger Shuttle"",""plural"":""BSG Passenger Shuttle"",""sprite"":""BSG Passenger Shuttle"",""thumbnail"":""BSG Passenger Shuttle""}"
+Outfit original instalado,BSG Passenger Shuttle (Servicio interorbital),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Passenger Shuttle (Servicio interorbital),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Passenger Shuttle (Servicio interorbital),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG Passenger Shuttle (Servicio interorbital),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Passenger Shuttle (Servicio interorbital),Small Bunk Room,data/human/outfits.txt:366,Definido,1
+Outfit original instalado,BSG Passenger Shuttle (Servicio interorbital),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Prospecting Skiff,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG Prospecting Skiff,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG Prospecting Skiff,Asteroid Scanner,data/human/outfits.txt:271,Definido,1
+Outfit original instalado,BSG Prospecting Skiff,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Prospecting Skiff,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Relief Transport,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Relief Transport,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Relief Transport,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG Relief Transport,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Relief Transport,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG Rescue Shuttle,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Rescue Shuttle,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Rescue Shuttle,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG Rescue Shuttle,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Rescue Shuttle,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG Rescue Shuttle (Auxilio en ruta),BSG Rescue Shuttle,data/patrullas_orbitales.txt:139,Resuelta,"{""attributes"":""BSG Rescue Shuttle"",""descriptions"":""BSG Rescue Shuttle"",""display name"":""BSG Rescue Shuttle"",""engine"":""BSG Rescue Shuttle"",""hardpoints"":""BSG Rescue Shuttle"",""plural"":""BSG Rescue Shuttle"",""sprite"":""BSG Rescue Shuttle"",""thumbnail"":""BSG Rescue Shuttle""}"
+Outfit original instalado,BSG Rescue Shuttle (Auxilio en ruta),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG Rescue Shuttle (Auxilio en ruta),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG Rescue Shuttle (Auxilio en ruta),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG Rescue Shuttle (Auxilio en ruta),Fuel Pod,data/human/outfits.txt:402,Definido,1
+Outfit original instalado,BSG Rescue Shuttle (Auxilio en ruta),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG Rescue Shuttle (Auxilio en ruta),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG32 Trial Colonial 1,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 1,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 1,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 1,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 1,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG32 Trial Colonial 10,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 10,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 10,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,BSG32 Trial Colonial 10,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,BSG32 Trial Colonial 10,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 10,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 10,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Colonial 11,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 11,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 11,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,BSG32 Trial Colonial 11,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 11,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 11,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 11,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Colonial 12,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 12,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 12,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,BSG32 Trial Colonial 12,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 12,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 12,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 12,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Colonial 2,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 2,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 2,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 2,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG32 Trial Colonial 3,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 3,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 3,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 3,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG32 Trial Colonial 4,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 4,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 4,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 4,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 4,Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 4,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG32 Trial Colonial 4,Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 5,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 5,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 5,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 5,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,BSG32 Trial Colonial 5,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 5,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 5,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Colonial 6,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 6,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 6,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,BSG32 Trial Colonial 6,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 6,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 6,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Colonial 7,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 7,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 7,Anti-Missile Turret,data/human/weapons.txt:537,Definido,2
+Outfit original instalado,BSG32 Trial Colonial 7,D23-QP Shield Generator,data/human/outfits.txt:72,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 7,Fission Reactor,data/human/power.txt:214,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 7,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 7,LP072a Battery Pack,data/human/power.txt:36,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 7,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 7,Liquid Nitrogen Cooler,data/human/outfits.txt:37,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 8,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 8,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 8,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 8,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,BSG32 Trial Colonial 8,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 8,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 8,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Colonial 9,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 9,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 9,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,BSG32 Trial Colonial 9,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 9,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 9,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Colonial 9,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Cylon 1,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 1,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 1,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 1,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 1,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG32 Trial Cylon 10,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 10,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 10,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,BSG32 Trial Cylon 10,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,BSG32 Trial Cylon 10,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 10,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 10,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Cylon 11,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 11,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 11,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,BSG32 Trial Cylon 11,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 11,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 11,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 11,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Cylon 12,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 12,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 12,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,BSG32 Trial Cylon 12,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 12,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 12,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 12,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Cylon 2,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 2,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 2,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 2,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG32 Trial Cylon 3,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 3,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 3,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 3,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG32 Trial Cylon 4,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 4,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 4,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 4,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 4,Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 4,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG32 Trial Cylon 4,Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 5,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 5,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 5,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 5,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,BSG32 Trial Cylon 5,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 5,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 5,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Cylon 6,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 6,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 6,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,BSG32 Trial Cylon 6,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 6,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 6,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Cylon 7,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 7,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 7,Anti-Missile Turret,data/human/weapons.txt:537,Definido,2
+Outfit original instalado,BSG32 Trial Cylon 7,D23-QP Shield Generator,data/human/outfits.txt:72,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 7,Fission Reactor,data/human/power.txt:214,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 7,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 7,LP072a Battery Pack,data/human/power.txt:36,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 7,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 7,Liquid Nitrogen Cooler,data/human/outfits.txt:37,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 8,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 8,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 8,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 8,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,BSG32 Trial Cylon 8,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 8,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 8,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG32 Trial Cylon 9,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 9,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 9,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,BSG32 Trial Cylon 9,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 9,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 9,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,BSG32 Trial Cylon 9,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,BSG33 Colonial Assault Advanced Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG33 Colonial Assault Advanced Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG33 Colonial Assault Advanced Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG33 Colonial Assault Advanced Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG33 Colonial Assault Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG33 Colonial Assault Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG33 Colonial Assault Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG33 Colonial Assault Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG33 Colonial Command Advanced Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG33 Colonial Command Advanced Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG33 Colonial Command Advanced Flight,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG33 Colonial Command Advanced Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG33 Colonial Command Advanced Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG33 Colonial Command Advanced Flight,Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,BSG33 Colonial Command Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG33 Colonial Command Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG33 Colonial Command Flight,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG33 Colonial Command Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG33 Colonial Command Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG33 Cylon Assault Advanced Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG33 Cylon Assault Advanced Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG33 Cylon Assault Advanced Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG33 Cylon Assault Advanced Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG33 Cylon Assault Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG33 Cylon Assault Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG33 Cylon Assault Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG33 Cylon Assault Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG33 Cylon Command Advanced Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG33 Cylon Command Advanced Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG33 Cylon Command Advanced Flight,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG33 Cylon Command Advanced Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG33 Cylon Command Advanced Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG33 Cylon Command Advanced Flight,Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,BSG33 Cylon Command Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG33 Cylon Command Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG33 Cylon Command Flight,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG33 Cylon Command Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG33 Cylon Command Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG34 Colonial Veteran Interceptor Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Colonial Veteran Interceptor Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Colonial Veteran Interceptor Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Colonial Veteran Interceptor Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,BSG34 Cylon Veteran Interceptor Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Cylon Veteran Interceptor Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Cylon Veteran Interceptor Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Cylon Veteran Interceptor Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG34 Long Range BSG33 Colonial Assault Flight,BSG33 Colonial Assault Flight,data/squadron_evolution34.txt:139,Resuelta,"{""attributes"":""BSG33 Colonial Assault Flight"",""display name"":""BSG33 Colonial Assault Flight"",""engine"":""BSG33 Colonial Assault Flight"",""gear"":""BSG33 Colonial Assault Flight"",""hardpoints"":""BSG33 Colonial Assault Flight"",""plural"":""BSG33 Colonial Assault Flight"",""sprite"":""BSG33 Colonial Assault Flight"",""thumbnail"":""BSG33 Colonial Assault Flight""}"
+Outfit original instalado,BSG34 Long Range BSG33 Colonial Assault Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Colonial Assault Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Colonial Assault Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Colonial Assault Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG34 Long Range BSG33 Colonial Command Flight,BSG33 Colonial Command Flight,data/squadron_evolution34.txt:134,Resuelta,"{""attributes"":""BSG33 Colonial Command Flight"",""display name"":""BSG33 Colonial Command Flight"",""engine"":""BSG33 Colonial Command Flight"",""gear"":""BSG33 Colonial Command Flight"",""hardpoints"":""BSG33 Colonial Command Flight"",""plural"":""BSG33 Colonial Command Flight"",""sprite"":""BSG33 Colonial Command Flight"",""thumbnail"":""BSG33 Colonial Command Flight""}"
+Outfit original instalado,BSG34 Long Range BSG33 Colonial Command Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Colonial Command Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Colonial Command Flight,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Colonial Command Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Colonial Command Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG34 Long Range BSG33 Cylon Assault Flight,BSG33 Cylon Assault Flight,data/squadron_evolution34.txt:164,Resuelta,"{""attributes"":""BSG33 Cylon Assault Flight"",""display name"":""BSG33 Cylon Assault Flight"",""engine"":""BSG33 Cylon Assault Flight"",""gear"":""BSG33 Cylon Assault Flight"",""hardpoints"":""BSG33 Cylon Assault Flight"",""plural"":""BSG33 Cylon Assault Flight"",""sprite"":""BSG33 Cylon Assault Flight"",""thumbnail"":""BSG33 Cylon Assault Flight""}"
+Outfit original instalado,BSG34 Long Range BSG33 Cylon Assault Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Cylon Assault Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Cylon Assault Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Cylon Assault Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG34 Long Range BSG33 Cylon Command Flight,BSG33 Cylon Command Flight,data/squadron_evolution34.txt:159,Resuelta,"{""attributes"":""BSG33 Cylon Command Flight"",""display name"":""BSG33 Cylon Command Flight"",""engine"":""BSG33 Cylon Command Flight"",""gear"":""BSG33 Cylon Command Flight"",""hardpoints"":""BSG33 Cylon Command Flight"",""plural"":""BSG33 Cylon Command Flight"",""sprite"":""BSG33 Cylon Command Flight"",""thumbnail"":""BSG33 Cylon Command Flight""}"
+Outfit original instalado,BSG34 Long Range BSG33 Cylon Command Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Cylon Command Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Cylon Command Flight,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Cylon Command Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Long Range BSG33 Cylon Command Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG34 Long Range BSG34 Colonial Veteran Interceptor Flight,BSG34 Colonial Veteran Interceptor Flight,data/squadron_evolution34.txt:129,Resuelta,"{""attributes"":""BSG34 Colonial Veteran Interceptor Flight"",""display name"":""BSG34 Colonial Veteran Interceptor Flight"",""engine"":""BSG34 Colonial Veteran Interceptor Flight"",""gear"":""BSG34 Colonial Veteran Interceptor Flight"",""hardpoints"":""BSG34 Colonial Veteran Interceptor Flight"",""plural"":""BSG34 Colonial Veteran Interceptor Flight"",""sprite"":""BSG34 Colonial Veteran Interceptor Flight"",""thumbnail"":""BSG34 Colonial Veteran Interceptor Flight""}"
+Outfit original instalado,BSG34 Long Range BSG34 Colonial Veteran Interceptor Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Long Range BSG34 Colonial Veteran Interceptor Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Long Range BSG34 Colonial Veteran Interceptor Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Long Range BSG34 Colonial Veteran Interceptor Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG34 Long Range BSG34 Cylon Veteran Interceptor Flight,BSG34 Cylon Veteran Interceptor Flight,data/squadron_evolution34.txt:154,Resuelta,"{""attributes"":""BSG34 Cylon Veteran Interceptor Flight"",""display name"":""BSG34 Cylon Veteran Interceptor Flight"",""engine"":""BSG34 Cylon Veteran Interceptor Flight"",""gear"":""BSG34 Cylon Veteran Interceptor Flight"",""hardpoints"":""BSG34 Cylon Veteran Interceptor Flight"",""plural"":""BSG34 Cylon Veteran Interceptor Flight"",""sprite"":""BSG34 Cylon Veteran Interceptor Flight"",""thumbnail"":""BSG34 Cylon Veteran Interceptor Flight""}"
+Outfit original instalado,BSG34 Long Range BSG34 Cylon Veteran Interceptor Flight,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Long Range BSG34 Cylon Veteran Interceptor Flight,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Long Range BSG34 Cylon Veteran Interceptor Flight,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Long Range BSG34 Cylon Veteran Interceptor Flight,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG34 Long Range Colonial Viper (Advanced Recon Flight),Colonial Viper (Advanced Recon Flight),data/squadron_evolution34.txt:124,Resuelta,"{""attributes"":""Colonial Viper (Advanced Recon Flight)"",""display name"":""Colonial Viper (Advanced Recon Flight)"",""engine"":""Colonial Viper (Advanced Recon Flight)"",""gear"":""Colonial Viper (Advanced Recon Flight)"",""hardpoints"":""Colonial Viper (Advanced Recon Flight)"",""plural"":""Colonial Viper (Advanced Recon Flight)"",""sprite"":""Colonial Viper (Advanced Recon Flight)"",""thumbnail"":""Colonial Viper (Advanced Recon Flight)""}"
+Outfit original instalado,BSG34 Long Range Colonial Viper (Advanced Recon Flight),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Long Range Colonial Viper (Advanced Recon Flight),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Long Range Colonial Viper (Advanced Recon Flight),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Long Range Colonial Viper (Advanced Recon Flight),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG34 Long Range Colonial Viper (Recon Flight),Colonial Viper (Recon Flight),data/squadron_evolution34.txt:119,Resuelta,"{""attributes"":""Colonial Viper (Recon Flight)"",""display name"":""Colonial Viper (Recon Flight)"",""engine"":""Colonial Viper (Recon Flight)"",""gear"":""Colonial Viper (Recon Flight)"",""hardpoints"":""Colonial Viper (Recon Flight)"",""plural"":""Colonial Viper (Recon Flight)"",""sprite"":""Colonial Viper (Recon Flight)"",""thumbnail"":""Colonial Viper (Recon Flight)""}"
+Outfit original instalado,BSG34 Long Range Colonial Viper (Recon Flight),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Long Range Colonial Viper (Recon Flight),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Long Range Colonial Viper (Recon Flight),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Long Range Colonial Viper (Recon Flight),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG34 Long Range Cylon Raider (Advanced Recon Flight),Cylon Raider (Advanced Recon Flight),data/squadron_evolution34.txt:149,Resuelta,"{""attributes"":""Cylon Raider (Advanced Recon Flight)"",""display name"":""Cylon Raider (Advanced Recon Flight)"",""engine"":""Cylon Raider (Advanced Recon Flight)"",""gear"":""Cylon Raider (Advanced Recon Flight)"",""hardpoints"":""Cylon Raider (Advanced Recon Flight)"",""plural"":""Cylon Raider (Advanced Recon Flight)"",""sprite"":""Cylon Raider (Advanced Recon Flight)"",""thumbnail"":""Cylon Raider (Advanced Recon Flight)""}"
+Outfit original instalado,BSG34 Long Range Cylon Raider (Advanced Recon Flight),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Long Range Cylon Raider (Advanced Recon Flight),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Long Range Cylon Raider (Advanced Recon Flight),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Long Range Cylon Raider (Advanced Recon Flight),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,BSG34 Long Range Cylon Raider (Recon Flight),Cylon Raider (Recon Flight),data/squadron_evolution34.txt:144,Resuelta,"{""attributes"":""Cylon Raider (Recon Flight)"",""display name"":""Cylon Raider (Recon Flight)"",""engine"":""Cylon Raider (Recon Flight)"",""gear"":""Cylon Raider (Recon Flight)"",""hardpoints"":""Cylon Raider (Recon Flight)"",""plural"":""Cylon Raider (Recon Flight)"",""sprite"":""Cylon Raider (Recon Flight)"",""thumbnail"":""Cylon Raider (Recon Flight)""}"
+Outfit original instalado,BSG34 Long Range Cylon Raider (Recon Flight),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,BSG34 Long Range Cylon Raider (Recon Flight),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,BSG34 Long Range Cylon Raider (Recon Flight),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,BSG34 Long Range Cylon Raider (Recon Flight),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Blackglass Interdictor,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Blackglass Interdictor,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Blackglass Interdictor,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Blackglass Interdictor,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Blackglass Interdictor,Heavy Laser,data/human/weapons.txt:318,Definido,2
+Outfit original instalado,Blackglass Interdictor,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Blackglass Interdictor,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Blackglass Interdictor,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Blackglass Interdictor,Laser Turret,data/human/weapons.txt:279,Definido,1
+Outfit original instalado,Colonial Adamant,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Adamant,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Adamant,Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Colonial Adamant,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Adamant,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Adamant,LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Colonial Adamant,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Colonial Aesir,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Aesir,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Aesir,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Colonial Aesir,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Colonial Aesir,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Aesir,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Aesir,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Aesir (Advanced),A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Aesir (Advanced),A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Aesir (Advanced),Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Colonial Aesir (Advanced),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Colonial Aesir (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Aesir (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Aesir (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Aesir (Advanced),Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,Colonial Aesir Prototype,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Aesir Prototype,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Aesir Prototype,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Colonial Aesir Prototype,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Colonial Aesir Prototype,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Aesir Prototype,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Aesir Prototype,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Bastion Command Battleship,A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Colonial Bastion Command Battleship,A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Colonial Bastion Command Battleship,Double Plasma Core,data/korath/korath outfits.txt:66,Definido,2
+Outfit original instalado,Colonial Bastion Command Battleship,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Bastion Command Battleship,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Bastion Command Battleship,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Bastion Command Battleship,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,5
+Outfit original instalado,Colonial Bastion Command Battleship (Artillery),A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Colonial Bastion Command Battleship (Artillery),A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Colonial Bastion Command Battleship (Artillery),Double Plasma Core,data/korath/korath outfits.txt:66,Definido,2
+Outfit original instalado,Colonial Bastion Command Battleship (Artillery),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Bastion Command Battleship (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Bastion Command Battleship (Artillery),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Bastion Command Battleship (Artillery),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,5
+Outfit original instalado,Colonial Battlestar,A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Colonial Battlestar,A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Colonial Battlestar,Double Plasma Core,data/korath/korath outfits.txt:66,Definido,2
+Outfit original instalado,Colonial Battlestar,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Battlestar,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Battlestar,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Battlestar,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,4
+Outfit original instalado,Colonial Battlestar (Artillery),A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Colonial Battlestar (Artillery),A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Colonial Battlestar (Artillery),Double Plasma Core,data/korath/korath outfits.txt:66,Definido,2
+Outfit original instalado,Colonial Battlestar (Artillery),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Battlestar (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Battlestar (Artillery),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Battlestar (Artillery),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,4
+Outfit original instalado,Colonial Berzerk,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Berzerk,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Berzerk,Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Colonial Berzerk,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Berzerk,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Berzerk,LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Colonial Berzerk,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Colonial Celestra,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Celestra,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Celestra,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Colonial Celestra,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Celestra,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Celestra,LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Colonial Celestra,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,Colonial Defender,Double Plasma Core,data/korath/korath outfits.txt:66,Definido,1
+Outfit original instalado,Colonial Defender,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Defender,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Defender,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,4
+Outfit original instalado,Colonial Defender,Steering (Planetary Class),data/korath/korath outfits.txt:706,Definido,1
+Outfit original instalado,Colonial Defender,Thruster (Planetary Class),data/korath/korath outfits.txt:616,Definido,1
+Outfit original instalado,Colonial Defender,Triple Plasma Core,data/korath/korath outfits.txt:78,Definido,1
+Outfit original instalado,Colonial Freighter,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Glaive,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Glaive,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Glaive,Anti-Missile Turret,data/human/weapons.txt:537,Definido,2
+Outfit original instalado,Colonial Glaive,D23-QP Shield Generator,data/human/outfits.txt:72,Definido,1
+Outfit original instalado,Colonial Glaive,Fission Reactor,data/human/power.txt:214,Definido,1
+Outfit original instalado,Colonial Glaive,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Glaive,LP072a Battery Pack,data/human/power.txt:36,Definido,1
+Outfit original instalado,Colonial Glaive,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,Colonial Glaive,Liquid Nitrogen Cooler,data/human/outfits.txt:37,Definido,1
+Outfit original instalado,Colonial Glaive (Advanced),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Glaive (Advanced),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Glaive (Advanced),Anti-Missile Turret,data/human/weapons.txt:537,Definido,2
+Outfit original instalado,Colonial Glaive (Advanced),D23-QP Shield Generator,data/human/outfits.txt:72,Definido,1
+Outfit original instalado,Colonial Glaive (Advanced),Fission Reactor,data/human/power.txt:214,Definido,1
+Outfit original instalado,Colonial Glaive (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Glaive (Advanced),LP072a Battery Pack,data/human/power.txt:36,Definido,1
+Outfit original instalado,Colonial Glaive (Advanced),Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,Colonial Glaive (Advanced),Liquid Nitrogen Cooler,data/human/outfits.txt:37,Definido,1
+Outfit original instalado,Colonial Glaive (Advanced),Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,Colonial Glaive (Advanced),Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,Colonial Gungnir,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Gungnir,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Gungnir,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Colonial Gungnir,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Colonial Gungnir,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Gungnir,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Gungnir,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Gungnir (Advanced),A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Gungnir (Advanced),A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Gungnir (Advanced),Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Colonial Gungnir (Advanced),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Colonial Gungnir (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Gungnir (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Gungnir (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,"Colonial Gungnir (Advanced, Artillery)",A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,"Colonial Gungnir (Advanced, Artillery)",A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,"Colonial Gungnir (Advanced, Artillery)",Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,"Colonial Gungnir (Advanced, Artillery)",Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,"Colonial Gungnir (Advanced, Artillery)",Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,"Colonial Gungnir (Advanced, Artillery)",Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,"Colonial Gungnir (Advanced, Artillery)",Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Gungnir (Artillery),A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Gungnir (Artillery),A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Gungnir (Artillery),Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Colonial Gungnir (Artillery),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Colonial Gungnir (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Gungnir (Artillery),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Gungnir (Artillery),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Halberd,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Halberd,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Halberd,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Colonial Halberd,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Colonial Halberd,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Halberd,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Halberd,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Halberd (Advanced),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Halberd (Advanced),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Halberd (Advanced),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Colonial Halberd (Advanced),Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Colonial Halberd (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Halberd (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Halberd (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,"Colonial Halberd (Advanced, Artillery)",A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,"Colonial Halberd (Advanced, Artillery)",A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,"Colonial Halberd (Advanced, Artillery)",Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,"Colonial Halberd (Advanced, Artillery)",Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,"Colonial Halberd (Advanced, Artillery)",Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,"Colonial Halberd (Advanced, Artillery)",Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,"Colonial Halberd (Advanced, Artillery)",Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Halberd (Artillery),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Halberd (Artillery),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Halberd (Artillery),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Colonial Halberd (Artillery),Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Colonial Halberd (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Halberd (Artillery),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Halberd (Artillery),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Janus,A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Colonial Janus,A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Colonial Janus,Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Colonial Janus,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Janus,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Janus,LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Colonial Janus,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Colonial Janus (Artillery),A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Colonial Janus (Artillery),A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Colonial Janus (Artillery),Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Colonial Janus (Artillery),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Janus (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Janus (Artillery),LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Colonial Janus (Artillery),Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Colonial Jotunn,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Jotunn,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Jotunn,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Colonial Jotunn,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Colonial Jotunn,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Jotunn,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Jotunn,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Jotunn (Advanced),A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Jotunn (Advanced),A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Jotunn (Advanced),Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Colonial Jotunn (Advanced),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Colonial Jotunn (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Jotunn (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Jotunn (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Manticore,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Manticore,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Manticore,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Colonial Manticore,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Manticore,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Manticore,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Maul,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Maul,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Maul,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Colonial Maul,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Maul,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Maul,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Maul (Advanced),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Maul (Advanced),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Maul (Advanced),Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Colonial Maul (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Maul (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Maul (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Miner,Asteroid Scanner,data/human/outfits.txt:271,Definido,1
+Outfit original instalado,Colonial Miner,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Miner,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,Colonial Minerva,A860 Atomic Thruster,data/human/engines.txt:597,Definido,1
+Outfit original instalado,Colonial Minerva,A865 Atomic Steering,data/human/engines.txt:683,Definido,1
+Outfit original instalado,Colonial Minerva,Fusion Reactor,data/human/power.txt:238,Definido,3
+Outfit original instalado,Colonial Minerva,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Minerva,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Minerva,LP288a Battery Pack,data/human/power.txt:58,Definido,1
+Outfit original instalado,Colonial Minerva,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,4
+Outfit original instalado,Colonial Minerva (Artillery),A860 Atomic Thruster,data/human/engines.txt:597,Definido,1
+Outfit original instalado,Colonial Minerva (Artillery),A865 Atomic Steering,data/human/engines.txt:683,Definido,1
+Outfit original instalado,Colonial Minerva (Artillery),Fusion Reactor,data/human/power.txt:238,Definido,3
+Outfit original instalado,Colonial Minerva (Artillery),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Minerva (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Minerva (Artillery),LP288a Battery Pack,data/human/power.txt:58,Definido,1
+Outfit original instalado,Colonial Minerva (Artillery),Liquid Helium Cooler,data/human/outfits.txt:48,Definido,4
+Outfit original instalado,Colonial Orion,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Orion,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Orion,Cargo Scanner,data/human/outfits.txt:247,Definido,1
+Outfit original instalado,Colonial Orion,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Colonial Orion,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Orion,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Orion,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Orion,Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,Colonial Raptor,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Raptor,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Raptor,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Colonial Raptor,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Raptor,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Raptor (Advanced),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Raptor (Advanced),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Raptor (Advanced),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Colonial Raptor (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Raptor (Advanced),Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,Colonial Raptor (Advanced),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Raptor (Advanced),Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,"Colonial Raptor (Advanced, Artillery)",A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,"Colonial Raptor (Advanced, Artillery)",A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,"Colonial Raptor (Advanced, Artillery)",Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,"Colonial Raptor (Advanced, Artillery)",Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,"Colonial Raptor (Advanced, Artillery)",Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,"Colonial Raptor (Advanced, Artillery)",Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,"Colonial Raptor (Advanced, Artillery)",Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,Colonial Raptor (Artillery),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Raptor (Artillery),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Raptor (Artillery),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Colonial Raptor (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Raptor (Artillery),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Raptor (Embarcado),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Raptor (Embarcado),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Raptor (Embarcado),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Colonial Raptor (Embarcado),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,Colonial Raptor (Enlace de patrulla),Colonial Raptor,data/patrullas_orbitales.txt:11,Resuelta,"{""attributes"":""Colonial Raptor"",""descriptions"":""Colonial Raptor"",""display name"":""Colonial Raptor"",""engine"":""Colonial Raptor"",""hardpoints"":""Colonial Raptor"",""plural"":""Colonial Raptor"",""sprite"":""Colonial Raptor"",""thumbnail"":""Colonial Raptor""}"
+Outfit original instalado,Colonial Raptor (Enlace de patrulla),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Raptor (Enlace de patrulla),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Raptor (Enlace de patrulla),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Colonial Raptor (Enlace de patrulla),Fuel Pod,data/human/outfits.txt:402,Definido,1
+Outfit original instalado,Colonial Raptor (Enlace de patrulla),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Raptor (Enlace de patrulla),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Rhino,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Rhino,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Rhino,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Rhino,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Rhino (Advanced),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Rhino (Advanced),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Rhino (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Rhino (Advanced),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,"Colonial Rhino (Advanced, Artillery)",A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,"Colonial Rhino (Advanced, Artillery)",A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,"Colonial Rhino (Advanced, Artillery)",Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,"Colonial Rhino (Advanced, Artillery)",Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Rhino (Artillery),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Rhino (Artillery),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Rhino (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Rhino (Artillery),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Rhino (Embarcado),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Rhino (Embarcado),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Rhino (Embarcado),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Scythe,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Scythe,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Scythe,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Colonial Scythe,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Colonial Scythe,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Scythe,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Scythe,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Scythe (Advanced),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Colonial Scythe (Advanced),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Colonial Scythe (Advanced),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Colonial Scythe (Advanced),Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Colonial Scythe (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Scythe (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Scythe (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Tiger,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,Colonial Valkyrie,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Colonial Valkyrie,Crystal Capacitor,data/remnant/remnant outfits.txt:549,Definido,2
+Outfit original instalado,Colonial Valkyrie,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Valkyrie,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,4
+Outfit original instalado,Colonial Valkyrie,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Colonial Valkyrie,Small Hybrid Cooling,data/sheragi/sheragi outfits.txt:50,Definido,2
+Outfit original instalado,Colonial Valkyrie,Steering (Stellar Class),data/korath/korath outfits.txt:724,Definido,1
+Outfit original instalado,Colonial Valkyrie,Thruster (Asteroid Class),data/korath/korath outfits.txt:562,Definido,1
+Outfit original instalado,Colonial Valkyrie,Thruster (Planetary Class),data/korath/korath outfits.txt:616,Definido,1
+Outfit original instalado,Colonial Valkyrie,Triple Plasma Core,data/korath/korath outfits.txt:78,Definido,2
+Outfit original instalado,Colonial Vanir,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Vanir,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Vanir,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Colonial Vanir,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Vanir,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Vanir,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Vanir,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Vanir (Advanced),A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Vanir (Advanced),A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Vanir (Advanced),Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Colonial Vanir (Advanced),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Vanir (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Vanir (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Vanir (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Vanir (Advanced),Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,Colonial Vanir (Advanced),Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,Colonial Vanir Pathfinder,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Vanir Pathfinder,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Vanir Pathfinder,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Colonial Vanir Pathfinder,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Vanir Pathfinder,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Vanir Pathfinder,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Colonial Vanir Pathfinder,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Colonial Viper,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Viper,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Viper,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Viper,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Viper (Advanced Recon Flight),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Viper (Advanced Recon Flight),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Viper (Advanced Recon Flight),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Viper (Advanced Recon Flight),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Viper (Advanced),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Viper (Advanced),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Viper (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Viper (Advanced),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,Colonial Viper (Guardia orbital),Colonial Viper,data/patrullas_orbitales.txt:1,Resuelta,"{""attributes"":""Colonial Viper"",""descriptions"":""Colonial Viper"",""display name"":""Colonial Viper"",""engine"":""Colonial Viper"",""hardpoints"":""Colonial Viper"",""plural"":""Colonial Viper"",""sprite"":""Colonial Viper"",""thumbnail"":""Colonial Viper""}"
+Outfit original instalado,Colonial Viper (Guardia orbital),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Viper (Guardia orbital),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Viper (Guardia orbital),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Viper (Guardia orbital),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Viper (Guardia orbital),Small Radar Jammer,data/human/outfits.txt:149,Definido,1
+Outfit original instalado,Colonial Viper (Recon Flight),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Viper (Recon Flight),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Viper (Recon Flight),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Viper (Recon Flight),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Viper Mk VII,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Viper Mk VII,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Viper Mk VII,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Viper Mk VII,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Colonial Viper Mk VII (Advanced),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Colonial Viper Mk VII (Advanced),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Colonial Viper Mk VII (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Viper Mk VII (Advanced),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Ananke Command Battleship,A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Cylon Ananke Command Battleship,A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Cylon Ananke Command Battleship,Double Plasma Core,data/korath/korath outfits.txt:66,Definido,2
+Outfit original instalado,Cylon Ananke Command Battleship,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Ananke Command Battleship,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Ananke Command Battleship,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Ananke Command Battleship,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,5
+Outfit original instalado,Cylon Ananke Command Battleship (Artillery),A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Cylon Ananke Command Battleship (Artillery),A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Cylon Ananke Command Battleship (Artillery),Double Plasma Core,data/korath/korath outfits.txt:66,Definido,2
+Outfit original instalado,Cylon Ananke Command Battleship (Artillery),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Ananke Command Battleship (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Ananke Command Battleship (Artillery),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Ananke Command Battleship (Artillery),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,5
+Outfit original instalado,Cylon Arachne,A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Cylon Arachne,A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Cylon Arachne,Cargo Scanner,data/human/outfits.txt:247,Definido,1
+Outfit original instalado,Cylon Arachne,Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Cylon Arachne,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Arachne,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Arachne,LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Cylon Arachne,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Cylon Arachne,Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,Cylon Argos,A860 Atomic Thruster,data/human/engines.txt:597,Definido,1
+Outfit original instalado,Cylon Argos,A865 Atomic Steering,data/human/engines.txt:683,Definido,1
+Outfit original instalado,Cylon Argos,Fusion Reactor,data/human/power.txt:238,Definido,3
+Outfit original instalado,Cylon Argos,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Argos,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Argos,LP288a Battery Pack,data/human/power.txt:58,Definido,1
+Outfit original instalado,Cylon Argos,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,4
+Outfit original instalado,Cylon Argos (Artillery),A860 Atomic Thruster,data/human/engines.txt:597,Definido,1
+Outfit original instalado,Cylon Argos (Artillery),A865 Atomic Steering,data/human/engines.txt:683,Definido,1
+Outfit original instalado,Cylon Argos (Artillery),Fusion Reactor,data/human/power.txt:238,Definido,3
+Outfit original instalado,Cylon Argos (Artillery),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Argos (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Argos (Artillery),LP288a Battery Pack,data/human/power.txt:58,Definido,1
+Outfit original instalado,Cylon Argos (Artillery),Liquid Helium Cooler,data/human/outfits.txt:48,Definido,4
+Outfit original instalado,Cylon Banshee,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Cylon Banshee,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Cylon Banshee,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Cylon Banshee,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Banshee,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Banshee,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Banshee (Advanced),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Cylon Banshee (Advanced),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Cylon Banshee (Advanced),Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Cylon Banshee (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Banshee (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Banshee (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Basestar,A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Cylon Basestar,A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Cylon Basestar,Double Plasma Core,data/korath/korath outfits.txt:66,Definido,2
+Outfit original instalado,Cylon Basestar,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Basestar,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Basestar,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Basestar,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,4
+Outfit original instalado,Cylon Basestar (Artillery),A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Cylon Basestar (Artillery),A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Cylon Basestar (Artillery),Double Plasma Core,data/korath/korath outfits.txt:66,Definido,2
+Outfit original instalado,Cylon Basestar (Artillery),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Basestar (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Basestar (Artillery),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Basestar (Artillery),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,4
+Outfit original instalado,Cylon Cerastes,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Cerastes,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Cerastes,Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Cylon Cerastes,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Cerastes,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Cerastes,LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Cylon Cerastes,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Cylon Cerberus,A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Cylon Cerberus,A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Cylon Cerberus,Cargo Scanner,data/human/outfits.txt:247,Definido,1
+Outfit original instalado,Cylon Cerberus,Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Cylon Cerberus,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Cerberus,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Cerberus,LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Cylon Cerberus,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Cylon Cerberus,Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,Cylon Fenrir,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Fenrir,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Fenrir,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Cylon Fenrir,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Cylon Fenrir,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Fenrir,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Fenrir,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Fenrir (Advanced),A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Fenrir (Advanced),A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Fenrir (Advanced),Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Cylon Fenrir (Advanced),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Cylon Fenrir (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Fenrir (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Fenrir (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Fenrir (Advanced),Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,Cylon Fenrir Prototype,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Fenrir Prototype,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Fenrir Prototype,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Cylon Fenrir Prototype,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Cylon Fenrir Prototype,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Fenrir Prototype,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Fenrir Prototype,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Freighter,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Heavy Raider,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Heavy Raider,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Heavy Raider,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Cylon Heavy Raider,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Heavy Raider,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Heavy Raider (Advanced),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Advanced),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Advanced),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Advanced),Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Advanced),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Heavy Raider (Advanced),Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,"Cylon Heavy Raider (Advanced, Artillery)",A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,"Cylon Heavy Raider (Advanced, Artillery)",A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,"Cylon Heavy Raider (Advanced, Artillery)",Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,"Cylon Heavy Raider (Advanced, Artillery)",Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,"Cylon Heavy Raider (Advanced, Artillery)",Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,"Cylon Heavy Raider (Advanced, Artillery)",Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,"Cylon Heavy Raider (Advanced, Artillery)",Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Artillery),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Artillery),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Artillery),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Artillery),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Heavy Raider (Embarcado),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Embarcado),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Embarcado),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Embarcado),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,Cylon Heavy Raider (Enlace de patrulla),Cylon Heavy Raider,data/patrullas_orbitales.txt:75,Resuelta,"{""attributes"":""Cylon Heavy Raider"",""descriptions"":""Cylon Heavy Raider"",""display name"":""Cylon Heavy Raider"",""engine"":""Cylon Heavy Raider"",""hardpoints"":""Cylon Heavy Raider"",""plural"":""Cylon Heavy Raider"",""sprite"":""Cylon Heavy Raider"",""thumbnail"":""Cylon Heavy Raider""}"
+Outfit original instalado,Cylon Heavy Raider (Enlace de patrulla),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Enlace de patrulla),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Enlace de patrulla),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Enlace de patrulla),Fuel Pod,data/human/outfits.txt:402,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Enlace de patrulla),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Heavy Raider (Enlace de patrulla),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Hel,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Hel,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Hel,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Cylon Hel,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Hel,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Hel,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Hel,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Hel (Advanced),A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Hel (Advanced),A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Hel (Advanced),Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Cylon Hel (Advanced),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Hel (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Hel (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Hel (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Hel (Advanced),Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,Cylon Hel (Advanced),Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,Cylon Hel Pathfinder,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Hel Pathfinder,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Hel Pathfinder,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Cylon Hel Pathfinder,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Hel Pathfinder,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Hel Pathfinder,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Hel Pathfinder,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Hydra,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Cylon Hydra,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Cylon Hydra,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Cylon Hydra,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Hydra,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Hydra,LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Cylon Hydra,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,Cylon Intruder,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Cylon Intruder,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Cylon Intruder,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Cylon Intruder,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Intruder,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Intruder,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Jormung,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Jormung,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Jormung,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Cylon Jormung,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Cylon Jormung,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Jormung,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Jormung,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Jormung (Advanced),A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Jormung (Advanced),A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Jormung (Advanced),Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Cylon Jormung (Advanced),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Cylon Jormung (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Jormung (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Jormung (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Liche,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Cylon Liche,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Cylon Liche,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Cylon Liche,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Cylon Liche,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Liche,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Liche,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Liche (Advanced),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Cylon Liche (Advanced),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Cylon Liche (Advanced),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Cylon Liche (Advanced),Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Cylon Liche (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Liche (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Liche (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,"Cylon Liche (Advanced, Artillery)",A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,"Cylon Liche (Advanced, Artillery)",A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,"Cylon Liche (Advanced, Artillery)",Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,"Cylon Liche (Advanced, Artillery)",Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,"Cylon Liche (Advanced, Artillery)",Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,"Cylon Liche (Advanced, Artillery)",Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,"Cylon Liche (Advanced, Artillery)",Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Liche (Artillery),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Cylon Liche (Artillery),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Cylon Liche (Artillery),Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Cylon Liche (Artillery),Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Cylon Liche (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Liche (Artillery),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Liche (Artillery),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Marauder,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Marauder,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Marauder,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Marauder,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Marauder (Advanced),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Marauder (Advanced),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Marauder (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Marauder (Advanced),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,"Cylon Marauder (Advanced, Artillery)",A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,"Cylon Marauder (Advanced, Artillery)",A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,"Cylon Marauder (Advanced, Artillery)",Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,"Cylon Marauder (Advanced, Artillery)",Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Marauder (Artillery),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Marauder (Artillery),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Marauder (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Marauder (Artillery),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Miner,Asteroid Scanner,data/human/outfits.txt:271,Definido,1
+Outfit original instalado,Cylon Miner,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Miner,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,Cylon Nemesis Corvette,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Nemesis Corvette,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Nemesis Corvette,Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Cylon Nemesis Corvette,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Nemesis Corvette,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Nemesis Corvette,LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Cylon Nemesis Corvette,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Cylon Nidhogg,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Nidhogg,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Nidhogg,Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Cylon Nidhogg,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Cylon Nidhogg,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Nidhogg,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Nidhogg,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Nidhogg (Advanced),A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Nidhogg (Advanced),A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Nidhogg (Advanced),Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Cylon Nidhogg (Advanced),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Cylon Nidhogg (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Nidhogg (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Nidhogg (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,"Cylon Nidhogg (Advanced, Artillery)",A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,"Cylon Nidhogg (Advanced, Artillery)",A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,"Cylon Nidhogg (Advanced, Artillery)",Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,"Cylon Nidhogg (Advanced, Artillery)",Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,"Cylon Nidhogg (Advanced, Artillery)",Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,"Cylon Nidhogg (Advanced, Artillery)",Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,"Cylon Nidhogg (Advanced, Artillery)",Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Nidhogg (Artillery),A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Nidhogg (Artillery),A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Nidhogg (Artillery),Fusion Reactor,data/human/power.txt:238,Definido,2
+Outfit original instalado,Cylon Nidhogg (Artillery),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,1
+Outfit original instalado,Cylon Nidhogg (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Nidhogg (Artillery),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Nidhogg (Artillery),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Phobos,A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Cylon Phobos,A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Cylon Phobos,Cargo Scanner,data/human/outfits.txt:247,Definido,1
+Outfit original instalado,Cylon Phobos,Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Cylon Phobos,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Phobos,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Phobos,LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Cylon Phobos,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Cylon Phobos,Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,Cylon Phobos (Artillery),A520 Atomic Thruster,data/human/engines.txt:580,Definido,1
+Outfit original instalado,Cylon Phobos (Artillery),A525 Atomic Steering,data/human/engines.txt:666,Definido,1
+Outfit original instalado,Cylon Phobos (Artillery),Cargo Scanner,data/human/outfits.txt:247,Definido,1
+Outfit original instalado,Cylon Phobos (Artillery),Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Cylon Phobos (Artillery),Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Phobos (Artillery),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Phobos (Artillery),LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Cylon Phobos (Artillery),Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Cylon Phobos (Artillery),Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,Cylon Raider,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Raider,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Raider,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Raider,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Raider (Advanced Hangar),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Raider (Advanced Hangar),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Raider (Advanced Hangar),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Raider (Advanced Recon Flight),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Raider (Advanced Recon Flight),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Raider (Advanced Recon Flight),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Raider (Advanced Recon Flight),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Raider (Advanced),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Raider (Advanced),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Raider (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Raider (Advanced),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,Cylon Raider (Guardia orbital),Cylon Raider,data/patrullas_orbitales.txt:65,Resuelta,"{""attributes"":""Cylon Raider"",""descriptions"":""Cylon Raider"",""display name"":""Cylon Raider"",""engine"":""Cylon Raider"",""hardpoints"":""Cylon Raider"",""plural"":""Cylon Raider"",""sprite"":""Cylon Raider"",""thumbnail"":""Cylon Raider""}"
+Outfit original instalado,Cylon Raider (Guardia orbital),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Raider (Guardia orbital),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Raider (Guardia orbital),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Raider (Guardia orbital),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Raider (Guardia orbital),Small Radar Jammer,data/human/outfits.txt:149,Definido,1
+Outfit original instalado,Cylon Raider (Hangar),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Raider (Hangar),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Raider (Hangar),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Raider (Recon Flight),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Raider (Recon Flight),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Raider (Recon Flight),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Raider (Recon Flight),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Resurrection Ship,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Revenant,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Cylon Revenant,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Cylon Revenant,Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Cylon Revenant,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Cylon Revenant,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Revenant,LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Cylon Revenant,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
+Outfit original instalado,Cylon Spectre,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Cylon Spectre,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Cylon Spectre,Anti-Missile Turret,data/human/weapons.txt:537,Definido,2
+Outfit original instalado,Cylon Spectre,D23-QP Shield Generator,data/human/outfits.txt:72,Definido,1
+Outfit original instalado,Cylon Spectre,Fission Reactor,data/human/power.txt:214,Definido,1
+Outfit original instalado,Cylon Spectre,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Spectre,LP072a Battery Pack,data/human/power.txt:36,Definido,1
+Outfit original instalado,Cylon Spectre,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,Cylon Spectre,Liquid Nitrogen Cooler,data/human/outfits.txt:37,Definido,1
+Outfit original instalado,Cylon Spectre (Advanced),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Cylon Spectre (Advanced),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Cylon Spectre (Advanced),Anti-Missile Turret,data/human/weapons.txt:537,Definido,2
+Outfit original instalado,Cylon Spectre (Advanced),D23-QP Shield Generator,data/human/outfits.txt:72,Definido,1
+Outfit original instalado,Cylon Spectre (Advanced),Fission Reactor,data/human/power.txt:214,Definido,1
+Outfit original instalado,Cylon Spectre (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Spectre (Advanced),LP072a Battery Pack,data/human/power.txt:36,Definido,1
+Outfit original instalado,Cylon Spectre (Advanced),Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,Cylon Spectre (Advanced),Liquid Nitrogen Cooler,data/human/outfits.txt:37,Definido,1
+Outfit original instalado,Cylon Spectre (Advanced),Outfit Scanner,data/human/outfits.txt:259,Definido,1
+Outfit original instalado,Cylon Spectre (Advanced),Tactical Scanner,data/human/outfits.txt:282,Definido,1
+Outfit original instalado,Cylon Vespid,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Vespid,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Vespid,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Vespid,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Vespid (Embarcado),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon Vespid (Embarcado),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon Vespid (Embarcado),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon War Raider,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon War Raider,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon War Raider,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon War Raider,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon War Raider (Advanced),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon War Raider (Advanced),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon War Raider (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon War Raider (Advanced),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon War Raider (Embarcado),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Cylon War Raider (Embarcado),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Cylon War Raider (Embarcado),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Cylon Wraith,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Cylon Wraith,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Cylon Wraith,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Cylon Wraith,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Wraith,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Wraith,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Cylon Wraith (Advanced),A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Cylon Wraith (Advanced),A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Cylon Wraith (Advanced),Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Cylon Wraith (Advanced),Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Cylon Wraith (Advanced),Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Cylon Wraith (Advanced),Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Free Berths Courier,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Free Berths Prospector,Asteroid Scanner,data/human/outfits.txt:271,Definido,1
+Outfit original instalado,Free Berths Prospector,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Free Berths Prospector,Mining Laser Turret,data/human/weapons.txt:411,Definido,1
+Outfit original instalado,Free Berths Watch Cutter,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Free Berths Watch Cutter,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Free Berths Watch Cutter,Anti-Missile Turret,data/human/weapons.txt:537,Definido,1
+Outfit original instalado,Free Berths Watch Cutter,Fission Reactor,data/human/power.txt:214,Definido,2
+Outfit original instalado,Free Berths Watch Cutter,Heavy Laser,data/human/weapons.txt:318,Definido,2
+Outfit original instalado,Free Berths Watch Cutter,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Free Berths Watch Cutter,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Free Berths Watch Cutter,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,3
+Outfit original instalado,Free Berths Watch Cutter,Laser Turret,data/human/weapons.txt:279,Definido,1
+Base naval,Meridian Mnemosyne Long Range,Cylon Raider (Advanced Recon Flight),data/meridian_world.txt:245,Resuelta,"{""attributes"":""Cylon Raider (Advanced Recon Flight)"",""display name"":""Cylon Raider (Advanced Recon Flight)"",""engine"":""Cylon Raider (Advanced Recon Flight)"",""gear"":""Cylon Raider (Advanced Recon Flight)"",""hardpoints"":""Cylon Raider (Advanced Recon Flight)"",""plural"":""Cylon Raider (Advanced Recon Flight)"",""sprite"":""Cylon Raider (Advanced Recon Flight)"",""thumbnail"":""Cylon Raider (Advanced Recon Flight)""}"
+Outfit original instalado,Meridian Mnemosyne Long Range,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Meridian Mnemosyne Long Range,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Meridian Mnemosyne Long Range,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Meridian Mnemosyne Long Range,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Base naval,Meridian Peregrine Long Range,Colonial Viper (Advanced Recon Flight),data/meridian_world.txt:240,Resuelta,"{""attributes"":""Colonial Viper (Advanced Recon Flight)"",""display name"":""Colonial Viper (Advanced Recon Flight)"",""engine"":""Colonial Viper (Advanced Recon Flight)"",""gear"":""Colonial Viper (Advanced Recon Flight)"",""hardpoints"":""Colonial Viper (Advanced Recon Flight)"",""plural"":""Colonial Viper (Advanced Recon Flight)"",""sprite"":""Colonial Viper (Advanced Recon Flight)"",""thumbnail"":""Colonial Viper (Advanced Recon Flight)""}"
+Outfit original instalado,Meridian Peregrine Long Range,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Meridian Peregrine Long Range,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Meridian Peregrine Long Range,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Meridian Peregrine Long Range,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Redefinición naval,Myrmidon Archive Dreadnought,Myrmidon Archive Dreadnought,data/palimpsest.txt:283 | data/zz_colores_originales.txt:7,Acumulativa,"[{""bloques"":[""sprite"",""thumbnail"",""attributes"",""engine"",""engine"",""gun"",""gun"",""gun"",""gun"",""turret"",""turret"",""turret"",""turret"",""turret"",""outfits"",""description"",""explode"",""explode"",""explode"",""explode"",""explode"",""final explode""],""origen"":""data/palimpsest.txt:283"",""overwrite"":false},{""bloques"":[""swizzle""],""origen"":""data/zz_colores_originales.txt:7"",""overwrite"":false}]"
+Outfit original instalado,Myrmidon Archive Dreadnought,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Myrmidon Archive Dreadnought,Heavy Laser Turret,data/human/weapons.txt:343,Definido,3
+Outfit original instalado,Myrmidon Archive Dreadnought,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Myrmidon Archive Dreadnought,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Myrmidon Archive Dreadnought,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,8
+Outfit original instalado,Myrmidon Archive Dreadnought,Triple Plasma Core,data/korath/korath outfits.txt:78,Definido,2
+Redefinición naval,Undertow Anchor,Undertow Anchor,data/the_undertow.txt:60 | data/zz_colores_originales.txt:13,Acumulativa,"[{""bloques"":[""sprite"",""thumbnail"",""attributes"",""engine"",""engine"",""gun"",""gun"",""gun"",""gun"",""turret"",""turret"",""turret"",""turret"",""turret"",""turret"",""outfits"",""description"",""explode"",""explode"",""explode"",""explode"",""explode"",""final explode""],""origen"":""data/the_undertow.txt:60"",""overwrite"":false},{""bloques"":[""swizzle""],""origen"":""data/zz_colores_originales.txt:13"",""overwrite"":false}]"
+Outfit original instalado,Undertow Anchor,Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Undertow Anchor,Heavy Laser Turret,data/human/weapons.txt:343,Definido,4
+Outfit original instalado,Undertow Anchor,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Undertow Anchor,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Undertow Anchor,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,9
+Outfit original instalado,Undertow Anchor,Triple Plasma Core,data/korath/korath outfits.txt:78,Definido,2
+Redefinición naval,Undertow Echo,Undertow Echo,data/the_undertow.txt:19 | data/zz_colores_originales.txt:10,Acumulativa,"[{""bloques"":[""sprite"",""thumbnail"",""attributes"",""engine"",""gun"",""turret"",""outfits"",""description"",""explode"",""explode"",""explode"",""explode"",""final explode""],""origen"":""data/the_undertow.txt:19"",""overwrite"":false},{""bloques"":[""swizzle""],""origen"":""data/zz_colores_originales.txt:10"",""overwrite"":false}]"
+Outfit original instalado,Undertow Echo,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Undertow Echo,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Undertow Echo,Fusion Reactor,data/human/power.txt:238,Definido,1
+Outfit original instalado,Undertow Echo,Heavy Laser Turret,data/human/weapons.txt:343,Definido,1
+Outfit original instalado,Undertow Echo,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Undertow Echo,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,2
+Redefinición naval,Undertow Eclipse,Undertow Eclipse,data/legendary_battle_ships.txt:173 | data/zz_colores_originales.txt:1,Acumulativa,"[{""bloques"":[""sprite"",""thumbnail"",""attributes"",""engine"",""engine"",""turret"",""turret"",""turret"",""turret"",""turret"",""turret"",""outfits"",""description"",""description"",""explode"",""explode"",""explode"",""explode"",""explode"",""final explode""],""origen"":""data/legendary_battle_ships.txt:173"",""overwrite"":false},{""bloques"":[""swizzle""],""origen"":""data/zz_colores_originales.txt:1"",""overwrite"":false}]"
+Outfit original instalado,Undertow Eclipse,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Undertow Eclipse,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Undertow Eclipse,Double Plasma Core,data/korath/korath outfits.txt:66,Definido,2
+Outfit original instalado,Undertow Eclipse,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Undertow Eclipse,Large Battery Module,data/coalition/coalition outfits.txt:114,Definido,1
+Outfit original instalado,Undertow Eclipse,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,6
+Redefinición naval,Undertow Husk,Undertow Husk,data/undertow_prelude.txt:84 | data/zz_colores_originales.txt:19,Acumulativa,"[{""bloques"":[""sprite"",""thumbnail"",""attributes"",""engine"",""engine"",""gun"",""turret"",""turret"",""outfits"",""description"",""explode"",""explode"",""explode"",""explode"",""final explode""],""origen"":""data/undertow_prelude.txt:84"",""overwrite"":false},{""bloques"":[""swizzle""],""origen"":""data/zz_colores_originales.txt:19"",""overwrite"":false}]"
+Outfit original instalado,Undertow Husk,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Undertow Husk,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Undertow Husk,Fusion Reactor,data/human/power.txt:238,Definido,1
+Outfit original instalado,Undertow Husk,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Undertow Husk,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,2
+Redefinición naval,Undertow Leech,Undertow Leech,data/undertow_prelude.txt:44 | data/zz_colores_originales.txt:16,Acumulativa,"[{""bloques"":[""sprite"",""thumbnail"",""attributes"",""engine"",""engine"",""gun"",""gun"",""outfits"",""description"",""explode"",""explode"",""explode"",""final explode""],""origen"":""data/undertow_prelude.txt:44"",""overwrite"":false},{""bloques"":[""swizzle""],""origen"":""data/zz_colores_originales.txt:16"",""overwrite"":false}]"
+Outfit original instalado,Undertow Leech,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Undertow Leech,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Undertow Leech,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Undertow Leech,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,1
+Redefinición naval,Undertow Maw,Undertow Maw,data/undertow_prelude.txt:128 | data/zz_colores_originales.txt:22,Acumulativa,"[{""bloques"":[""sprite"",""thumbnail"",""attributes"",""engine"",""engine"",""gun"",""gun"",""turret"",""turret"",""turret"",""turret"",""outfits"",""description"",""explode"",""explode"",""explode"",""explode"",""explode"",""final explode""],""origen"":""data/undertow_prelude.txt:128"",""overwrite"":false},{""bloques"":[""swizzle""],""origen"":""data/zz_colores_originales.txt:22"",""overwrite"":false}]"
+Outfit original instalado,Undertow Maw,A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Undertow Maw,A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Undertow Maw,Double Plasma Core,data/korath/korath outfits.txt:66,Definido,2
+Outfit original instalado,Undertow Maw,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Undertow Maw,Large Heat Shunt,data/korath/korath outfits.txt:103,Definido,4
+Outfit original instalado,Viper Mk II,A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Viper Mk II,A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Viper Mk II,Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Viper Mk II (Advanced Hangar),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Viper Mk II (Advanced Hangar),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Viper Mk II (Advanced Hangar),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Viper Mk VII (Advanced Hangar),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Viper Mk VII (Advanced Hangar),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Viper Mk VII (Advanced Hangar),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Viper Mk VII (Hangar),A120 Atomic Thruster,data/human/engines.txt:529,Definido,1
+Outfit original instalado,Viper Mk VII (Hangar),A125 Atomic Steering,data/human/engines.txt:615,Definido,1
+Outfit original instalado,Viper Mk VII (Hangar),Small Heat Shunt,data/korath/korath outfits.txt:92,Definido,3
+Outfit original instalado,Wayfarer Command Glaive,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Wayfarer Command Glaive,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Wayfarer Command Glaive,Anti-Missile Turret,data/human/weapons.txt:537,Definido,2
+Outfit original instalado,Wayfarer Command Glaive,D23-QP Shield Generator,data/human/outfits.txt:72,Definido,1
+Outfit original instalado,Wayfarer Command Glaive,Fission Reactor,data/human/power.txt:214,Definido,1
+Outfit original instalado,Wayfarer Command Glaive,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Wayfarer Command Glaive,LP072a Battery Pack,data/human/power.txt:36,Definido,1
+Outfit original instalado,Wayfarer Command Glaive,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,Wayfarer Command Glaive,Liquid Nitrogen Cooler,data/human/outfits.txt:37,Definido,1
+Outfit original instalado,Wayfarer Command Spectre,A250 Atomic Thruster,data/human/engines.txt:546,Definido,1
+Outfit original instalado,Wayfarer Command Spectre,A255 Atomic Steering,data/human/engines.txt:632,Definido,1
+Outfit original instalado,Wayfarer Command Spectre,Anti-Missile Turret,data/human/weapons.txt:537,Definido,2
+Outfit original instalado,Wayfarer Command Spectre,D23-QP Shield Generator,data/human/outfits.txt:72,Definido,1
+Outfit original instalado,Wayfarer Command Spectre,Fission Reactor,data/human/power.txt:214,Definido,1
+Outfit original instalado,Wayfarer Command Spectre,Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Wayfarer Command Spectre,LP072a Battery Pack,data/human/power.txt:36,Definido,1
+Outfit original instalado,Wayfarer Command Spectre,Liquid Helium Cooler,data/human/outfits.txt:48,Definido,1
+Outfit original instalado,Wayfarer Command Spectre,Liquid Nitrogen Cooler,data/human/outfits.txt:37,Definido,1
+Outfit original instalado,Colonial Berzerk [data/test_start.txt:506],A370 Atomic Thruster,data/human/engines.txt:563,Definido,1
+Outfit original instalado,Colonial Berzerk [data/test_start.txt:506],A375 Atomic Steering,data/human/engines.txt:649,Definido,1
+Outfit original instalado,Colonial Berzerk [data/test_start.txt:506],Fission Reactor,data/human/power.txt:214,Definido,3
+Outfit original instalado,Colonial Berzerk [data/test_start.txt:506],Heavy Anti-Missile Turret,data/human/weapons.txt:569,Definido,2
+Outfit original instalado,Colonial Berzerk [data/test_start.txt:506],Hyperdrive,data/human/outfits.txt:195,Definido,1
+Outfit original instalado,Colonial Berzerk [data/test_start.txt:506],LP144a Battery Pack,data/human/power.txt:47,Definido,1
+Outfit original instalado,Colonial Berzerk [data/test_start.txt:506],Liquid Helium Cooler,data/human/outfits.txt:48,Definido,2
