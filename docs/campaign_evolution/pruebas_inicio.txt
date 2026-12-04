@@ -1,0 +1,35 @@
+test "Cyrannus new colonial"
+	status active
+	sequence
+		input
+			key n
+		input
+			key up
+		input
+			key up
+		input
+			key up
+		input
+			key s
+		assert
+			"bsg start colonial" == 1
+			credits == 3100000
+			"scheduled event: BSG Evolution Forgewater Shortage" > 0
+		debug "CYRANNUS_START_OK_colonial"
+
+test "Cyrannus new cylon"
+	status active
+	sequence
+		input
+			key n
+		input
+			key up
+		input
+			key up
+		input
+			key s
+		assert
+			"bsg start cylon" == 1
+			credits == 3100000
+			"scheduled event: BSG Evolution Forgewater Shortage" > 0
+		debug "CYRANNUS_START_OK_cylon"

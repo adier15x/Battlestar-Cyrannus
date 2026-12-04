@@ -1,0 +1,1007 @@
+id,nombre,archivo,linea,modulo,faccion_inferida,oferta,repeat_motor,invisible,origen,destino,escalas_sistema,objetivos,creditos_fijos
+BSG Colonial Development 04,Colonial IV - El torno de Virgon,data/campaign_development.txt,71,campaign_development,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Estrecho de Virgon,accompany | save | stopover | waypoint,90000
+BSG Colonial Development 05,Colonial V - La caja negra del ensayo,data/campaign_development.txt,322,campaign_development,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Armisticio,assist | kill | save | waypoint,135000
+BSG Colonial Development 06,Colonial VI - Pruebas de fuego vivo,data/campaign_development.txt,391,campaign_development,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | save | waypoint,160000
+BSG Colonial Development 07,Colonial VII - Listo para el despliegue,data/campaign_development.txt,643,campaign_development,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | save | waypoint,245000
+BSG Cylon Development 04,Cylon IV - Una voz en la grua,data/campaign_development.txt,981,campaign_development,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Umbral de Hera,assist | passengers | save | waypoint,90000
+BSG Cylon Development 05,Cylon V - La caja negra del ensayo,data/campaign_development.txt,1232,campaign_development,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Armisticio,assist | kill | save | waypoint,135000
+BSG Cylon Development 06,Cylon VI - Pruebas de fuego real,data/campaign_development.txt,1301,campaign_development,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,kill | save | waypoint,160000
+BSG Cylon Development 07,Cylon VII - Listo para entrar en servicio,data/campaign_development.txt,1553,campaign_development,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,kill | save | waypoint,245000
+BSG Campaign Colonial Vigil Evacuation,Las plazas de la ultima lanzadera,data/campaign_evolution_colonial.txt,1,campaign_evolution_colonial,Colonial,landing,True,False,Tylium Steps Anchorage,Forgewater Anchorage,Vigil Narrows,accompany | save | waypoint,65000
+BSG Campaign Cylon Broken Halo Recorder,Una orden que nadie firmo,data/campaign_evolution_cylon.txt,1,campaign_evolution_cylon,Cylon,landing,True,False,Ash Refinery Anchorage,Obsidian Works Anchorage,Broken Halo,board | save | waypoint,70000
+BSG Campaign Joint Relief Crossing,Un puente para los que quedan,data/campaign_evolution_fleet.txt,1,campaign_evolution_fleet,Común,landing,True,False,Wayfarer Anchorage,Port Mercy,Needle Crossing,accompany | passengers | save | waypoint,125000
+BSG Campaign Forgewater Market Recovery,BSG Campaign Forgewater Market Recovery,data/campaign_evolution_frontier.txt,25,campaign_evolution_frontier,Común,landing,True,True,Forgewater Anchorage,,,,
+BSG Campaign Obsidian Market Recovery,BSG Campaign Obsidian Market Recovery,data/campaign_evolution_frontier.txt,40,campaign_evolution_frontier,Común,landing,True,True,Obsidian Works Anchorage,,,,
+BSG Colonial Changing Front 1,Frente 1 de la campana colonial: ruptura de lineas,data/changing_front.txt,670,changing_front,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Corredor de Cyrannus,scan cargo | waypoint,75000
+BSG Colonial Changing Front 2,Frente de campana colonial 2: La batalla del Estrecho,data/changing_front.txt,713,changing_front,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Umbral de Hera,disable | kill | save | waypoint,140000
+BSG Colonial Changing Front 3,Frente 3 de la campana colonial: no llega ayuda,data/changing_front.txt,1002,changing_front,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Armisticio,kill | waypoint,180000
+BSG Colonial Changing Front 4,Frente 4 de la campana colonial: la linea exterior,data/changing_front.txt,1076,changing_front,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | waypoint,165000
+BSG Colonial Changing Front 5,Frente 5 de la campana colonial: Las ultimas tres luces,data/changing_front.txt,1394,changing_front,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Cylon Foundry,disable | kill | save | waypoint,280000
+BSG Cylon Changing Front 1,Cylon Frente de campana 1: ruptura de lineas,data/changing_front.txt,2100,changing_front,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Umbral de Hera,scan cargo | waypoint,75000
+BSG Cylon Changing Front 2,Cylon Frente de campana 2: La batalla del Estrecho,data/changing_front.txt,2143,changing_front,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Paso de Tauron,disable | kill | save | waypoint,140000
+BSG Cylon Changing Front 3,Cylon Frente de campana 3: No hay alivio en camino,data/changing_front.txt,2432,changing_front,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Estrecho de Virgon,kill | waypoint,180000
+BSG Cylon Changing Front 4,Cylon Frente de campana 4: La linea exterior,data/changing_front.txt,2506,changing_front,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Corredor de Cyrannus,kill | waypoint,165000
+BSG Cylon Changing Front 5,Cylon Frente de campana 5 - Las ultimas tres luces,data/changing_front.txt,2824,changing_front,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Picon (BSG),disable | kill | save | waypoint,280000
+BSG Colonial Three Lights Save Bridge,BSG Colonial Three Lights Save Bridge,data/changing_front.txt,3130,changing_front,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG Cylon Three Lights Save Bridge,BSG Cylon Three Lights Save Bridge,data/changing_front.txt,3148,changing_front,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG Colonial Custody Intake,Custodia de guerra: un piloto rendido,data/custody_salvage.txt,1,custody_salvage,Colonial,boarding,True,False,,Wayfarer Anchorage,,passengers,30000
+BSG Colonial Wreck Components,Salvamento - Maquinaria Sellada,data/custody_salvage.txt,50,custody_salvage,Colonial,boarding,True,False,,Wayfarer Anchorage,,cargo,80000
+BSG Colonial Salvage Tow,Salvamento: escolta de regreso,data/custody_salvage.txt,110,custody_salvage,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,accompany | save | waypoint,100000
+BSG Colonial Custody Exchange Personnel,Intercambio de Custodia - Personal,data/custody_salvage.txt,379,custody_salvage,Colonial,job,True,False,Wayfarer Anchorage,Armistice Station,,passengers | save | scan cargo,60000
+BSG Colonial Custody Proof kestrel,Custodia: prueba de vida de Kestrel,data/custody_salvage.txt,438,custody_salvage,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,board | save,
+BSG Colonial Custody Exchange Kestrel,Intercambio de custodia - Kestrel,data/custody_salvage.txt,687,custody_salvage,Colonial,job,True,False,Wayfarer Anchorage,Armistice Station,,passengers | save | scan cargo,60000
+BSG Colonial Custody Proof patch,Custodia: prueba de vida de Patch,data/custody_salvage.txt,767,custody_salvage,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,board | save,
+BSG Colonial Custody Exchange Patch,Intercambio de custodia - Patch,data/custody_salvage.txt,1016,custody_salvage,Colonial,job,True,False,Wayfarer Anchorage,Armistice Station,,passengers | save | scan cargo,60000
+BSG Colonial Custody Proof glass,Custodia: prueba de vida de Glass,data/custody_salvage.txt,1096,custody_salvage,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,board | save,
+BSG Colonial Custody Exchange Glass,Intercambio de custodia - Glass,data/custody_salvage.txt,1345,custody_salvage,Colonial,job,True,False,Wayfarer Anchorage,Armistice Station,,passengers | save | scan cargo,60000
+BSG Colonial Custody Proof match,Custodia: prueba de vida de Match,data/custody_salvage.txt,1425,custody_salvage,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,board | save,
+BSG Colonial Custody Exchange Match,Intercambio de custodia - Match,data/custody_salvage.txt,1674,custody_salvage,Colonial,job,True,False,Wayfarer Anchorage,Armistice Station,,passengers | save | scan cargo,60000
+BSG Colonial Lost Freight Register,Salvamento: los nombres entre lineas,data/custody_salvage.txt,1754,custody_salvage,Colonial,job board,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,board | save,120000
+BSG Cylon Custody Intake,Custodia de guerra: un piloto rendido,data/custody_salvage.txt,2031,custody_salvage,Cylon,boarding,True,False,,Wayfarer Anchorage,,passengers,30000
+BSG Cylon Wreck Components,Salvamento - Maquinaria Sellada,data/custody_salvage.txt,2080,custody_salvage,Cylon,boarding,True,False,,Wayfarer Anchorage,,cargo,80000
+BSG Cylon Salvage Tow,Salvamento: escolta de regreso,data/custody_salvage.txt,2140,custody_salvage,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,accompany | save | waypoint,100000
+BSG Cylon Custody Exchange Personnel,Intercambio de Custodia - Personal,data/custody_salvage.txt,2409,custody_salvage,Cylon,job,True,False,Wayfarer Anchorage,Armistice Station,,passengers | save | scan cargo,60000
+BSG Cylon Custody Proof vector,Custodia: prueba de vida de Vector,data/custody_salvage.txt,2468,custody_salvage,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,board | save,
+BSG Cylon Custody Exchange Vector,Intercambio de custodia - Vector,data/custody_salvage.txt,2717,custody_salvage,Cylon,job,True,False,Wayfarer Anchorage,Armistice Station,,passengers | save | scan cargo,60000
+BSG Cylon Custody Proof murmur,Custodia: prueba de vida de Murmur,data/custody_salvage.txt,2797,custody_salvage,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,board | save,
+BSG Cylon Custody Exchange Murmur,Intercambio de custodia - Murmur,data/custody_salvage.txt,3046,custody_salvage,Cylon,job,True,False,Wayfarer Anchorage,Armistice Station,,passengers | save | scan cargo,60000
+BSG Cylon Custody Proof facet,Custodia: prueba de vida de Facet,data/custody_salvage.txt,3126,custody_salvage,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,board | save,
+BSG Cylon Custody Exchange Facet,Intercambio de custodia - Facet,data/custody_salvage.txt,3375,custody_salvage,Cylon,job,True,False,Wayfarer Anchorage,Armistice Station,,passengers | save | scan cargo,60000
+BSG Cylon Custody Proof ember,Custodia: prueba de vida de Ember,data/custody_salvage.txt,3455,custody_salvage,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,board | save,
+BSG Cylon Custody Exchange Ember,Intercambio de custodia - Ember,data/custody_salvage.txt,3704,custody_salvage,Cylon,job,True,False,Wayfarer Anchorage,Armistice Station,,passengers | save | scan cargo,60000
+BSG Cylon Lost Freight Register,Salvamento: los nombres entre lineas,data/custody_salvage.txt,3784,custody_salvage,Cylon,job board,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,board | save,120000
+BSG Cylon 01 Reconnaissance,Cylon I - Una custodia de confianza,data/cylon_operations.txt,1,cylon_operations,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Cylon Foundry,passengers | stopover | waypoint,45000
+BSG Cylon 02 Sabotage,Cylon II - Una voz desatendida,data/cylon_operations.txt,259,cylon_operations,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Armisticio,accompany | assist | save | waypoint,100000
+BSG Cylon 03 Assault,Cylon III - Las voces de Ragnar,data/cylon_operations.txt,543,cylon_operations,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,kill | save | waypoint,225000
+BSG Press Observe b67ce27aafc4,BSG Press Observe b67ce27aafc4,data/cyrannus_dispatch.txt,1061,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe c556db66abbd,BSG Press Observe c556db66abbd,data/cyrannus_dispatch.txt,1078,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe c8433a0adfa6,BSG Press Observe c8433a0adfa6,data/cyrannus_dispatch.txt,1095,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 176b1776e3ca,BSG Press Observe 176b1776e3ca,data/cyrannus_dispatch.txt,1112,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 680ac9dea5aa,BSG Press Observe 680ac9dea5aa,data/cyrannus_dispatch.txt,1129,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 0819879e0b75,BSG Press Observe 0819879e0b75,data/cyrannus_dispatch.txt,1146,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe cda153581796,BSG Press Observe cda153581796,data/cyrannus_dispatch.txt,1163,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 46322a65be7b,BSG Press Observe 46322a65be7b,data/cyrannus_dispatch.txt,1180,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 4086ab95b78e,BSG Press Observe 4086ab95b78e,data/cyrannus_dispatch.txt,1197,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe d6b8ec56bc59,BSG Press Observe d6b8ec56bc59,data/cyrannus_dispatch.txt,1214,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 44c6864ac829,BSG Press Observe 44c6864ac829,data/cyrannus_dispatch.txt,1231,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe b7790a390b15,BSG Press Observe b7790a390b15,data/cyrannus_dispatch.txt,1248,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 34c8958b23d5,BSG Press Observe 34c8958b23d5,data/cyrannus_dispatch.txt,1265,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 82526e1971b9,BSG Press Observe 82526e1971b9,data/cyrannus_dispatch.txt,1282,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe a8b550b32a80,BSG Press Observe a8b550b32a80,data/cyrannus_dispatch.txt,1299,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe e8631ab209d3,BSG Press Observe e8631ab209d3,data/cyrannus_dispatch.txt,1316,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 1a8fffbae2c5,BSG Press Observe 1a8fffbae2c5,data/cyrannus_dispatch.txt,1333,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe e39baeee9ba6,BSG Press Observe e39baeee9ba6,data/cyrannus_dispatch.txt,1350,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 42f889066ad5,BSG Press Observe 42f889066ad5,data/cyrannus_dispatch.txt,1367,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe edd3dd00194d,BSG Press Observe edd3dd00194d,data/cyrannus_dispatch.txt,1384,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 9f8919d24ef1,BSG Press Observe 9f8919d24ef1,data/cyrannus_dispatch.txt,1401,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 5d08acf571fd,BSG Press Observe 5d08acf571fd,data/cyrannus_dispatch.txt,1418,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 2427e129e0b0,BSG Press Observe 2427e129e0b0,data/cyrannus_dispatch.txt,1435,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe ee27be67c9ed,BSG Press Observe ee27be67c9ed,data/cyrannus_dispatch.txt,1452,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 4230d9d5788d,BSG Press Observe 4230d9d5788d,data/cyrannus_dispatch.txt,1469,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe c1a71bb3e989,BSG Press Observe c1a71bb3e989,data/cyrannus_dispatch.txt,1486,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe d54c7aae77c0,BSG Press Observe d54c7aae77c0,data/cyrannus_dispatch.txt,1503,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe e31e4b9eda67,BSG Press Observe e31e4b9eda67,data/cyrannus_dispatch.txt,1520,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 87654bcbdf8e,BSG Press Observe 87654bcbdf8e,data/cyrannus_dispatch.txt,1537,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 7f94fb0a6857,BSG Press Observe 7f94fb0a6857,data/cyrannus_dispatch.txt,1554,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe 092d5d557802,BSG Press Observe 092d5d557802,data/cyrannus_dispatch.txt,1571,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Observe cb2c5a75ca90,BSG Press Observe cb2c5a75ca90,data/cyrannus_dispatch.txt,1588,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 2076ad3593bc,BSG Press Import 2076ad3593bc,data/cyrannus_dispatch.txt,2703,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 3239626231f9,BSG Press Import 3239626231f9,data/cyrannus_dispatch.txt,2720,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import ffcab3377651,BSG Press Import ffcab3377651,data/cyrannus_dispatch.txt,2737,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import b9bfea25b2b4,BSG Press Import b9bfea25b2b4,data/cyrannus_dispatch.txt,2754,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 1a25914d6644,BSG Press Import 1a25914d6644,data/cyrannus_dispatch.txt,2771,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 8344be0b8efa,BSG Press Import 8344be0b8efa,data/cyrannus_dispatch.txt,2788,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import f8577e5a6c84,BSG Press Import f8577e5a6c84,data/cyrannus_dispatch.txt,2805,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import c741189ac7b8,BSG Press Import c741189ac7b8,data/cyrannus_dispatch.txt,2822,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 141ecc60191f,BSG Press Import 141ecc60191f,data/cyrannus_dispatch.txt,2839,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 26e92cb64aff,BSG Press Import 26e92cb64aff,data/cyrannus_dispatch.txt,2856,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import a7406e7d9229,BSG Press Import a7406e7d9229,data/cyrannus_dispatch.txt,2873,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import a2b2b2af796e,BSG Press Import a2b2b2af796e,data/cyrannus_dispatch.txt,2887,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import bf8e348d4c66,BSG Press Import bf8e348d4c66,data/cyrannus_dispatch.txt,2901,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 77ee2816932a,BSG Press Import 77ee2816932a,data/cyrannus_dispatch.txt,2915,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 86207caf7cb9,BSG Press Import 86207caf7cb9,data/cyrannus_dispatch.txt,2929,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 5cbc6b695284,BSG Press Import 5cbc6b695284,data/cyrannus_dispatch.txt,2943,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 027e43cde501,BSG Press Import 027e43cde501,data/cyrannus_dispatch.txt,2957,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import f8d726ad1f46,BSG Press Import f8d726ad1f46,data/cyrannus_dispatch.txt,2971,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 09b9e483d059,BSG Press Import 09b9e483d059,data/cyrannus_dispatch.txt,2985,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import a574911266d7,BSG Press Import a574911266d7,data/cyrannus_dispatch.txt,2999,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 9678c4cb0762,BSG Press Import 9678c4cb0762,data/cyrannus_dispatch.txt,3013,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import c506844c2a38,BSG Press Import c506844c2a38,data/cyrannus_dispatch.txt,3027,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 7cebd66c1456,BSG Press Import 7cebd66c1456,data/cyrannus_dispatch.txt,3041,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import d622dd3e2a52,BSG Press Import d622dd3e2a52,data/cyrannus_dispatch.txt,3055,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 4984d50217a1,BSG Press Import 4984d50217a1,data/cyrannus_dispatch.txt,3069,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import f6c68b1ca8df,BSG Press Import f6c68b1ca8df,data/cyrannus_dispatch.txt,3083,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 4c8e8bd90627,BSG Press Import 4c8e8bd90627,data/cyrannus_dispatch.txt,3097,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 2afa4d01d3f6,BSG Press Import 2afa4d01d3f6,data/cyrannus_dispatch.txt,3111,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 351abd678eab,BSG Press Import 351abd678eab,data/cyrannus_dispatch.txt,3125,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 567faa761918,BSG Press Import 567faa761918,data/cyrannus_dispatch.txt,3139,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 87a138d5302f,BSG Press Import 87a138d5302f,data/cyrannus_dispatch.txt,3153,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 3156890256df,BSG Press Import 3156890256df,data/cyrannus_dispatch.txt,3167,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import fe3f79bea4cf,BSG Press Import fe3f79bea4cf,data/cyrannus_dispatch.txt,3181,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 7e7287c7d929,BSG Press Import 7e7287c7d929,data/cyrannus_dispatch.txt,3195,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import b42c2cdfb884,BSG Press Import b42c2cdfb884,data/cyrannus_dispatch.txt,3209,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 5344d780f0af,BSG Press Import 5344d780f0af,data/cyrannus_dispatch.txt,3223,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import cf36deff4000,BSG Press Import cf36deff4000,data/cyrannus_dispatch.txt,3237,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import e9b18a130561,BSG Press Import e9b18a130561,data/cyrannus_dispatch.txt,3251,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 47a8d1669e32,BSG Press Import 47a8d1669e32,data/cyrannus_dispatch.txt,3265,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 1719341ebcac,BSG Press Import 1719341ebcac,data/cyrannus_dispatch.txt,3279,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import d45665e07bdc,BSG Press Import d45665e07bdc,data/cyrannus_dispatch.txt,3293,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 48f8b3422f3d,BSG Press Import 48f8b3422f3d,data/cyrannus_dispatch.txt,3307,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import a92449e8acf6,BSG Press Import a92449e8acf6,data/cyrannus_dispatch.txt,3321,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 27d6996884bb,BSG Press Import 27d6996884bb,data/cyrannus_dispatch.txt,3335,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 10118dd73c92,BSG Press Import 10118dd73c92,data/cyrannus_dispatch.txt,3349,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 323956320234,BSG Press Import 323956320234,data/cyrannus_dispatch.txt,3363,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import be0123adaa20,BSG Press Import be0123adaa20,data/cyrannus_dispatch.txt,3377,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 6d4070075a2c,BSG Press Import 6d4070075a2c,data/cyrannus_dispatch.txt,3391,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 0a0b1d497d80,BSG Press Import 0a0b1d497d80,data/cyrannus_dispatch.txt,3405,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 5aacadb1aac3,BSG Press Import 5aacadb1aac3,data/cyrannus_dispatch.txt,3419,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 253337787654,BSG Press Import 253337787654,data/cyrannus_dispatch.txt,3433,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 2afe9f2d402a,BSG Press Import 2afe9f2d402a,data/cyrannus_dispatch.txt,3447,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 3998d423c2c5,BSG Press Import 3998d423c2c5,data/cyrannus_dispatch.txt,3461,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import a2b106182f74,BSG Press Import a2b106182f74,data/cyrannus_dispatch.txt,3475,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import e6dae77f304b,BSG Press Import e6dae77f304b,data/cyrannus_dispatch.txt,3489,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 2cc54b490fad,BSG Press Import 2cc54b490fad,data/cyrannus_dispatch.txt,3503,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import cfdafd0b20b4,BSG Press Import cfdafd0b20b4,data/cyrannus_dispatch.txt,3517,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 144db63f53f7,BSG Press Import 144db63f53f7,data/cyrannus_dispatch.txt,3531,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 15731442ebb8,BSG Press Import 15731442ebb8,data/cyrannus_dispatch.txt,3545,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 7bfbc7f7b18a,BSG Press Import 7bfbc7f7b18a,data/cyrannus_dispatch.txt,3559,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import db6b2eec574b,BSG Press Import db6b2eec574b,data/cyrannus_dispatch.txt,3573,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 394e9214d195,BSG Press Import 394e9214d195,data/cyrannus_dispatch.txt,3587,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 0e2d85c9a4bb,BSG Press Import 0e2d85c9a4bb,data/cyrannus_dispatch.txt,3601,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 4d7dcdb30f3c,BSG Press Import 4d7dcdb30f3c,data/cyrannus_dispatch.txt,3615,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import ecfc967ad0f3,BSG Press Import ecfc967ad0f3,data/cyrannus_dispatch.txt,3629,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 996ca5a329d3,BSG Press Import 996ca5a329d3,data/cyrannus_dispatch.txt,3643,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 5004da285d16,BSG Press Import 5004da285d16,data/cyrannus_dispatch.txt,3657,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 3dd1dd589d7f,BSG Press Import 3dd1dd589d7f,data/cyrannus_dispatch.txt,3671,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 013033ac0b01,BSG Press Import 013033ac0b01,data/cyrannus_dispatch.txt,3685,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 7cb2cce0011b,BSG Press Import 7cb2cce0011b,data/cyrannus_dispatch.txt,3699,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 9b4dd2de0408,BSG Press Import 9b4dd2de0408,data/cyrannus_dispatch.txt,3713,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import c68383ec0185,BSG Press Import c68383ec0185,data/cyrannus_dispatch.txt,3727,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 4f308d4c3ab4,BSG Press Import 4f308d4c3ab4,data/cyrannus_dispatch.txt,3741,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 338cf17fb8ab,BSG Press Import 338cf17fb8ab,data/cyrannus_dispatch.txt,3755,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 8dc9e6ec896a,BSG Press Import 8dc9e6ec896a,data/cyrannus_dispatch.txt,3769,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 2fe14ab5be68,BSG Press Import 2fe14ab5be68,data/cyrannus_dispatch.txt,3783,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import bb7b3cc15a5c,BSG Press Import bb7b3cc15a5c,data/cyrannus_dispatch.txt,3797,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 98d4cc62a164,BSG Press Import 98d4cc62a164,data/cyrannus_dispatch.txt,3811,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import e4ce9c7d402c,BSG Press Import e4ce9c7d402c,data/cyrannus_dispatch.txt,3825,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import 2c59a5f5c2b0,BSG Press Import 2c59a5f5c2b0,data/cyrannus_dispatch.txt,3839,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import ade1d7b80fef,BSG Press Import ade1d7b80fef,data/cyrannus_dispatch.txt,3853,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Import ac3f71a1b89d,BSG Press Import ac3f71a1b89d,data/cyrannus_dispatch.txt,3867,cyrannus_dispatch,Común,landing,True,True,,,,,
+BSG Press Register Colonial kestrel,BSG Press Register Colonial kestrel,data/cyrannus_dispatch.txt,4047,cyrannus_dispatch,Colonial,landing,True,True,,,,,
+BSG Press Register Colonial patch,BSG Press Register Colonial patch,data/cyrannus_dispatch.txt,4131,cyrannus_dispatch,Colonial,landing,True,True,,,,,
+BSG Press Register Colonial glass,BSG Press Register Colonial glass,data/cyrannus_dispatch.txt,4215,cyrannus_dispatch,Colonial,landing,True,True,,,,,
+BSG Press Register Colonial match,BSG Press Register Colonial match,data/cyrannus_dispatch.txt,4299,cyrannus_dispatch,Colonial,landing,True,True,,,,,
+BSG Press Register Cylon vector,BSG Press Register Cylon vector,data/cyrannus_dispatch.txt,4383,cyrannus_dispatch,Cylon,landing,True,True,,,,,
+BSG Press Register Cylon murmur,BSG Press Register Cylon murmur,data/cyrannus_dispatch.txt,4467,cyrannus_dispatch,Cylon,landing,True,True,,,,,
+BSG Press Register Cylon facet,BSG Press Register Cylon facet,data/cyrannus_dispatch.txt,4551,cyrannus_dispatch,Cylon,landing,True,True,,,,,
+BSG Press Register Cylon ember,BSG Press Register Cylon ember,data/cyrannus_dispatch.txt,4635,cyrannus_dispatch,Cylon,landing,True,True,,,,,
+BSG Cyrannus Dispatch Reading Room,Despacho de Cyrannus - Lea el boletin,data/cyrannus_dispatch.txt,4823,cyrannus_dispatch,Común,job board,True,True,,,,,
+BSG Colonial Deadlock Commission,Doctrina colonial - Prueba de lanzamiento,data/deadlock_reinforcements.txt,141,deadlock_reinforcements,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | save | waypoint,250000
+BSG Colonial Deadlock Accord Certification,Doctrina Colonial - Certificacion del Acuerdo,data/deadlock_reinforcements.txt,220,deadlock_reinforcements,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Cylon Deadlock Commission,Cylon Doctrina - Un muro de agujas,data/deadlock_reinforcements.txt,275,deadlock_reinforcements,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,kill | save | waypoint,250000
+BSG Cylon Deadlock Accord Certification,Doctrina Cylon - Certificacion Accord,data/deadlock_reinforcements.txt,354,deadlock_reinforcements,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Colonial Deadlock Logistics Trial,Doctrina colonial: los barcos que nos traen a casa,data/deadlock_second_wave.txt,509,deadlock_second_wave,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Armisticio,kill | save | waypoint,275000
+BSG Colonial Deadlock Missile Trial,Doctrina colonial: la forma de una salva,data/deadlock_second_wave.txt,597,deadlock_second_wave,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | waypoint,350000
+BSG Colonial Deadlock Capital Trial,Doctrina colonial: una flota que vale la pena conservar,data/deadlock_second_wave.txt,672,deadlock_second_wave,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Umbral de Hera,kill | waypoint,600000
+BSG Colonial Deadlock Escort Tender,Logistica Colonial - Licitacion de Escolta,data/deadlock_second_wave.txt,762,deadlock_second_wave,Colonial,job,True,False,Caprica (BSG),Caprica (BSG),Armisticio,kill | save | waypoint,155000
+BSG Colonial Deadlock Raid Tender,Logistica Colonial - Licitacion de incursion,data/deadlock_second_wave.txt,829,deadlock_second_wave,Colonial,job,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | waypoint,145000
+BSG Cylon Deadlock Logistics Trial,Doctrina Cylon - Los barcos que nos traen a casa,data/deadlock_second_wave.txt,935,deadlock_second_wave,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Armisticio,kill | save | waypoint,275000
+BSG Cylon Deadlock Missile Trial,Doctrina Cylon - La forma de una salva,data/deadlock_second_wave.txt,1023,deadlock_second_wave,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,kill | waypoint,350000
+BSG Cylon Deadlock Capital Trial,Doctrina Cylon: una flota que vale la pena conservar,data/deadlock_second_wave.txt,1098,deadlock_second_wave,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Umbral de Hera,kill | waypoint,600000
+BSG Cylon Deadlock Escort Tender,Cylon Logistica - Licitacion de acompanamiento,data/deadlock_second_wave.txt,1190,deadlock_second_wave,Cylon,job,True,False,Cylon Bastion,Cylon Bastion,Armisticio,kill | save | waypoint,155000
+BSG Cylon Deadlock Raid Tender,Cylon Logistica - Licitacion de incursion,data/deadlock_second_wave.txt,1257,deadlock_second_wave,Cylon,job,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,kill | waypoint,145000
+BSG Trial Strike,Observar - Prueba de flota de ataque,data/fleet_trials.txt,49,fleet_trials,Común,job,True,False,Skirmish Control,Skirmish Control,,,
+BSG Trial Escort,Observar: prueba de flota de escolta,data/fleet_trials.txt,146,fleet_trials,Común,job,True,False,Skirmish Control,Skirmish Control,,,
+BSG Trial Line,Observar: prueba de flota de linea,data/fleet_trials.txt,239,fleet_trials,Común,job,True,False,Fleet Control,Fleet Control,,,
+BSG Trial Capital,Observar - Prueba de la flota capital,data/fleet_trials.txt,332,fleet_trials,Común,job,True,False,Fleet Control,Fleet Control,,,
+BSG Trial Advanced Strike,Observar: prueba de flota de ataque avanzado,data/fleet_trials.txt,451,fleet_trials,Común,job,True,False,Skirmish Control,Skirmish Control,,,
+BSG Trial Advanced Escort,Observar: prueba de flota de escolta avanzada,data/fleet_trials.txt,548,fleet_trials,Común,job,True,False,Skirmish Control,Skirmish Control,,,
+BSG Trial Advanced Line,Observar: prueba de flota de linea avanzada,data/fleet_trials.txt,641,fleet_trials,Común,job,True,False,Fleet Control,Fleet Control,,,
+BSG33 Colonial Veteran Assignment,BSG33 Colonial Veteran Assignment,data/flight_campaign33.txt,15,flight_campaign33,Colonial,landing,True,True,Picon Orbital Yards,Picon Orbital Yards,,,
+BSG33 Colonial Veteran 1,Veteranos 1/8 - El precio de una placa,data/flight_campaign33.txt,192,flight_campaign33,Colonial,landing,True,False,Caprica (BSG),Picon Orbital Yards,Estrecho de Virgon,accompany | save | stopover | waypoint,90000
+BSG33 Colonial Veteran 2,Veteranos 2/8 - Cartas que no llegaron,data/flight_campaign33.txt,417,flight_campaign33,Colonial,landing,True,False,Picon Orbital Yards,Picon Orbital Yards,Tylium Steps,accompany | kill | save | waypoint,100000
+BSG33 Colonial Veteran 3,Veteranos 3/8 - Una ruta que no figura,data/flight_campaign33.txt,661,flight_campaign33,Colonial,landing,True,False,Picon Orbital Yards,Picon Orbital Yards,Harvest Road,kill | waypoint,110000
+BSG33 Colonial Veteran 4,Veteranos 4/8 - La voz del superviviente,data/flight_campaign33.txt,855,flight_campaign33,Colonial,landing,True,False,Picon Orbital Yards,Picon Orbital Yards,Estrecho de Virgon,assist | save | waypoint,120000
+BSG33 Colonial Veteran 5,Veteranos 5/8 - Dos versiones del mismo dia,data/flight_campaign33.txt,1081,flight_campaign33,Colonial,landing,True,False,Picon Orbital Yards,Picon Orbital Yards,Armisticio,assist | kill | save | waypoint,130000
+BSG33 Colonial Veteran 6,Veteranos 6/8 - La primera ala de Lince,data/flight_campaign33.txt,1286,flight_campaign33,Colonial,landing,True,False,Picon Orbital Yards,Picon Orbital Yards,Paso de Tauron,accompany | kill | save | waypoint,140000
+BSG33 Colonial Veteran 7,Veteranos 7/8 - El ultimo turno,data/flight_campaign33.txt,1484,flight_campaign33,Colonial,landing,True,False,Picon Orbital Yards,Picon Orbital Yards,Paso de Tauron,accompany | save | stopover | waypoint,150000
+BSG33 Colonial Veteran 8,Veteranos 8/8 - La recomendacion,data/flight_campaign33.txt,1711,flight_campaign33,Colonial,landing,True,False,Picon Orbital Yards,Caprica (BSG),Paso de Tauron,kill | waypoint,160000
+BSG33 Cylon Veteran Assignment,BSG33 Cylon Veteran Assignment,data/flight_campaign33.txt,1956,flight_campaign33,Cylon,landing,True,True,Bastion Service Array,Bastion Service Array,,,
+BSG33 Cylon Veteran 1,Veteranos 1/8 - La copia que nadie pidio,data/flight_campaign33.txt,2133,flight_campaign33,Cylon,landing,True,False,Cylon Bastion,Bastion Service Array,Lantern Reach,assist | save | waypoint,90000
+BSG33 Cylon Veteran 2,Veteranos 2/8 - Testigo ante el consejo,data/flight_campaign33.txt,2356,flight_campaign33,Cylon,landing,True,False,Bastion Service Array,Bastion Service Array,Ferrum Relay,accompany | kill | save | waypoint,100000
+BSG33 Cylon Veteran 3,Veteranos 3/8 - La orden duplicada,data/flight_campaign33.txt,2599,flight_campaign33,Cylon,landing,True,False,Bastion Service Array,Bastion Service Array,Foundry Road,kill | waypoint,110000
+BSG33 Cylon Veteran 4,Veteranos 4/8 - Fuera del consenso,data/flight_campaign33.txt,2789,flight_campaign33,Cylon,landing,True,False,Bastion Service Array,Bastion Service Array,Red Silo,assist | save | waypoint,120000
+BSG33 Cylon Veteran 5,Veteranos 5/8 - El archivo anterior,data/flight_campaign33.txt,3018,flight_campaign33,Cylon,landing,True,False,Bastion Service Array,Bastion Service Array,Armisticio,assist | kill | save | waypoint,130000
+BSG33 Cylon Veteran 6,Veteranos 6/8 - La nave que se rindio,data/flight_campaign33.txt,3223,flight_campaign33,Cylon,landing,True,False,Bastion Service Array,Bastion Service Array,Nexo Cylon,disable | save | waypoint,140000
+BSG33 Cylon Veteran 7,Veteranos 7/8 - Una memoria en transito,data/flight_campaign33.txt,3416,flight_campaign33,Cylon,landing,True,False,Bastion Service Array,Bastion Service Array,Foundry Road,accompany | save | stopover | waypoint,150000
+BSG33 Cylon Veteran 8,Veteranos 8/8 - El peso de una decision,data/flight_campaign33.txt,3672,flight_campaign33,Cylon,landing,True,False,Bastion Service Array,Cylon Bastion,Nexo Cylon,kill | waypoint,160000
+BSG33 Colonial Recon Kit,BSG33 Colonial Recon Kit,data/flight_campaign33.txt,3902,flight_campaign33,Colonial,landing,False,True,,,,,
+BSG33 Cylon Recon Kit,BSG33 Cylon Recon Kit,data/flight_campaign33.txt,3920,flight_campaign33,Cylon,landing,False,True,,,,,
+BSG33 Colonial Initial Report,Presentate al mando Colonial,data/flight_campaign33.txt,3938,flight_campaign33,Colonial,shipyard,False,False,BSG Colonial Flight Academy,Caprica (BSG),,,
+BSG33 Cylon Initial Report,Presentate al mando Cylon,data/flight_campaign33.txt,3961,flight_campaign33,Cylon,shipyard,False,False,BSG Cylon Flight Academy,Cylon Bastion,,,
+BSG32 Colonial Light Assignment,Hangar - Reacondicionamiento avanzado,data/flight_progression32.txt,1,flight_progression32,Colonial,landing,False,True,Caprica (BSG),Caprica (BSG),,,
+BSG32 Colonial Flight 1,Academia 1/6 - El nuevo de Peregrine,data/flight_progression32.txt,46,flight_progression32,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Picon (BSG),accompany | save | waypoint,12000
+BSG32 Colonial Flight 2,Academia 2/6 - Un vuelo interrumpido,data/flight_progression32.txt,252,flight_progression32,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Sagittaron (BSG),assist | save | waypoint,18000
+BSG32 Colonial Flight 3,Academia 3/6 - Bajo revision,data/flight_progression32.txt,439,flight_progression32,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Harvest Road,stopover | waypoint,22000
+BSG32 Colonial Flight 4,Academia 4/6 - Lejos de casa,data/flight_progression32.txt,636,flight_progression32,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Picon (BSG),passengers | stopover | waypoint,28000
+BSG32 Colonial Flight 5,Academia 5/6 - El peso de las alas,data/flight_progression32.txt,822,flight_progression32,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Harvest Road | Sagittaron (BSG),assist | cargo | save | stopover | waypoint,32000
+BSG32 Colonial Flight 6,Academia 6/6 - Peregrine,data/flight_progression32.txt,1054,flight_progression32,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Picon (BSG) | Sagittaron (BSG),accompany | save | stopover | waypoint,40000
+BSG32 Colonial Escort Assignment,Hangar - Tu primera comision de escolta,data/flight_progression32.txt,1305,flight_progression32,Colonial,landing,True,True,Caprica (BSG),Caprica (BSG),,,
+BSG32 Colonial Escort 1,Mando de escolta 1/4 - La primera tripulacion,data/flight_progression32.txt,1390,flight_progression32,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Corredor de Cyrannus,accompany | passengers | save | stopover | waypoint,145000
+BSG32 Colonial Escort 2,Mando de escolta 2/4 - Los nombres del convoy,data/flight_progression32.txt,1440,flight_progression32,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Tylium Steps,accompany | kill | save | waypoint,170000
+BSG32 Colonial Escort 3,Mando de escolta 3/4 - Los soldadores de Forgewater,data/flight_progression32.txt,1500,flight_progression32,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Forgewater,passengers | stopover | waypoint,195000
+BSG32 Colonial Escort 4,Mando de escolta 4/4 - La promesa del Aesir,data/flight_progression32.txt,1566,flight_progression32,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | save | waypoint,220000
+BSG32 Colonial Recall Salvage,BSG32 Colonial Recall Salvage,data/flight_progression32.txt,1639,flight_progression32,Colonial,spaceport,False,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 1,Evaluacion - La guardia del corredor,data/flight_progression32.txt,1663,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Corredor de Cyrannus,assist | save | waypoint,30000
+BSG32 Colonial Trial 1 Return,BSG32 Colonial Trial 1 Return,data/flight_progression32.txt,1722,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 1 Lost,BSG32 Colonial Trial 1 Lost,data/flight_progression32.txt,1743,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 2,Evaluacion - El registrador perdido,data/flight_progression32.txt,1759,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Estrecho de Virgon,assist | save | waypoint,30000
+BSG32 Colonial Trial 2 Return,BSG32 Colonial Trial 2 Return,data/flight_progression32.txt,1818,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 2 Lost,BSG32 Colonial Trial 2 Lost,data/flight_progression32.txt,1839,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 3,Evaluacion - Un turno sin regreso,data/flight_progression32.txt,1855,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Kestrel Basin,assist | save | waypoint,30000
+BSG32 Colonial Trial 3 Return,BSG32 Colonial Trial 3 Return,data/flight_progression32.txt,1914,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 3 Lost,BSG32 Colonial Trial 3 Lost,data/flight_progression32.txt,1935,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 4,Evaluacion - El correo del astillero,data/flight_progression32.txt,1951,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Picon (BSG),accompany | save | waypoint,30000
+BSG32 Colonial Trial 4 Return,BSG32 Colonial Trial 4 Return,data/flight_progression32.txt,2010,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 4 Lost,BSG32 Colonial Trial 4 Lost,data/flight_progression32.txt,2031,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 5,Evaluacion - La cosecha de invierno,data/flight_progression32.txt,2047,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Harvest Road,accompany | save | waypoint,30000
+BSG32 Colonial Trial 5 Return,BSG32 Colonial Trial 5 Return,data/flight_progression32.txt,2106,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 5 Lost,BSG32 Colonial Trial 5 Lost,data/flight_progression32.txt,2127,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 6,Evaluacion - El casco sin historial,data/flight_progression32.txt,2143,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Sable Mill,accompany | save | waypoint,30000
+BSG32 Colonial Trial 6 Return,BSG32 Colonial Trial 6 Return,data/flight_progression32.txt,2202,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 6 Lost,BSG32 Colonial Trial 6 Lost,data/flight_progression32.txt,2223,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 7,Evaluacion - Remolque de emergencia,data/flight_progression32.txt,2239,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Forgewater,assist | save | waypoint,30000
+BSG32 Colonial Trial 7 Return,BSG32 Colonial Trial 7 Return,data/flight_progression32.txt,2298,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 7 Lost,BSG32 Colonial Trial 7 Lost,data/flight_progression32.txt,2319,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 8,Evaluacion - El ultimo envio,data/flight_progression32.txt,2335,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Alecto Fields,accompany | save | waypoint,30000
+BSG32 Colonial Trial 8 Return,BSG32 Colonial Trial 8 Return,data/flight_progression32.txt,2394,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 8 Lost,BSG32 Colonial Trial 8 Lost,data/flight_progression32.txt,2415,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 9,Evaluacion - Una lectura imposible,data/flight_progression32.txt,2431,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Pelagos,accompany | save | waypoint,30000
+BSG32 Colonial Trial 9 Return,BSG32 Colonial Trial 9 Return,data/flight_progression32.txt,2495,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 9 Lost,BSG32 Colonial Trial 9 Lost,data/flight_progression32.txt,2516,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 10,Evaluacion - Averia en la refineria,data/flight_progression32.txt,2532,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Tylium Steps,assist | save | waypoint,30000
+BSG32 Colonial Trial 10 Return,BSG32 Colonial Trial 10 Return,data/flight_progression32.txt,2591,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 10 Lost,BSG32 Colonial Trial 10 Lost,data/flight_progression32.txt,2612,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 11,Evaluacion - Las rutas de alimentos,data/flight_progression32.txt,2628,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Demeter Reach,accompany | save | waypoint,30000
+BSG32 Colonial Trial 11 Return,BSG32 Colonial Trial 11 Return,data/flight_progression32.txt,2692,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 11 Lost,BSG32 Colonial Trial 11 Lost,data/flight_progression32.txt,2713,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 12,Evaluacion - La carta del minero,data/flight_progression32.txt,2729,flight_progression32,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),Kestrel Basin,assist | save | waypoint,30000
+BSG32 Colonial Trial 12 Return,BSG32 Colonial Trial 12 Return,data/flight_progression32.txt,2788,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Colonial Trial 12 Lost,BSG32 Colonial Trial 12 Lost,data/flight_progression32.txt,2809,flight_progression32,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG32 Cylon Light Assignment,Hangar - Reacondicionamiento avanzado,data/flight_progression32.txt,2825,flight_progression32,Cylon,landing,False,True,Cylon Bastion,Cylon Bastion,,,
+BSG32 Cylon Flight 1,Academia 1/6 - El despertar,data/flight_progression32.txt,2870,flight_progression32,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ferrum Relay,stopover | waypoint,12000
+BSG32 Cylon Flight 2,Academia 2/6 - Una conciencia aislada,data/flight_progression32.txt,3079,flight_progression32,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Foundry Road,assist | save | waypoint,18000
+BSG32 Cylon Flight 3,Academia 3/6 - La primera discrepancia,data/flight_progression32.txt,3266,flight_progression32,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ferrum Relay | Red Silo,stopover | waypoint,22000
+BSG32 Cylon Flight 4,Academia 4/6 - El derecho a elegir,data/flight_progression32.txt,3456,flight_progression32,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Foundry Road,cargo | stopover | waypoint,28000
+BSG32 Cylon Flight 5,Academia 5/6 - Memorias compartidas,data/flight_progression32.txt,3660,flight_progression32,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Red Silo,accompany | assist | save | stopover | waypoint,32000
+BSG32 Cylon Flight 6,Academia 6/6 - Mnemosyne,data/flight_progression32.txt,3894,flight_progression32,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ferrum Relay,assist | cargo | save | waypoint,40000
+BSG32 Cylon Escort Assignment,Hangar - Tu primera comision de escolta,data/flight_progression32.txt,4161,flight_progression32,Cylon,landing,True,True,Cylon Bastion,Cylon Bastion,,,
+BSG32 Cylon Escort 1,Mando de escolta 1/4 - Una unidad de muchas voces,data/flight_progression32.txt,4246,flight_progression32,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Foundry Road,assist | save | waypoint,145000
+BSG32 Cylon Escort 2,Mando de escolta 2/4 - El archivo distribuido,data/flight_progression32.txt,4289,flight_progression32,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Lantern Reach,accompany | kill | save | waypoint,170000
+BSG32 Cylon Escort 3,Mando de escolta 3/4 - El manifiesto del Unlit Archive,data/flight_progression32.txt,4349,flight_progression32,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Unlit Archive,save | waypoint,195000
+BSG32 Cylon Escort 4,Mando de escolta 4/4 - La memoria del Fenrir,data/flight_progression32.txt,4421,flight_progression32,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,kill | save | waypoint,220000
+BSG32 Cylon Recall Salvage,BSG32 Cylon Recall Salvage,data/flight_progression32.txt,4481,flight_progression32,Cylon,spaceport,False,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 1,Evaluacion - Una memoria aislada,data/flight_progression32.txt,4505,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Ferrum Relay,assist | save | waypoint,30000
+BSG32 Cylon Trial 1 Return,BSG32 Cylon Trial 1 Return,data/flight_progression32.txt,4564,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 1 Lost,BSG32 Cylon Trial 1 Lost,data/flight_progression32.txt,4585,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 2,Evaluacion - Enlace de ensamblaje,data/flight_progression32.txt,4601,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Foundry Road,accompany | save | waypoint,30000
+BSG32 Cylon Trial 2 Return,BSG32 Cylon Trial 2 Return,data/flight_progression32.txt,4660,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 2 Lost,BSG32 Cylon Trial 2 Lost,data/flight_progression32.txt,4681,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 3,Evaluacion - Interrupcion de ciclo,data/flight_progression32.txt,4697,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Red Silo,assist | save | waypoint,30000
+BSG32 Cylon Trial 3 Return,BSG32 Cylon Trial 3 Return,data/flight_progression32.txt,4756,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 3 Lost,BSG32 Cylon Trial 3 Lost,data/flight_progression32.txt,4777,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 4,Evaluacion - Memoria del yacimiento,data/flight_progression32.txt,4793,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Vector Quarry,board | save | waypoint,30000
+BSG32 Cylon Trial 4 Return,BSG32 Cylon Trial 4 Return,data/flight_progression32.txt,4852,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 4 Lost,BSG32 Cylon Trial 4 Lost,data/flight_progression32.txt,4873,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 5,Evaluacion - Ciclo de separacion,data/flight_progression32.txt,4889,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Obsidian Works,accompany | save | waypoint,30000
+BSG32 Cylon Trial 5 Return,BSG32 Cylon Trial 5 Return,data/flight_progression32.txt,4948,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 5 Lost,BSG32 Cylon Trial 5 Lost,data/flight_progression32.txt,4969,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 6,Evaluacion - Fallo de refrigeracion,data/flight_progression32.txt,4985,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Ash Refinery,assist | save | waypoint,30000
+BSG32 Cylon Trial 6 Return,BSG32 Cylon Trial 6 Return,data/flight_progression32.txt,5044,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 6 Lost,BSG32 Cylon Trial 6 Lost,data/flight_progression32.txt,5065,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 7,Evaluacion - Un registro fuera de fase,data/flight_progression32.txt,5081,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Cold Crucible,accompany | save | waypoint,30000
+BSG32 Cylon Trial 7 Return,BSG32 Cylon Trial 7 Return,data/flight_progression32.txt,5140,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 7 Lost,BSG32 Cylon Trial 7 Lost,data/flight_progression32.txt,5161,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 8,Evaluacion - Reserva de nutrientes,data/flight_progression32.txt,5177,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Red Silo,accompany | save | waypoint,30000
+BSG32 Cylon Trial 8 Return,BSG32 Cylon Trial 8 Return,data/flight_progression32.txt,5236,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 8 Lost,BSG32 Cylon Trial 8 Lost,data/flight_progression32.txt,5257,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 9,Evaluacion - Colector desconectado,data/flight_progression32.txt,5273,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Vector Quarry,assist | save | waypoint,30000
+BSG32 Cylon Trial 9 Return,BSG32 Cylon Trial 9 Return,data/flight_progression32.txt,5332,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 9 Lost,BSG32 Cylon Trial 9 Lost,data/flight_progression32.txt,5353,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 10,Evaluacion - La secuencia perdida,data/flight_progression32.txt,5369,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Obsidian Works,accompany | save | waypoint,30000
+BSG32 Cylon Trial 10 Return,BSG32 Cylon Trial 10 Return,data/flight_progression32.txt,5428,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 10 Lost,BSG32 Cylon Trial 10 Lost,data/flight_progression32.txt,5449,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 11,Evaluacion - Entrega de refinado,data/flight_progression32.txt,5465,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Ash Refinery,accompany | save | waypoint,30000
+BSG32 Cylon Trial 11 Return,BSG32 Cylon Trial 11 Return,data/flight_progression32.txt,5529,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 11 Lost,BSG32 Cylon Trial 11 Lost,data/flight_progression32.txt,5550,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 12,Evaluacion - Alerta de suministro,data/flight_progression32.txt,5566,flight_progression32,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,Cold Crucible,assist | save | waypoint,30000
+BSG32 Cylon Trial 12 Return,BSG32 Cylon Trial 12 Return,data/flight_progression32.txt,5625,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Cylon Trial 12 Lost,BSG32 Cylon Trial 12 Lost,data/flight_progression32.txt,5646,flight_progression32,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG32 Colonial Restore Early Threat,BSG32 Colonial Restore Early Threat,data/flight_progression32.txt,5662,flight_progression32,Colonial,landing,False,True,,,,,
+BSG32 Cylon Restore Early Threat,BSG32 Cylon Restore Early Threat,data/flight_progression32.txt,5674,flight_progression32,Cylon,landing,False,True,,,,,
+BSG32 Restore Certified Threat Level,BSG32 Restore Certified Threat Level,data/flight_progression32.txt,5686,flight_progression32,Común,landing,False,True,,,,,
+BSG Colonial Lost Routes 21,Colonial XXI - Un lugar para los desaparecidos,data/free_berths.txt,296,free_berths,Colonial,landing,True,False,Caprica (BSG),Port Mercy,Needle Crossing,board | save | waypoint,85000
+BSG Cylon Lost Routes 21,Cylon XXI - Un puesto para los desaparecidos,data/free_berths.txt,333,free_berths,Cylon,landing,True,False,Cylon Bastion,Port Mercy,Needle Crossing,board | save | waypoint,85000
+BSG Free Berths Medical Cargo,Coldwell Supply - Medicina de emergencia,data/free_berths.txt,370,free_berths,Común,job,True,False,Port Mercy,Coldwell Exchange,,cargo,55000
+BSG Free Berths Mining Escort,Coldwell Watch - Escolta al prospector,data/free_berths.txt,386,free_berths,Común,job,True,False,Coldwell Exchange,Port Mercy,Needle Crossing,accompany | save | waypoint,115000
+BSG Colonial Ghost 08,Colonial VIII - La bodega vacia,data/ghost_convoy.txt,1,ghost_convoy,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Armisticio,save | scan cargo | waypoint,65000
+BSG Colonial Ghost 09,Colonial IX - La firma prestada,data/ghost_convoy.txt,300,ghost_convoy,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,board | waypoint,125000
+BSG Colonial Ghost 10,Colonial X - El Testigo,data/ghost_convoy.txt,345,ghost_convoy,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Armisticio,kill | save | stopover | waypoint,155000
+BSG Colonial Ghost 11,Colonial XI - El Canal Abierto,data/ghost_convoy.txt,603,ghost_convoy,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | save | waypoint,205000
+BSG Cylon Ghost 08,Cylon VIII - La bodega vacia,data/ghost_convoy.txt,899,ghost_convoy,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Armisticio,save | scan cargo | waypoint,65000
+BSG Cylon Ghost 09,Cylon IX - El permiso de Sera,data/ghost_convoy.txt,1197,ghost_convoy,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,board | waypoint,125000
+BSG Cylon Ghost 10,Cylon X - El Testigo,data/ghost_convoy.txt,1242,ghost_convoy,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Armisticio,kill | save | stopover | waypoint,155000
+BSG Cylon Ghost 11,Cylon XI - El canal abierto,data/ghost_convoy.txt,1500,ghost_convoy,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,kill | save | waypoint,205000
+BSG Colonial Mineral Survey,Mineria Colonial - Encuesta Ragnar Belt,data/industry_missions.txt,1,industry_missions,Colonial,job,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,save | scan cargo | waypoint,20000
+BSG Colonial Protect Miner,Mineria Colonial - Defender la Extraccion,data/industry_missions.txt,30,industry_missions,Colonial,job,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | save | waypoint,120000
+BSG Colonial Raid Miner,Huelga colonial: detener la mineria rival,data/industry_missions.txt,71,industry_missions,Colonial,job,True,False,Caprica (BSG),Caprica (BSG),Umbral de Hera,kill | waypoint,95000
+BSG Colonial Escort Industry,Convoy Colonial - Escolta a Picon,data/industry_missions.txt,107,industry_missions,Colonial,job,True,False,Caprica (BSG),Picon (BSG),Estrecho de Virgon,accompany | save | waypoint,110000
+BSG Colonial Raid Convoy,Ataque colonial: intercepta el convoy,data/industry_missions.txt,138,industry_missions,Colonial,job,True,False,Caprica (BSG),Caprica (BSG),Paso de Tauron,kill | waypoint,135000
+BSG Cylon Mineral Survey,Cylon Mineria - Encuesta Hera Gateway,data/industry_missions.txt,175,industry_missions,Cylon,job,True,False,Cylon Bastion,Cylon Bastion,Umbral de Hera,save | scan cargo | waypoint,20000
+BSG Cylon Protect Miner,Cylon Mineria - Defender la extraccion,data/industry_missions.txt,204,industry_missions,Cylon,job,True,False,Cylon Bastion,Cylon Bastion,Umbral de Hera,kill | save | waypoint,120000
+BSG Cylon Raid Miner,Ataque Cylon - Detener la extraccion rival,data/industry_missions.txt,245,industry_missions,Cylon,job,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,kill | waypoint,95000
+BSG Cylon Escort Industry,Convoy Cylon - Escolta a Cylon Foundry,data/industry_missions.txt,281,industry_missions,Cylon,job,True,False,Cylon Bastion,Cylon Foundry,Paso de Tauron,accompany | save | waypoint,110000
+BSG Cylon Raid Convoy,Ataque Cylon - Interceptar el convoy,data/industry_missions.txt,312,industry_missions,Cylon,job,True,False,Cylon Bastion,Cylon Bastion,Estrecho de Virgon,kill | waypoint,135000
+BSG08 Colonial Autonomia 1,El mandato de Amara - Autonomia,data/jano_aftermath08.txt,1,jano_aftermath08,Colonial,landing,True,False,Sagittaron Grain Exchange,Picon Orbital Yards,,accompany | save | stopover,65000
+BSG08 Colonial Autonomia 2,Un puerto bajo dos banderas,data/jano_aftermath08.txt,74,jano_aftermath08,Colonial,landing,True,False,Picon Orbital Yards,Sagittaron Grain Exchange,,assist | save,65000
+BSG08 Colonial Auditoria 1,El mandato de Amara - Auditoria,data/jano_aftermath08.txt,118,jano_aftermath08,Colonial,landing,True,False,Sagittaron Grain Exchange,Picon Orbital Yards,,accompany | save | stopover,65000
+BSG08 Colonial Auditoria 2,El libro de los ausentes,data/jano_aftermath08.txt,191,jano_aftermath08,Colonial,landing,True,False,Picon Orbital Yards,Sagittaron Grain Exchange,,board,65000
+BSG08 Cylon Custodia 1,Tres versiones de una voz,data/jano_aftermath08.txt,235,jano_aftermath08,Cylon,landing,True,False,Red Silo Anchorage,Ferrum Relay Anchorage,,board | stopover,65000
+BSG08 Cylon Custodia 2,La memoria que no sincronizo,data/jano_aftermath08.txt,275,jano_aftermath08,Cylon,landing,True,False,Ferrum Relay Anchorage,Red Silo Anchorage,,assist | save,65000
+BSG08 Cylon Concordancia 1,Una firma sin identidad,data/jano_aftermath08.txt,323,jano_aftermath08,Cylon,landing,True,False,Foundry Road Anchorage,Foundry Road Anchorage,,board,65000
+BSG08 Cylon Concordancia 2,La segunda custodia,data/jano_aftermath08.txt,373,jano_aftermath08,Cylon,landing,True,False,Foundry Road Anchorage,Bastion Service Array,,accompany | save | stopover,65000
+BSG Jano Colonial 01,Jano I - El precio del pan,data/jano_campaign06.txt,1,jano_campaign06,Colonial,landing,True,False,Caprica (BSG),Sagittaron Grain Exchange,,accompany | save,35000
+BSG Jano Colonial 02,Jano II - Turno sin regreso,data/jano_campaign06.txt,80,jano_campaign06,Colonial,landing,True,False,Sagittaron Grain Exchange,Kestrel Basin Anchorage,,assist | save,35000
+BSG Jano Colonial 03,Jano III - El sello de dos rostros,data/jano_campaign06.txt,126,jano_campaign06,Colonial,landing,True,False,Kestrel Basin Anchorage,Forgewater Anchorage,,board | stopover,35000
+BSG Jano Colonial 04,Jano IV - La carga de la Vigilant,data/jano_campaign06.txt,176,jano_campaign06,Colonial,landing,True,False,Forgewater Anchorage,Picon Orbital Yards,,accompany | kill | save,35000
+BSG Jano Colonial 05,Jano V - La colonia que no obedecio,data/jano_campaign06.txt,261,jano_campaign06,Colonial,landing,True,False,Picon Orbital Yards,Sagittaron Grain Exchange,,assist | save,35000
+BSG Jano Colonial 06A,Jano VI - Una colonia escuchada,data/jano_campaign06.txt,323,jano_campaign06,Colonial,landing,True,False,Sagittaron Grain Exchange,Caprica (BSG),,accompany | save,60000
+BSG Jano Colonial 06B,Jano VI - La firma de los testigos,data/jano_campaign06.txt,376,jano_campaign06,Colonial,landing,True,False,Sagittaron Grain Exchange,Caprica (BSG),,board | stopover,60000
+BSG Jano Cylon 01,Jano I - Una memoria sin autor,data/jano_campaign06.txt,463,jano_campaign06,Cylon,landing,True,False,Cylon Bastion,Foundry Road Anchorage,,board,35000
+BSG Jano Cylon 02,Jano II - Una orden que se contradice,data/jano_campaign06.txt,543,jano_campaign06,Cylon,landing,True,False,Foundry Road Anchorage,Red Silo Anchorage,,accompany | kill | save,35000
+BSG Jano Cylon 03,Jano III - El derecho a ser alguien,data/jano_campaign06.txt,597,jano_campaign06,Cylon,landing,True,False,Red Silo Anchorage,Vector Quarry Anchorage,,assist | save,35000
+BSG Jano Cylon 04,Jano IV - Las voces separadas,data/jano_campaign06.txt,648,jano_campaign06,Cylon,landing,True,False,Vector Quarry Anchorage,Obsidian Works Anchorage,,assist | board | save,35000
+BSG Jano Cylon 05,Jano V - El derecho a disentir,data/jano_campaign06.txt,754,jano_campaign06,Cylon,landing,True,False,Obsidian Works Anchorage,Ferrum Relay Anchorage,,kill,35000
+BSG Jano Cylon 06A,Jano VI - Memorias libres,data/jano_campaign06.txt,853,jano_campaign06,Cylon,landing,True,False,Ferrum Relay Anchorage,Cylon Bastion,,accompany | assist | save | stopover,60000
+BSG Jano Cylon 06B,Jano VI - La segunda firma,data/jano_campaign06.txt,916,jano_campaign06,Cylon,landing,True,False,Ferrum Relay Anchorage,Cylon Bastion,,board | stopover,60000
+B31 Chain passengers 1,Los nombres que faltan 1/3,data/living_spaceports31_chains.txt,1,living_spaceports31_chains,Común,spaceport,True,False,Caprica (BSG),Sagittaron (BSG),,cargo,25000
+B31 Chain passengers 2,Los nombres que faltan 2/3,data/living_spaceports31_chains.txt,40,living_spaceports31_chains,Común,spaceport,True,False,Sagittaron (BSG),Port Mercy,,passengers,45000
+B31 Chain passengers 3,Los nombres que faltan 3/3,data/living_spaceports31_chains.txt,79,living_spaceports31_chains,Común,spaceport,True,False,Port Mercy,Caprica (BSG),,cargo,65000
+B31 Chain heat 1,Calor prestado 1/3,data/living_spaceports31_chains.txt,118,living_spaceports31_chains,Común,spaceport,True,False,Forgewater Anchorage,Picon (BSG),,cargo,45000
+B31 Chain heat 2,Calor prestado 2/3,data/living_spaceports31_chains.txt,157,living_spaceports31_chains,Común,spaceport,True,False,Picon (BSG),Tylium Steps Anchorage,,cargo,55000
+B31 Chain heat 3,Calor prestado 3/3,data/living_spaceports31_chains.txt,196,living_spaceports31_chains,Común,spaceport,True,False,Tylium Steps Anchorage,Forgewater Anchorage,,cargo,75000
+B31 Chain water 1,El peso del agua 1/3,data/living_spaceports31_chains.txt,235,living_spaceports31_chains,Común,spaceport,True,False,Pelagos Anchorage,Tethys Ice Anchorage,,cargo,40000
+B31 Chain water 2,El peso del agua 2/3,data/living_spaceports31_chains.txt,274,living_spaceports31_chains,Común,spaceport,True,False,Tethys Ice Anchorage,Tethys Ice Anchorage,Tethys Ice,assist | save | waypoint,65000
+B31 Chain water 3,El peso del agua 3/3,data/living_spaceports31_chains.txt,321,living_spaceports31_chains,Común,spaceport,True,False,Tethys Ice Anchorage,Pelagos Anchorage,,cargo,70000
+B31 Chain memory 1,Una copia no responde 1/3,data/living_spaceports31_chains.txt,360,living_spaceports31_chains,Común,spaceport,True,False,Nexo Cylon,Cylon Bastion,,cargo,45000
+B31 Chain memory 2,Una copia no responde 2/3,data/living_spaceports31_chains.txt,399,living_spaceports31_chains,Común,spaceport,True,False,Cylon Bastion,Nocturne Well Anchorage,,cargo,60000
+B31 Chain memory 3,Una copia no responde 3/3,data/living_spaceports31_chains.txt,438,living_spaceports31_chains,Común,spaceport,True,False,Nocturne Well Anchorage,Nexo Cylon,,cargo,80000
+B31 Chain supply 1,Geometria de una deuda 1/3,data/living_spaceports31_chains.txt,477,living_spaceports31_chains,Común,spaceport,True,False,Cylon Foundry,Ferrum Relay Anchorage,,cargo,65000
+B31 Chain supply 2,Geometria de una deuda 2/3,data/living_spaceports31_chains.txt,516,living_spaceports31_chains,Común,spaceport,True,False,Ferrum Relay Anchorage,Ash Refinery Anchorage,,cargo,75000
+B31 Chain supply 3,Geometria de una deuda 3/3,data/living_spaceports31_chains.txt,555,living_spaceports31_chains,Común,spaceport,True,False,Ash Refinery Anchorage,Cylon Foundry,,cargo,95000
+B31 Chain salvage 1,El registro vacio 1/3,data/living_spaceports31_chains.txt,594,living_spaceports31_chains,Común,spaceport,True,False,Needle Anchorage,Coldwell Exchange,,cargo,45000
+B31 Chain salvage 2,El registro vacio 2/3,data/living_spaceports31_chains.txt,633,living_spaceports31_chains,Común,spaceport,True,False,Coldwell Exchange,Coldwell Exchange,Coldwell,assist | save | waypoint,65000
+B31 Chain salvage 3,El registro vacio 3/3,data/living_spaceports31_chains.txt,680,living_spaceports31_chains,Común,spaceport,True,False,Coldwell Exchange,Needle Anchorage,,cargo,80000
+B31 Chain exchange 1,Nadie queda en la lista equivocada 1/3,data/living_spaceports31_chains.txt,719,living_spaceports31_chains,Común,spaceport,True,False,Port Mercy,Armistice Station,,cargo,60000
+B31 Chain exchange 2,Nadie queda en la lista equivocada 2/3,data/living_spaceports31_chains.txt,758,living_spaceports31_chains,Común,spaceport,True,False,Armistice Station,Port Mercy,,passengers,80000
+B31 Chain exchange 3,Nadie queda en la lista equivocada 3/3,data/living_spaceports31_chains.txt,797,living_spaceports31_chains,Común,spaceport,True,False,Port Mercy,Coldwell Exchange,,cargo,95000
+B31 Chain archive 1,El mapa que admite dudas 1/3,data/living_spaceports31_chains.txt,836,living_spaceports31_chains,Común,spaceport,True,False,Silent Meridian Anchorage,Unlit Archive Anchorage,,cargo,60000
+B31 Chain archive 2,El mapa que admite dudas 2/3,data/living_spaceports31_chains.txt,875,living_spaceports31_chains,Común,spaceport,True,False,Unlit Archive Anchorage,Blackglass Relay,,cargo,80000
+B31 Chain archive 3,El mapa que admite dudas 3/3,data/living_spaceports31_chains.txt,914,living_spaceports31_chains,Común,spaceport,True,False,Blackglass Relay,Silent Meridian Anchorage,,cargo,100000
+B31 Meet mara,En el puerto - Mara Ellison,data/living_spaceports31_events.txt,1,living_spaceports31_events,Común,spaceport,False,True,Caprica (BSG),,,,
+B31 Return mara,Volver a encontrarse - Mara Ellison,data/living_spaceports31_events.txt,39,living_spaceports31_events,Común,spaceport,False,True,Caprica (BSG),,,,
+B31 Meet tarek,En el puerto - Tarek Sorel,data/living_spaceports31_events.txt,85,living_spaceports31_events,Común,spaceport,False,True,Picon (BSG),,,,
+B31 Return tarek,Volver a encontrarse - Tarek Sorel,data/living_spaceports31_events.txt,123,living_spaceports31_events,Común,spaceport,False,True,Picon (BSG),,,,
+B31 Meet iria,En el puerto - Iria Vale,data/living_spaceports31_events.txt,169,living_spaceports31_events,Común,spaceport,False,True,Forgewater Anchorage,,,,
+B31 Return iria,Volver a encontrarse - Iria Vale,data/living_spaceports31_events.txt,207,living_spaceports31_events,Común,spaceport,False,True,Forgewater Anchorage,,,,
+B31 Meet nahla,En el puerto - Nahla Deren,data/living_spaceports31_events.txt,253,living_spaceports31_events,Común,spaceport,False,True,Sagittaron (BSG),,,,
+B31 Return nahla,Volver a encontrarse - Nahla Deren,data/living_spaceports31_events.txt,291,living_spaceports31_events,Común,spaceport,False,True,Sagittaron (BSG),,,,
+B31 Meet elias,En el puerto - Elias Rook,data/living_spaceports31_events.txt,337,living_spaceports31_events,Común,spaceport,False,True,Tethys Ice Anchorage,,,,
+B31 Return elias,Volver a encontrarse - Elias Rook,data/living_spaceports31_events.txt,374,living_spaceports31_events,Común,spaceport,False,True,Tethys Ice Anchorage,,,,
+B31 Meet sena,En el puerto - Sena Aster,data/living_spaceports31_events.txt,419,living_spaceports31_events,Común,spaceport,False,True,Pelagos Anchorage,,,,
+B31 Return sena,Volver a encontrarse - Sena Aster,data/living_spaceports31_events.txt,457,living_spaceports31_events,Común,spaceport,False,True,Pelagos Anchorage,,,,
+B31 Meet sable,En el puerto - Sable-17,data/living_spaceports31_events.txt,503,living_spaceports31_events,Común,spaceport,False,True,Nexo Cylon,,,,
+B31 Return sable,Volver a encontrarse - Sable-17,data/living_spaceports31_events.txt,541,living_spaceports31_events,Común,spaceport,False,True,Nexo Cylon,,,,
+B31 Meet vigil,En el puerto - Vigil-6,data/living_spaceports31_events.txt,587,living_spaceports31_events,Común,spaceport,False,True,Cylon Bastion,,,,
+B31 Return vigil,Volver a encontrarse - Vigil-6,data/living_spaceports31_events.txt,625,living_spaceports31_events,Común,spaceport,False,True,Cylon Bastion,,,,
+B31 Meet orison,En el puerto - Orison-3,data/living_spaceports31_events.txt,671,living_spaceports31_events,Común,spaceport,False,True,Nocturne Well Anchorage,,,,
+B31 Return orison,Volver a encontrarse - Orison-3,data/living_spaceports31_events.txt,709,living_spaceports31_events,Común,spaceport,False,True,Nocturne Well Anchorage,,,,
+B31 Meet keel,En el puerto - Keel-8,data/living_spaceports31_events.txt,755,living_spaceports31_events,Común,spaceport,False,True,Cylon Foundry,,,,
+B31 Return keel,Volver a encontrarse - Keel-8,data/living_spaceports31_events.txt,793,living_spaceports31_events,Común,spaceport,False,True,Cylon Foundry,,,,
+B31 Meet leda,En el puerto - Leda Quill,data/living_spaceports31_events.txt,839,living_spaceports31_events,Común,spaceport,False,True,Coldwell Exchange,,,,
+B31 Return leda,Volver a encontrarse - Leda Quill,data/living_spaceports31_events.txt,876,living_spaceports31_events,Común,spaceport,False,True,Coldwell Exchange,,,,
+B31 Meet oren,En el puerto - Oren Sava,data/living_spaceports31_events.txt,921,living_spaceports31_events,Común,spaceport,False,True,Port Mercy,,,,
+B31 Return oren,Volver a encontrarse - Oren Sava,data/living_spaceports31_events.txt,958,living_spaceports31_events,Común,spaceport,False,True,Port Mercy,,,,
+B31 Meet mina,En el puerto - Mina Ardent,data/living_spaceports31_events.txt,1003,living_spaceports31_events,Común,spaceport,False,True,Needle Anchorage,,,,
+B31 Return mina,Volver a encontrarse - Mina Ardent,data/living_spaceports31_events.txt,1040,living_spaceports31_events,Común,spaceport,False,True,Needle Anchorage,,,,
+B31 Meet jonas,En el puerto - Jonas Pell,data/living_spaceports31_events.txt,1085,living_spaceports31_events,Común,spaceport,False,True,Unlit Archive Anchorage,,,,
+B31 Return jonas,Volver a encontrarse - Jonas Pell,data/living_spaceports31_events.txt,1122,living_spaceports31_events,Común,spaceport,False,True,Unlit Archive Anchorage,,,,
+B31 Meet ada,En el puerto - Ada Voss,data/living_spaceports31_events.txt,1167,living_spaceports31_events,Común,spaceport,False,True,Silent Meridian Anchorage,,,,
+B31 Return ada,Volver a encontrarse - Ada Voss,data/living_spaceports31_events.txt,1204,living_spaceports31_events,Común,spaceport,False,True,Silent Meridian Anchorage,,,,
+B31 Meet neris,En el puerto - Neris,data/living_spaceports31_events.txt,1249,living_spaceports31_events,Común,spaceport,False,True,Blackglass Relay,,,,
+B31 Return neris,Volver a encontrarse - Neris,data/living_spaceports31_events.txt,1286,living_spaceports31_events,Común,spaceport,False,True,Blackglass Relay,,,,
+B31 Secret 0,Una coordenada sin propietario,data/living_spaceports31_events.txt,1331,living_spaceports31_events,Común,spaceport,True,False,Blackglass Relay,Blackglass Relay,Dark Sound,board | save | waypoint,45000
+B31 Secret 1,El sello que no compra nada,data/living_spaceports31_events.txt,1389,living_spaceports31_events,Común,spaceport,True,False,Coldwell Exchange,Coldwell Exchange,Asterion Rim,assist | save | waypoint,45000
+B31 Secret 2,El turno que seguia despierto,data/living_spaceports31_events.txt,1447,living_spaceports31_events,Común,spaceport,True,False,Needle Anchorage,Needle Anchorage,Broken Halo,accompany | save | waypoint,45000
+B31 Secret 3,Una muestra que vino de lejos,data/living_spaceports31_events.txt,1505,living_spaceports31_events,Común,spaceport,True,False,Tethys Ice Anchorage,Tethys Ice Anchorage,Cold Crucible,assist | save | waypoint,45000
+B31 Secret 4,El borde del diagrama,data/living_spaceports31_events.txt,1563,living_spaceports31_events,Común,spaceport,True,False,Unlit Archive Anchorage,Unlit Archive Anchorage,Nocturne Well,board | save | waypoint,45000
+B31 Secret 5,La estrella que faltaba en una copia,data/living_spaceports31_events.txt,1621,living_spaceports31_events,Común,spaceport,True,False,Silent Meridian Anchorage,Silent Meridian Anchorage,Murmur Shelf,accompany | save | waypoint,45000
+B31 Reaction 0,Tras la intercepcion,data/living_spaceports31_events.txt,1679,living_spaceports31_events,Común,spaceport,False,True,Picon (BSG),,,,
+B31 Reaction 1,Una mesa sin uniforme,data/living_spaceports31_events.txt,1715,living_spaceports31_events,Común,spaceport,False,True,Caprica (BSG),,,,
+B31 Reaction 2,El informe que admite una duda,data/living_spaceports31_events.txt,1751,living_spaceports31_events,Común,spaceport,False,True,Cylon Bastion,,,,
+B31 Reaction 3,Camillas para una guerra distinta,data/living_spaceports31_events.txt,1787,living_spaceports31_events,Común,spaceport,False,True,Port Mercy,,,,
+B31 Reaction 4,Hablar en la misma frecuencia,data/living_spaceports31_events.txt,1823,living_spaceports31_events,Común,spaceport,False,True,Nexo Cylon,,,,
+B31 Reaction 5,Un descubrimiento entra en el taller,data/living_spaceports31_events.txt,1859,living_spaceports31_events,Común,spaceport,False,True,Unlit Archive Anchorage,,,,
+B31 Reaction 6,Inventariar lo que no entendemos,data/living_spaceports31_events.txt,1895,living_spaceports31_events,Común,spaceport,False,True,Cylon Foundry,,,,
+B31 Reaction 7,Despues de los comunicados,data/living_spaceports31_events.txt,1931,living_spaceports31_events,Común,spaceport,False,True,Sagittaron (BSG),,,,
+LV Stage 2,LV Stage 2,data/living_universe.txt,704,living_universe,Común,landing,False,True,,,,,
+LV Stage 3,LV Stage 3,data/living_universe.txt,717,living_universe,Común,landing,False,True,,,,,
+LV Stage 4,LV Stage 4,data/living_universe.txt,732,living_universe,Común,landing,False,True,,,,,
+LV Freight 00,Suministros: Demeter Reach,data/living_universe.txt,745,living_universe,Común,job,True,False,Demeter Reach Anchorage,Pelagos Anchorage,,cargo,24000
+LV Exploracion 00,Exploracion: Demeter Reach,data/living_universe.txt,762,living_universe,Común,job,True,False,Demeter Reach Anchorage,Pelagos Anchorage,,cargo,22000
+LV Freight 01,Suministros: Pelagos,data/living_universe.txt,779,living_universe,Común,job,True,False,Pelagos Anchorage,Alecto Fields Anchorage,,cargo,24000
+LV Pasajeros 01,Pasajeros: Pelagos,data/living_universe.txt,796,living_universe,Común,job,True,False,Pelagos Anchorage,Alecto Fields Anchorage,,passengers,22000
+LV Freight 02,Suministros: Alecto Fields,data/living_universe.txt,813,living_universe,Común,job,True,False,Alecto Fields Anchorage,Sable Mill Anchorage,,cargo,24000
+LV Mantenimiento 02,Mantenimiento: Alecto Fields,data/living_universe.txt,830,living_universe,Común,job,True,False,Alecto Fields Anchorage,Sable Mill Anchorage,,cargo,22000
+LV Freight 03,Suministros: Sable Mill,data/living_universe.txt,847,living_universe,Común,job,True,False,Sable Mill Anchorage,Tethys Ice Anchorage,,cargo,30000
+LV Exploracion 03,Exploracion: Sable Mill,data/living_universe.txt,864,living_universe,Común,job,True,False,Sable Mill Anchorage,Tethys Ice Anchorage,,cargo,22000
+LV Freight 04,Suministros: Tethys Ice,data/living_universe.txt,881,living_universe,Común,job,True,False,Tethys Ice Anchorage,Silent Meridian Anchorage,,cargo,36000
+LV Pasajeros 04,Pasajeros: Tethys Ice,data/living_universe.txt,898,living_universe,Común,job,True,False,Tethys Ice Anchorage,Silent Meridian Anchorage,,passengers,22000
+LV Freight 05,Suministros: Silent Meridian,data/living_universe.txt,915,living_universe,Común,job,True,False,Silent Meridian Anchorage,Demeter Reach Anchorage,,cargo,48000
+LV Mantenimiento 05,Mantenimiento: Silent Meridian,data/living_universe.txt,932,living_universe,Común,job,True,False,Silent Meridian Anchorage,Demeter Reach Anchorage,,cargo,22000
+LV Freight 06,Suministros: Harvest Road,data/living_universe.txt,949,living_universe,Común,job,True,False,Harvest Road Anchorage,Kestrel Basin Anchorage,,cargo,24000
+LV Exploracion 06,Exploracion: Harvest Road,data/living_universe.txt,966,living_universe,Común,job,True,False,Harvest Road Anchorage,Kestrel Basin Anchorage,,cargo,22000
+LV Freight 07,Suministros: Kestrel Basin,data/living_universe.txt,983,living_universe,Común,job,True,False,Kestrel Basin Anchorage,Tylium Steps Anchorage,,cargo,24000
+LV Pasajeros 07,Pasajeros: Kestrel Basin,data/living_universe.txt,1000,living_universe,Común,job,True,False,Kestrel Basin Anchorage,Tylium Steps Anchorage,,passengers,22000
+LV Freight 08,Suministros: Tylium Steps,data/living_universe.txt,1017,living_universe,Común,job,True,False,Tylium Steps Anchorage,Forgewater Anchorage,,cargo,24000
+LV Mantenimiento 08,Mantenimiento: Tylium Steps,data/living_universe.txt,1034,living_universe,Común,job,True,False,Tylium Steps Anchorage,Forgewater Anchorage,,cargo,22000
+LV Freight 09,Suministros: Forgewater,data/living_universe.txt,1051,living_universe,Común,job,True,False,Forgewater Anchorage,Asterion Rim Anchorage,,cargo,30000
+LV Exploracion 09,Exploracion: Forgewater,data/living_universe.txt,1068,living_universe,Común,job,True,False,Forgewater Anchorage,Asterion Rim Anchorage,,cargo,22000
+LV Freight 10,Suministros: Asterion Rim,data/living_universe.txt,1085,living_universe,Común,job,True,False,Asterion Rim Anchorage,Unlit Archive Anchorage,,cargo,36000
+LV Pasajeros 10,Pasajeros: Asterion Rim,data/living_universe.txt,1102,living_universe,Común,job,True,False,Asterion Rim Anchorage,Unlit Archive Anchorage,,passengers,22000
+LV Freight 11,Suministros: Unlit Archive,data/living_universe.txt,1119,living_universe,Común,job,True,False,Unlit Archive Anchorage,Harvest Road Anchorage,,cargo,48000
+LV Mantenimiento 11,Mantenimiento: Unlit Archive,data/living_universe.txt,1136,living_universe,Común,job,True,False,Unlit Archive Anchorage,Harvest Road Anchorage,,cargo,22000
+LV Freight 12,Suministros: Ferrum Relay,data/living_universe.txt,1153,living_universe,Común,job,True,False,Ferrum Relay Anchorage,Red Silo Anchorage,,cargo,24000
+LV Exploracion 12,Exploracion: Ferrum Relay,data/living_universe.txt,1170,living_universe,Común,job,True,False,Ferrum Relay Anchorage,Red Silo Anchorage,,cargo,22000
+LV Freight 13,Suministros: Red Silo,data/living_universe.txt,1187,living_universe,Común,job,True,False,Red Silo Anchorage,Vector Quarry Anchorage,,cargo,24000
+LV Pasajeros 13,Pasajeros: Red Silo,data/living_universe.txt,1204,living_universe,Común,job,True,False,Red Silo Anchorage,Vector Quarry Anchorage,,passengers,22000
+LV Freight 14,Suministros: Vector Quarry,data/living_universe.txt,1221,living_universe,Común,job,True,False,Vector Quarry Anchorage,Ash Refinery Anchorage,,cargo,24000
+LV Mantenimiento 14,Mantenimiento: Vector Quarry,data/living_universe.txt,1238,living_universe,Común,job,True,False,Vector Quarry Anchorage,Ash Refinery Anchorage,,cargo,22000
+LV Freight 15,Suministros: Ash Refinery,data/living_universe.txt,1255,living_universe,Común,job,True,False,Ash Refinery Anchorage,Broken Halo Anchorage,,cargo,30000
+LV Exploracion 15,Exploracion: Ash Refinery,data/living_universe.txt,1272,living_universe,Común,job,True,False,Ash Refinery Anchorage,Broken Halo Anchorage,,cargo,22000
+LV Freight 16,Suministros: Broken Halo,data/living_universe.txt,1289,living_universe,Común,job,True,False,Broken Halo Anchorage,Nocturne Well Anchorage,,cargo,48000
+LV Pasajeros 16,Pasajeros: Broken Halo,data/living_universe.txt,1306,living_universe,Común,job,True,False,Broken Halo Anchorage,Nocturne Well Anchorage,,passengers,22000
+LV Freight 17,Suministros: Nocturne Well,data/living_universe.txt,1323,living_universe,Común,job,True,False,Nocturne Well Anchorage,Ferrum Relay Anchorage,,cargo,48000
+LV Mantenimiento 17,Mantenimiento: Nocturne Well,data/living_universe.txt,1340,living_universe,Común,job,True,False,Nocturne Well Anchorage,Ferrum Relay Anchorage,,cargo,22000
+LV Freight 18,Suministros: Foundry Road,data/living_universe.txt,1357,living_universe,Común,job,True,False,Foundry Road Anchorage,Cold Crucible Anchorage,,cargo,24000
+LV Exploracion 18,Exploracion: Foundry Road,data/living_universe.txt,1374,living_universe,Común,job,True,False,Foundry Road Anchorage,Cold Crucible Anchorage,,cargo,22000
+LV Freight 19,Suministros: Cold Crucible,data/living_universe.txt,1391,living_universe,Común,job,True,False,Cold Crucible Anchorage,Murmur Shelf Anchorage,,cargo,24000
+LV Pasajeros 19,Pasajeros: Cold Crucible,data/living_universe.txt,1408,living_universe,Común,job,True,False,Cold Crucible Anchorage,Murmur Shelf Anchorage,,passengers,22000
+LV Freight 20,Suministros: Murmur Shelf,data/living_universe.txt,1425,living_universe,Común,job,True,False,Murmur Shelf Anchorage,Obsidian Works Anchorage,,cargo,24000
+LV Mantenimiento 20,Mantenimiento: Murmur Shelf,data/living_universe.txt,1442,living_universe,Común,job,True,False,Murmur Shelf Anchorage,Obsidian Works Anchorage,,cargo,22000
+LV Freight 21,Suministros: Obsidian Works,data/living_universe.txt,1459,living_universe,Común,job,True,False,Obsidian Works Anchorage,Last Lantern Anchorage,,cargo,30000
+LV Exploracion 21,Exploracion: Obsidian Works,data/living_universe.txt,1476,living_universe,Común,job,True,False,Obsidian Works Anchorage,Last Lantern Anchorage,,cargo,22000
+LV Freight 22,Suministros: Last Lantern,data/living_universe.txt,1493,living_universe,Común,job,True,False,Last Lantern Anchorage,Dark Sound Anchorage,,cargo,36000
+LV Pasajeros 22,Pasajeros: Last Lantern,data/living_universe.txt,1510,living_universe,Común,job,True,False,Last Lantern Anchorage,Dark Sound Anchorage,,passengers,22000
+LV Freight 23,Suministros: Dark Sound,data/living_universe.txt,1527,living_universe,Común,job,True,False,Dark Sound Anchorage,Foundry Road Anchorage,,cargo,48000
+LV Mantenimiento 23,Mantenimiento: Dark Sound,data/living_universe.txt,1544,living_universe,Común,job,True,False,Dark Sound Anchorage,Foundry Road Anchorage,,cargo,22000
+LV Colonial Supply Arc 1,La veta y la factura,data/living_universe.txt,4713,living_universe,Colonial,landing,True,False,Kestrel Basin Anchorage,Tylium Steps Anchorage,,cargo,35000
+LV Colonial Supply Arc 2,El combustible de manana,data/living_universe.txt,4753,living_universe,Colonial,landing,True,False,Tylium Steps Anchorage,Forgewater Anchorage,,cargo,50000
+LV Colonial Supply Arc 3,Las piezas que faltaban,data/living_universe.txt,4794,living_universe,Colonial,landing,True,False,Forgewater Anchorage,Picon (BSG),,cargo,65000
+LV Cylon Supply Arc 1,La veta y la factura,data/living_universe.txt,4835,living_universe,Cylon,landing,True,False,Vector Quarry Anchorage,Ash Refinery Anchorage,,cargo,35000
+LV Cylon Supply Arc 2,El combustible de manana,data/living_universe.txt,4875,living_universe,Cylon,landing,True,False,Ash Refinery Anchorage,Obsidian Works Anchorage,,cargo,50000
+LV Cylon Supply Arc 3,Las piezas que faltaban,data/living_universe.txt,4916,living_universe,Cylon,landing,True,False,Obsidian Works Anchorage,Cylon Foundry,,cargo,65000
+BSG Colonial Lost Routes 17,Colonial XVII - Trece Segundos,data/lost_routes.txt,1,lost_routes,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Umbral de Hera,save | scan cargo | waypoint,120000
+BSG Cylon Lost Routes 17,Cylon XVII - Trece segundos,data/lost_routes.txt,264,lost_routes,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Umbral de Hera,save | scan cargo | waypoint,120000
+BSG Military Colonial Promotion 01,Alferez - Registro de servicio colonial,data/military_progression.txt,74,military_progression,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Military Colonial Promotion 02,Teniente - Hoja de servicio colonial,data/military_progression.txt,97,military_progression,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Military Colonial Promotion 03,Comandante - Registro de servicio colonial,data/military_progression.txt,121,military_progression,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Military Colonial Promotion 04,Comandante del grupo naval: historial de servicio colonial,data/military_progression.txt,150,military_progression,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Military Colonial Promotion 05,Comandante de flota: historial de servicio colonial,data/military_progression.txt,214,military_progression,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Military Colonial Promotion 06,Almirante - Historial de servicio colonial,data/military_progression.txt,242,military_progression,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Military Colonial Promotion 07,Almirante de flota: historial de servicio colonial,data/military_progression.txt,267,military_progression,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Military Colonial Decoration 025,Servicio distinguido,data/military_progression.txt,294,military_progression,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Military Colonial Decoration 075,Estrella de campana,data/military_progression.txt,314,military_progression,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Military Colonial Decoration 150,Cruz de flota,data/military_progression.txt,334,military_progression,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Military Colonial Service Record,Oficina Militar Colonial,data/military_progression.txt,354,military_progression,Colonial,spaceport,True,False,Caprica (BSG),,,,
+BSG Military Cylon Promotion 01,Coordinador de reconocimiento - Hoja de servicio Cylon,data/military_progression.txt,573,military_progression,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Military Cylon Promotion 02,Lider de vuelo - Hoja de servicio Cylon,data/military_progression.txt,596,military_progression,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Military Cylon Promotion 03,Comandante de ataque - Hoja de servicio Cylon,data/military_progression.txt,620,military_progression,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Military Cylon Promotion 04,Controlador de grupo de combate - Hoja de servicio Cylon,data/military_progression.txt,649,military_progression,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Military Cylon Promotion 05,Controlador de flota - Registro de servicio Cylon,data/military_progression.txt,713,military_progression,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Military Cylon Promotion 06,Controlador estrategico: registro de servicio Cylon,data/military_progression.txt,741,military_progression,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Military Cylon Promotion 07,Controlador Supremo: registro de servicio Cylon,data/military_progression.txt,766,military_progression,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Military Cylon Decoration 025,Servicio distinguido,data/military_progression.txt,793,military_progression,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Military Cylon Decoration 075,Estrella de campana,data/military_progression.txt,813,military_progression,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Military Cylon Decoration 150,Cruz de flota,data/military_progression.txt,833,military_progression,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Military Cylon Service Record,Cylon Oficina Militar,data/military_progression.txt,853,military_progression,Cylon,spaceport,True,False,Cylon Bastion,,,,
+BSG Narrative Colonial Service 1,La ultima firma,data/narrative_service.txt,1,narrative_service,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Estrecho de Virgon,assist | save | waypoint,95000
+BSG Narrative Colonial Service 2,Una responsabilidad compartida,data/narrative_service.txt,52,narrative_service,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Sagittaron (BSG),accompany | save | waypoint,95000
+BSG Narrative Cylon Service 1,El voto pendiente,data/narrative_service.txt,102,narrative_service,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Red Silo,assist | save | waypoint,95000
+BSG Narrative Cylon Service 2,Un mandato compartido,data/narrative_service.txt,153,narrative_service,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ferrum Relay,accompany | save | waypoint,95000
+BSG Colonial Lost Routes 18,Colonial XVIII - Un barco en la carta equivocada,data/nemesis.txt,1,nemesis,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Umbral de Hera,accompany | kill | save | waypoint,145000
+BSG Colonial Lost Routes 19,Colonial XIX - Una deuda en el vacio,data/nemesis.txt,72,nemesis,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Armisticio,accompany | kill | save | waypoint,180000
+BSG Colonial Lost Routes 20,Colonial XX - El orden original,data/nemesis.txt,154,nemesis,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | save | waypoint,245000
+BSG Cylon Lost Routes 18,Cylon XVIII - Un barco en la carta equivocada,data/nemesis.txt,244,nemesis,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Umbral de Hera,accompany | kill | save | waypoint,145000
+BSG Cylon Lost Routes 19,Cylon XIX - Una deuda en el vacio,data/nemesis.txt,315,nemesis,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Armisticio,accompany | kill | save | waypoint,180000
+BSG Cylon Lost Routes 20,Cylon XX - El pedido original,data/nemesis.txt,397,nemesis,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,kill | save | waypoint,245000
+BSG Operaciones 01 Reconocimiento,Cyrannus I - El vuelo que no era un ejercicio,data/operaciones_cyrannus.txt,1,operaciones_cyrannus,Común,landing,True,False,Caprica (BSG),Picon (BSG),Sagittaron (BSG),accompany | save | waypoint,45000
+BSG Operaciones 02 Correo,Cyrannus II - Una promesa pendiente,data/operaciones_cyrannus.txt,258,operaciones_cyrannus,Común,landing,True,False,Picon (BSG),Caprica (BSG),,cargo | stopover,80000
+BSG Operaciones 03 Interceptacion,Cyrannus III - Romper la incursion,data/operaciones_cyrannus.txt,520,operaciones_cyrannus,Común,landing,True,False,Caprica (BSG),Caprica (BSG),Paso de Tauron,kill | waypoint,160000
+BSG Contrato Abastecimiento,Carrera de suministros coloniales: Sagitario a Caprica,data/operaciones_cyrannus.txt,783,operaciones_cyrannus,Común,job,True,False,Sagittaron (BSG),Caprica (BSG),,cargo,32000
+BSG Contrato Escolta,Escolta colonial - El carguero Virgon,data/operaciones_cyrannus.txt,798,operaciones_cyrannus,Común,job,True,False,Picon (BSG),Caprica (BSG),Estrecho de Virgon,accompany | save | waypoint,110000
+BC Revived Colonial Silent Wake,La estela silenciosa,data/operaciones_resurreccion.txt,1,operaciones_resurreccion,Colonial,job,False,False,Caprica (BSG),Wayfarer Anchorage,,scan cargo,165000
+BC Revived Cylon Continuity,Ventana de transferencia,data/operaciones_resurreccion.txt,21,operaciones_resurreccion,Cylon,job,False,False,Nexus Logistics Ring,Cylon Bastion,,accompany | save,165000
+BSG Colonial Lantern 01 Briefing,Linterna: una luz en el carril de mercancias,data/operation_lantern.txt,1,operation_lantern,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),,,
+BSG Colonial Lantern 02 Recon,Linterna: la distancia entre senales,data/operation_lantern.txt,36,operation_lantern,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Lantern Reach,evade | waypoint,90000
+BSG Colonial Lantern 03 Supply,Linterna - El hambre tiene un horario,data/operation_lantern.txt,333,operation_lantern,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Estrecho de Virgon,kill | waypoint,140000
+BSG Colonial Lantern 04 Sabotage,Linterna - Una pistola sin reloj,data/operation_lantern.txt,611,operation_lantern,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Lantern Reach,board | save | waypoint,120000
+BSG Colonial Lantern 05 Between Launches,Linterna - Entre lanzamientos,data/operation_lantern.txt,881,operation_lantern,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),,,
+BSG Colonial Lantern 06 Assault,Linterna - El lugar estrecho,data/operation_lantern.txt,944,operation_lantern,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Lantern Reach,kill | waypoint,240000
+BSG Colonial Lantern 07 Debrief,Linterna: lo que el grafico no puede contener,data/operation_lantern.txt,1339,operation_lantern,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),,,
+BSG Colonial Lantern 08 Hold,Linterna - El precio de mantener,data/operation_lantern.txt,1384,operation_lantern,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Lantern Reach,kill | waypoint,180000
+BSG Colonial Lantern 08 Rearguard,Linterna - Una linea detras de la linea,data/operation_lantern.txt,1670,operation_lantern,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | waypoint,180000
+BSG Colonial Lantern 09 Names,Linterna - Nombres en los margenes,data/operation_lantern.txt,1961,operation_lantern,Colonial,spaceport,True,False,Caprica (BSG),Caprica (BSG),,,
+BSG Colonial Lantern 10 Counterstroke,Linterna - Los fuegos que llevamos,data/operation_lantern.txt,2034,operation_lantern,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Lantern Reach,kill | waypoint,420000
+BSG Colonial Lantern 11 Afterlight,Linterna - Luz posterior,data/operation_lantern.txt,2413,operation_lantern,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),,,
+BSG Cylon Lantern 01 Briefing,Linterna: una luz en el carril de mercancias,data/operation_lantern.txt,2463,operation_lantern,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,,,
+BSG Cylon Lantern 02 Recon,Linterna: la distancia entre senales,data/operation_lantern.txt,2498,operation_lantern,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Lantern Reach,evade | waypoint,90000
+BSG Cylon Lantern 03 Supply,Linterna - El hambre tiene un horario,data/operation_lantern.txt,2795,operation_lantern,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Estrecho de Virgon,kill | waypoint,140000
+BSG Cylon Lantern 04 Sabotage,Linterna - Una pistola sin reloj,data/operation_lantern.txt,3073,operation_lantern,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Lantern Reach,board | save | waypoint,120000
+BSG Cylon Lantern 05 Between Launches,Linterna - Entre lanzamientos,data/operation_lantern.txt,3343,operation_lantern,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,,,
+BSG Cylon Lantern 06 Assault,Linterna - El lugar estrecho,data/operation_lantern.txt,3406,operation_lantern,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Lantern Reach,kill | waypoint,240000
+BSG Cylon Lantern 07 Debrief,Linterna: lo que el grafico no puede contener,data/operation_lantern.txt,3801,operation_lantern,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,,,
+BSG Cylon Lantern 08 Hold,Linterna - El precio de mantener,data/operation_lantern.txt,3846,operation_lantern,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Lantern Reach,kill | waypoint,180000
+BSG Cylon Lantern 08 Rearguard,Linterna - Una linea detras de la linea,data/operation_lantern.txt,4132,operation_lantern,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,kill | waypoint,180000
+BSG Cylon Lantern 09 Names,Linterna - Nombres en los margenes,data/operation_lantern.txt,4423,operation_lantern,Cylon,spaceport,True,False,Cylon Bastion,Cylon Bastion,,,
+BSG Cylon Lantern 10 Counterstroke,Linterna - Los fuegos que llevamos,data/operation_lantern.txt,4496,operation_lantern,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Lantern Reach,kill | waypoint,420000
+BSG Cylon Lantern 11 Afterlight,Linterna - Luz posterior,data/operation_lantern.txt,4875,operation_lantern,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,,,
+BSG Colonial Meridian 01 Commission,Meridiano: la autoridad para preguntar,data/operation_meridian.txt,1,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian 02 Allocation,Meridian: Quien recibe el siguiente anillo?,data/operation_meridian.txt,81,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian Flagship Assignment,Meridian: un nombre en el atracadero,data/operation_meridian.txt,148,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian 03 Dock Audit,Meridiano: la segunda firma,data/operation_meridian.txt,195,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Wayfarer Hollow,board | save | waypoint,100000
+BSG Colonial Meridian 04 Sealed Order,Meridiano: una firma no es un objetivo,data/operation_meridian.txt,466,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian 04 Inspection,Meridian: leer antes de disparar,data/operation_meridian.txt,516,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Lantern Reach,save | scan outfits | waypoint,120000
+BSG Colonial Meridian 04 Strike,Meridian: el objetivo aprobado,data/operation_meridian.txt,787,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Lantern Reach,kill | waypoint,160000
+BSG Colonial Meridian 05 False Manifest,Meridian - Deja que la mentira viaje,data/operation_meridian.txt,1064,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,cargo | evade | waypoint,105000
+BSG Colonial Meridian 06 Channel,Meridian: un enemigo con nombre,data/operation_meridian.txt,1355,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian 06 Exchange,Meridiano: la otra mitad del orden,data/operation_meridian.txt,1410,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Lantern Reach,save | scan cargo | waypoint,130000
+BSG Colonial Meridian 06 Dead Letters,Meridian - Ordenes sin Testigos,data/operation_meridian.txt,1694,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,board | save | waypoint,100000
+BSG Colonial Meridian 07 Counterkey,Meridiano: el tiempo que no podria existir,data/operation_meridian.txt,1965,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Cinder Gate,board | save | waypoint,155000
+BSG Colonial Meridian 08 Flight Council,Meridiano - Quien puede decir sus nombres,data/operation_meridian.txt,2249,operation_meridian,Colonial,spaceport,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian 09 Hearing,Meridiano: lo que puedes probar,data/operation_meridian.txt,2324,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian 10 Orders,Meridiano: que linea cortar,data/operation_meridian.txt,2416,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian 10 Interdict,Meridian - El barco de ruta,data/operation_meridian.txt,2466,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,kill | waypoint,190000
+BSG Colonial Meridian 10 Counterjam,Meridian: un enfoque claro,data/operation_meridian.txt,2781,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Wayfarer Hollow,kill | waypoint,190000
+BSG Colonial Meridian 11 Interception,Meridian: la flota detras de la firma,data/operation_meridian.txt,3096,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,kill | waypoint,550000
+BSG Colonial Meridian 11 Home Defense,Meridian - Cada luz en las ventanas,data/operation_meridian.txt,3488,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Wayfarer Hollow,kill | waypoint,550000
+BSG Colonial Meridian 12 Afterword,Meridian: el registro que mantenemos,data/operation_meridian.txt,3905,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian Restitution,Meridiano: un nombre devuelto,data/operation_meridian.txt,3971,operation_meridian,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,cargo | stopover,70000
+BSG Colonial Meridian Priority charter,Meridian - Personas con destinos ordinarios,data/operation_meridian.txt,4016,operation_meridian,Colonial,job,True,False,Wayfarer Anchorage,Caprica (BSG),,cargo | passengers,90000
+BSG Colonial Meridian Priority laboratory,Meridiano - Validacion de campo,data/operation_meridian.txt,4064,operation_meridian,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,save | scan cargo | waypoint,110000
+BSG Colonial Meridian Priority reserve,Meridian - Reservar Ordenes,data/operation_meridian.txt,4308,operation_meridian,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Wayfarer Hollow,kill | waypoint,180000
+BSG Colonial Meridian Registry Absence,Meridian - Un atracadero vacio,data/operation_meridian.txt,4599,operation_meridian,Colonial,landing,True,False,,,,,
+BSG Colonial Meridian Damage Record,Meridian: una cicatriz al otro lado del salto,data/operation_meridian.txt,4660,operation_meridian,Colonial,entering,True,False,,,,,
+BSG Colonial Meridian Wardroom,Meridian - El barco tiene memoria,data/operation_meridian.txt,4701,operation_meridian,Colonial,spaceport,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian Command Relay,Meridian: un canal propio,data/operation_meridian.txt,4781,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian Sleeve Order,Meridian: lo que recordaba el casco,data/operation_meridian.txt,4825,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian Sleeve Delivery,Meridian: una reparacion que vale la pena registrar,data/operation_meridian.txt,4879,operation_meridian,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian Doctrine Board,Meridian: el siguiente conjunto de ordenes,data/operation_meridian.txt,4924,operation_meridian,Colonial,spaceport,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian 01 Commission,Meridiano: la autoridad para preguntar,data/operation_meridian.txt,4982,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian 02 Allocation,Meridian: Quien recibe el siguiente anillo?,data/operation_meridian.txt,5062,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian Flagship Assignment,Meridian: un nombre en el atracadero,data/operation_meridian.txt,5129,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian 03 Dock Audit,Meridiano: la segunda firma,data/operation_meridian.txt,5176,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Wayfarer Hollow,board | save | waypoint,100000
+BSG Cylon Meridian 04 Sealed Order,Meridiano: una firma no es un objetivo,data/operation_meridian.txt,5447,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian 04 Inspection,Meridian: leer antes de disparar,data/operation_meridian.txt,5497,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Lantern Reach,save | scan outfits | waypoint,120000
+BSG Cylon Meridian 04 Strike,Meridian: el objetivo aprobado,data/operation_meridian.txt,5768,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Lantern Reach,kill | waypoint,160000
+BSG Cylon Meridian 05 False Manifest,Meridian - Deja que la mentira viaje,data/operation_meridian.txt,6045,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,cargo | evade | waypoint,105000
+BSG Cylon Meridian 06 Channel,Meridian: un enemigo con nombre,data/operation_meridian.txt,6336,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian 06 Exchange,Meridiano: la otra mitad del orden,data/operation_meridian.txt,6391,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Lantern Reach,save | scan cargo | waypoint,130000
+BSG Cylon Meridian 06 Dead Letters,Meridian - Ordenes sin Testigos,data/operation_meridian.txt,6675,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,board | save | waypoint,100000
+BSG Cylon Meridian 07 Counterkey,Meridiano: el tiempo que no podria existir,data/operation_meridian.txt,6946,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Cinder Gate,board | save | waypoint,155000
+BSG Cylon Meridian 08 Flight Council,Meridiano - Quien puede decir sus nombres,data/operation_meridian.txt,7230,operation_meridian,Cylon,spaceport,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian 09 Hearing,Meridiano: lo que puedes probar,data/operation_meridian.txt,7305,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian 10 Orders,Meridiano: que linea cortar,data/operation_meridian.txt,7397,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian 10 Interdict,Meridian - El barco de ruta,data/operation_meridian.txt,7447,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,kill | waypoint,190000
+BSG Cylon Meridian 10 Counterjam,Meridian: un enfoque claro,data/operation_meridian.txt,7762,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Wayfarer Hollow,kill | waypoint,190000
+BSG Cylon Meridian 11 Interception,Meridian: la flota detras de la firma,data/operation_meridian.txt,8077,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,kill | waypoint,550000
+BSG Cylon Meridian 11 Home Defense,Meridian - Cada luz en las ventanas,data/operation_meridian.txt,8469,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Wayfarer Hollow,kill | waypoint,550000
+BSG Cylon Meridian 12 Afterword,Meridian: el registro que mantenemos,data/operation_meridian.txt,8886,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian Restitution,Meridiano: un nombre devuelto,data/operation_meridian.txt,8952,operation_meridian,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,cargo | stopover,70000
+BSG Cylon Meridian Priority charter,Meridian - Personas con destinos ordinarios,data/operation_meridian.txt,8997,operation_meridian,Cylon,job,True,False,Wayfarer Anchorage,Cylon Bastion,,cargo | passengers,90000
+BSG Cylon Meridian Priority laboratory,Meridiano - Validacion de campo,data/operation_meridian.txt,9045,operation_meridian,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,save | scan cargo | waypoint,110000
+BSG Cylon Meridian Priority reserve,Meridian - Reservar Ordenes,data/operation_meridian.txt,9289,operation_meridian,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Wayfarer Hollow,kill | waypoint,180000
+BSG Cylon Meridian Registry Absence,Meridian - Un atracadero vacio,data/operation_meridian.txt,9580,operation_meridian,Cylon,landing,True,False,,,,,
+BSG Cylon Meridian Damage Record,Meridian: una cicatriz al otro lado del salto,data/operation_meridian.txt,9641,operation_meridian,Cylon,entering,True,False,,,,,
+BSG Cylon Meridian Wardroom,Meridian - El barco tiene memoria,data/operation_meridian.txt,9682,operation_meridian,Cylon,spaceport,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian Command Relay,Meridian: un canal propio,data/operation_meridian.txt,9762,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian Sleeve Order,Meridian: lo que recordaba el casco,data/operation_meridian.txt,9806,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian Sleeve Delivery,Meridian: una reparacion que vale la pena registrar,data/operation_meridian.txt,9860,operation_meridian,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Meridian Doctrine Board,Meridian: el siguiente conjunto de ordenes,data/operation_meridian.txt,9905,operation_meridian,Cylon,spaceport,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Meridian Registry Return,Meridian - Devolver la nave de mando,data/operation_meridian.txt,9963,operation_meridian,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,,
+BSG Colonial Meridian Registry Custody,Custodia del Registro de Mando,data/operation_meridian.txt,10012,operation_meridian,Colonial,landing,True,True,Wayfarer Anchorage,,,,
+BSG Cylon Meridian Registry Return,Meridian - Devolver la nave de mando,data/operation_meridian.txt,10052,operation_meridian,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,,
+BSG Cylon Meridian Registry Custody,Custodia del Registro de Mando,data/operation_meridian.txt,10101,operation_meridian,Cylon,landing,True,True,Wayfarer Anchorage,,,,
+BSG Colonial Meridian Task Group Patrol,Meridian - Ordenes posteriores a la audiencia,data/operation_meridian.txt,10141,operation_meridian,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Wayfarer Hollow,kill | waypoint,140000
+BSG Cylon Meridian Task Group Patrol,Meridian - Ordenes posteriores a la audiencia,data/operation_meridian.txt,10429,operation_meridian,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Wayfarer Hollow,kill | waypoint,140000
+BSG Strike Legacy Missile Refit,Artilleria: actualizar un casco de ataque heredado,data/ordnance_legacy_refit.txt,57,ordnance_legacy_refit,Común,spaceport,True,False,,,,,
+BSG Escort Legacy Missile Refit,Artilleria: actualizar un casco de escolta heredado,data/ordnance_legacy_refit.txt,166,ordnance_legacy_refit,Común,spaceport,True,False,,,,,
+BSG Line Legacy Missile Refit,Artilleria: actualizar un casco de linea heredada,data/ordnance_legacy_refit.txt,247,ordnance_legacy_refit,Común,spaceport,True,False,,,,,
+BSG Capital Legacy Missile Refit,Artilleria: actualizar un casco de capital heredado,data/ordnance_legacy_refit.txt,316,ordnance_legacy_refit,Común,spaceport,True,False,,,,,
+BSG Colonial Archive Approach,Palimpsesto colonial I - La guerra antes,data/palimpsest.txt,186,palimpsest,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Palimpsest Approach,kill | waypoint,150000
+BSG Colonial Archive Recovery,Palimpsesto colonial II - El siglo enterrado,data/palimpsest.txt,233,palimpsest,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Palimpsest Vault,kill | stopover | waypoint,300000
+BSG Cylon Archive Approach,Cylon Palimpsesto I - La guerra antes,data/palimpsest.txt,370,palimpsest,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Palimpsest Approach,kill | waypoint,150000
+BSG Cylon Archive Recovery,Cylon Palimpsesto II - El siglo enterrado,data/palimpsest.txt,417,palimpsest,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Palimpsest Vault,kill | stopover | waypoint,300000
+BSG Colonial Wing Existing Pilot Assignment,Vuelo de reconocimiento peregrino - Asignacion,data/recurring_squadrons.txt,1,recurring_squadrons,Colonial,landing,True,False,Caprica (BSG),,,,
+BSG Colonial Wing Ready Room,Vuelo de reconocimiento Peregrine - Sala lista,data/recurring_squadrons.txt,53,recurring_squadrons,Colonial,spaceport,True,False,,,,,
+BSG Colonial Wing Memorial kestrel,Vuelo de reconocimiento Peregrine - Kestrel,data/recurring_squadrons.txt,402,recurring_squadrons,Colonial,landing,True,True,,,,,
+BSG Colonial Wing Memorial patch,Vuelo de reconocimiento Peregrine - Patch,data/recurring_squadrons.txt,430,recurring_squadrons,Colonial,landing,True,True,,,,,
+BSG Colonial Wing Memorial glass,Vuelo de reconocimiento Peregrine - Glass,data/recurring_squadrons.txt,458,recurring_squadrons,Colonial,landing,True,True,,,,,
+BSG Colonial Wing Memorial match,Vuelo de reconocimiento Peregrine - Match,data/recurring_squadrons.txt,486,recurring_squadrons,Colonial,landing,True,True,,,,,
+BSG Cylon Wing Existing Pilot Assignment,Vuelo Mnemosyne - Asignacion,data/recurring_squadrons.txt,514,recurring_squadrons,Cylon,landing,True,False,Cylon Bastion,,,,
+BSG Cylon Wing Ready Room,Vuelo Mnemosyne - Habitacion lista,data/recurring_squadrons.txt,567,recurring_squadrons,Cylon,spaceport,True,False,,,,,
+BSG Cylon Wing Memorial vector,Vuelo Mnemosyne - Vector,data/recurring_squadrons.txt,916,recurring_squadrons,Cylon,landing,True,True,,,,,
+BSG Cylon Wing Memorial murmur,Vuelo Mnemosyne - Murmur,data/recurring_squadrons.txt,944,recurring_squadrons,Cylon,landing,True,True,,,,,
+BSG Cylon Wing Memorial facet,Vuelo Mnemosyne - Facet,data/recurring_squadrons.txt,972,recurring_squadrons,Cylon,landing,True,True,,,,,
+BSG Cylon Wing Memorial ember,Vuelo Mnemosyne - Ember,data/recurring_squadrons.txt,1000,recurring_squadrons,Cylon,landing,True,True,,,,,
+BSG Colonial Front 1,Frente colonial 1: Cortar la linea de suministro,data/sector_campaign.txt,91,sector_campaign,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Cylon Foundry,kill | waypoint,105000
+BSG Colonial Front 2,Frente Colonial 2 - Abre la puerta,data/sector_campaign.txt,143,sector_campaign,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Cinder Gate,kill | waypoint,175000
+BSG Colonial Front 3,Frente colonial 3: toma el mazo de mando,data/sector_campaign.txt,397,sector_campaign,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Cinder Gate,board | waypoint,210000
+BSG Colonial Front 4,Frente Colonial 4 - Lo que tenemos,data/sector_campaign.txt,445,sector_campaign,Colonial,landing,True,False,Cinder Anchorage,Cinder Anchorage,,kill,225000
+BSG Cylon Front 1,Cylon Frente 1 - Cortar la linea de suministro,data/sector_campaign.txt,790,sector_campaign,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Sagittaron (BSG),kill | waypoint,105000
+BSG Cylon Front 2,Cylon Frente 2 - Abra la puerta,data/sector_campaign.txt,842,sector_campaign,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Vigil Narrows,kill | waypoint,175000
+BSG Cylon Front 3,Cylon Frente 3: toma la plataforma de mando,data/sector_campaign.txt,1096,sector_campaign,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Vigil Narrows,board | waypoint,210000
+BSG Cylon Front 4,Cylon Frente 4 - Lo que tenemos,data/sector_campaign.txt,1144,sector_campaign,Cylon,landing,True,False,Vigil Station,Vigil Station,,kill,225000
+BSG wayfarer Damage stores 0,BSG wayfarer Damage stores 0,data/sector_recovery.txt,1,sector_recovery,Común,landing,True,True,,,,,
+BSG wayfarer Damage stores 1,BSG wayfarer Damage stores 1,data/sector_recovery.txt,14,sector_recovery,Común,landing,True,True,,,,,
+BSG wayfarer Damage stores 2,BSG wayfarer Damage stores 2,data/sector_recovery.txt,27,sector_recovery,Común,landing,True,True,,,,,
+BSG wayfarer Damage stores 3,BSG wayfarer Damage stores 3,data/sector_recovery.txt,40,sector_recovery,Común,landing,True,True,,,,,
+BSG wayfarer Damage development 0,BSG wayfarer Damage development 0,data/sector_recovery.txt,53,sector_recovery,Común,landing,True,True,,,,,
+BSG wayfarer Damage development 1,BSG wayfarer Damage development 1,data/sector_recovery.txt,66,sector_recovery,Común,landing,True,True,,,,,
+BSG wayfarer Damage development 2,BSG wayfarer Damage development 2,data/sector_recovery.txt,79,sector_recovery,Común,landing,True,True,,,,,
+BSG wayfarer Damage development 3,BSG wayfarer Damage development 3,data/sector_recovery.txt,92,sector_recovery,Común,landing,True,True,,,,,
+BSG Colonial wayfarer Logistics Defense,Wayfarer Anchorage - Mantenga el corredor de servicio,data/sector_recovery.txt,105,sector_recovery,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,140000
+BSG Cylon wayfarer Logistics Defense,Wayfarer Anchorage - Mantenga el corredor de servicio,data/sector_recovery.txt,384,sector_recovery,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,140000
+BSG lantern Damage stores 0,BSG lantern Damage stores 0,data/sector_recovery.txt,663,sector_recovery,Común,landing,True,True,,,,,
+BSG lantern Damage stores 1,BSG lantern Damage stores 1,data/sector_recovery.txt,676,sector_recovery,Común,landing,True,True,,,,,
+BSG lantern Damage stores 2,BSG lantern Damage stores 2,data/sector_recovery.txt,689,sector_recovery,Común,landing,True,True,,,,,
+BSG lantern Damage stores 3,BSG lantern Damage stores 3,data/sector_recovery.txt,702,sector_recovery,Común,landing,True,True,,,,,
+BSG lantern Damage development 0,BSG lantern Damage development 0,data/sector_recovery.txt,715,sector_recovery,Común,landing,True,True,,,,,
+BSG lantern Damage development 1,BSG lantern Damage development 1,data/sector_recovery.txt,728,sector_recovery,Común,landing,True,True,,,,,
+BSG lantern Damage development 2,BSG lantern Damage development 2,data/sector_recovery.txt,741,sector_recovery,Común,landing,True,True,,,,,
+BSG lantern Damage development 3,BSG lantern Damage development 3,data/sector_recovery.txt,754,sector_recovery,Común,landing,True,True,,,,,
+BSG Colonial lantern Logistics Defense,Lantern Anchorage - Mantenga el corredor de servicio,data/sector_recovery.txt,767,sector_recovery,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,140000
+BSG Cylon lantern Logistics Defense,Lantern Anchorage - Mantenga el corredor de servicio,data/sector_recovery.txt,1046,sector_recovery,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,140000
+BSG Colonial Siege 12,Colonial XII - Dead Reckoning,data/siege_of_ragnar.txt,1,siege_of_ragnar,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Armisticio,assist | save | waypoint,85000
+BSG Colonial Siege 13,Colonial XIII - The Price of Fuel,data/siege_of_ragnar.txt,41,siege_of_ragnar,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,accompany | save | waypoint,125000
+BSG Colonial Siege 14,Colonial XIV - Un disparo en la oscuridad,data/siege_of_ragnar.txt,290,siege_of_ragnar,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Armisticio,board | waypoint,155000
+BSG Colonial Siege 15,Colonial XV - El asedio de Ragnar,data/siege_of_ragnar.txt,539,siege_of_ragnar,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,accompany | kill | save | waypoint,265000
+BSG Colonial Siege 16,Colonial XVI - El Ultimo Testigo,data/siege_of_ragnar.txt,802,siege_of_ragnar,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Armisticio,accompany | save | waypoint,155000
+BSG Cylon Siege 12,Cylon XII - Estimacion,data/siege_of_ragnar.txt,1059,siege_of_ragnar,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Armisticio,assist | save | waypoint,85000
+BSG Cylon Siege 13,Cylon XIII - El precio del combustible,data/siege_of_ragnar.txt,1099,siege_of_ragnar,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,accompany | save | waypoint,125000
+BSG Cylon Siege 14,Cylon XIV - Un disparo en la oscuridad,data/siege_of_ragnar.txt,1348,siege_of_ragnar,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Armisticio,board | waypoint,155000
+BSG Cylon Siege 15,Cylon XV - El asedio de Ragnar,data/siege_of_ragnar.txt,1597,siege_of_ragnar,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Ragnar Belt,accompany | kill | save | waypoint,265000
+BSG Cylon Siege 16,Cylon XVI - El ultimo testigo,data/siege_of_ragnar.txt,1854,siege_of_ragnar,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Armisticio,accompany | save | waypoint,155000
+BSG Colonial Wing kestrel Return,Estado del vuelo - Kestrel,data/squadron_recovery.txt,6,squadron_recovery,Colonial,landing,True,False,,,,,
+BSG Colonial Wing patch Return,Estado del vuelo - Patch,data/squadron_recovery.txt,39,squadron_recovery,Colonial,landing,True,False,,,,,
+BSG Colonial Wing glass Return,Estado del vuelo - Glass,data/squadron_recovery.txt,72,squadron_recovery,Colonial,landing,True,False,,,,,
+BSG Colonial Wing match Return,Estado del vuelo - Match,data/squadron_recovery.txt,105,squadron_recovery,Colonial,landing,True,False,,,,,
+BSG Cylon Wing vector Return,Estado del vuelo - Vector,data/squadron_recovery.txt,138,squadron_recovery,Cylon,landing,True,False,,,,,
+BSG Cylon Wing murmur Return,Estado del vuelo - Murmur,data/squadron_recovery.txt,171,squadron_recovery,Cylon,landing,True,False,,,,,
+BSG Cylon Wing facet Return,Estado del vuelo - Facet,data/squadron_recovery.txt,204,squadron_recovery,Cylon,landing,True,False,,,,,
+BSG Cylon Wing ember Return,Estado del vuelo - Ember,data/squadron_recovery.txt,237,squadron_recovery,Cylon,landing,True,False,,,,,
+BSG31 Cartography Migration,BSG31 Cartography Migration,data/stability31_cartography.txt,383,stability31_cartography,Común,landing,False,True,,,,,
+BSG31 Interception Reissue,Caprica - Revisar una orden antigua,data/stability31_recovery.txt,1,stability31_recovery,Común,spaceport,False,True,Caprica (BSG),,,,
+BSG Test Automatic Funds,Reposicion de fondos del laboratorio,data/test_start.txt,563,test_start,Común,landing,True,True,,,,,
+BSG Test Control Desk,Test Haven Escritorio de control,data/test_start.txt,581,test_start,Común,spaceport,True,False,Test Haven,,,,
+BSG Test Exercise Target,Prueba: objetivo de armadura estacionario,data/test_start.txt,631,test_start,Común,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Berzerk,Prueba: Colonial Berzerk con equipamiento estandar,data/test_start.txt,674,test_start,Común,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Cerastes,Prueba: Cylon Cerastes con equipamiento estandar,data/test_start.txt,717,test_start,Común,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Celestra,Prueba: Colonial Celestra con equipamiento estandar,data/test_start.txt,760,test_start,Común,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Hydra,Prueba: Cylon Hydra con equipamiento estandar,data/test_start.txt,803,test_start,Común,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Janus,Prueba: Colonial Janus con equipamiento estandar,data/test_start.txt,846,test_start,Común,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Phobos,Prueba: Cylon Phobos con equipamiento estandar,data/test_start.txt,889,test_start,Común,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Minerva,Prueba: Colonial Minerva con equipamiento estandar,data/test_start.txt,932,test_start,Común,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Argos,Prueba: Cylon Argos con equipamiento estandar,data/test_start.txt,975,test_start,Común,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Vipers,Prueba: cuatro Viper,data/test_start.txt,1018,test_start,Común,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Raiders,Prueba: cuatro Raider,data/test_start.txt,1064,test_start,Común,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Fleet Colonial,Prueba: apoyar al grupo naval colonial,data/test_start.txt,1110,test_start,Colonial,job,True,False,Test Range,Test Range,,kill,
+BSG Test Exercise Fleet Cylon,Prueba: soporte al grupo naval Cylon,data/test_start.txt,1178,test_start,Cylon,job,True,False,Test Range,Test Range,,kill,
+BSG Colonial Undertow 22,Colonial XXII - La oscuridad paciente,data/the_undertow.txt,145,the_undertow,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Coldwell,accompany | assist | kill | save | waypoint,155000
+BSG Colonial Undertow 23,Colonial XXIII - La batalla de una frecuencia,data/the_undertow.txt,203,the_undertow,Colonial,landing,True,False,Caprica (BSG),Port Mercy,Needle Crossing,accompany | kill | save | waypoint,190000
+BSG Colonial Undertow 24,Colonial XXIV - El siglo perdido,data/the_undertow.txt,491,the_undertow,Colonial,landing,True,False,Port Mercy,Port Mercy,Blackglass Drift,board | waypoint,235000
+BSG Colonial Undertow 25,Colonial XXV - La ultima luz del palimpsesto,data/the_undertow.txt,540,the_undertow,Colonial,landing,True,False,Port Mercy,Port Mercy,Palimpsest Vault,kill | save | waypoint,425000
+BSG Cylon Undertow 22,Cylon XXII - La oscuridad del paciente,data/the_undertow.txt,833,the_undertow,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Coldwell,accompany | assist | kill | save | waypoint,155000
+BSG Cylon Undertow 23,Cylon XXIII - La batalla de una frecuencia,data/the_undertow.txt,891,the_undertow,Cylon,landing,True,False,Cylon Bastion,Port Mercy,Needle Crossing,accompany | kill | save | waypoint,190000
+BSG Cylon Undertow 24,Cylon XXIV - El siglo perdido,data/the_undertow.txt,1179,the_undertow,Cylon,landing,True,False,Port Mercy,Port Mercy,Blackglass Drift,board | waypoint,235000
+BSG Cylon Undertow 25,Cylon XXV - La ultima luz del palimpsesto,data/the_undertow.txt,1228,the_undertow,Cylon,landing,True,False,Port Mercy,Port Mercy,Palimpsest Vault,kill | save | waypoint,425000
+BSG Colonial Vault Sortie 1,Palimpsesto I - Romper el piquete,data/the_undertow.txt,1521,the_undertow,Colonial,landing,True,False,Port Mercy,Port Mercy,Palimpsest Approach,kill | waypoint,175000
+BSG Colonial Vault Sortie 2,Palimpsesto II - Levante el enrejado,data/the_undertow.txt,1570,the_undertow,Colonial,landing,True,False,Port Mercy,Port Mercy,Palimpsest Vault,kill | save | waypoint,225000
+BSG Cylon Vault Sortie 1,Palimpsesto I - Romper el piquete,data/the_undertow.txt,1631,the_undertow,Cylon,landing,True,False,Port Mercy,Port Mercy,Palimpsest Approach,kill | waypoint,175000
+BSG Cylon Vault Sortie 2,Palimpsesto II - Levante el enrejado,data/the_undertow.txt,1680,the_undertow,Cylon,landing,True,False,Port Mercy,Port Mercy,Palimpsest Vault,kill | save | waypoint,225000
+BSG Tylium 01 Survey,El Tylium Run I: una crisis de combustible,data/tylium_run.txt,1,tylium_run,Común,job,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,save | scan cargo | waypoint,35000
+BSG Tylium 02 Extraction,Tylium Run II: Sujete el cinturon,data/tylium_run.txt,30,tylium_run,Común,job,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt,kill | save | waypoint,125000
+BSG Tylium 03 Delivery,Tylium Run III: combustible para la flota,data/tylium_run.txt,68,tylium_run,Común,job,True,False,Caprica (BSG),Caprica (BSG),Ragnar Belt | Corredor de Cyrannus,accompany | save | waypoint,165000
+BSG Tylium Cylon Interception,The Tylium Run - Cortar la linea de combustible,data/tylium_run.txt,102,tylium_run,Cylon,job,False,False,Cylon Bastion,Cylon Bastion,Corredor de Cyrannus,kill | waypoint,165000
+BSG Colonial Undertow Prelude 1,Preludio colonial - Senal hueca,data/undertow_prelude.txt,178,undertow_prelude,Colonial,landing,True,False,Caprica (BSG),Port Mercy,Coldwell,scan cargo | waypoint,65000
+BSG Colonial Undertow Prelude 2,Preludio colonial: lo que deja atras,data/undertow_prelude.txt,220,undertow_prelude,Colonial,landing,True,False,Port Mercy,Port Mercy,Needle Crossing,board | waypoint,135000
+BSG Cylon Undertow Prelude 1,Cylon Preludio - Senal hueca,data/undertow_prelude.txt,266,undertow_prelude,Cylon,landing,True,False,Cylon Bastion,Port Mercy,Coldwell,scan cargo | waypoint,65000
+BSG Cylon Undertow Prelude 2,Cylon Preludio: lo que deja atras,data/undertow_prelude.txt,308,undertow_prelude,Cylon,landing,True,False,Port Mercy,Port Mercy,Needle Crossing,board | waypoint,135000
+BSG Colonial Undertow Prelude 3,Preludio colonial - La ultima luz,data/undertow_prelude.txt,354,undertow_prelude,Colonial,landing,True,False,Port Mercy,Port Mercy,Coldwell,kill | scan outfits | waypoint,110000
+BSG Cylon Undertow Prelude 3,Cylon Preludio - La ultima luz,data/undertow_prelude.txt,427,undertow_prelude,Cylon,landing,True,False,Port Mercy,Port Mercy,Coldwell,kill | scan outfits | waypoint,110000
+BSG Colonial Vault Nine Plans,Investigacion colonial: los planos Vault Nine,data/vault_nine.txt,88,vault_nine,Colonial,landing,True,False,Port Mercy,Caprica (BSG),,stopover,100000
+BSG Cylon Vault Nine Plans,Investigacion Cylon - Los planes Vault Nine,data/vault_nine.txt,197,vault_nine,Cylon,landing,True,False,Port Mercy,Cylon Bastion,,stopover,100000
+BSG wayfarer stores review 0,BSG wayfarer stores review 0,data/war_logistics.txt,4,war_logistics,Común,landing,True,True,,,,,
+BSG wayfarer stores review 1,BSG wayfarer stores review 1,data/war_logistics.txt,19,war_logistics,Común,landing,True,True,,,,,
+BSG wayfarer stores review 2,BSG wayfarer stores review 2,data/war_logistics.txt,34,war_logistics,Común,landing,True,True,,,,,
+BSG wayfarer stores review 3,BSG wayfarer stores review 3,data/war_logistics.txt,49,war_logistics,Común,landing,True,True,,,,,
+BSG wayfarer enemy reserves review 0,BSG wayfarer enemy reserves review 0,data/war_logistics.txt,67,war_logistics,Común,landing,True,True,,,,,
+BSG wayfarer enemy reserves review 1,BSG wayfarer enemy reserves review 1,data/war_logistics.txt,82,war_logistics,Común,landing,True,True,,,,,
+BSG wayfarer enemy reserves review 2,BSG wayfarer enemy reserves review 2,data/war_logistics.txt,97,war_logistics,Común,landing,True,True,,,,,
+BSG wayfarer enemy reserves review 3,BSG wayfarer enemy reserves review 3,data/war_logistics.txt,112,war_logistics,Común,landing,True,True,,,,,
+BSG wayfarer Development 0 Visual Sync,BSG wayfarer Development 0 Visual Sync,data/war_logistics.txt,134,war_logistics,Común,landing,True,True,,,,,
+BSG wayfarer Development 1 Visual Sync,BSG wayfarer Development 1 Visual Sync,data/war_logistics.txt,155,war_logistics,Común,landing,True,True,,,,,
+BSG wayfarer Development 2 Visual Sync,BSG wayfarer Development 2 Visual Sync,data/war_logistics.txt,176,war_logistics,Común,landing,True,True,,,,,
+BSG wayfarer Development 3 Visual Sync,BSG wayfarer Development 3 Visual Sync,data/war_logistics.txt,197,war_logistics,Común,landing,True,True,,,,,
+BSG Colonial wayfarer Commission 0,BSG Colonial wayfarer Commission 0,data/war_logistics.txt,214,war_logistics,Colonial,landing,True,True,,,,,
+BSG Colonial wayfarer Commission 1,BSG Colonial wayfarer Commission 1,data/war_logistics.txt,240,war_logistics,Colonial,landing,True,True,,,,,
+BSG Colonial wayfarer Commission 2,BSG Colonial wayfarer Commission 2,data/war_logistics.txt,266,war_logistics,Colonial,landing,True,True,,,,,
+BSG Colonial wayfarer Supply 6,Wayfarer Anchorage: entrega de 6 toneladas de suministros,data/war_logistics.txt,295,war_logistics,Colonial,job,True,False,Caprica (BSG),Wayfarer Anchorage,,cargo,35000
+BSG Colonial wayfarer Supply 40,Wayfarer Anchorage: entrega de 40 toneladas de suministros,data/war_logistics.txt,355,war_logistics,Colonial,job,True,False,Caprica (BSG),Wayfarer Anchorage,,cargo,140000
+BSG Colonial wayfarer Reconstruction,Wayfarer Anchorage - Reconstruir un anillo de estacion,data/war_logistics.txt,415,war_logistics,Colonial,job,True,False,Caprica (BSG),Wayfarer Anchorage,,cargo,
+BSG Colonial wayfarer Convoy Raid,Wayfarer Hollow - Interdiccion del tren de suministros,data/war_logistics.txt,460,war_logistics,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,110000
+BSG Cylon wayfarer Commission 0,BSG Cylon wayfarer Commission 0,data/war_logistics.txt,741,war_logistics,Cylon,landing,True,True,,,,,
+BSG Cylon wayfarer Commission 1,BSG Cylon wayfarer Commission 1,data/war_logistics.txt,767,war_logistics,Cylon,landing,True,True,,,,,
+BSG Cylon wayfarer Commission 2,BSG Cylon wayfarer Commission 2,data/war_logistics.txt,793,war_logistics,Cylon,landing,True,True,,,,,
+BSG Cylon wayfarer Supply 6,Wayfarer Anchorage: entrega de 6 toneladas de suministros,data/war_logistics.txt,822,war_logistics,Cylon,job,True,False,Cylon Bastion,Wayfarer Anchorage,,cargo,35000
+BSG Cylon wayfarer Supply 40,Wayfarer Anchorage: entrega de 40 toneladas de suministros,data/war_logistics.txt,882,war_logistics,Cylon,job,True,False,Cylon Bastion,Wayfarer Anchorage,,cargo,140000
+BSG Cylon wayfarer Reconstruction,Wayfarer Anchorage - Reconstruir un anillo de estacion,data/war_logistics.txt,942,war_logistics,Cylon,job,True,False,Cylon Bastion,Wayfarer Anchorage,,cargo,
+BSG Cylon wayfarer Convoy Raid,Wayfarer Hollow - Interdiccion del tren de suministros,data/war_logistics.txt,987,war_logistics,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,110000
+BSG lantern stores review 0,BSG lantern stores review 0,data/war_logistics.txt,1271,war_logistics,Común,landing,True,True,,,,,
+BSG lantern stores review 1,BSG lantern stores review 1,data/war_logistics.txt,1286,war_logistics,Común,landing,True,True,,,,,
+BSG lantern stores review 2,BSG lantern stores review 2,data/war_logistics.txt,1301,war_logistics,Común,landing,True,True,,,,,
+BSG lantern stores review 3,BSG lantern stores review 3,data/war_logistics.txt,1316,war_logistics,Común,landing,True,True,,,,,
+BSG lantern enemy reserves review 0,BSG lantern enemy reserves review 0,data/war_logistics.txt,1334,war_logistics,Común,landing,True,True,,,,,
+BSG lantern enemy reserves review 1,BSG lantern enemy reserves review 1,data/war_logistics.txt,1349,war_logistics,Común,landing,True,True,,,,,
+BSG lantern enemy reserves review 2,BSG lantern enemy reserves review 2,data/war_logistics.txt,1364,war_logistics,Común,landing,True,True,,,,,
+BSG lantern enemy reserves review 3,BSG lantern enemy reserves review 3,data/war_logistics.txt,1379,war_logistics,Común,landing,True,True,,,,,
+BSG lantern Development 0 Visual Sync,BSG lantern Development 0 Visual Sync,data/war_logistics.txt,1401,war_logistics,Común,landing,True,True,,,,,
+BSG lantern Development 1 Visual Sync,BSG lantern Development 1 Visual Sync,data/war_logistics.txt,1422,war_logistics,Común,landing,True,True,,,,,
+BSG lantern Development 2 Visual Sync,BSG lantern Development 2 Visual Sync,data/war_logistics.txt,1443,war_logistics,Común,landing,True,True,,,,,
+BSG lantern Development 3 Visual Sync,BSG lantern Development 3 Visual Sync,data/war_logistics.txt,1464,war_logistics,Común,landing,True,True,,,,,
+BSG Colonial lantern Commission 0,BSG Colonial lantern Commission 0,data/war_logistics.txt,1481,war_logistics,Colonial,landing,True,True,,,,,
+BSG Colonial lantern Commission 1,BSG Colonial lantern Commission 1,data/war_logistics.txt,1507,war_logistics,Colonial,landing,True,True,,,,,
+BSG Colonial lantern Commission 2,BSG Colonial lantern Commission 2,data/war_logistics.txt,1533,war_logistics,Colonial,landing,True,True,,,,,
+BSG Colonial lantern Supply 6,Lantern Anchorage: entrega de 6 toneladas de suministros,data/war_logistics.txt,1562,war_logistics,Colonial,job,True,False,Caprica (BSG),Lantern Anchorage,,cargo,35000
+BSG Colonial lantern Supply 40,Lantern Anchorage: entrega de 40 toneladas de suministros,data/war_logistics.txt,1622,war_logistics,Colonial,job,True,False,Caprica (BSG),Lantern Anchorage,,cargo,140000
+BSG Colonial lantern Reconstruction,Lantern Anchorage - Reconstruir un anillo de estacion,data/war_logistics.txt,1682,war_logistics,Colonial,job,True,False,Caprica (BSG),Lantern Anchorage,,cargo,
+BSG Colonial lantern Convoy Raid,Lantern Reach - Interdiccion del tren de suministros,data/war_logistics.txt,1727,war_logistics,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,110000
+BSG Cylon lantern Commission 0,BSG Cylon lantern Commission 0,data/war_logistics.txt,2008,war_logistics,Cylon,landing,True,True,,,,,
+BSG Cylon lantern Commission 1,BSG Cylon lantern Commission 1,data/war_logistics.txt,2034,war_logistics,Cylon,landing,True,True,,,,,
+BSG Cylon lantern Commission 2,BSG Cylon lantern Commission 2,data/war_logistics.txt,2060,war_logistics,Cylon,landing,True,True,,,,,
+BSG Cylon lantern Supply 6,Lantern Anchorage: entrega de 6 toneladas de suministros,data/war_logistics.txt,2089,war_logistics,Cylon,job,True,False,Cylon Bastion,Lantern Anchorage,,cargo,35000
+BSG Cylon lantern Supply 40,Lantern Anchorage: entrega de 40 toneladas de suministros,data/war_logistics.txt,2149,war_logistics,Cylon,job,True,False,Cylon Bastion,Lantern Anchorage,,cargo,140000
+BSG Cylon lantern Reconstruction,Lantern Anchorage - Reconstruir un anillo de estacion,data/war_logistics.txt,2209,war_logistics,Cylon,job,True,False,Cylon Bastion,Lantern Anchorage,,cargo,
+BSG Cylon lantern Convoy Raid,Lantern Reach - Interdiccion del tren de suministros,data/war_logistics.txt,2254,war_logistics,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,110000
+BSG Colonial Logistics Charter,Logistica de guerra: el libro mayor detras de las armas,data/war_logistics.txt,2535,war_logistics,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,,
+BSG Colonial Logistics Desk,Logistica de guerra - Libro mayor actual,data/war_logistics.txt,2583,war_logistics,Colonial,spaceport,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,,
+BSG Colonial Logistics Lantern Recapture,Lantern Reach - Reabrir el corredor,data/war_logistics.txt,2607,war_logistics,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,160000
+BSG Cylon Logistics Charter,Logistica de guerra: el libro mayor detras de las armas,data/war_logistics.txt,2855,war_logistics,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,,
+BSG Cylon Logistics Desk,Logistica de guerra - Libro mayor actual,data/war_logistics.txt,2903,war_logistics,Cylon,spaceport,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,,
+BSG Cylon Logistics Lantern Recapture,Lantern Reach - Reabrir el corredor,data/war_logistics.txt,2927,war_logistics,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,160000
+BSG Colonial Wayfarer 01 Recovery,Wayfarer: un lugar al que regresar,data/wayfarer_operations.txt,1,wayfarer_operations,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Wayfarer Hollow,board | save | waypoint,110000
+BSG Colonial Wayfarer Build workshop,Wayfarer - Construye el taller,data/wayfarer_operations.txt,282,wayfarer_operations,Colonial,job,True,False,Caprica (BSG),Wayfarer Anchorage,,cargo,
+BSG Colonial Wayfarer Build dock,Caminante: construye el dique seco,data/wayfarer_operations.txt,333,wayfarer_operations,Colonial,job,True,False,Caprica (BSG),Wayfarer Anchorage,,cargo,
+BSG Colonial Wayfarer Build lab,Wayfarer - Construye el laboratorio,data/wayfarer_operations.txt,386,wayfarer_operations,Colonial,job,True,False,Caprica (BSG),Wayfarer Anchorage,,cargo,
+BSG Colonial Wayfarer Build security,Wayfarer: construye la red de defensa,data/wayfarer_operations.txt,440,wayfarer_operations,Colonial,job,True,False,Caprica (BSG),Wayfarer Anchorage,,cargo,
+BSG Colonial Wayfarer Research lattice,Caminante - Investigacion - Entramado de escudos,data/wayfarer_operations.txt,493,wayfarer_operations,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,save | scan outfits | waypoint,
+BSG Colonial Wayfarer Research vector,Wayfarer - Investigacion - Vector Direccion,data/wayfarer_operations.txt,757,wayfarer_operations,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Lantern Reach,board | save | waypoint,
+BSG Colonial Wayfarer Operations,Wayfarer: una llave propia,data/wayfarer_operations.txt,1020,wayfarer_operations,Colonial,spaceport,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Wayfarer Defense,Wayfarer: la puerta que construimos,data/wayfarer_operations.txt,1301,wayfarer_operations,Colonial,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,200000
+BSG Colonial Wayfarer Repair,Wayfarer: una puerta se puede reparar,data/wayfarer_operations.txt,1625,wayfarer_operations,Colonial,landing,True,False,Caprica (BSG),Wayfarer Anchorage,,accompany | save,
+BSG Colonial Wayfarer Aftermath,Wayfarer - Las luces dejadas encendidas,data/wayfarer_operations.txt,1875,wayfarer_operations,Colonial,landing,True,False,Wayfarer Anchorage,,,,
+BSG Colonial Wayfarer Patrol,Wayfarer: mantenga el acceso despejado,data/wayfarer_operations.txt,1922,wayfarer_operations,Colonial,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,110000
+BSG Cylon Wayfarer 01 Recovery,Wayfarer: un lugar al que regresar,data/wayfarer_operations.txt,2177,wayfarer_operations,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Wayfarer Hollow,board | save | waypoint,110000
+BSG Cylon Wayfarer Build workshop,Wayfarer - Construye el taller,data/wayfarer_operations.txt,2458,wayfarer_operations,Cylon,job,True,False,Cylon Bastion,Wayfarer Anchorage,,cargo,
+BSG Cylon Wayfarer Build dock,Caminante: construye el dique seco,data/wayfarer_operations.txt,2509,wayfarer_operations,Cylon,job,True,False,Cylon Bastion,Wayfarer Anchorage,,cargo,
+BSG Cylon Wayfarer Build lab,Wayfarer - Construye el laboratorio,data/wayfarer_operations.txt,2562,wayfarer_operations,Cylon,job,True,False,Cylon Bastion,Wayfarer Anchorage,,cargo,
+BSG Cylon Wayfarer Build security,Wayfarer: construye la red de defensa,data/wayfarer_operations.txt,2616,wayfarer_operations,Cylon,job,True,False,Cylon Bastion,Wayfarer Anchorage,,cargo,
+BSG Cylon Wayfarer Research lattice,Caminante - Investigacion - Entramado de escudos,data/wayfarer_operations.txt,2669,wayfarer_operations,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Ragnar Belt,save | scan outfits | waypoint,
+BSG Cylon Wayfarer Research vector,Wayfarer - Investigacion - Vector Direccion,data/wayfarer_operations.txt,2933,wayfarer_operations,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,Lantern Reach,board | save | waypoint,
+BSG Cylon Wayfarer Operations,Wayfarer: una llave propia,data/wayfarer_operations.txt,3196,wayfarer_operations,Cylon,spaceport,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Wayfarer Defense,Wayfarer: la puerta que construimos,data/wayfarer_operations.txt,3477,wayfarer_operations,Cylon,landing,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,200000
+BSG Cylon Wayfarer Repair,Wayfarer: una puerta se puede reparar,data/wayfarer_operations.txt,3801,wayfarer_operations,Cylon,landing,True,False,Cylon Bastion,Wayfarer Anchorage,,accompany | save,
+BSG Cylon Wayfarer Aftermath,Wayfarer - Las luces dejadas encendidas,data/wayfarer_operations.txt,4051,wayfarer_operations,Cylon,landing,True,False,Wayfarer Anchorage,,,,
+BSG Cylon Wayfarer Patrol,Wayfarer: mantenga el acceso despejado,data/wayfarer_operations.txt,4098,wayfarer_operations,Cylon,job,True,False,Wayfarer Anchorage,Wayfarer Anchorage,,kill,110000
+BSG14 Colonial Line Assignment,Hangar - Comision de linea,data/zz_cyrannus_commissions14.txt,1,zz_cyrannus_commissions14,Colonial,landing,True,True,Caprica (BSG),Caprica (BSG),,,
+BSG14 Colonial Escort Upgrade 1,Hangar - Modernizacion de escolta,data/zz_cyrannus_commissions14.txt,70,zz_cyrannus_commissions14,Colonial,landing,True,True,Caprica (BSG),Caprica (BSG),,,
+BSG14 Colonial Escort Upgrade 2,Hangar - Modernizacion de escolta,data/zz_cyrannus_commissions14.txt,109,zz_cyrannus_commissions14,Colonial,landing,True,True,Caprica (BSG),Caprica (BSG),,,
+BSG14 Colonial Escort Upgrade 3,Hangar - Modernizacion de escolta,data/zz_cyrannus_commissions14.txt,148,zz_cyrannus_commissions14,Colonial,landing,True,True,Caprica (BSG),Caprica (BSG),,,
+BSG14 Colonial Escort Upgrade 4,Hangar - Modernizacion de escolta,data/zz_cyrannus_commissions14.txt,188,zz_cyrannus_commissions14,Colonial,landing,True,True,Caprica (BSG),Caprica (BSG),,,
+BSG14 Colonial Line Upgrade 1,Hangar - Modernizacion de linea,data/zz_cyrannus_commissions14.txt,228,zz_cyrannus_commissions14,Colonial,landing,True,True,Caprica (BSG),Caprica (BSG),,,
+BSG14 Colonial Line Upgrade 2,Hangar - Modernizacion de linea,data/zz_cyrannus_commissions14.txt,265,zz_cyrannus_commissions14,Colonial,landing,True,True,Caprica (BSG),Caprica (BSG),,,
+BSG14 Colonial Line Upgrade 3,Hangar - Modernizacion de linea,data/zz_cyrannus_commissions14.txt,302,zz_cyrannus_commissions14,Colonial,landing,True,True,Caprica (BSG),Caprica (BSG),,,
+BSG14 Colonial Line Upgrade 4,Hangar - Modernizacion de linea,data/zz_cyrannus_commissions14.txt,340,zz_cyrannus_commissions14,Colonial,landing,True,True,Caprica (BSG),Caprica (BSG),,,
+BSG14 Cylon Line Assignment,Hangar - Comision de linea,data/zz_cyrannus_commissions14.txt,378,zz_cyrannus_commissions14,Cylon,landing,True,True,Cylon Bastion,Cylon Bastion,,,
+BSG14 Cylon Escort Upgrade 1,Hangar - Modernizacion de escolta,data/zz_cyrannus_commissions14.txt,447,zz_cyrannus_commissions14,Cylon,landing,True,True,Cylon Bastion,Cylon Bastion,,,
+BSG14 Cylon Escort Upgrade 2,Hangar - Modernizacion de escolta,data/zz_cyrannus_commissions14.txt,486,zz_cyrannus_commissions14,Cylon,landing,True,True,Cylon Bastion,Cylon Bastion,,,
+BSG14 Cylon Escort Upgrade 3,Hangar - Modernizacion de escolta,data/zz_cyrannus_commissions14.txt,525,zz_cyrannus_commissions14,Cylon,landing,True,True,Cylon Bastion,Cylon Bastion,,,
+BSG14 Cylon Escort Upgrade 4,Hangar - Modernizacion de escolta,data/zz_cyrannus_commissions14.txt,565,zz_cyrannus_commissions14,Cylon,landing,True,True,Cylon Bastion,Cylon Bastion,,,
+BSG14 Cylon Line Upgrade 1,Hangar - Modernizacion de linea,data/zz_cyrannus_commissions14.txt,605,zz_cyrannus_commissions14,Cylon,landing,True,True,Cylon Bastion,Cylon Bastion,,,
+BSG14 Cylon Line Upgrade 2,Hangar - Modernizacion de linea,data/zz_cyrannus_commissions14.txt,642,zz_cyrannus_commissions14,Cylon,landing,True,True,Cylon Bastion,Cylon Bastion,,,
+BSG14 Cylon Line Upgrade 3,Hangar - Modernizacion de linea,data/zz_cyrannus_commissions14.txt,679,zz_cyrannus_commissions14,Cylon,landing,True,True,Cylon Bastion,Cylon Bastion,,,
+BSG14 Cylon Line Upgrade 4,Hangar - Modernizacion de linea,data/zz_cyrannus_commissions14.txt,717,zz_cyrannus_commissions14,Cylon,landing,True,True,Cylon Bastion,Cylon Bastion,,,
+BSG15 Colonial Veteran Upgrade 1,Hangar - Modernizacion veterana,data/zz_cyrannus_commissions14.txt,755,zz_cyrannus_commissions14,Colonial,landing,True,True,Picon Orbital Yards,Picon Orbital Yards,,,
+BSG15 Colonial Veteran Upgrade 2,Hangar - Modernizacion veterana,data/zz_cyrannus_commissions14.txt,794,zz_cyrannus_commissions14,Colonial,landing,True,True,Picon Orbital Yards,Picon Orbital Yards,,,
+BSG15 Cylon Veteran Upgrade 1,Hangar - Modernizacion veterana,data/zz_cyrannus_commissions14.txt,834,zz_cyrannus_commissions14,Cylon,landing,True,True,Bastion Service Array,Bastion Service Array,,,
+BSG15 Cylon Veteran Upgrade 2,Hangar - Modernizacion veterana,data/zz_cyrannus_commissions14.txt,873,zz_cyrannus_commissions14,Cylon,landing,True,True,Bastion Service Array,Bastion Service Array,,,
+BSG10 Colonial Ragnar Commission,El turno que no termino,data/zz_cyrannus_continuity10.txt,1,zz_cyrannus_continuity10,Colonial,landing,True,False,Picon Orbital Yards,Forgewater Anchorage,Ragnar Belt,assist | cargo | save | waypoint,72000
+BSG10 Colonial Hera Commission,La cuenta de cada gota,data/zz_cyrannus_continuity10.txt,69,zz_cyrannus_continuity10,Colonial,landing,True,False,Tethys Ice Anchorage,Tethys Ice Anchorage,Umbral de Hera,save | scan cargo | waypoint,51000
+BSG10 Cylon Ragnar Commission,El inventario compartido,data/zz_cyrannus_continuity10.txt,138,zz_cyrannus_continuity10,Cylon,landing,True,False,Vector Quarry Anchorage,Bastion Service Array,,accompany | save,68000
+BSG10 Cylon Hera Commission,Una refineria dos memorias,data/zz_cyrannus_continuity10.txt,202,zz_cyrannus_continuity10,Cylon,landing,True,False,Foundry Road Anchorage,Ash Refinery Anchorage,,passengers | stopover,49000
+BSG10 Colonial Ledger 1,Los libros abiertos,data/zz_cyrannus_continuity10.txt,263,zz_cyrannus_continuity10,Colonial,landing,True,False,Forgewater Anchorage,Picon Orbital Yards,,accompany | save | stopover,78000
+BSG10 Colonial Ledger 2,Un dique para todos,data/zz_cyrannus_continuity10.txt,342,zz_cyrannus_continuity10,Colonial,landing,True,False,Picon Orbital Yards,Forgewater Anchorage,,cargo | stopover,56000
+BSG10 Cylon Ledger 1,La voz fuera del registro,data/zz_cyrannus_continuity10.txt,380,zz_cyrannus_continuity10,Cylon,landing,True,False,Ash Refinery Anchorage,Bastion Service Array,,assist | save,61000
+BSG10 Cylon Ledger 2,Dos copias una existencia,data/zz_cyrannus_continuity10.txt,459,zz_cyrannus_continuity10,Cylon,landing,True,False,Bastion Service Array,Ash Refinery Anchorage,,save | scan cargo,69000
+BSG10 Colonial Ragnar Maintenance Alternate,Relevo de taller,data/zz_cyrannus_continuity10.txt,529,zz_cyrannus_continuity10,Colonial,job,True,False,Picon Orbital Yards,Forgewater Anchorage,,cargo | passengers | stopover,47000
+BSG10 Colonial Hera Freight Alternate,El agua que llega,data/zz_cyrannus_continuity10.txt,561,zz_cyrannus_continuity10,Colonial,job,True,False,Tethys Ice Anchorage,Harvest Road Anchorage,,accompany | save,57000
+BSG10 Cylon Ragnar Mining Alternate,Inventario de la veta,data/zz_cyrannus_continuity10.txt,595,zz_cyrannus_continuity10,Cylon,job,True,False,Vector Quarry Anchorage,Vector Quarry Anchorage,,save | scan cargo,54000
+BSG10 Cylon Hera Maintenance Alternate,Un turno que recuerda,data/zz_cyrannus_continuity10.txt,632,zz_cyrannus_continuity10,Cylon,job,True,False,Ash Refinery Anchorage,Ash Refinery Anchorage,,assist | save,67000
+BSG12 Colonial Flagship Home,Vigilant,data/zz_cyrannus_flagships12.txt,1,zz_cyrannus_flagships12,Colonial,landing,True,True,,,,,
+BSG12 Colonial Flagship Forward,Vigilant,data/zz_cyrannus_flagships12.txt,101,zz_cyrannus_flagships12,Colonial,landing,True,True,,,,,
+BSG12 Colonial Flagship Service,Vigilant,data/zz_cyrannus_flagships12.txt,201,zz_cyrannus_flagships12,Colonial,landing,True,True,,,,,
+BSG12 Colonial Flagship Evacuation,Vigilant,data/zz_cyrannus_flagships12.txt,292,zz_cyrannus_flagships12,Colonial,landing,True,True,,,,,
+BSG12 Cylon Flagship Home,Axiom,data/zz_cyrannus_flagships12.txt,377,zz_cyrannus_flagships12,Cylon,landing,True,True,,,,,
+BSG12 Cylon Flagship Forward,Axiom,data/zz_cyrannus_flagships12.txt,472,zz_cyrannus_flagships12,Cylon,landing,True,True,,,,,
+BSG12 Cylon Flagship Service,Axiom,data/zz_cyrannus_flagships12.txt,567,zz_cyrannus_flagships12,Cylon,landing,True,True,,,,,
+BSG16 Colonial Veteran 1,Las horas que faltan,data/zz_cyrannus_licenses16.txt,1,zz_cyrannus_licenses16,Colonial,landing,True,False,Picon Orbital Yards,Forgewater Anchorage,Forgewater,assist | save | waypoint,18000
+BSG16 Colonial Veteran 2,El derecho a volver,data/zz_cyrannus_licenses16.txt,40,zz_cyrannus_licenses16,Colonial,landing,True,False,Forgewater Anchorage,Picon Orbital Yards,Forgewater,save | scan outfits | waypoint,24000
+BSG16 Colonial Escort 1,El ultimo turno de Aurora,data/zz_cyrannus_licenses16.txt,82,zz_cyrannus_licenses16,Colonial,landing,True,False,Caprica (BSG),Forgewater Anchorage,Forgewater,assist | cargo | save | waypoint,36000
+BSG16 Colonial Escort 2,El manifiesto de Leda,data/zz_cyrannus_licenses16.txt,122,zz_cyrannus_licenses16,Colonial,landing,True,False,Forgewater Anchorage,Caprica (BSG),Forgewater,save | scan cargo | waypoint,28000
+BSG16 Colonial Escort 3,El consejo del hielo,data/zz_cyrannus_licenses16.txt,167,zz_cyrannus_licenses16,Colonial,landing,True,False,Caprica (BSG),Tethys Ice Anchorage,,passengers | stopover,42000
+BSG16 Colonial Escort 4,El agua y la palabra,data/zz_cyrannus_licenses16.txt,205,zz_cyrannus_licenses16,Colonial,landing,True,False,Tethys Ice Anchorage,Forgewater Anchorage,,accompany | save,66000
+BSG16 Colonial Line 1,El dique sin reservas,data/zz_cyrannus_licenses16.txt,259,zz_cyrannus_licenses16,Colonial,landing,True,False,Caprica (BSG),Forgewater Anchorage,Ragnar Belt,waypoint,52000
+BSG16 Colonial Line 2,El peso de una promesa,data/zz_cyrannus_licenses16.txt,294,zz_cyrannus_licenses16,Colonial,landing,True,False,Forgewater Anchorage,Tethys Ice Anchorage,,accompany | cargo | save,58000
+BSG16 Colonial Line 3,La voz del dique,data/zz_cyrannus_licenses16.txt,332,zz_cyrannus_licenses16,Colonial,landing,True,False,Tethys Ice Anchorage,Caprica (BSG),Tethys Ice,assist | passengers | save | stopover | waypoint,76000
+BSG16 Colonial Line 4,El acta de los dos muelles,data/zz_cyrannus_licenses16.txt,376,zz_cyrannus_licenses16,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),Forgewater | Tethys Ice,assist | save | scan cargo | waypoint,96000
+BSG16 Colonial Certificate light,BSG16 Colonial Certificate light,data/zz_cyrannus_licenses16.txt,477,zz_cyrannus_licenses16,Colonial,landing,True,True,,,,,
+BSG16 Colonial Certificate veteran,BSG16 Colonial Certificate veteran,data/zz_cyrannus_licenses16.txt,491,zz_cyrannus_licenses16,Colonial,landing,True,True,,,,,
+BSG16 Colonial Certificate escort,BSG16 Colonial Certificate escort,data/zz_cyrannus_licenses16.txt,505,zz_cyrannus_licenses16,Colonial,landing,True,True,,,,,
+BSG16 Colonial Certificate line,BSG16 Colonial Certificate line,data/zz_cyrannus_licenses16.txt,519,zz_cyrannus_licenses16,Colonial,landing,True,True,,,,,
+BSG16 Colonial Certificate veteran base,BSG16 Colonial Certificate veteran base,data/zz_cyrannus_licenses16.txt,533,zz_cyrannus_licenses16,Colonial,landing,True,True,,,,,
+BSG16 Cylon Veteran 1,Dos memorias de un vuelo,data/zz_cyrannus_licenses16.txt,547,zz_cyrannus_licenses16,Cylon,landing,True,False,Bastion Service Array,Vector Quarry Anchorage,Vector Quarry,save | scan outfits | waypoint,18000
+BSG16 Cylon Veteran 2,Una copia no es una voz,data/zz_cyrannus_licenses16.txt,588,zz_cyrannus_licenses16,Cylon,landing,True,False,Vector Quarry Anchorage,Bastion Service Array,,accompany | save,24000
+BSG16 Cylon Escort 1,La unidad que no respondia,data/zz_cyrannus_licenses16.txt,625,zz_cyrannus_licenses16,Cylon,landing,True,False,Cylon Bastion,Vector Quarry Anchorage,Murmur Shelf | Vector Quarry,save | waypoint,36000
+BSG16 Cylon Escort 2,El inventario de las tres copias,data/zz_cyrannus_licenses16.txt,677,zz_cyrannus_licenses16,Cylon,landing,True,False,Vector Quarry Anchorage,Cylon Bastion,Vector Quarry | Ash Refinery,save | scan cargo | waypoint,28000
+BSG16 Cylon Escort 3,La custodia de Eir,data/zz_cyrannus_licenses16.txt,733,zz_cyrannus_licenses16,Cylon,landing,True,False,Cylon Bastion,Ash Refinery Anchorage,,passengers | stopover,42000
+BSG16 Cylon Escort 4,La memoria de Delta,data/zz_cyrannus_licenses16.txt,768,zz_cyrannus_licenses16,Cylon,landing,True,False,Ash Refinery Anchorage,Cylon Bastion,Ash Refinery,assist | save | waypoint,66000
+BSG16 Cylon Line 1,El registro de los ausentes,data/zz_cyrannus_licenses16.txt,825,zz_cyrannus_licenses16,Cylon,landing,True,False,Cylon Bastion,Vector Quarry Anchorage,,accompany | save,52000
+BSG16 Cylon Line 2,El turno no contabilizado,data/zz_cyrannus_licenses16.txt,861,zz_cyrannus_licenses16,Cylon,landing,True,False,Vector Quarry Anchorage,Ash Refinery Anchorage,Ash Refinery,assist | cargo | save | waypoint,58000
+BSG16 Cylon Line 3,El testimonio de tres talleres,data/zz_cyrannus_licenses16.txt,902,zz_cyrannus_licenses16,Cylon,landing,True,False,Ash Refinery Anchorage,Cylon Bastion,,passengers | stopover,76000
+BSG16 Cylon Line 4,Ninguna copia sobra,data/zz_cyrannus_licenses16.txt,939,zz_cyrannus_licenses16,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,Vector Quarry | Ash Refinery,assist | save | scan outfits | waypoint,96000
+BSG16 Cylon Certificate light,BSG16 Cylon Certificate light,data/zz_cyrannus_licenses16.txt,1034,zz_cyrannus_licenses16,Cylon,landing,True,True,,,,,
+BSG16 Cylon Certificate veteran,BSG16 Cylon Certificate veteran,data/zz_cyrannus_licenses16.txt,1048,zz_cyrannus_licenses16,Cylon,landing,True,True,,,,,
+BSG16 Cylon Certificate escort,BSG16 Cylon Certificate escort,data/zz_cyrannus_licenses16.txt,1062,zz_cyrannus_licenses16,Cylon,landing,True,True,,,,,
+BSG16 Cylon Certificate line,BSG16 Cylon Certificate line,data/zz_cyrannus_licenses16.txt,1076,zz_cyrannus_licenses16,Cylon,landing,True,True,,,,,
+BSG16 Cylon Certificate veteran base,BSG16 Cylon Certificate veteran base,data/zz_cyrannus_licenses16.txt,1090,zz_cyrannus_licenses16,Cylon,landing,True,True,,,,,
+BSG16 Test Licenses,BSG16 Test Licenses,data/zz_cyrannus_licenses16.txt,1104,zz_cyrannus_licenses16,Común,landing,True,True,,,,,
+BSG LW063 Civil Contract 01,Contrato civil: Alimentos frescos,data/zz_cyrannus_living_war063_ports.txt,1,zz_cyrannus_living_war063_ports,Común,job,True,False,Demeter Reach Anchorage,Sable Mill Anchorage,,cargo,18000
+BSG LW063 Civil Contract 02,Contrato civil: Productos pesqueros,data/zz_cyrannus_living_war063_ports.txt,19,zz_cyrannus_living_war063_ports,Común,job,True,False,Pelagos Anchorage,Harvest Road Anchorage,,cargo,18000
+BSG LW063 Civil Contract 03,Contrato civil: Semillas agricolas,data/zz_cyrannus_living_war063_ports.txt,37,zz_cyrannus_living_war063_ports,Común,job,True,False,Alecto Fields Anchorage,Demeter Reach Anchorage,,cargo,18000
+BSG LW063 Civil Contract 04,Contrato civil: Herramientas de taller,data/zz_cyrannus_living_war063_ports.txt,55,zz_cyrannus_living_war063_ports,Común,job,True,False,Sable Mill Anchorage,Forgewater Anchorage,,cargo,18000
+BSG LW063 Civil Contract 05,Contrato civil: Agua potable,data/zz_cyrannus_living_war063_ports.txt,73,zz_cyrannus_living_war063_ports,Común,job,True,False,Tethys Ice Anchorage,Demeter Reach Anchorage,,cargo,18000
+BSG LW063 Civil Contract 06,Contrato civil: Muestras geologicas,data/zz_cyrannus_living_war063_ports.txt,91,zz_cyrannus_living_war063_ports,Común,job,True,False,Silent Meridian Anchorage,Asterion Rim Anchorage,,cargo,18000
+BSG LW063 Civil Contract 07,Contrato civil: Mercancias comerciales,data/zz_cyrannus_living_war063_ports.txt,109,zz_cyrannus_living_war063_ports,Común,job,True,False,Harvest Road Anchorage,Pelagos Anchorage,,cargo,18000
+BSG LW063 Civil Contract 08,Contrato civil: Muestras minerales,data/zz_cyrannus_living_war063_ports.txt,127,zz_cyrannus_living_war063_ports,Común,job,True,False,Kestrel Basin Anchorage,Sable Mill Anchorage,,cargo,18000
+BSG LW063 Civil Contract 09,Contrato civil: Filtros de refineria,data/zz_cyrannus_living_war063_ports.txt,145,zz_cyrannus_living_war063_ports,Común,job,True,False,Tylium Steps Anchorage,Forgewater Anchorage,,cargo,18000
+BSG LW063 Civil Contract 10,Contrato civil: Recambios civiles,data/zz_cyrannus_living_war063_ports.txt,163,zz_cyrannus_living_war063_ports,Común,job,True,False,Forgewater Anchorage,Tylium Steps Anchorage,,cargo,18000
+BSG LW063 Civil Contract 11,Contrato civil: Instrumentos cientificos,data/zz_cyrannus_living_war063_ports.txt,181,zz_cyrannus_living_war063_ports,Común,job,True,False,Asterion Rim Anchorage,Unlit Archive Anchorage,,cargo,18000
+BSG LW063 Civil Contract 12,Contrato civil: Copias de archivos,data/zz_cyrannus_living_war063_ports.txt,199,zz_cyrannus_living_war063_ports,Común,job,True,False,Unlit Archive Anchorage,Asterion Rim Anchorage,,cargo,18000
+BSG LW063 Civil Contract 13,Contrato civil: Mercancias comerciales,data/zz_cyrannus_living_war063_ports.txt,217,zz_cyrannus_living_war063_ports,Común,job,True,False,Ferrum Relay Anchorage,Last Lantern Anchorage,,cargo,18000
+BSG LW063 Civil Contract 14,Contrato civil: Alimentos conservados,data/zz_cyrannus_living_war063_ports.txt,235,zz_cyrannus_living_war063_ports,Común,job,True,False,Red Silo Anchorage,Last Lantern Anchorage,,cargo,18000
+BSG LW063 Civil Contract 15,Contrato civil: Muestras minerales,data/zz_cyrannus_living_war063_ports.txt,253,zz_cyrannus_living_war063_ports,Común,job,True,False,Vector Quarry Anchorage,Foundry Road Anchorage,,cargo,18000
+BSG LW063 Civil Contract 16,Contrato civil: Filtros industriales,data/zz_cyrannus_living_war063_ports.txt,271,zz_cyrannus_living_war063_ports,Común,job,True,False,Ash Refinery Anchorage,Foundry Road Anchorage,,cargo,18000
+BSG LW063 Civil Contract 17,Contrato civil: Copias de archivos,data/zz_cyrannus_living_war063_ports.txt,289,zz_cyrannus_living_war063_ports,Común,job,True,False,Broken Halo Anchorage,Dark Sound Anchorage,,cargo,18000
+BSG LW063 Civil Contract 18,Contrato civil: Muestras geologicas,data/zz_cyrannus_living_war063_ports.txt,307,zz_cyrannus_living_war063_ports,Común,job,True,False,Nocturne Well Anchorage,Foundry Road Anchorage,,cargo,18000
+BSG LW063 Civil Contract 19,Contrato civil: Herramientas civiles,data/zz_cyrannus_living_war063_ports.txt,325,zz_cyrannus_living_war063_ports,Común,job,True,False,Foundry Road Anchorage,Obsidian Works Anchorage,,cargo,18000
+BSG LW063 Civil Contract 20,Contrato civil: Agua potable,data/zz_cyrannus_living_war063_ports.txt,343,zz_cyrannus_living_war063_ports,Común,job,True,False,Cold Crucible Anchorage,Red Silo Anchorage,,cargo,18000
+BSG LW063 Civil Contract 21,Contrato civil: Muestras minerales,data/zz_cyrannus_living_war063_ports.txt,361,zz_cyrannus_living_war063_ports,Común,job,True,False,Murmur Shelf Anchorage,Foundry Road Anchorage,,cargo,18000
+BSG LW063 Civil Contract 22,Contrato civil: Recambios civiles,data/zz_cyrannus_living_war063_ports.txt,379,zz_cyrannus_living_war063_ports,Común,job,True,False,Obsidian Works Anchorage,Ash Refinery Anchorage,,cargo,18000
+BSG LW063 Civil Contract 23,Contrato civil: Provisiones,data/zz_cyrannus_living_war063_ports.txt,397,zz_cyrannus_living_war063_ports,Común,job,True,False,Last Lantern Anchorage,Ferrum Relay Anchorage,,cargo,18000
+BSG LW063 Civil Contract 24,Contrato civil: Registros cientificos,data/zz_cyrannus_living_war063_ports.txt,415,zz_cyrannus_living_war063_ports,Común,job,True,False,Dark Sound Anchorage,Broken Halo Anchorage,,cargo,18000
+BSG LW063 Civil Contract 25,Contrato civil: Pasajeros,data/zz_cyrannus_living_war063_ports.txt,433,zz_cyrannus_living_war063_ports,Común,job,True,False,Caprica Highport,Virgon Transit Hub,,passengers,16000
+BSG LW063 Civil Contract 26,Contrato civil: Recambios civiles,data/zz_cyrannus_living_war063_ports.txt,451,zz_cyrannus_living_war063_ports,Común,job,True,False,Picon Orbital Yards,Cyrannus Transfer Terminal,,cargo,18000
+BSG LW063 Civil Contract 27,Contrato civil: Cereales,data/zz_cyrannus_living_war063_ports.txt,469,zz_cyrannus_living_war063_ports,Común,job,True,False,Sagittaron Grain Exchange,Caprica Highport,,cargo,18000
+BSG LW063 Civil Contract 28,Contrato civil: Mercancias comerciales,data/zz_cyrannus_living_war063_ports.txt,487,zz_cyrannus_living_war063_ports,Común,job,True,False,Cyrannus Transfer Terminal,Virgon Transit Hub,,cargo,18000
+BSG LW063 Civil Contract 29,Contrato civil: Pasajeros,data/zz_cyrannus_living_war063_ports.txt,505,zz_cyrannus_living_war063_ports,Común,job,True,False,Virgon Transit Hub,Caprica Highport,,passengers,16000
+BSG LW063 Civil Contract 30,Contrato civil: Muestras minerales,data/zz_cyrannus_living_war063_ports.txt,523,zz_cyrannus_living_war063_ports,Común,job,True,False,Tauron Ore Exchange,Picon Orbital Yards,,cargo,18000
+BSG LW063 Civil Contract 31,Contrato civil: Registros meteorologicos,data/zz_cyrannus_living_war063_ports.txt,541,zz_cyrannus_living_war063_ports,Común,job,True,False,Vigil Listening Post,Cyrannus Transfer Terminal,,cargo,18000
+BSG LW063 Civil Contract 32,Contrato civil: Material reciclable,data/zz_cyrannus_living_war063_ports.txt,559,zz_cyrannus_living_war063_ports,Común,job,True,False,Ragnar Salvage Anchorage,Bastion Service Array,,cargo,18000
+BSG LW063 Civil Contract 33,Contrato civil: Documentacion comercial,data/zz_cyrannus_living_war063_ports.txt,577,zz_cyrannus_living_war063_ports,Común,job,True,False,Armistice Customs Ring,Nexus Logistics Ring,,cargo,18000
+BSG LW063 Civil Contract 34,Contrato civil: Alimentos,data/zz_cyrannus_living_war063_ports.txt,595,zz_cyrannus_living_war063_ports,Común,job,True,False,Hera Convoy Anchorage,Bastion Service Array,,cargo,18000
+BSG LW063 Civil Contract 35,Contrato civil: Herramientas civiles,data/zz_cyrannus_living_war063_ports.txt,613,zz_cyrannus_living_war063_ports,Común,job,True,False,Bastion Service Array,Cinder Repair Platform,,cargo,18000
+BSG LW063 Civil Contract 36,Contrato civil: Mercancias comerciales,data/zz_cyrannus_living_war063_ports.txt,631,zz_cyrannus_living_war063_ports,Común,job,True,False,Nexus Logistics Ring,Foundry Assembly Dock,,cargo,18000
+BSG LW063 Civil Contract 37,Contrato civil: Componentes civiles,data/zz_cyrannus_living_war063_ports.txt,649,zz_cyrannus_living_war063_ports,Común,job,True,False,Foundry Assembly Dock,Cinder Repair Platform,,cargo,18000
+BSG LW063 Civil Contract 38,Contrato civil: Recambios civiles,data/zz_cyrannus_living_war063_ports.txt,667,zz_cyrannus_living_war063_ports,Común,job,True,False,Cinder Repair Platform,Bastion Service Array,,cargo,18000
+BSG LW063 Civil Contract 39,Contrato civil: Filtros de combustible,data/zz_cyrannus_living_war063_ports.txt,685,zz_cyrannus_living_war063_ports,Común,job,True,False,Needle Fuel Exchange,Coldwell Ore Siding,,cargo,18000
+BSG LW063 Civil Contract 40,Contrato civil: Suministros medicos,data/zz_cyrannus_living_war063_ports.txt,703,zz_cyrannus_living_war063_ports,Común,job,True,False,Mercy Cooperative Dock,Needle Fuel Exchange,,cargo,18000
+BSG LW063 Civil Contract 41,Contrato civil: Muestras minerales,data/zz_cyrannus_living_war063_ports.txt,721,zz_cyrannus_living_war063_ports,Común,job,True,False,Coldwell Ore Siding,Needle Fuel Exchange,,cargo,18000
+BSG LW063 Civil Contract 42,Contrato civil: Copias de registros arqueologicos,data/zz_cyrannus_living_war063_ports.txt,739,zz_cyrannus_living_war063_ports,Común,job,True,False,Blackglass Inspection Dock,Mercy Cooperative Dock,,cargo,18000
+BSG09 Colonial Ragnar Mining,Ragnar - Reserva de titanio,data/zz_cyrannus_resource_front09.txt,102,zz_cyrannus_resource_front09,Colonial,job,True,False,Forgewater Anchorage,Forgewater Anchorage,Ragnar Belt,waypoint,38000
+BSG09 Colonial Ragnar Freight,Ragnar - Reserva de agua,data/zz_cyrannus_resource_front09.txt,133,zz_cyrannus_resource_front09,Colonial,job,True,False,Forgewater Anchorage,Picon Orbital Yards,Ragnar Belt,cargo | waypoint,44000
+BSG09 Colonial Ragnar Maintenance,Ragnar - Cuadrilla sin enlace,data/zz_cyrannus_resource_front09.txt,164,zz_cyrannus_resource_front09,Colonial,job,True,False,Picon Orbital Yards,Forgewater Anchorage,,assist | save,58000
+BSG09 Colonial Hera Mining,Hera - Reserva de tylium,data/zz_cyrannus_resource_front09.txt,286,zz_cyrannus_resource_front09,Colonial,job,True,False,Tethys Ice Anchorage,Tethys Ice Anchorage,Umbral de Hera,waypoint,38000
+BSG09 Colonial Hera Freight,Hera - Reserva de agua,data/zz_cyrannus_resource_front09.txt,317,zz_cyrannus_resource_front09,Colonial,job,True,False,Tethys Ice Anchorage,Picon Orbital Yards,Umbral de Hera,cargo | waypoint,44000
+BSG09 Colonial Hera Maintenance,Hera - Cuadrilla sin enlace,data/zz_cyrannus_resource_front09.txt,350,zz_cyrannus_resource_front09,Colonial,job,True,False,Picon Orbital Yards,Tethys Ice Anchorage,,assist | save,58000
+BSG09 Cylon Ragnar Mining,Ragnar - Reserva de titanio,data/zz_cyrannus_resource_front09.txt,470,zz_cyrannus_resource_front09,Cylon,job,True,False,Vector Quarry Anchorage,Vector Quarry Anchorage,Ragnar Belt,waypoint,38000
+BSG09 Cylon Ragnar Freight,Ragnar - Reserva de agua,data/zz_cyrannus_resource_front09.txt,503,zz_cyrannus_resource_front09,Cylon,job,True,False,Vector Quarry Anchorage,Bastion Service Array,Ragnar Belt,cargo | waypoint,44000
+BSG09 Cylon Ragnar Maintenance,Ragnar - Cuadrilla sin enlace,data/zz_cyrannus_resource_front09.txt,534,zz_cyrannus_resource_front09,Cylon,job,True,False,Bastion Service Array,Vector Quarry Anchorage,,assist | save,58000
+BSG09 Cylon Hera Mining,Hera - Reserva de tylium,data/zz_cyrannus_resource_front09.txt,654,zz_cyrannus_resource_front09,Cylon,job,True,False,Ash Refinery Anchorage,Ash Refinery Anchorage,Umbral de Hera,waypoint,38000
+BSG09 Cylon Hera Freight,Hera - Reserva de agua,data/zz_cyrannus_resource_front09.txt,685,zz_cyrannus_resource_front09,Cylon,job,True,False,Ash Refinery Anchorage,Bastion Service Array,Umbral de Hera,cargo | waypoint,44000
+BSG09 Cylon Hera Maintenance,Hera - Cuadrilla sin enlace,data/zz_cyrannus_resource_front09.txt,716,zz_cyrannus_resource_front09,Cylon,job,True,False,Bastion Service Array,Ash Refinery Anchorage,,assist | save,58000
+BSG13 Colonial Return light 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,,,,,
+BSG13 Colonial Return light 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,80,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,,,,,
+BSG13 Colonial Return veteran 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,159,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,,,,,
+BSG13 Colonial Return veteran 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,233,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,,,,,
+BSG13 Colonial Return escort 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,307,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return escort 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,368,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return escort 3,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,429,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return escort 4,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,490,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return escort advanced 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,551,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return escort advanced 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,605,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return escort advanced 3,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,659,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return escort advanced 4,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,713,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return line 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,767,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return line chosen 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,818,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return line chosen 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,862,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return line chosen 3,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,906,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return line chosen 4,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,950,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return line advanced 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,994,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return line advanced 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1031,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return line advanced 3,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1068,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return line advanced 4,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1105,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Colonial Return capital 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1142,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,Caprica (BSG),,,,
+BSG13 Cylon Return light 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1176,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,,,,,
+BSG13 Cylon Return light 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1255,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,,,,,
+BSG13 Cylon Return veteran 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1334,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,,,,,
+BSG13 Cylon Return veteran 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1408,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,,,,,
+BSG13 Cylon Return escort 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1482,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return escort 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1543,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return escort 3,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1604,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return escort 4,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1665,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return escort advanced 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1726,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return escort advanced 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1780,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return escort advanced 3,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1834,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return escort advanced 4,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1888,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return line 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1942,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return line chosen 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,1993,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return line chosen 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2037,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return line chosen 3,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2081,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return line chosen 4,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2125,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return line advanced 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2169,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return line advanced 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2206,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return line advanced 3,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2243,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return line advanced 4,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2280,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG13 Cylon Return capital 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2317,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,Cylon Bastion,,,,
+BSG15 Colonial Return veteran advanced 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2351,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,,,,,
+BSG15 Colonial Return veteran advanced 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2421,zz_cyrannus_ship_exchange13,Colonial,landing,True,True,,,,,
+BSG15 Cylon Return veteran advanced 1,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2491,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,,,,,
+BSG15 Cylon Return veteran advanced 2,Entrega de la nave de servicio,data/zz_cyrannus_ship_exchange13.txt,2561,zz_cyrannus_ship_exchange13,Cylon,landing,True,True,,,,,
+BSG Draft Colonial Miner Rescue,Socorro - Turno de extraccion,data/zz_draft_cyrannus01.txt,1,zz_draft_cyrannus01,Colonial,job,True,False,Picon Orbital Yards,Picon Orbital Yards,Corredor de Cyrannus,assist | save | waypoint,42000
+BSG Draft Colonial Freight Escort,Convoy - Relevo de suministros,data/zz_draft_cyrannus01.txt,25,zz_draft_cyrannus01,Colonial,job,True,False,Picon Orbital Yards,Tylium Steps Anchorage,,accompany | save,55000
+BSG Draft Colonial Spare Parts,Logistica - Piezas de recambio,data/zz_draft_cyrannus01.txt,48,zz_draft_cyrannus01,Colonial,job,True,False,Picon Orbital Yards,Tylium Steps Anchorage,,cargo,20000
+BSG Draft Cylon Miner Rescue,Socorro - Turno de extraccion,data/zz_draft_cyrannus01.txt,67,zz_draft_cyrannus01,Cylon,job,True,False,Bastion Service Array,Bastion Service Array,Ferrum Relay,assist | save | waypoint,42000
+BSG Draft Cylon Freight Escort,Convoy - Relevo de suministros,data/zz_draft_cyrannus01.txt,91,zz_draft_cyrannus01,Cylon,job,True,False,Bastion Service Array,Foundry Road Anchorage,,accompany | save,55000
+BSG Draft Cylon Spare Parts,Logistica - Piezas de recambio,data/zz_draft_cyrannus01.txt,114,zz_draft_cyrannus01,Cylon,job,True,False,Bastion Service Array,Foundry Road Anchorage,,cargo,20000
+BSG Draft Colonial Regional Service 1,Registro de cosecha,data/zz_draft_cyrannus01.txt,153,zz_draft_cyrannus01,Colonial,job,True,False,Harvest Road Anchorage,Picon Orbital Yards,,cargo,28000
+BSG Draft Colonial Regional Service 2,Memoria de la refineria,data/zz_draft_cyrannus01.txt,172,zz_draft_cyrannus01,Colonial,job,True,False,Tylium Steps Anchorage,Forgewater Anchorage,Tylium Steps,board | save | waypoint,45000
+BSG Draft Colonial Regional Service 3,Regreso de Prospector,data/zz_draft_cyrannus01.txt,196,zz_draft_cyrannus01,Colonial,job,True,False,Kestrel Basin Anchorage,Harvest Road Anchorage,Kestrel Basin,assist | save | waypoint,48000
+BSG Draft Colonial Regional Service 4,Transporte de especialistas,data/zz_draft_cyrannus01.txt,220,zz_draft_cyrannus01,Colonial,job,True,False,Picon Orbital Yards,Forgewater Anchorage,,passengers,32000
+BSG Draft Cylon Regional Service 1,Reserva de nutrientes,data/zz_draft_cyrannus01.txt,239,zz_draft_cyrannus01,Cylon,job,True,False,Red Silo Anchorage,Bastion Service Array,,cargo,28000
+BSG Draft Cylon Regional Service 2,Archivo de separacion,data/zz_draft_cyrannus01.txt,258,zz_draft_cyrannus01,Cylon,job,True,False,Obsidian Works Anchorage,Foundry Road Anchorage,Obsidian Works,board | save | waypoint,45000
+BSG Draft Cylon Regional Service 3,Colector desconectado,data/zz_draft_cyrannus01.txt,282,zz_draft_cyrannus01,Cylon,job,True,False,Vector Quarry Anchorage,Ferrum Relay Anchorage,Vector Quarry,assist | save | waypoint,48000
+BSG Draft Cylon Regional Service 4,Traslado de unidad tecnica,data/zz_draft_cyrannus01.txt,306,zz_draft_cyrannus01,Cylon,job,True,False,Bastion Service Array,Ash Refinery Anchorage,,passengers,32000
+BSG Regional Supply Colonial Notice,BSG Regional Supply Colonial Notice,data/zz_draft_cyrannus01.txt,336,zz_draft_cyrannus01,Colonial,landing,True,True,Picon Orbital Yards,,,,
+BSG Regional Supply Cylon Notice,BSG Regional Supply Cylon Notice,data/zz_draft_cyrannus01.txt,364,zz_draft_cyrannus01,Cylon,landing,True,True,Bastion Service Array,,,,
+BSG15 Colonial Consejo de muelles,Consejo de flota - Las camas del turno de noche,data/zzzz_cyrannus_15_consejos.txt,1,zzzz_cyrannus_15_consejos,Colonial,landing,True,False,Caprica (BSG),Caprica (BSG),,accompany | save | stopover,180000
+BSG15 Cylon Consejo de muelles,Camara de Axiom - El derecho a jubilarse,data/zzzz_cyrannus_15_consejos.txt,158,zzzz_cyrannus_15_consejos,Cylon,landing,True,False,Cylon Bastion,Cylon Bastion,,accompany | save | stopover,180000

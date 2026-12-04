@@ -7,10 +7,11 @@ import re
 from collections import Counter, defaultdict, deque
 from dataclasses import dataclass, field
 from pathlib import Path
+from statistics import median
 
 TOKEN = re.compile(r'"([^"]*)"|`([^`]+)`|([^\s"`]+)')
 STATE = re.compile(r"^(.+): (done|active|offered|failed)$")
-DEVELOPER = re.compile(r"\b(?:TODO|FIXME|placeholder|sandbox|debug|lorem|WIP|nivel\(es\))\b", re.I)
+DEVELOPER = re.compile(r"\b(?:TODO|FIXME|WIP)\b|(?i:\b(?:placeholder|sandbox|debug|lorem)\b|nivel\(es\))")
 GOALS = {"kill", "destroy", "board", "capture", "assist", "save", "escort", "evade",
          "scan cargo", "scan outfits", "accompany", "disable", "provoke"}
 VISIBLE = {"name", "description", "dialog", "log", "text", "about", "message"}
@@ -88,7 +89,7 @@ def hops(graph, source, target):
 
 def write_csv(path, header, rows):
     with path.open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(header)
         writer.writerows(rows)
 
@@ -158,6 +159,7 @@ def main():
     mandatory = defaultdict(set)
     patterns = defaultdict(list)
     objectives = Counter()
+    rewards = defaultdict(list)
     for x in local:
         owner = x.tokens[1] if len(x.tokens) > 1 else x.key
         if x.key in {"ship", "outfit"}:
@@ -189,6 +191,12 @@ def main():
         names = x.children_named("name")
         visible = names[0].tokens[1] if names and len(names[0].tokens) > 1 else owner
         inventory.append((owner, visible, x.path, x.line, phase, faction, location, "repeat" in flags, "invisible" in flags, source, dest, " | ".join(waypoints), " | ".join(sorted(goals)), " | ".join(payment)))
+        if len(payment) == 1 and int(payment[0]) > 0:
+            rewards[phase].append((x, int(payment[0])))
+        for npc in x.children_named("npc"):
+            for child in npc.children_named("ship") + npc.children_named("fleet"):
+                if len(child.tokens) >= 2 and not child.children and child.tokens[1] not in indexes[child.key]:
+                    issue("error" if args.vanilla else "revision", "unidad-inexistente", child, owner, child.tokens[1])
         if source and dest and "invisible" not in flags:
             patterns[(phase, source, dest, tuple(sorted(goals)))].append(x)
         for kind in ("source", "destination", "waypoint", "stopover"):
@@ -198,6 +206,7 @@ def main():
         for gate in x.children_named("to"):
             terms = list(conditions(gate))
             required, excluded = set(), set()
+            bounds = defaultdict(list)
             for a, optional in terms:
                 t = a.tokens
                 if not optional and len(t) == 2 and a.key in {"has", "not"}:
@@ -206,6 +215,8 @@ def main():
                     issue("revision", "oferta-inaccesible", a, owner, "never en una condición obligatoria")
                 if len(t) < 2:
                     continue
+                if not optional and len(t) == 3 and t[1] in {">=", ">", "<=", "<", "==", "!="} and re.fullmatch(r"-?\d+", t[2]):
+                    bounds[t[0]].append((t[1], int(t[2])))
                 match = STATE.match(t[1])
                 if match and a.key in {"has", "not"}:
                     dependency, status = match.groups()
@@ -216,6 +227,11 @@ def main():
                         mandatory[owner].add(dependency)
             for contradiction in required & excluded:
                 issue("error", "condicion-contradictoria", gate, owner, contradiction)
+            for name, comparisons in bounds.items():
+                low = max((v + (op == ">") for op, v in comparisons if op in {">=", ">", "=="}), default=float("-inf"))
+                high = min((v - (op == "<") for op, v in comparisons if op in {"<=", "<", "=="}), default=float("inf"))
+                if low > high or low == high and ("!=", low) in comparisons:
+                    issue("error", "intervalo-contradictorio", gate, owner, name)
         for a in x.children_named("deadline"):
             if len(a.tokens) != 3 or a.tokens[2] != "0" or len(waypoints) != 1:
                 continue
@@ -232,6 +248,13 @@ def main():
                 value = re.search(r"(\d{1,3}(?:[ .,]\d{3})+|\d{4,})\s+cr[eé]ditos", a.tokens[-1], re.I)
                 if value and "inversion" not in a.tokens[-1].lower() and int(re.sub(r"\D", "", value[1])) != int(payment[0]):
                     issue("revision", "recompensa-descrita", a, owner, f"{value[1]} descritos y {payment[0]} fijos")
+    for group in rewards.values():
+        if len(group) < 6:
+            continue
+        typical = median(value for _, value in group)
+        for node, value in group:
+            if value >= 4 * typical:
+                issue("revision", "recompensa-atipica", node, node.tokens[1], f"{value} créditos; mediana del archivo {typical:g}")
     for pattern in patterns.values():
         if len(pattern) >= 4 and len({a.tokens[1] for a in pattern}) >= 4:
             issue("revision", "patron-repetido", pattern[0], pattern[0].tokens[1], f"{len(pattern)} misiones de este módulo comparten origen, destino y objetivos")

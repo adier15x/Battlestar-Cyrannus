@@ -17,4 +17,4 @@ La rama parte de `86a45ab1634f7ad80a9fe175be69287be6573bda`. La unidad de revisi
 - Los cambios de plazos y oferta afectan nuevas instancias. Las misiones activas de partidas guardadas se deserializan con sus parámetros guardados. Evitamos migraciones que cambien objetivos o fechas de una misión en curso.
 - Una operación de mando puede pedir una capacidad real al aceptar. Hay que distinguir la capacidad de la nave insignia de haber recibido un rango; conservar alternativas de escolta cuando el objetivo lo permite.
 - Las nuevas incidencias regionales están limitadas en espacio y tiempo. La fase de recuperación repone el precio base; se preservan astilleros, gobiernos, saltos y activos originales.
-- Los identifi­cadores y estados existentes permanecen estables. Los estados añadidos usan un prefijo propio. El parche incluye los archivos cambiados y se aplica sobre la revisión base.
+- Los identificadores y estados existentes permanecen estables. Los estados añadidos usan un prefijo propio. El parche incluye los archivos cambiados y se aplica sobre la revisión base.

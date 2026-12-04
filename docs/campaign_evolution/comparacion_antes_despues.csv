@@ -1,0 +1,31 @@
+tipo,indicador,antes,despues,evidencia
+evaluacion_0_a_10,Coherencia narrativa,7,8,La graduacion enlaza con la primera orden; Wayfarer identifica el casco y la sede de entrega.
+evaluacion_0_a_10,Variedad de objetivos,7,8,Dos escoltas de supervivencia y un abordaje; 137 misiones con kill en ambos estados.
+evaluacion_0_a_10,Campaña colonial,7,8,"Vigil Narrows enlaza familias, turnos del taller y acceso a combustible."
+evaluacion_0_a_10,Campaña cylon,6,7,Broken Halo orienta la operacion a verificar una orden y decidir la custodia.
+evaluacion_0_a_10,Progresión militar,7,8,Reserva de academia ajustada; la nueva salida capital aplica requisitos fisicos de insignia.
+evaluacion_0_a_10,Identidad de las facciones,7,8,Evacuar a una comunidad y distribuir una memoria son decisiones diferentes ante una interrupcion regional.
+evaluacion_0_a_10,Misiones secundarias,7,8,Las nuevas salidas aprovechan sistemas adyacentes y admiten reintento tras la retirada.
+evaluacion_0_a_10,Consecuencias de las decisiones,7,8,Cambian la reputacion y el despacho segun la custodia; recuperar una ruta puede normalizar el precio.
+evaluacion_0_a_10,Universo dinámico,7,8,Dos incidencias fechadas con recuperacion automatica y sin atravesar toda la galaxia.
+evaluacion_0_a_10,Inmersión,7,8,Cuatro puertos con indicaciones especificas y seis noticias locales.
+evaluacion_0_a_10,Claridad de los objetivos,7,8,Avisos antes de escanear y correccion del abordaje Wayfarer; ya no se detecta texto no ASCII.
+evaluacion_0_a_10,Estabilidad técnica,7,8,El minimo de diez saltos ahora cabe en el plazo; las dos escaneadas cuentan con preparacion.
+evaluacion_0_a_10,Compatibilidad con el motor,8,8,Ambas revisiones cargan en Linux 0.11.4; falta Android.
+evaluacion_0_a_10,Rendimiento,sin medir,sin medir,Sin medicion comparable. Solo se incorporan dos entradas de trafico temporal.
+recuento,Misiones,1001,1006,Auditoría comparada sobre la revisión base y la rama
+recuento,Misiones modificadas de la base,0,76,Auditoría comparada sobre la revisión base y la rama
+recuento,Operaciones jugables nuevas,0,3,Auditoría comparada sobre la revisión base y la rama
+recuento,Coordinadores invisibles nuevos,0,2,Auditoría comparada sobre la revisión base y la rama
+recuento,Eventos,169,173,Auditoría comparada sobre la revisión base y la rama
+recuento,Noticias,305,311,Auditoría comparada sobre la revisión base y la rama
+recuento,Referencias a estados de misión,2491,2499,Auditoría comparada sobre la revisión base y la rama
+recuento,Misiones con kill,137,137,Auditoría comparada sobre la revisión base y la rama
+recuento,Misiones con accompany,74,76,Auditoría comparada sobre la revisión base y la rama
+recuento,Misiones con board,47,48,Auditoría comparada sobre la revisión base y la rama
+recuento,Líneas visibles no ASCII,130,0,Auditoría comparada sobre la revisión base y la rama
+recuento,Marcadores de desarrollo,1,0,Auditoría comparada sobre la revisión base y la rama
+recuento,Plazos hiperespaciales sospechosos,1,0,Auditoría comparada sobre la revisión base y la rama
+recuento,Errores estructurales del auditor,0,0,Auditoría comparada sobre la revisión base y la rama
+recuento,Patrones similares por revisar,22,22,Auditoría comparada sobre la revisión base y la rama
+recuento,Pagos atípicos por revisar,12,12,Auditoría comparada sobre la revisión base y la rama
