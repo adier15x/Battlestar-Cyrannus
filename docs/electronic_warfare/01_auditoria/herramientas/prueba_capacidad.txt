@@ -1,0 +1,100 @@
+outfit "EW01 Audit Module"
+	category Systems
+	cost 100
+	"outfit space" -1
+	"ew01 computer capacity" -1
+	"outfit scan power" 4
+
+outfitter "EW01 Capacity Shop"
+	"EW01 Audit Module"
+
+planet "EW01 Capacity Port"
+	landscape "land/desert0"
+	description "Audit fixture."
+	port
+		services all
+		recharges all
+		description "Audit fixture."
+	outfitter "EW01 Capacity Shop"
+
+system "EW01 Capacity System"
+	pos 50000 50000
+	habitable 1000
+	government Republic
+	object "EW01 Capacity Port"
+		sprite "planet/earth"
+		distance 800
+		period 500
+
+test-data "EW01 Capacity Save"
+	category savegame
+	contents
+		pilot EW01 Capacity
+		date 1 1 3014
+		system "EW01 Capacity System"
+		planet "EW01 Capacity Port"
+		clearance
+		ship "Star Barge"
+			name "Audit Barge"
+			sprite "ship/star barge"
+			attributes
+				"ew01 computer capacity" 1
+				category "Light Freighter"
+				cost 190000
+				mass 70
+				bunks 3
+				"cargo space" 50
+				drag 2.1
+				"engine capacity" 400
+				"fuel capacity" 300
+				"heat dissipation" 0.8
+				hull 1000
+				"outfit space" 1300
+				"required crew" 1
+				shields 600
+				"turret mounts" 1
+				"weapon capacity" 200
+			crew 1
+			fuel 300
+			shields 600
+			hull 1000
+			engine -9 38 1
+			engine 9 38 1
+			turret 0 -8
+			leak leak 60 50
+			explode "tiny explosion" 10
+			explode "small explosion" 10
+			system "EW01 Capacity System"
+			planet "EW01 Capacity Port"
+		account
+			credits 100000
+			score 400
+		visited "EW01 Capacity System"
+		"visited planet" "EW01 Capacity Port"
+
+test "EW01 Custom Outfit Capacity"
+	status active
+	sequence
+		inject "EW01 Capacity Save"
+		input
+			key l
+		input
+			key l
+		assert
+			"flagship attribute: ew01 computer capacity" == 1000
+			"outfit (flagship installed): EW01 Audit Module" == 0
+		input
+			key o
+		input
+			key Right
+		input
+			key b
+		assert
+			"outfit (flagship installed): EW01 Audit Module" == 1
+			"flagship attribute: ew01 computer capacity" == 0
+			"flagship attribute: outfit scan power" == 4000
+		input
+			key b
+		assert
+			"outfit (flagship installed): EW01 Audit Module" == 1
+			"flagship attribute: ew01 computer capacity" == 0

@@ -1,0 +1,40 @@
+Enhanced Sensor Module	No confirmada	Sensores	Ligero	Alcance de sensores	Escaneo de carga/equipo como aproximación	2	Tabla histórica EaCy
+Enhanced Sensor Array	No confirmada	Sensores	Medio	Alcance de sensores	Escaneo de carga/equipo como aproximación	2	Tabla histórica EaCy
+Autopilot Module	No confirmada	Asistencia	Ligero	Asistencia de navegación	Efectos pasivos de giro o aceleración; autopiloto configurable por módulo requeriría motor	3	Tabla histórica EaCy
+Mineral Analysis Module	No confirmada	Minería	Ligero	Análisis mineral	asteroid scan power	1	Tabla histórica EaCy
+Experimental Mineral Analysis Module	No confirmada	Minería	Ligero	Variante experimental de análisis mineral	asteroid scan power	1	Tabla histórica EaCy
+Mineral Analysis Array	No confirmada	Minería	Medio	Análisis mineral	asteroid scan power	1	Tabla histórica EaCy
+Experimental Mineral Analysis Array	No confirmada	Minería	Medio	Variante experimental de análisis mineral	asteroid scan power	1	Tabla histórica EaCy
+High Density Capacitor Module	No confirmada	Energía	Ligero	Reserva de energía	energy capacity	1	Tabla histórica EaCy
+High Density Capacitor Array	No confirmada	Energía	Medio	Reserva de energía	energy capacity	1	Tabla histórica EaCy
+Auxiliary Power Module	No confirmada	Energía	Ligero	Energía auxiliar	energy generation o energy capacity según comportamiento deseado	2	Tabla histórica EaCy
+Auxiliary Power Grid	Colonial en Nova	Energía	Línea	Energía auxiliar	energy generation	2	Nova, atribución original sin confirmar
+Auxiliary Power Plexus	Cylon en Nova	Energía	Línea	Energía auxiliar	energy generation	2	Nova, atribución original sin confirmar
+FTL Transponder Module	No confirmada	Navegación	Ligero	Transpondedor FTL	Estados de misión y atributos de salto; señal propia requiere motor	3	Tabla histórica EaCy
+Module Hardening	No confirmada	Protección	Ligero	Endurecimiento de módulo	Protecciones nativas contra estados	2	Tabla histórica EaCy
+Emitter Module	No confirmada	Emisión	Ligero	Componente emisor	Radar jamming como efecto acotado	3	Tabla histórica EaCy
+E-War Module	No confirmada	Guerra electrónica	Ligero	Componente de EW	Arma con ion/disruption o escáner; equivalencia parcial	3	Tabla histórica EaCy
+Artemis	Colonial	Control de tiro	Variantes de tamaño	Apoyo de control de tiro	Arma con parámetros fijos; buf activo a aliados requiere motor	3	Tabla histórica EaCy y Nova
+Cerberus	Cylon	Control de tiro	Variantes de tamaño	Apoyo de control de tiro	Arma con parámetros fijos; buf activo a aliados requiere motor	3	Tabla histórica EaCy y Nova
+Gladiator / Gladiator EX	Colonial	Apoyo táctico	Variantes de tamaño	Control de tiro o combate	Arma con parámetros fijos; bonificación de flota requiere motor	3	Tabla histórica EaCy y Nova
+Echidna / Echidna EX	Cylon	Apoyo táctico	Variantes de tamaño	Control de tiro o combate	Arma con parámetros fijos; bonificación de flota requiere motor	3	Tabla histórica EaCy y Nova
+Hermes	Colonial	Defensa	Variantes de tamaño	Apoyo defensivo propio	Resistencia o protección pasiva	2	Tabla histórica EaCy y Nova
+Charybdis	Cylon	Defensa	Variantes de tamaño	Apoyo defensivo propio	Resistencia o protección pasiva	2	Tabla histórica EaCy y Nova
+Aurora	Colonial	Aviónica	Variantes de tamaño	Apoyo de aviónica propio	Giro y aceleración pasivos	2	Tabla histórica EaCy y Nova
+Harpy	Cylon	Aviónica	Variantes de tamaño	Apoyo de aviónica propio	Giro y aceleración pasivos	2	Tabla histórica EaCy y Nova
+Ares	Colonial	Apoyo	No confirmado	Modifica sistemas propios	La implementación depende del efecto verificado	5	Tabla histórica EaCy, efecto exacto sin confirmar
+Hydra	Cylon	Apoyo	No confirmado	Modifica sistemas propios	La implementación depende del efecto verificado	5	Tabla histórica EaCy, efecto exacto sin confirmar
+Asclepius	Colonial	Interferencia	Variantes de tamaño	Degrada sistemas enemigos	Estados nativos mediante armas; afecta a salud concreta, no a subsistemas	3	Tabla histórica EaCy y Nova
+Sphinx	Cylon	Interferencia	Variantes de tamaño	Degrada sistemas enemigos	Estados nativos mediante armas	3	Tabla histórica EaCy y Nova
+Iapetus	Colonial	Interferencia	Variantes de tamaño	Degrada sistemas enemigos	Estados nativos mediante armas	3	Tabla histórica EaCy y Nova
+Scylla	Cylon	Interferencia	Variantes de tamaño	Degrada sistemas enemigos	Estados nativos mediante armas	3	Tabla histórica EaCy y Nova
+Cassiopeia	Colonial	Interferencia	Variantes de tamaño	Degrada sistemas enemigos	Estados nativos mediante armas	3	Tabla histórica EaCy y Nova
+Gorgon	Cylon	Interferencia	Variantes de tamaño	Degrada sistemas enemigos	Estados nativos mediante armas	3	Tabla histórica EaCy y Nova
+Aphrodite	Colonial	Interferencia	Variantes de tamaño	Degrada sistemas enemigos	Estados nativos mediante armas	3	Tabla histórica EaCy y Nova
+Siren	Cylon	Interferencia	Variantes de tamaño	Degrada sistemas enemigos	Estados nativos mediante armas	3	Tabla histórica EaCy y Nova
+C31-Recharge Module	No confirmada	Energía	No confirmado	Recarga; valores y exclusividad no confirmados	energy generation	2	Índice comunitario original
+AC-23 Armored Angel	Compartida en Nova	Defensa	Escolta en índice atribuido	Blindaje temporal	Protección pasiva; activar la mejora requiere una adaptación o motor	3	Índice original y nombre de Nova
+SAD-1 / SAD-2 / SAD-3 Odin	Colonial en Nova	Sensores	Strike/Escort/Line en Nova	Activo DRADIS	Escaneo pasivo, equivalente parcial	3	Nova, atribución original sin confirmar
+SAD Type-1 / Type-2 / Type-3 Gorgon	Cylon en Nova	Sensores	Strike/Escort/Line en Nova	Activo DRADIS	Escaneo pasivo, equivalente parcial	3	Nova, atribución original sin confirmar
+JBS 1 Command Signal Dispenser	Compartida en Nova	Mando	No confirmado	Señal de mando	Señal de misión o habilidad de motor, según alcance	3	Nova, atribución original sin confirmar
+Damage Control Logistics Software	Compartida en Nova	Mantenimiento	No confirmado	Mantenimiento de daños	Hull repair rate y mantenimiento de embarcadas como aproximación	2	Nova, atribución original sin confirmar
