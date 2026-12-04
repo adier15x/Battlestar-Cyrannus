@@ -9,7 +9,7 @@
 	"waypoint" "Needle Crossing"
 	"passengers" "36"
 	"clearance" "Port Mercy reserva los atraques de emergencia para el convoy."
-	"blocked" "Comando conjunto necesita una insignia con al menos 30.000 puntos de casco base y seis bahias de cazas o drones, ademas de <bunks>."
+	"blocked" "Comando conjunto necesita una insignia con al menos 30.000 puntos de casco base y seis bahias de cazas o drones, y sitio para 36 pasajeros."
 	"to" "offer"
 		"not" "bsg start test"
 		"has" "bsg undertow joint defense signed"
