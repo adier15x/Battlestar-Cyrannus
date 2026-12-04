@@ -1,6 +1,6 @@
 "mission" "BSG Colonial Wayfarer 01 Recovery"
 	"name" "Wayfarer: un lugar al que regresar"
-	"description" "Suba a bordo de la licitacion de mantenimiento Wayfarer deshabilitada en Wayfarer Hollow y regrese al comando de inicio. Mantenga la oferta intacta. Sus registros de acceso abriran una estacion recuperable."
+	"description" "Aborda sin destruir la nave de mantenimiento en Wayfarer Hollow y lleva su registro a Caprica. El registro permitira abrir la estacion a las tripulaciones civiles."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -21,7 +21,7 @@
 		"conversation"
 			"scene" "scene/lv_hospital"
 			`La comandante Mara Holt coloca una vieja llave de atraque sobre la mesa. "Propiedad de la flota" dice el oficial. "Segun un inventario escrito por alguien que nunca espero visitarlo."`
-			"El concurso de mantenimiento posee el libro de acceso a la estacion. Su sistema de bloqueo todavia marca a cada visitante como hostil. Pero su impulso esta muerto. Abordarlo sin destruirlo. El vuelo te protegera contra una pareja de asaltantes."
+			"La nave de mantenimiento conserva el registro de acceso. Ya no puede maniobrar, pero el cierre sigue marcando como hostil a quien se acerca. Abordala intacta. Peregrine cubrira la aproximacion."
 			"El consejo solicita voluntarios para la recuperacion. La nueva estacion comenzara con un repostaje de emergencia y un anillo residencial. Los talleres un dique seco un laboratorio y las defensas deben construirse mediante contratos separados."
 			"choice"
 				"Recuperar el anclaje."
@@ -277,7 +277,7 @@
 		"not" "bsg wing colonial deployed"
 		"not" "bsg wayfarer recovery busy"
 	"on" "visit"
-		"dialog" "Wayfarer: un lugar al que regresar: Suba a bordo de la licitacion de mantenimiento Wayfarer deshabilitada en Wayfarer Hollow y regrese al comando de inicio. Mantenga la oferta intacta. Sus registros de acceso abriran una estacion recuperable."
+		"dialog" "Wayfarer: un lugar al que regresar: Aborda sin destruir la nave de mantenimiento en Wayfarer Hollow y lleva su registro a Caprica. El registro permitira abrir la estacion a las tripulaciones civiles."
 
 "mission" "BSG Colonial Wayfarer Build workshop"
 	"name" "Wayfarer - Construye el taller"
@@ -2176,7 +2176,7 @@
 
 "mission" "BSG Cylon Wayfarer 01 Recovery"
 	"name" "Wayfarer: un lugar al que regresar"
-	"description" "Suba a bordo de la licitacion de mantenimiento Wayfarer deshabilitada en Wayfarer Hollow y regrese al comando de inicio. Mantenga la oferta intacta. Sus registros de acceso abriran una estacion recuperable."
+	"description" "Aborda sin destruir la nave de mantenimiento en Wayfarer Hollow y lleva su memoria a Cylon Bastion para verificar el acceso a la estacion."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -2197,7 +2197,7 @@
 		"conversation"
 			"scene" "scene/lv_hospital"
 			`Archivista Nueve presenta un registro de anclaje con su campo de propiedad borrado. "El Comando lo llama activo recuperable. Me gustaria saber como lo llamaban las personas que vivian alli".`
-			"El concurso de mantenimiento posee el libro de acceso a la estacion. Su sistema de bloqueo todavia marca a cada visitante como hostil. Pero su impulso esta muerto. Abordarlo sin destruirlo. El vuelo te protegera contra una pareja de asaltantes."
+			"La nave de mantenimiento conserva la unica copia del registro. El cierre ejecuta una orden antigua. Abordala intacta: Mnemosyne necesita esa memoria para verificar la orden antes de abrir el puerto."
 			"El consejo solicita voluntarios para la recuperacion. La nueva estacion comenzara con un repostaje de emergencia y un anillo residencial. Los talleres un dique seco un laboratorio y las defensas deben construirse mediante contratos separados."
 			"choice"
 				"Recuperar el anclaje."
@@ -2453,7 +2453,7 @@
 		"not" "bsg wing cylon deployed"
 		"not" "bsg wayfarer recovery busy"
 	"on" "visit"
-		"dialog" "Wayfarer: un lugar al que regresar: Suba a bordo de la licitacion de mantenimiento Wayfarer deshabilitada en Wayfarer Hollow y regrese al comando de inicio. Mantenga la oferta intacta. Sus registros de acceso abriran una estacion recuperable."
+		"dialog" "Wayfarer: un lugar al que regresar: Aborda sin destruir la nave de mantenimiento en Wayfarer Hollow y lleva su memoria a Cylon Bastion para verificar el acceso a la estacion."
 
 "mission" "BSG Cylon Wayfarer Build workshop"
 	"name" "Wayfarer - Construye el taller"

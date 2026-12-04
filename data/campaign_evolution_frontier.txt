@@ -22,18 +22,6 @@
 	"system" "Obsidian Works"
 		"trade" "Equipment" "280"
 
-"system" "Vigil Narrows"
-	"add" "fleet" "LV Colonial Food" "13800"
-		"to" "spawn"
-			"has" "bsg evolution forgewater shortage"
-			"not" "bsg start test"
-
-"system" "Broken Halo"
-	"add" "fleet" "LV Cylon Industry" "13800"
-		"to" "spawn"
-			"has" "bsg evolution obsidian shortage"
-			"not" "bsg start test"
-
 "mission" "BSG Campaign Forgewater Market Recovery"
 	"landing"
 	"invisible"
@@ -88,7 +76,7 @@
 			"Red industrial de Obsidian"
 	"message"
 		"word"
-			"Hay dos ordenes incompatibles para el mismo muelle. Hasta confirmar la ruta, Obsidian vende el equipo a un precio superior al habitual. El trafico industrial escoltado pasa por Broken Halo."
+			"Hay dos ordenes incompatibles para el mismo muelle. Hasta confirmar la ruta, Obsidian vende el equipo a un precio superior al habitual. El convoy de suministros ha desviado su paso por Broken Halo."
 
 "news" "BSG Evolution Forgewater Evacuation Notice"
 	"location"
@@ -101,7 +89,7 @@
 			"Mesa de ayuda de Forgewater"
 	"message"
 		"word"
-			"Las familias de Lista de Guardia ya tienen atraque. El taller ha hecho sitio para el relevo de la refineria. El mercado ha retirado el recargo de emergencia."
+			"Las familias de Lista de Guardia ya tienen atraque. El taller ha hecho sitio para el relevo de la refineria. Los encargados del muelle pueden volver a organizar las entregas de combustible."
 
 "news" "BSG Evolution Obsidian Shared Notice"
 	"location"
