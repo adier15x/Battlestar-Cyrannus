@@ -1,0 +1,292 @@
+outfitter "EW02 Fixture Shop"
+	"BSG Colonial DRADIS Pasivo"
+	"BSG Cylon DRADIS Integrado"
+
+planet "EW02 Fixture Port"
+	landscape "land/desert0"
+	description "Integration fixture."
+	port
+		services all
+		recharges all
+	outfitter "EW02 Fixture Shop"
+
+system "EW02 Fixture System"
+	pos 50000 50000
+	habitable 1000
+	government Republic
+	object "EW02 Fixture Port"
+		sprite "planet/earth"
+		distance 800
+		period 500
+
+
+test-data "EW02 Fixture Licensed"
+	category savegame
+	contents
+		pilot EW02 Licensed
+		date 1 1 3014
+		system "EW02 Fixture System"
+		planet "EW02 Fixture Port"
+		clearance
+		ship "Star Barge"
+			name "Audit Barge"
+			sprite "ship/star barge"
+			attributes
+				"bsg computer capacity" 2
+				"bsg ew sensor channel" 1
+				category "Light Freighter"
+				cost 190000
+				mass 70
+				bunks 3
+				"cargo space" 50
+				drag 2.1
+				"engine capacity" 400
+				"fuel capacity" 300
+				"heat dissipation" 0.8
+				hull 1000
+				"outfit space" 1300
+				"required crew" 1
+				shields 600
+				"turret mounts" 1
+				"weapon capacity" 200
+			crew 1
+			fuel 300
+			shields 600
+			hull 1000
+			engine -9 38 1
+			engine 9 38 1
+			turret 0 -8
+			leak leak 60 50
+			explode "tiny explosion" 10
+			explode "small explosion" 10
+			system "EW02 Fixture System"
+			planet "EW02 Fixture Port"
+		account
+			credits 1000000
+			score 400
+		visited "EW02 Fixture System"
+		"visited planet" "EW02 Fixture Port"
+
+test-data "EW02 Fixture Legacy"
+	category savegame
+	contents
+		pilot EW02 Legacy
+		date 1 1 3014
+		system "EW02 Fixture System"
+		planet "EW02 Fixture Port"
+		clearance
+		ship "Colonial Raptor"
+			name "Audit Barge"
+			sprite "ship/star barge"
+			attributes
+				category "Light Freighter"
+				cost 190000
+				mass 70
+				bunks 3
+				"cargo space" 50
+				drag 2.1
+				"engine capacity" 400
+				"fuel capacity" 300
+				"heat dissipation" 0.8
+				hull 1000
+				"outfit space" 1300
+				"required crew" 1
+				shields 600
+				"turret mounts" 1
+				"weapon capacity" 200
+			crew 1
+			fuel 300
+			shields 600
+			hull 1000
+			engine -9 38 1
+			engine 9 38 1
+			turret 0 -8
+			leak leak 60 50
+			explode "tiny explosion" 10
+			explode "small explosion" 10
+			system "EW02 Fixture System"
+			planet "EW02 Fixture Port"
+		account
+			credits 1000000
+			score 400
+		visited "EW02 Fixture System"
+		"visited planet" "EW02 Fixture Port"
+
+test "EW02 Buy Swap Sell"
+	status active
+	sequence
+		inject "EW02 Fixture Licensed"
+		input
+			key l
+		input
+			key l
+		assert
+			"flagship attribute: bsg computer capacity" == 2000
+			"flagship attribute: bsg ew sensor channel" == 1000
+		input
+			key o
+		input
+			key Right
+		input
+			key b
+		assert
+			"outfit (flagship installed): BSG Cylon DRADIS Integrado" == 1
+			"flagship attribute: cargo scan power" == 6000
+			"flagship attribute: outfit scan power" == 6000
+			"flagship attribute: bsg computer capacity" == 1000
+			"flagship attribute: bsg ew sensor channel" == 0
+		input
+			key Right
+		input
+			key b
+		assert
+			"outfit (flagship installed): BSG Colonial DRADIS Pasivo" == 0
+		input
+			key Return
+		input
+			key Left
+		input
+			key s
+		assert
+			"outfit (flagship installed): BSG Cylon DRADIS Integrado" == 0
+			"flagship attribute: bsg ew sensor channel" == 1000
+		input
+			key Right
+		input
+			key b
+		assert
+			"outfit (flagship installed): BSG Colonial DRADIS Pasivo" == 1
+			"flagship attribute: cargo scan power" == 0
+			"flagship attribute: outfit scan power" == 9000
+
+test "EW02 Legacy Save"
+	status active
+	sequence
+		inject "EW02 Fixture Legacy"
+		input
+			key l
+		input
+			key l
+		assert
+			"flagship model: Colonial Raptor" == 1
+			"flagship attribute: bsg computer capacity" == 0
+		input
+			key o
+		input
+			key Right
+		input
+			key b
+		assert
+			"outfit (flagship installed): BSG Colonial DRADIS Pasivo" == 0
+			"outfit (flagship installed): BSG Cylon DRADIS Integrado" == 0
+
+outfitter "EW02 Permit Shop"
+	"BSG Colonial Defensa Hermes"
+
+planet "EW02 Permit Port"
+	landscape "land/desert0"
+	description "Integration fixture."
+	port
+		services all
+		recharges all
+	outfitter "EW02 Permit Shop"
+
+system "EW02 Permit System"
+	pos 52000 52000
+	habitable 1000
+	government Republic
+	object "EW02 Permit Port"
+		sprite "planet/earth"
+		distance 800
+		period 500
+
+
+test-data "EW02 Permit Licensed"
+	category savegame
+	contents
+		pilot EW02 Licensed
+		date 1 1 3014
+		system "EW02 Permit System"
+		planet "EW02 Permit Port"
+		clearance
+		ship "Star Barge"
+			name "Audit Barge"
+			sprite "ship/star barge"
+			attributes
+				"bsg computer capacity" 2
+				"bsg ew defense channel" 1
+				category "Light Freighter"
+				cost 190000
+				mass 70
+				bunks 3
+				"cargo space" 50
+				drag 2.1
+				"engine capacity" 400
+				"fuel capacity" 300
+				"heat dissipation" 0.8
+				hull 1000
+				"outfit space" 1300
+				"required crew" 1
+				shields 600
+				"turret mounts" 1
+				"weapon capacity" 200
+			crew 1
+			fuel 300
+			shields 600
+			hull 1000
+			engine -9 38 1
+			engine 9 38 1
+			turret 0 -8
+			leak leak 60 50
+			explode "tiny explosion" 10
+			explode "small explosion" 10
+			system "EW02 Permit System"
+			planet "EW02 Permit Port"
+		account
+			credits 1000000
+			score 400
+		visited "EW02 Permit System"
+		"visited planet" "EW02 Permit Port"
+
+test "EW02 License"
+	status active
+	sequence
+		inject "EW02 Permit Licensed"
+		input
+			key l
+		input
+			key l
+		assert
+			not "license: BSG Colonial Certificacion de escolta especial"
+		input
+			key o
+		input
+			key Right
+		input
+			key b
+		assert
+			"outfit (flagship installed): BSG Colonial Defensa Hermes" == 0
+		input
+			key Return
+		apply
+			set "license: BSG Colonial Certificacion de escolta especial"
+		input
+			key b
+		assert
+			"outfit (flagship installed): BSG Colonial Defensa Hermes" == 1
+			"flagship attribute: radar jamming" == 800
+			"flagship attribute: ion protection" == 280
+			"flagship attribute: bsg ew defense channel" == 0
+
+test "EW02 Migrated Save"
+	status active
+	sequence
+		input
+			key l
+		input
+			key l
+		assert
+			"flagship model: Colonial Raptor" == 1
+			"flagship attribute: bsg computer capacity" == 2000
+			"flagship attribute: bsg ew sensor channel" == 1000
+			"outfit (flagship installed): BSG Colonial DRADIS Pasivo" == 0

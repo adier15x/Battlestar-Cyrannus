@@ -1,0 +1,243 @@
+test-data "Audit Registry Cylon"
+	category savegame
+	contents
+		pilot Auditor Wayfarer
+		date 16 11 3013
+		system "Wayfarer Hollow"
+		planet "Wayfarer Anchorage"
+		clearance
+		ship "Star Barge"
+			name "Audit Barge"
+			sprite "ship/star barge"
+			attributes
+				category "Light Freighter"
+				cost 190000
+				mass 70
+				bunks 3
+				"cargo space" 50
+				drag 2.1
+				"engine capacity" 400
+				"fuel capacity" 300
+				"heat dissipation" 0.8
+				hull 1000
+				"outfit space" 1300
+				"required crew" 1
+				shields 600
+				"turret mounts" 1
+				"weapon capacity" 200
+			outfits
+				"X1700 Ion Thruster"
+				"X1200 Ion Steering"
+				Hyperdrive
+				"Anti-Missile Turret"
+				"D14-RN Shield Generator"
+				"nGVF-BB Fuel Cell"
+				"LP036a Battery Pack"
+			crew 1
+			fuel 300
+			shields 600
+			hull 1000
+			engine -9 38 1
+			engine 9 38 1
+			turret 0 -8 "Anti-Missile Turret"
+			leak leak 60 50
+			explode "tiny explosion" 10
+			explode "small explosion" 10
+			system "Wayfarer Hollow"
+			planet "Wayfarer Anchorage"
+		"ship" "Wayfarer Command Spectre"
+			"sprite" "ship/cyrannus_spectre_new"
+				"scale" "0.478326"
+			"thumbnail" "thumbnail/cyrannus_spectre_new"
+				"scale" "0.909091"
+			"attributes"
+				"licenses"
+					"BSG Cylon Escort Commission"
+				"category" "Medium Warship"
+				"cost" "4800000"
+				"shields" "5800"
+				"hull" "8500"
+				"required crew" "5"
+				"bunks" "25"
+				"mass" "280"
+				"fuel capacity" "600"
+				"cargo space" "35"
+				"outfit space" "900"
+				"weapon capacity" "400"
+				"engine capacity" "350"
+				"drag" "3.0"
+				"heat dissipation" ".95"
+				"gun ports" "0"
+				"turret mounts" "8"
+				"hull repair rate" "0.1875"
+				"bsg light ordnance mounts" "8"
+				"bsg medium ordnance mounts" "8"
+			"engine" "0.0000" "156.4126"
+				"zoom" "1.2081"
+			"turret" "0" "-95.6652" "Anti-Missile Turret"
+			"turret" "0" "129.14802" "Anti-Missile Turret"
+			"turret" "-19.13304" "-19.13304" "Biter Medium Cannon Battery"
+			"turret" "19.13304" "-19.13304" "Biter Medium Cannon Battery"
+			"turret" "-19.13304" "33.48282" "Biter Medium Cannon Battery"
+			"turret" "19.13304" "33.48282" "Biter Medium Cannon Battery"
+			"turret" "-23.9163" "81.31542" "Biter Medium Cannon Battery"
+			"turret" "23.9163" "81.31542" "Biter Medium Cannon Battery"
+			"outfits"
+				"Hyperdrive" "1"
+				"LP072a Battery Pack" "1"
+				"Fission Reactor" "1"
+				"A250 Atomic Thruster" "1"
+				"A255 Atomic Steering" "1"
+				"D23-QP Shield Generator" "1"
+				"Liquid Nitrogen Cooler" "1"
+				"Liquid Helium Cooler" "1"
+				"Biter Medium Cannon Battery" "6"
+				"Anti-Missile Turret" "2"
+			"display name" "Cylon Spectre - Comando Caminante"
+			"plural" "Cylon Spectre Naves de Comando Wayfarer"
+			"description" "Escolta de mando."
+			"description" "Obra/modelo de Fractalsponge"
+			"description" "El fuselaje de mando registrado Unbroken Thread. Cuenta con el equipamiento y rendimiento estandar Cylon Spectre. Su identidad original oficiales y registro de servicio pertenecen al grupo naval Wayfarer. Este casco se asigna una vez y no es un producto de astillero normal."
+			"explode" "tiny explosion" "6"
+			"explode" "small explosion" "10"
+			"explode" "medium explosion" "8"
+			"explode" "large explosion" "4"
+			"final explode" "final explosion medium"
+			"uuid" "4f54b561-2286-4f6e-a479-dcd995c6179f"
+			"system" "Wayfarer Hollow"
+			"planet" "Wayfarer Anchorage"
+		"gifted ships"
+			"bsg meridian cylon command hull" "4f54b561-2286-4f6e-a479-dcd995c6179f"
+		account
+			credits 100000
+			score 400
+		conditions
+			"bsg wayfarer claimed" 1
+			"bsg31 cartography migrated" 1
+			"bsg meridian cylon issued" 1
+			"bsg meridian cylon heard" 1
+			"BSG Cylon Meridian Registry Custody: active" 1
+			"BSG Cylon Meridian Registry Custody: offered" 1
+		visited "Wayfarer Hollow"
+		"visited planet" "Wayfarer Anchorage"
+		"mission" "BSG Cylon Meridian Registry Custody"
+			"name" "Custodia del Registro de Mando"
+			"landing"
+			"invisible"
+			"non-blocking"
+			"repeat"
+			"to" "offer"
+				"not" "bsg start test"
+				"has" "bsg wayfarer owner cylon"
+				"has" "bsg wing cylon assigned"
+				"not" "bsg meridian cylon registry closed"
+				"not" "bsg meridian cylon registry detached"
+				"not" "BSG Cylon Meridian Registry Custody: active"
+				"not" "bsg meridian cylon custody started"
+				"has" "bsg meridian cylon started"
+				"has" "bsg wayfarer cylon dock ready"
+			"to" "accept"
+				"not" "bsg start test"
+				"has" "bsg wayfarer owner cylon"
+				"has" "bsg wing cylon assigned"
+				"not" "bsg meridian cylon registry closed"
+				"not" "bsg meridian cylon registry detached"
+				"not" "BSG Cylon Meridian Registry Custody: active"
+				"not" "bsg meridian cylon custody started"
+				"has" "bsg meridian cylon started"
+				"has" "bsg wayfarer cylon dock ready"
+			"to" "complete"
+				"bsg meridian cylon custody release authorized" ">=" "1"
+			"on" "accept"
+				"set" "bsg meridian cylon custody started"
+			"on" "complete"
+				"take" "ship" "Wayfarer Command Spectre"
+					"id" "bsg meridian cylon command hull"
+					"unconstrained"
+			"on" "fail"
+				"set" "bsg meridian cylon registry detached"
+			"on" "abort"
+				"set" "bsg meridian cylon registry detached"
+			"destination" "Wayfarer Anchorage"
+		"available job" "BSG Cylon Meridian Registry Return"
+			"name" "Meridian - Devolver la nave de mando"
+			"description" "La devolucion de Unbroken Thread es voluntaria y definitiva. Si aceptas, el registro retirara la nave de tu flota la proxima vez que aterrices en Wayfarer Anchorage. Conserva otra nave como insignia y retira antes los equipos que quieras guardar."
+			"job"
+			"repeat"
+			"destination" "Wayfarer Anchorage"
+			"to" "offer"
+				"has" "BSG Cylon Meridian Registry Custody: active"
+				"has" "bsg meridian cylon issued"
+				"has" "bsg meridian cylon heard"
+				"not" "bsg wing cylon deployed"
+				"not" "bsg meridian cylon registry closed"
+				"not" "bsg meridian cylon registry detached"
+				"not" "bsg meridian cylon custody release authorized"
+				"not" "BSG Cylon Meridian Registry Return: active"
+				"flagship crew" ">" "0"
+				"not" "flagship model: Wayfarer Command Spectre"
+				"has" "ship model (all): Wayfarer Command Spectre"
+			"to" "accept"
+				"has" "BSG Cylon Meridian Registry Custody: active"
+				"has" "bsg meridian cylon issued"
+				"has" "bsg meridian cylon heard"
+				"not" "bsg wing cylon deployed"
+				"not" "bsg meridian cylon registry closed"
+				"not" "bsg meridian cylon registry detached"
+				"not" "bsg meridian cylon custody release authorized"
+				"not" "BSG Cylon Meridian Registry Return: active"
+				"flagship crew" ">" "0"
+				"not" "flagship model: Wayfarer Command Spectre"
+				"has" "ship model (all): Wayfarer Command Spectre"
+			"to" "complete"
+				"has" "BSG Cylon Meridian Registry Custody: done"
+			"to" "fail"
+				"not" "BSG Cylon Meridian Registry Custody: active"
+				"not" "BSG Cylon Meridian Registry Custody: done"
+			"on" "accept"
+				"set" "bsg meridian cylon custody release authorized"
+			"on" "complete"
+				"set" "bsg meridian cylon registry closed"
+				"set" "bsg meridian cylon hull retired"
+				"clear" "bsg meridian cylon custody release authorized"
+				"dialog" "El registro naval confirma la devolucion de Unbroken Thread. Las demas naves siguen adscritas a tu flota."
+				"log" "Command Ship Service" "Unbroken Thread" "Unbroken Thread volvio al registro naval de Wayfarer por devolucion voluntaria."
+			"on" "abort"
+				"clear" "bsg meridian cylon custody release authorized"
+			"on" "fail"
+				"clear" "bsg meridian cylon custody release authorized"
+
+test "Audit Registry Cylon Return"
+	status active
+	sequence
+		inject "Audit Registry Cylon"
+		call "Load First Savegame"
+		assert
+			has "flagship landed"
+			has "ship model (all): Wayfarer Command Spectre"
+			has "BSG Cylon Meridian Registry Custody: active"
+			not "bsg meridian cylon custody release authorized"
+		input
+			key j
+		input
+			key a
+		assert
+			has "bsg meridian cylon custody release authorized"
+		input
+			key escape
+		call "Depart"
+		assert
+			not "flagship landed"
+		navigate
+			"travel destination" "Wayfarer Anchorage"
+		call "Land"
+		input
+			key F12
+		assert
+			not "ship model (all): Wayfarer Command Spectre"
+			has "ship model (all): Star Barge"
+			has "BSG Cylon Meridian Registry Custody: done"
+			has "BSG Cylon Meridian Registry Return: done"
+			has "bsg meridian cylon registry closed"
+			has "bsg meridian cylon hull retired"
+			not "bsg meridian cylon custody release authorized"
