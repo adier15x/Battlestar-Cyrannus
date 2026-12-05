@@ -9,8 +9,8 @@
 	"landscape" "land/living_ports/scene_b31_picon"
 	"shipyard" "BSG33 Colonial Initial Purchase"
 	"required reputation" "0"
-	"spaceport" "Los instructores esperan en el hangar. Elige un interceptor o una nave de reconocimiento y presentate ante el oficial de vuelo en Caprica (BSG)."
-	"description" "Los cadetes esperan su primera asignacion junto a los tecnicos de cubierta. Las naves salen del muelle tras las comprobaciones del instructor."
+	"spaceport" "Junto al astillero, una instructora devuelve los registros de vuelo con una nota para el siguiente turno. Compra tu nave aqui y presentate en el mando de Caprica."
+	"description" "La academia se alza junto a las pistas de recuperacion que vigilan el trafico sobre Caprica. Los cadetes aprenden a reconocer las balizas antes de volar con Peregrine."
 
 "mission" "BSG33 Colonial Veteran Assignment"
 	"source" "Picon Orbital Yards"
@@ -1950,8 +1950,8 @@
 	"landscape" "land/living_ports/scene_b31_foundry"
 	"shipyard" "BSG33 Cylon Initial Purchase"
 	"required reputation" "0"
-	"spaceport" "Los instructores esperan en el hangar. Elige un interceptor o una nave de reconocimiento y presentate ante el oficial de vuelo en Cylon Bastion."
-	"description" "Los cadetes esperan su primera asignacion junto a los tecnicos de cubierta. Las naves salen del muelle tras las comprobaciones del instructor."
+	"spaceport" "Los equipos de mantenimiento calibran los dos cascos de instruccion. Elige una nave en el astillero y lleva tu registro a Cylon Bastion."
+	"description" "La academia de Bastion conserva un canal independiente de la red de mando. Mnemosyne compara alli las decisiones de cada cadete antes de asignarle una unidad."
 
 "mission" "BSG33 Cylon Veteran Assignment"
 	"source" "Bastion Service Array"
