@@ -17,7 +17,7 @@
 - **Inicios.** El motor creó los pilotos colonial y cylon con las condiciones esperadas. Las cuatro fechas quedaron pendientes a 6, 7, 12 y 14 días del comienzo normal. La suite de Campaign Evolution también confirmó los inicios y su evento de escasez.
 - **Encuentro y fechas.** Con un perfil aislado que comienza en Forgewater el 24 de noviembre, el motor activó las dos aperturas e indicó que el cierre de Picon quedaba a cuatro días. Se visitó el puerto, se escuchó a Iria y el motor guardó la condición del encuentro.
 - **Partida anterior.** La prueba cargó un guardado sintético en Forgewater sin las condiciones nuevas. Verificó la conservación de la ubicación y que los nuevos eventos fechados no se añadieran automáticamente.
-- **Interfaz.** La revisión de geometría cubre los dos diseños de ancho definidos por el motor. Los resultados en Linux se limitan al entorno de prueba. La validación visual de Android sigue pendiente.
+- **Interfaz.** Se observó el paisaje de Forgewater dentro del panel, con el boletín y los botones legibles, en escritorios virtuales Linux de 1280 × 800 y 1600 × 900. El motor dibujó respectivamente sus diseños estrecho y normal. La validación visual de Android sigue pendiente.
 
 ## Reproducción
 
