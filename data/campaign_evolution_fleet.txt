@@ -29,7 +29,7 @@
 			"flagship bays: Drone" ">=" "6"
 	"on" "offer"
 		"conversation"
-			"scene" "scene/lv_hospital"
+			"scene" "scene/living_ports/scene_lv_hospital"
 			"El acuerdo conjunto ha abierto un corredor, pero Wayfarer ya no puede mantener a todos los evacuados en los anillos de emergencia. El consejo de Port Mercy ofrece treinta y seis plazas. Su nave sanitaria espera en Needle Crossing."
 			"El mando solicita una insignia que pueda sostener la pantalla y recuperar cazas mientras embarca el personal. Esta es una salida de transporte. La prioridad es que los dos grupos de pasajeros lleguen."
 			"choice"

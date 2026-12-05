@@ -166,7 +166,7 @@
 		"has" "bsg undertow joint defense signed"
 	"on" "offer"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			`El capitan del puerto proyecta el contorno de un portaaviones sobre la mesa. "Berzerk. Un diseno antiguo reconstruido para una flota que no puede poner una estrella de batalla en cada ruta. Cuatro literas. Suficientes armas para cubrir una lancha. No suficiente armadura para perdonar a un mal capitan".`
 			`Un oficial de inteligencia reemplaza el contorno por una larga cuna negra. "El Cylons tiene una respuesta. Cerastes. Sus baterias siguen a un Viper mas rapido de lo que nuestras viejas armas de escolta pueden seguir a un Raider. Tienen la intencion de hacer que nuestros pilotos paguen por cada aproximacion".`
 			`"Lleve Kestrel a Ragnar Belt. Mantenga vivo el portaaviones y destruya el grupo de interceptacion. Necesitamos un informe de combate antes de que los astilleros se comprometan con la produccion. Traiga numeros en los que podamos confiar no un obituario heroico".`
@@ -207,7 +207,7 @@
 		"set" "bsg deadlock production"
 		"event" "BSG Deadlock Production Certified"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"El informe posterior a la accion registra los intervalos de lanzamiento los angulos de intercepcion y las placas de blindaje danadas. Ambas partes tienen pruebas suficientes para reabrir sus lineas de produccion. El proximo convoy no cruzara el mismo campo de batalla."
 			"Las compras de Colonial Berzerk ya estan disponibles en Caprica (BSG). Se requiere autorizacion de comando de linea. La clase tambien aparecera en las patrullas del frente. Pago: 250.000 creditos. Meritos de servicio: +12."
 		"log" "Colonial Military Service" "Doctrina del punto muerto"
@@ -239,7 +239,7 @@
 		"set" "bsg deadlock production"
 		"event" "BSG Deadlock Production Certified"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"El Acuerdo ha dejado obsoleto el antiguo ensayo de interceptacion. Los ingenieros conjuntos han certificado a los Berzerk y Cerastes de las flotas que sobrevivieron a los registros de combate. Ninguno de los comandos gastara vidas aliadas demostrando una leccion que la guerra ya ha ensenado."
 			"Las compras de Colonial Berzerk ya estan disponibles en Caprica (BSG). Se aplica la autorizacion de comando de linea existente. Ambas clases pueden ingresar al servicio de patrulla frontal."
 				"decline"
@@ -300,7 +300,7 @@
 		"has" "bsg undertow joint defense signed"
 	"on" "offer"
 		"conversation"
-			"scene" "scene/lv_cylon_foundry"
+			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			`El canal tactico se abre en un patron de lanzamiento de portaaviones. Cuatro cazas coloniales se separan de un estrecho casco blindado. "La produccion de Berzerk se esta restableciendo. El enemigo esta comprando cubiertas de vuelo en lugar de acorazados."`
 			`Un segundo contorno atraviesa el patron. "Los cerastes encareceran esa economia. Seis baterias de seguimiento. No habra hangares que defender. No habra dependencia del lanzamiento de un caza para establecer un perimetro".`
 			`"Escolta la unidad de prueba hasta Ragnar Belt. Preserva su casco y elimina el grupo de portaaviones contrario. El resultado determinara que lineas de produccion se lanzaran. Una doctrina que existe solo en simulacion aun no ha sobrevivido al contacto".`
@@ -341,7 +341,7 @@
 		"set" "bsg deadlock production"
 		"event" "BSG Deadlock Production Certified"
 		"conversation"
-			"scene" "scene/lv_cylon_foundry"
+			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"El informe posterior a la accion registra los intervalos de lanzamiento los angulos de intercepcion y las placas de blindaje danadas. Ambas partes tienen pruebas suficientes para reabrir sus lineas de produccion. El proximo convoy no cruzara el mismo campo de batalla."
 			"Las compras de Cylon Cerastes ya estan disponibles en Cylon Bastion. Se requiere autorizacion de comando de linea. La clase tambien aparecera en las patrullas del frente. Pago: 250.000 creditos. Meritos de servicio: +12."
 		"log" "Cylon Military Service" "Doctrina del punto muerto"
@@ -373,7 +373,7 @@
 		"set" "bsg deadlock production"
 		"event" "BSG Deadlock Production Certified"
 		"conversation"
-			"scene" "scene/lv_cylon_foundry"
+			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"El Acuerdo ha dejado obsoleto el antiguo ensayo de interceptacion. Los ingenieros conjuntos han certificado a los Berzerk y Cerastes de las flotas que sobrevivieron a los registros de combate. Ninguno de los comandos gastara vidas aliadas demostrando una leccion que la guerra ya ha ensenado."
 			"Las compras de Cylon Cerastes ya estan disponibles en Cylon Bastion. Se aplica la autorizacion de comando de linea existente. Ambas clases pueden ingresar al servicio de patrulla frontal."
 				"decline"

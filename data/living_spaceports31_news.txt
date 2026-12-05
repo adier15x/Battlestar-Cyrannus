@@ -66,7 +66,7 @@
 	"message"
 		"word"
 			"El capataz te deja escuchar un nuevo tramo de galeria por un auricular. Cada golpe corresponde a una cuadrilla. No es un himno dice. Pero significa que hoy siguen trabajando juntos. Por eso me molestan los informes que solo cuentan toneladas."
-	"portrait" "thumbnail/b31/elias"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_elias"
 
 "news" "B31 Voice sena"
 	"location"
@@ -80,7 +80,7 @@
 	"message"
 		"word"
 			"Una etiqueta de laboratorio ha sido reemplazada por un sencillo lazo de tela de Sagittaron. Sena no lo explica de inmediato. Luego dice que el cultivo ha sobrevivido a un transporte sin refrigeracion perfecta. A veces progresar no es descubrir algo nuevo sino conseguir que funcione donde de verdad hace falta."
-	"portrait" "thumbnail/b31/sena"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_sena"
 
 "news" "B31 Voice sable"
 	"location"
@@ -94,7 +94,7 @@
 	"message"
 		"word"
 			"Los registros que antes ocupaban una pantalla ahora llenan una sala. Sable ha guardado tambien tus correcciones. No son pruebas contra ti. Son el motivo por el que este archivo tiene valor. Un sistema que borra todos sus errores termina convencido de que nunca tuvo que aprender."
-	"portrait" "thumbnail/b31/sable"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_sable"
 
 "news" "B31 Voice vigil"
 	"location"
@@ -108,7 +108,7 @@
 	"message"
 		"word"
 			"Vigil no ha reemplazado la placa desigual. La considera un limite util. Si solo busco confirmacion encontrare un traidor en cada registro incompleto. He empezado a incluir una segunda hipotesis en mis informes. No todos lo consideran una mejora."
-	"portrait" "thumbnail/b31/vigil"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_vigil"
 
 "news" "B31 Voice orison"
 	"location"
@@ -122,7 +122,7 @@
 	"message"
 		"word"
 			"Esta vez no hay secuencias. Hay una grabacion de una conversacion banal interrumpida por una risa. Orison no intenta clasificarla. Saber que una cosa existe no obliga a desmontarla para demostrarlo. He decidido conservar un original antes de empezar la siguiente prueba."
-	"portrait" "thumbnail/b31/orison"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_orison"
 
 "news" "B31 Voice keel"
 	"location"
@@ -136,7 +136,7 @@
 	"message"
 		"word"
 			"Una de las filas ha desaparecido. En su lugar hay herramientas gastadas de varias unidades. Keel ha cambiado el criterio de asignacion. No he reducido la ambicion dice. He ampliado el periodo durante el que espero que sigamos aqui para cumplirla."
-	"portrait" "thumbnail/b31/keel"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_keel"
 
 "news" "B31 Voice leda"
 	"location"
@@ -150,7 +150,7 @@
 	"message"
 		"word"
 			"Su abrigo azul tiene una quemadura nueva que no menciona. En cambio te ensena un recibo firmado por dos administraciones enemigas. Ninguna reconoce el documento de la otra. Ambas reconocen mi deuda. Es una base de entendimiento sorprendentemente estable."
-	"portrait" "thumbnail/b31/leda"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_leda"
 
 "news" "B31 Voice oren"
 	"location"
@@ -164,7 +164,7 @@
 	"message"
 		"word"
 			"La enfermeria esta mas llena. Pero las camillas conservan espacio entre si. Oren ha rechazado ponerlas en filas mas estrechas para las visitas oficiales. La dignidad ocupa lugar. Tambien el agua y las vendas. Alguien tiene que seguir transportando las tres cosas."
-	"portrait" "thumbnail/b31/oren"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_oren"
 
 "news" "B31 Voice mina"
 	"location"
@@ -178,7 +178,7 @@
 	"message"
 		"word"
 			"El registrador vuelve a funcionar. Mina escucha primero el ruido del fondo. Ahi es donde suelen estar los vivos explica. Nadie da un discurso para una caja negra. Lo que queda es una herramienta cayendo una alarma alguien llamando a otro por su nombre."
-	"portrait" "thumbnail/b31/mina"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_mina"
 
 "news" "B31 Voice jonas"
 	"location"
@@ -192,7 +192,7 @@
 	"message"
 		"word"
 			"Ha reconstruido parte de una fecha. Pero se niega a anunciar una cronologia definitiva. Que un dato encaje no lo convierte en verdad. A veces el misterio mas peligroso no es lo que ignoramos. Es lo pronto que dejamos de comprobarlo."
-	"portrait" "thumbnail/b31/jonas"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_jonas"
 
 "news" "B31 Voice ada"
 	"location"
@@ -206,7 +206,7 @@
 	"message"
 		"word"
 			"En la nueva carta hay mas notas que estrellas. Ada no parece decepcionada. Antes solo marcabamos los lugares que habiamos alcanzado. Ahora registramos como volvimos. Quiero que el proximo piloto pueda discrepar de mi mapa y seguir vivo para corregirlo."
-	"portrait" "thumbnail/b31/ada"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_ada"
 
 "news" "B31 Voice neris"
 	"location"
@@ -220,7 +220,7 @@
 	"message"
 		"word"
 			"Esta vez la terminal esta encendida. Neris guarda su copia antes de dejarte leer. Conservar un archivo no significa creerlo. Tampoco significa ocultarlo para siempre. Significa asumir la responsabilidad de no fingir que lo entiendes antes de tiempo."
-	"portrait" "thumbnail/b31/neris"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_neris"
 
 "news" "B31 Chain report passengers"
 	"location"
@@ -262,7 +262,7 @@
 	"message"
 		"word"
 			"El primer filtro no alcanza el rendimiento previsto. El segundo si. Sena conserva ambos resultados y propone a Nahla una prueba civil. Nadie recibe agua infinita ni una mejora de escudos por ello. La colonia obtiene una razon para financiar el siguiente ensayo."
-	"portrait" "thumbnail/b31/sena"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_sena"
 
 "news" "B31 Chain report memory"
 	"location"
@@ -276,7 +276,7 @@
 	"message"
 		"word"
 			"Sable abre un nuevo apartado: incertidumbre documentada. Vigil lo firma con una observacion no con una denuncia. No han descubierto una verdad definitiva sobre su origen. Han decidido que una pregunta compartida no es necesariamente una amenaza."
-	"portrait" "thumbnail/b31/sable"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_sable"
 
 "news" "B31 Chain report supply"
 	"location"
@@ -290,7 +290,7 @@
 	"message"
 		"word"
 			"Keel reasigna las placas a los convoyes y deja constancia de la discrepancia sin castigar a ninguna unidad por haberla senalado. El resultado se refleja en conversaciones de la fundicion. No se simula una produccion material ilimitada."
-	"portrait" "thumbnail/b31/keel"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_keel"
 
 "news" "B31 Chain report salvage"
 	"location"
@@ -304,7 +304,7 @@
 	"message"
 		"word"
 			"Mina notifica a las familias que hay una ruta identificada no supervivientes confirmados. Guarda el dinero del registrador para la siguiente expedicion. El puerto recuerda tu prudencia cuando empiezan a circular versiones mas espectaculares."
-	"portrait" "thumbnail/b31/mina"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_mina"
 
 "news" "B31 Chain report exchange"
 	"location"
@@ -318,7 +318,7 @@
 	"message"
 		"word"
 			"Leda sella tres copias y entrega una a cada testigo. No dice que la guerra haya cambiado. Dice que esta vez sera mas dificil afirmar que ciertas personas nunca estuvieron alli."
-	"portrait" "thumbnail/b31/oren"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_oren"
 
 "news" "B31 Chain report archive"
 	"location"
@@ -332,7 +332,7 @@
 	"message"
 		"word"
 			"Ada dibuja dos rutas con trazos distintos. Una corresponde a datos comprobados. La otra a una interpretacion pendiente. La nueva carta no regala una nave ni adelanta Undertow. Te deja una promesa mas pequena: la proxima expedicion sabra por que eligio su rumbo."
-	"portrait" "thumbnail/b31/ada"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_ada"
 
 "news" "B31 Secret report 0"
 	"location"
@@ -346,7 +346,7 @@
 	"message"
 		"word"
 			"La lectura descarta una de las cartas. Neris conserva ambas: una cuenta lo que se midio. La otra lo que alguien quiso creer."
-	"portrait" "thumbnail/b31/neris"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_neris"
 
 "news" "B31 Secret report 1"
 	"location"
@@ -360,7 +360,7 @@
 	"message"
 		"word"
 			"La fecha del sello pertenece a un taller no a una autoridad territorial. Leda anota la diferencia antes de volver a tasarlo."
-	"portrait" "thumbnail/b31/leda"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_leda"
 
 "news" "B31 Secret report 2"
 	"location"
@@ -374,7 +374,7 @@
 	"message"
 		"word"
 			"La marca horaria permite ordenar tres mensajes. El ultimo ya no parece una despedida: era una lista de herramientas para el turno siguiente."
-	"portrait" "thumbnail/b31/mina"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_mina"
 
 "news" "B31 Secret report 3"
 	"location"
@@ -388,7 +388,7 @@
 	"message"
 		"word"
 			"El catalogo de Cold Crucible describe un material parecido no identico. Elias etiqueta la muestra sin inventarle una certeza."
-	"portrait" "thumbnail/b31/elias"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_elias"
 
 "news" "B31 Secret report 4"
 	"location"
@@ -402,7 +402,7 @@
 	"message"
 		"word"
 			"El margen parece una correccion humana sobre un instrumento distinto. Jonas no lo llama prueba de un origen comun. Pero pide reservar mas tiempo de observacion."
-	"portrait" "thumbnail/b31/jonas"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_jonas"
 
 "news" "B31 Secret report 5"
 	"location"
@@ -416,7 +416,7 @@
 	"message"
 		"word"
 			"La discrepancia es sistematica. Ada dibuja una zona de incertidumbre en vez de otro destino. Esa honestidad sera util cuando otros intenten convertir un mapa incompleto en una orden."
-	"portrait" "thumbnail/b31/ada"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_ada"
 
 "news" "B31 Reaction report 0"
 	"location"
@@ -458,7 +458,7 @@
 	"message"
 		"word"
 			"Vigil te deja consultar un informe operativo. Tu rango te da acceso a los datos no permiso para borrar los que contradigan tu primera conclusion."
-	"portrait" "thumbnail/b31/vigil"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_vigil"
 
 "news" "B31 Reaction report 3"
 	"location"
@@ -472,7 +472,7 @@
 	"message"
 		"word"
 			"Las noticias de Undertow han llenado Port Mercy. Oren separa medicamentos por dosis y no por bandera. Necesitamos que las rutas sigan abiertas. No una explicacion elegante para cuando cierren."
-	"portrait" "thumbnail/b31/oren"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_oren"
 
 "news" "B31 Reaction report 4"
 	"location"
@@ -486,7 +486,7 @@
 	"message"
 		"word"
 			"Sable conserva una copia de los protocolos de defensa conjunta. Las palabras coinciden. Algunas definiciones todavia no. La cooperacion empieza por detectar esas diferencias antes de la siguiente alarma."
-	"portrait" "thumbnail/b31/sable"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_sable"
 
 "news" "B31 Reaction report 5"
 	"location"
@@ -500,7 +500,7 @@
 	"message"
 		"word"
 			"Jonas ve llegar un informe industrial basado en tecnologia recuperada. Le alegra que funcione. Le preocupa que el exito haga olvidar que aun no saben por que los primeros constructores lo abandonaron."
-	"portrait" "thumbnail/b31/jonas"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_jonas"
 
 "news" "B31 Reaction report 6"
 	"location"
@@ -514,7 +514,7 @@
 	"message"
 		"word"
 			"Keel ordena un inventario separado para las piezas derivadas de archivos antiguos. Una herramienta util no se convierte por eso en una herramienta comprendida."
-	"portrait" "thumbnail/b31/keel"
+	"portrait" "thumbnail/living_ports/thumbnail_b31_keel"
 
 "news" "B31 Reaction report 7"
 	"location"

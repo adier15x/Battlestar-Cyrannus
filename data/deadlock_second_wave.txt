@@ -546,7 +546,7 @@
 		"reputation: BSG Colonial" ">=" "0"
 	"on" "offer"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			`Un jefe de reparaciones coloca dos cascos de vuelo sobre la mesa de instrucciones. "Un piloto murio luchando. El otro se quedo sin componentes utilizables a tres saltos del muelle mas cercano. Recordamos el primer nombre mas facilmente. Eso no hace que la segunda muerte sea necesaria".`
 			`El contorno de una cubierta de servicio ilumina la pared. "El Colonial Celestra trae el taller con nosotros. Puede restaurar dos cazas atracados. Pero no puede abrirse camino a traves de un bloqueo. Llevelo a traves del Armisticio. Un cartel de salvamento ha estado recogiendo nuestros cascos danados antes de que sus tripulaciones puedan recuperarlos".`
 			`"Protege la licitacion. Rompe la emboscada. Deja que los astilleros vean si este diseno trae a la gente a casa antes de comprometernos con la siguiente produccion".`
@@ -601,7 +601,7 @@
 		"set" "bsg deadlock logistics production"
 		"event" "BSG Deadlock Logistics Certified"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"El informe llega a los astilleros antes de que el casco se haya enfriado. La produccion de Colonial Celestra esta certificada en Caprica (BSG). Actualmente tambien estan entrando en servicio programas equivalentes en todo el frente."
 			"Su subvencion de funcionamiento es de 275.000 creditos. Meritos de servicio: +12. Se desplegaran nuevas patrullas a medida que lleguen las ordenes de produccion."
 		"log" "Colonial Military Service" "Doctrina de la logistica estancada"
@@ -634,7 +634,7 @@
 		"reputation: BSG Colonial" ">=" "0"
 	"on" "offer"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			`El manifiesto interceptado enumera alimentos / sellos y cojinetes de repuesto. Un oficial de armas senala la masa del envio. "Ese es un conjunto de objetivos de acorazado escondido dentro de la factura de un carguero. Alguien ha estado vendiendo soluciones de disparo a ambos lados".`
 			`"Tenemos la barcaza en Ragnar. Su nave de prueba Colonial Janus apoyara el ataque. Sus tubos de torpedos necesitan distancia y una solucion de disparo constante. Asi que mantenga a los guardias ocupados mientras la salva cruza. Destruya la barcaza y la pantalla. No habra demora en el abordaje mientras esas coordenadas aun se esten transmitiendo".`
 			`"No estan aqui para demostrar que los misiles pueden alcanzar un objetivo. Estan aqui para demostrar que esta flota puede elegir que objetivos deben dejar de existir".`
@@ -676,7 +676,7 @@
 		"set" "bsg deadlock missile production"
 		"event" "BSG Deadlock Missile Certified"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"El informe llega a los astilleros antes de que el casco se haya enfriado. La produccion de Colonial Janus esta certificada en Caprica (BSG). Actualmente tambien estan entrando en servicio programas equivalentes en todo el frente."
 			"Su subvencion de funcionamiento es de 350.000 creditos. Meritos de servicio: +15. Se desplegaran nuevas patrullas a medida que lleguen las ordenes de produccion."
 		"log" "Colonial Military Service" "Doctrina de misiles estancados"
@@ -709,7 +709,7 @@
 		"reputation: BSG Colonial" ">=" "0"
 	"on" "offer"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			`La pantalla tactica se llena de armas de lanzamiento y arcos de armas. "El cartel ya no roba restos de naufragio. Los esta convirtiendo en una armada. Su buque insignia tiene suficientes registros de cascos archivados para reabrir una guerra privada en cada ruta por la que hemos luchado".`
 			`"Su Colonial Minerva y un crucero de misiles se uniran al ataque en Hera Gateway. Estamos comprometiendo un grupo de batalla no enviando a un piloto solitario para hacer un milagro. Despeje la pantalla de escolta fije el buque insignia y finalice el enfrentamiento antes de que pueda dispersar sus grupos de vuelo".`
 			`"Los equipos del astillero preguntaron que nombre poner en la orden de produccion. Les dije que dejaran el espacio en blanco. Traigan un resultado y tendremos una flota que valga la pena nombrar".`
@@ -766,7 +766,7 @@
 		"set" "bsg deadlock capital production"
 		"event" "BSG Deadlock Capital Certified"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"El informe llega a los astilleros antes de que el casco se haya enfriado. La produccion de Colonial Minerva esta certificada en Caprica (BSG). Actualmente tambien estan entrando en servicio programas equivalentes en todo el frente."
 			"Su subvencion de funcionamiento es de 600.000 creditos. Meritos de servicio: +20. Se desplegaran nuevas patrullas a medida que lleguen las ordenes de produccion."
 		"log" "Colonial Military Service" "Doctrina del capital estancado"
@@ -838,7 +838,7 @@
 		"payment" "155000"
 		"bsg colonial military marks" "+=" "6"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"La oficina de logistica confirma el resultado. Pago: 155.000 creditos. Meritos de servicio: +6."
 		"message"
 			"text" "Intendencia: Pago registrado. <payment>."
@@ -884,7 +884,7 @@
 		"payment" "145000"
 		"bsg colonial military marks" "+=" "6"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"La oficina de logistica confirma el resultado. Pago: 145.000 creditos. Meritos de servicio: +6."
 		"message"
 			"text" "Intendencia: Pago registrado. <payment>."
@@ -972,7 +972,7 @@
 		"reputation: BSG Cylon" ">=" "0"
 	"on" "offer"
 		"conversation"
-			"scene" "scene/lv_cylon_foundry"
+			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			`Un jefe de reparaciones coloca dos cascos de vuelo sobre la mesa de instrucciones. "Un piloto murio luchando. El otro se quedo sin componentes utilizables a tres saltos del muelle mas cercano. Recordamos el primer nombre mas facilmente. Eso no hace que la segunda muerte sea necesaria".`
 			`El contorno de una cubierta de servicio ilumina la pared. "El Cylon Hydra trae el taller con nosotros. Puede restaurar dos cazas atracados. Pero no puede abrirse camino a traves de un bloqueo. Llevelo a traves del Armisticio. Un cartel de salvamento ha estado recogiendo nuestros cascos danados antes de que sus tripulaciones puedan recuperarlos".`
 			`"Protege la licitacion. Rompe la emboscada. Deja que los astilleros vean si este diseno trae a la gente a casa antes de comprometernos con la siguiente produccion".`
@@ -1027,7 +1027,7 @@
 		"set" "bsg deadlock logistics production"
 		"event" "BSG Deadlock Logistics Certified"
 		"conversation"
-			"scene" "scene/lv_cylon_foundry"
+			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"El informe llega a los astilleros antes de que el casco se haya enfriado. La produccion de Cylon Hydra esta certificada en Cylon Bastion. Actualmente tambien estan entrando en servicio programas equivalentes en todo el frente."
 			"Su subvencion de funcionamiento es de 275.000 creditos. Meritos de servicio: +12. Se desplegaran nuevas patrullas a medida que lleguen las ordenes de produccion."
 		"log" "Cylon Military Service" "Doctrina de la logistica estancada"
@@ -1060,7 +1060,7 @@
 		"reputation: BSG Cylon" ">=" "0"
 	"on" "offer"
 		"conversation"
-			"scene" "scene/lv_cylon_foundry"
+			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			`El manifiesto interceptado enumera alimentos / sellos y cojinetes de repuesto. Un oficial de armas senala la masa del envio. "Ese es un conjunto de objetivos de acorazado escondido dentro de la factura de un carguero. Alguien ha estado vendiendo soluciones de disparo a ambos lados".`
 			`"Tenemos la barcaza en Ragnar. Su nave de prueba Cylon Phobos apoyara el ataque. Sus tubos de torpedos necesitan distancia y una solucion de disparo constante. Asi que mantenga a los guardias ocupados mientras la salva cruza. Destruya la barcaza y la pantalla. No habra demora en el abordaje mientras esas coordenadas aun se esten transmitiendo".`
 			`"No estan aqui para demostrar que los misiles pueden alcanzar un objetivo. Estan aqui para demostrar que esta flota puede elegir que objetivos deben dejar de existir".`
@@ -1102,7 +1102,7 @@
 		"set" "bsg deadlock missile production"
 		"event" "BSG Deadlock Missile Certified"
 		"conversation"
-			"scene" "scene/lv_cylon_foundry"
+			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"El informe llega a los astilleros antes de que el casco se haya enfriado. La produccion de Cylon Phobos esta certificada en Cylon Bastion. Actualmente tambien estan entrando en servicio programas equivalentes en todo el frente."
 			"Su subvencion de funcionamiento es de 350.000 creditos. Meritos de servicio: +15. Se desplegaran nuevas patrullas a medida que lleguen las ordenes de produccion."
 		"log" "Cylon Military Service" "Doctrina de misiles estancados"
@@ -1135,7 +1135,7 @@
 		"reputation: BSG Cylon" ">=" "0"
 	"on" "offer"
 		"conversation"
-			"scene" "scene/lv_cylon_foundry"
+			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			`La pantalla tactica se llena de armas de lanzamiento y arcos de armas. "El cartel ya no roba restos de naufragio. Los esta convirtiendo en una armada. Su buque insignia tiene suficientes registros de cascos archivados para reabrir una guerra privada en cada ruta por la que hemos luchado".`
 			`"Su Cylon Argos y un crucero de misiles se uniran al ataque en Hera Gateway. Estamos comprometiendo un grupo de batalla no enviando a un piloto solitario para hacer un milagro. Despeje la pantalla de escolta fije el buque insignia y finalice el enfrentamiento antes de que pueda dispersar sus grupos de vuelo".`
 			`"Los equipos del astillero preguntaron que nombre poner en la orden de produccion. Les dije que dejaran el espacio en blanco. Traigan un resultado y tendremos una flota que valga la pena nombrar".`
@@ -1194,7 +1194,7 @@
 		"set" "bsg deadlock capital production"
 		"event" "BSG Deadlock Capital Certified"
 		"conversation"
-			"scene" "scene/lv_cylon_foundry"
+			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"El informe llega a los astilleros antes de que el casco se haya enfriado. La produccion de Cylon Argos esta certificada en Cylon Bastion. Actualmente tambien estan entrando en servicio programas equivalentes en todo el frente."
 			"Su subvencion de funcionamiento es de 600.000 creditos. Meritos de servicio: +20. Se desplegaran nuevas patrullas a medida que lleguen las ordenes de produccion."
 		"log" "Cylon Military Service" "Doctrina del capital estancado"
@@ -1266,7 +1266,7 @@
 		"payment" "155000"
 		"bsg cylon military marks" "+=" "6"
 		"conversation"
-			"scene" "scene/lv_cylon_foundry"
+			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"La oficina de logistica confirma el resultado. Pago: 155.000 creditos. Meritos de servicio: +6."
 		"message"
 			"text" "Intendencia: Pago registrado. <payment>."
@@ -1312,7 +1312,7 @@
 		"payment" "145000"
 		"bsg cylon military marks" "+=" "6"
 		"conversation"
-			"scene" "scene/lv_cylon_foundry"
+			"scene" "scene/living_ports/scene_lv_cylon_foundry"
 			"La oficina de logistica confirma el resultado. Pago: 145.000 creditos. Meritos de servicio: +6."
 		"message"
 			"text" "Intendencia: Pago registrado. <payment>."
