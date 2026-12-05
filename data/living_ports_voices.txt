@@ -9,7 +9,7 @@
 	"message"
 		"word"
 			"Los capitanes suelen entregar el manifiesto antes de saludar. Yo quiero saber primero si queda alguien esperando en superficie. Eso no siempre sale en el manifiesto."
-	"portrait" "thumbnail/b31/mara"
+	"portrait" "portart/portrait/mara"
 
 "news" "BSG Port Voice tarek_cadets"
 	"location"
@@ -22,7 +22,7 @@
 	"message"
 		"word"
 			"Mirar el panel no basta. Si te despistas y pierdes de vista a tu pareja, pronuncia su indicativo antes de tocar el mando."
-	"portrait" "thumbnail/b31/tarek"
+	"portrait" "portart/portrait/tarek"
 
 "news" "BSG Port Voice iria_caliper"
 	"location"
@@ -35,7 +35,7 @@
 	"message"
 		"word"
 			"Te presto el calibre si me traes de vuelta la junta vieja. Si tiramos las que fallan, el proximo aprendiz tendra que cometer el mismo error."
-	"portrait" "thumbnail/b31/iria"
+	"portrait" "portart/portrait/iria"
 
 "news" "BSG Port Voice nahla_tally"
 	"location"
@@ -48,7 +48,7 @@
 	"message"
 		"word"
 			"Cuando llega una caja con una sola firma, pregunto quien la lleno. Si el transportista no lo sabe, igual podemos averiguarlo antes de que salga."
-	"portrait" "thumbnail/b31/nahla"
+	"portrait" "portart/portrait/nahla"
 
 "news" "BSG Port Voice vigil_echo"
 	"location"
@@ -61,7 +61,7 @@
 	"message"
 		"word"
 			"Dos mensajes iguales no son dos confirmaciones. Antes de repetir uno, registra que parte del informe comprobaste por tu cuenta."
-	"portrait" "thumbnail/living_ports/thumbnail_b31_vigil"
+	"portrait" "portart/portrait/thumbnail_b31_vigil"
 
 "news" "BSG Port Voice sable_shift"
 	"location"
@@ -74,7 +74,7 @@
 	"message"
 		"word"
 			"El informe del banco dice que la pieza aguanta. El del turno de noche dice que el cierre no vuelve a su sitio. Quiero leer los dos antes de sellar la caja."
-	"portrait" "thumbnail/living_ports/thumbnail_b31_sable"
+	"portrait" "portart/portrait/thumbnail_b31_sable"
 
 "news" "BSG Port Voice orison_ledgers"
 	"location"
@@ -87,7 +87,7 @@
 	"message"
 		"word"
 			"Una unidad de relevo pregunto cuando podia corregir una orden. Le dije que en cuanto pudiera mostrar la copia que habia recibido."
-	"portrait" "thumbnail/living_ports/thumbnail_b31_orison"
+	"portrait" "portart/portrait/thumbnail_b31_orison"
 
 "news" "BSG Port Voice elias_weight"
 	"location"
@@ -100,7 +100,7 @@
 	"message"
 		"word"
 			"El vendedor dice que esa placa pesa ocho. Mi balanza dice siete. La historia del casco no cambia, pero el peso lo medimos otra vez."
-	"portrait" "thumbnail/living_ports/thumbnail_b31_elias"
+	"portrait" "portart/portrait/thumbnail_b31_elias"
 
 "news" "BSG Port Voice leda_loan"
 	"location"
@@ -113,7 +113,7 @@
 	"message"
 		"word"
 			"Si te queda un hueco, lleva una carta. La deuda de una caja se liquida; la de una familia sin noticias puede durar toda una ruta."
-	"portrait" "thumbnail/living_ports/thumbnail_b31_leda"
+	"portrait" "portart/portrait/thumbnail_b31_leda"
 
 "news" "BSG Port Voice oren_names"
 	"location"
@@ -126,7 +126,7 @@
 	"message"
 		"word"
 			"Dime como la llaman sus companeros. A veces la persona que buscamos ya llego, pero su nombre figura con la letra de quien la atendio."
-	"portrait" "thumbnail/living_ports/thumbnail_b31_oren"
+	"portrait" "portart/portrait/thumbnail_b31_oren"
 
 "news" "BSG Port Voice jonas_radio"
 	"location"
@@ -139,7 +139,7 @@
 	"message"
 		"word"
 			"Deje de cronometrar la manguera cuando un remolcador llego con aire y sin combustible. Desde entonces cuento cuantas naves podremos sacar del siguiente atasco."
-	"portrait" "thumbnail/living_ports/thumbnail_b31_jonas"
+	"portrait" "portart/portrait/thumbnail_b31_jonas"
 
 "news" "BSG Port Voice ada_samples"
 	"location"
@@ -152,7 +152,7 @@
 	"message"
 		"word"
 			"Si tienes una lectura que contradice la mia, toma asiento. Prefiero revisar dos instrumentos aqui a convencer al siguiente piloto de que confie en uno averiado."
-	"portrait" "thumbnail/living_ports/thumbnail_b31_ada"
+	"portrait" "portart/portrait/thumbnail_b31_ada"
 
 "news" "BSG Port Voice neris_handoff"
 	"location"
@@ -165,7 +165,7 @@
 	"message"
 		"word"
 			"La primera prueba del casco termina al devolverlo con el registro completo. Si metiste la pata, deja el dato: al taller le interesa mas que tu excusa."
-	"portrait" "thumbnail/living_ports/thumbnail_b31_neris"
+	"portrait" "portart/portrait/thumbnail_b31_neris"
 
 "news" "BSG Port Voice mina_signal"
 	"location"
@@ -178,4 +178,4 @@
 	"message"
 		"word"
 			"Cuando pierde enlace una lanzadera, espero el doble antes de borrar su indicativo. Algunas cabinas solo pueden volver a llamar despues del salto."
-	"portrait" "thumbnail/living_ports/thumbnail_b31_mina"
+	"portrait" "portart/portrait/thumbnail_b31_mina"

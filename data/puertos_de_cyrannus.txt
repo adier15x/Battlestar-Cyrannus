@@ -7,10 +7,11 @@ planet "BC Forgewater Repair Dock"
 	port
 		recharges all
 		services trading "hire crew"
+		news
 		"description" "En el mostrador del taller una mecanica reparte las juntas de repuesto segun el orden de salida de los convoyes."
 
 planet "BC Obsidian Separation Plant"
-	"display name" "Planta de separación de Obsidiana"
+	"display name" "Planta de separacion de Obsidiana"
 	attributes station
 	government "BSG Cylon"
 	landscape "land/space2"
@@ -18,6 +19,7 @@ planet "BC Obsidian Separation Plant"
 	port
 		recharges all
 		services trading "hire crew"
+		news
 		"description" "El control de presion asigna un deposito a cada nave. Un transporte Talon espera a que termine la purga para conectar sus conducciones."
 
 

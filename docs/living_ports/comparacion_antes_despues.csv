@@ -1,0 +1,37 @@
+tipo,indicador,base,living_ports,evidencia
+medición,Destinos inventariados,100,100,Identificadores únicos de las definiciones del complemento
+medición,Destinos vinculados a un sistema,100,100,Incluye objetos introducidos mediante add object
+medición,Destinos con descripción de puerto,77,77,Cuenta ubicaciones y no párrafos
+medición,Párrafos planetarios únicos,104,106,Incluye variantes definidas en los datos iniciales
+medición,Repeticiones de párrafos planetarios,8,6,Copias adicionales exactas
+medición,Párrafos portuarios únicos,103,199,Incluye variantes por condición
+medición,Repeticiones de párrafos portuarios,164,48,Copias adicionales exactas
+medición,Definiciones de noticias,311,371,Candidatos antes de filtrar al jugador
+medición,Noticias con condición,311,371,Incluye la exclusión del modo de pruebas
+medición,Destinos con servicio de noticias,71,73,Servicio nativo de puerto
+medición,Destinos con servicio y candidatos por lugar,68,70,Filtros iniciales explícitos
+medición,Boletines nuevos de proximidad,0,33,33 locales o regionales con perfiles específicos
+medición,Testimonios nuevos,0,14,14 voces diferenciadas
+medición,Boletines nuevos de estado,0,13,"Fechas, elecciones, emergencias o cambios del frente"
+medición,Encuentros nuevos de puerto,0,4,Opción de escuchar o posponer
+medición,Encargos nuevos de tablón,0,6,Cuatro de carga y dos de pasajeros
+medición,Eventos fechados nuevos,0,4,Dos ventanas con apertura y cierre
+medición,Combinaciones de recurso y uso,110,110,"Paisajes, escenas, retratos y miniaturas"
+medición,Variantes sobre el límite de su uso,62,0,Medida lógica en la interfaz 0.11.4
+medición,Referencias gráficas portuarias ausentes,0,0,Resolución contra el motor y el complemento
+medición,Textos de puerto o noticia con marcadores editoriales,135,0,Marcadores textuales del auditor
+medición,Textos de puerto o noticia con caracteres observados,2,0,Incluye nombres visibles
+medición,Rutas de encargos nuevos en saltos,,1–2,Ruta más corta por enlaces declarados
+medición,Errores estructurales generales,0,0,Auditor de Campaign Evolution en modo estricto
+medición,Paisajes y retratos expuestos a carga diferida sin solicitud,30,0,El panel portuario no solicita de forma diferida esos recursos
+medición,Destinos con descripción de puerto revisada,0,68,Comparación por identificador de los párrafos portuarios
+medición,Destinos con descripción planetaria revisada,0,47,Comparación por identificador de los párrafos planetarios
+evaluación de 0 a 10,Identidad de los puertos,5,8,"Los textos de plantilla de Tylium, Forgewater y Ash ceden paso a oficios y problemas locales"
+evaluación de 0 a 10,Inmersión,5,8,Hay 96 descripciones portuarias únicas adicionales y diálogo situado en las instalaciones
+evaluación de 0 a 10,Variedad narrativa,5,8,"Regatas en Pelagos, traslados de salud, discrepancias de registros y cultivos a circuito cerrado"
+evaluación de 0 a 10,Calidad visual,5,8,62 variantes problemáticas pasan a cero en las medidas del motor. Android pendiente
+evaluación de 0 a 10,Coherencia económica,6,8,Seis encargos usan servicios existentes o el nuevo tablón de un mercado y rutas cortas
+evaluación de 0 a 10,Diferenciación entre facciones,6,8,Picon abre sus archivos a familias. Bastion coteja los suyos entre unidades
+evaluación de 0 a 10,Integración con la guerra,6,8,"Boletines de despachos contrapuestos, crisis del frente y recuperación local"
+evaluación de 0 a 10,Actividad cotidiana,4,8,"Mercados, pilotos, técnicos, medicina y navegación ofrecen actividad aparte de las misiones militares"
+evaluación de 0 a 10,Estabilidad técnica,8,8,La carga oficial y la auditoría estructural terminan sin errores en ambas versiones. Android pendiente

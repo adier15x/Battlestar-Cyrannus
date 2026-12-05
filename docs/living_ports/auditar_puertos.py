@@ -5,7 +5,7 @@ import csv
 import json
 import re
 import sys
-from collections import Counter, defaultdict
+from collections import Counter, defaultdict, deque
 from pathlib import Path
 
 from PIL import Image
@@ -16,6 +16,30 @@ from auditar import parse
 CAPS = {"aterrizaje": (720, 360), "puerto": (720, 360),
         "dialogo": (540, 360), "retrato": (136, 120)}
 ASSET_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp"}
+DEFERRED_FOLDERS = {"land", "thumbnail", "outfit", "scene", "star", "planet"}
+DEVELOPER_TEXT = re.compile(
+    r"segun lo solicitado|en esta actualizacion|se ha implementado|"
+    r"pendiente de implementar|\bplaceholder\b|\(BSG\)|"
+    r"riesgo de navegacion:\s*\d/\d|organiza el trafico de|visita el puerto para",
+    re.IGNORECASE
+)
+
+
+def playable_port_text(nodes):
+    for node in nodes:
+        if node.key == "planet":
+            for child in node.children:
+                if child.key in {"description", "display name", "spaceport"}:
+                    yield from child.tokens[1:]
+                if child.key == "port":
+                    for paragraph in child.children_named("description"):
+                        yield from paragraph.tokens[1:]
+        if node.key == "news":
+            for field in node.children_named("message") + node.children_named("name"):
+                for words in field.children_named("word"):
+                    for line in words.children:
+                        yield from line.tokens
+
 
 def context(node):
     return " ".join(node.tokens) + (" {" + "; ".join(context(c) for c in node.children) + "}" if node.children else "")
@@ -70,7 +94,6 @@ def selected(filter_node, name, systems, gov):
     """Candidatos estáticos a partir de filtros explícitos de ubicación."""
     if filter_node is None:
         return False
-    filters = {child.key for child in filter_node.children}
     explicit = False
     for key, values in (("planet", {name}), ("system", systems), ("government", {gov})):
         terms = {s for child in filter_node.children_named(key) for s in child.tokens[1:]}
@@ -81,36 +104,58 @@ def selected(filter_node, name, systems, gov):
     return explicit
 
 
+def jump_distance(links, origin, destination):
+    queue = deque((system, 0) for system in origin)
+    visited = set(origin)
+    while queue:
+        system, jumps = queue.popleft()
+        if system in destination:
+            return jumps
+        for linked in links[system] - visited:
+            visited.add(linked)
+            queue.append((linked, jumps + 1))
+    return None
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--repo", type=Path, required=True)
     cli.add_argument("--vanilla", type=Path, required=True)
     cli.add_argument("--out", type=Path, required=True)
+    cli.add_argument("--strict", action="store_true", help="Falla ante errores de Living Ports")
     args = cli.parse_args()
     local = list(parse(args.repo, []))
     vanilla = list(parse(args.vanilla, []))
     all_data = vanilla + local
     ports, systems, placed = defaultdict(list), defaultdict(list), defaultdict(set)
-    governors, dynamic, market, military = {}, defaultdict(list), defaultdict(dict), defaultdict(set)
+    dynamic, market, military = defaultdict(list), defaultdict(dict), defaultdict(set)
+    links = defaultdict(set)
     for node in all_data:
         if len(node.tokens) < 2:
             continue
         key, name = node.tokens[:2]
         if key == "planet":
             ports[name].append(node)
-        if key == "government":
-            governors[name] = node
         if key == "system":
             systems[name].append(node)
             for child in node.walk():
-                if child.key == "object" and len(child.tokens) == 2:
-                    placed[child.tokens[1]].add(name)
+                tokens = child.tokens[1:] if child.key == "add" else child.tokens
+                if len(tokens) == 2 and tokens[0] == "object":
+                    placed[tokens[1]].add(name)
             for child in node.children:
-                t = child.tokens
+                t = child.tokens[1:] if child.key == "add" else child.tokens
+                if not t:
+                    continue
                 if t[0] == "trade" and len(t) >= 3:
                     market[name][t[1]] = t[2]
                 if t[0] == "fleet" and len(t) >= 2:
                     military[name].add(t[1])
+                if t[0] == "link" and len(t) == 2:
+                    links[name].add(t[1])
+                    links[t[1]].add(name)
+                if t[:2] == ("remove", "link") and len(t) == 3:
+                    links[name].discard(t[2])
+                    links[t[2]].discard(name)
         if key == "event" and node in local:
             for child in node.children_named("planet") + node.children_named("system"):
                 if len(child.tokens) >= 2:
@@ -121,6 +166,7 @@ def main():
     port_rows, news_rows, asset_rows = [], [], []
     stats = Counter()
     seen_desc, seen_port = Counter(), Counter()
+    ports_with_news, services_by_planet = set(), {}
     for name in sorted(names):
         blocks = ports[name]
         data = [c for node in blocks for c in node.children]
@@ -148,6 +194,13 @@ def main():
         seen_port.update(port_desc)
         stats["ports_with_text"] += bool(port_desc)
         news_enabled = port and (port.key == "spaceport" or bool(port.children_named("news")))
+        if news_enabled:
+            ports_with_news.add(name)
+        services_by_planet[name] = (
+            {s for item in port.children_named("services") for s in item.tokens[1:]} |
+            {s.tokens[0] for item in port.children_named("services") for s in item.children}
+            if port and port.key == "port" else {"all"} if port else set()
+        )
         news = [n.tokens[1] for n in local_news if selected(next(iter(n.children_named("location")), None), name, p_systems, government)]
         linked = [m for m in missions if any(s.tokens[1:] == (name,) or selected(s, name, p_systems, government) for s in m.children_named("source"))]
         access = [context(c) for c in data if c.key in {"required reputation", "bribe", "wormhole", "to"}]
@@ -174,16 +227,19 @@ def main():
         usages[(role, name)].append(f"{node.path}:{node.line}")
     for (role, name), locations in sorted(usages.items()):
         results = catalog[name]
+        deferred = role in {"puerto", "retrato"} and name.split("/", 1)[0] in DEFERRED_FOLDERS
+        stats["asset_deferred_without_request"] += deferred
         if not results:
             stats["asset_missing"] += 1
-            asset_rows.append((role, name, "", 0, 0, 0, "ausente", locations))
+            asset_rows.append((role, name, "", 0, 0, 0, "ausente", locations, "", deferred))
         for (scale, filename), path in results.items():
             with Image.open(path) as im:
                 w, h = im.size
                 alpha = "A" in im.getbands() or "transparency" in im.info
                 limit = CAPS.get(role)
                 overflow = limit and (w / scale > limit[0] or h / scale > limit[1])
-            asset_rows.append((role, name, filename, w, h, scale, "excede" if overflow else "dentro", locations, alpha))
+            asset_rows.append((role, name, filename, w, h, scale, "excede" if overflow else "dentro",
+                               locations, alpha, deferred))
             stats["asset_over_limit"] += bool(overflow)
         stats["asset_roles"] += 1
     stats["planets"] = len(names)
@@ -193,14 +249,67 @@ def main():
     stats["port_texts_duplicate_extra"] = sum(c - 1 for c in seen_port.values())
     stats["news"] = len(news_rows)
     stats["news_conditional"] = sum(row[3] for row in news_rows)
+    playable = list(playable_port_text(local))
+    stats["visible_accented"] = sum(bool(re.search(r"[áéíóúüñ]", line, re.IGNORECASE)) for line in playable)
+    stats["visible_developer_markers"] = sum(bool(DEVELOPER_TEXT.search(line)) for line in playable)
+    issues = []
+    new_data = [n for n in local if Path(n.path).name in {
+        "living_ports_news.txt", "living_ports_voices.txt", "living_ports_states.txt", "living_ports_activity.txt"
+    }]
+    if new_data:
+        known_events = {n.tokens[1] for n in all_data if n.key == "event" and len(n.tokens) > 1}
+        for node in new_data:
+            identifier = node.tokens[1]
+            for child in node.walk():
+                for value in child.tokens:
+                    if not value.isascii():
+                        issues.append(f"{identifier}: texto no ASCII en {child.path}:{child.line}")
+                    if value.startswith("event: ") and value.removeprefix("event: ") not in known_events:
+                        issues.append(f"{identifier}: evento desconocido {value}")
+            if node.key == "news":
+                locations = [s for f in node.children_named("location") for p in f.children_named("planet") for s in p.tokens[1:]]
+                for name in locations:
+                    if name not in ports_with_news or not placed.get(name):
+                        issues.append(f"{identifier}: las noticias no son accesibles en {name}")
+            elif node.key == "mission":
+                sources = node.children_named("source")
+                destinations = node.children_named("destination")
+                if not sources or not destinations:
+                    issues.append(f"{identifier}: falta origen o destino")
+                    continue
+                source, destination = sources[0].tokens[1], destinations[0].tokens[1]
+                service = "job board" if node.children_named("job") else "offers missions"
+                if not {"all", service} & services_by_planet.get(source, set()):
+                    issues.append(f"{identifier}: falta el servicio {service} en {source}")
+                if not placed.get(source) or not placed.get(destination):
+                    issues.append(f"{identifier}: origen o destino ausente del mapa inicial")
+                if service == "job board":
+                    jumps = jump_distance(links, placed[source], placed[destination])
+                    if jumps is None:
+                        issues.append(f"{identifier}: no hay ruta inicial entre {source} y {destination}")
+                    else:
+                        stats["job_route_jumps_max"] = max(stats["job_route_jumps_max"], jumps)
+                        stats["job_route_jumps_min"] = min(stats.get("job_route_jumps_min", jumps), jumps)
+        stats["local_news_added"] = sum(n.key == "news" and n.tokens[1].startswith("BSG Port Report ") for n in new_data)
+        stats["local_voices_added"] = sum(n.key == "news" and n.tokens[1].startswith("BSG Port Voice ") for n in new_data)
+        stats["state_news_added"] = sum(n.key == "news" and n.tokens[1].startswith("BSG Port State ") for n in new_data)
+        stats["encounters_added"] = sum(n.key == "mission" and not n.children_named("job") for n in new_data)
+        stats["jobs_added"] = sum(n.key == "mission" and bool(n.children_named("job")) for n in new_data)
+        stats["dated_events_added"] = sum(n.key == "event" and bool(n.children_named("date")) for n in new_data)
+    stats["functional_issues"] = len(issues)
+    for issue in issues:
+        print(issue, file=sys.stderr)
     args.out.mkdir(parents=True, exist_ok=True)
     def encode(rows):
         return [tuple(json.dumps(value, ensure_ascii=False) if isinstance(value, (list, dict)) else value for value in row) for row in rows]
     table(args.out / "inventario_puertos.csv", ("id", "visible", "sistemas", "gobierno_faccion", "funcion_inferida", "servicios", "descripcion_planeta", "descripcion_puerto", "imagenes", "noticias_activadas", "noticias_candidatas", "noticias", "encuentros_visibles_candidatos", "misiones_candidatas", "mercado_sistema", "flotas_sistema", "acceso", "eventos_de_planeta_y_sistema", "fuentes"), encode(port_rows))
     table(args.out / "inventario_noticias.csv", ("id", "archivo", "linea", "condicional", "definicion"), encode(news_rows))
-    table(args.out / "auditoria_imagenes.csv", ("uso", "recurso", "archivo", "ancho", "alto", "densidad", "diagnostico", "referencias", "alfa"), encode(asset_rows))
+    table(args.out / "auditoria_imagenes.csv", ("uso", "recurso", "archivo", "ancho", "alto", "densidad",
+           "diagnostico", "referencias", "alfa", "carga_diferida_sin_solicitud"), encode(asset_rows))
     print(json.dumps(stats, ensure_ascii=False, sort_keys=True))
+    return bool(args.strict and (issues or stats["asset_missing"] or stats["asset_over_limit"]
+                                 or stats["asset_deferred_without_request"]))
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

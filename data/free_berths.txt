@@ -27,7 +27,7 @@
 		"description" "Una lista junto a la maqueta separa las naves que quieren combustible de las que solo necesitan una guia hasta Port Mercy."
 			"to" "display"
 				"has" "bsg undertow invasion active"
-		"landscape" "land/living_ports/scene_b31_needle"
+		"landscape" "portart/land/scene_b31_needle"
 
 "planet" "Port Mercy"
 	"government" "BSG Free Berths"
@@ -42,7 +42,7 @@
 		"description" "La enfermeria ha abierto un pasillo junto al registro. Cada paciente recibe una ficha que puede reclamar su familia, sin importar su bando."
 			"to" "display"
 				"has" "bsg undertow invasion active"
-		"landscape" "land/living_ports/scene_b31_mercy"
+		"landscape" "portart/land/scene_b31_mercy"
 	"shipyard" "BSG Free Berths Shipyard"
 	"outfitter" "BSG Industrial Equipment"
 
@@ -59,7 +59,7 @@
 		"description" "La cooperativa retiene el ultimo cargamento de hielo para uso medico. Leda anota la deuda en los libros de las dos tripulaciones."
 			"to" "display"
 				"has" "bsg undertow invasion active"
-		"landscape" "land/living_ports/scene_b31_coldwell"
+		"landscape" "portart/land/scene_b31_coldwell"
 
 "planet" "Blackglass Relay"
 	"government" "BSG Blackglass"

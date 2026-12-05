@@ -1,0 +1,17 @@
+# Auditoría inicial de Living Ports
+
+La referencia es `ca05d8f13ad18fea0dc781122b7b5d12625a7135`, con Campaign Evolution y Electronic Warfare 02 integrados. El inventario se volvió a calcular a partir de los archivos del complemento y de Endless Sky 0.11.4.
+
+El complemento define o amplía 100 destinos planetarios, todos asignados a sistemas en los datos de inicio. Hay 77 con texto portuario y 71 con el servicio de noticias activado. Los sitios sin puerto incluyen superficies deshabitadas y destinos de aterrizaje sin servicios. Cuatro estaciones que aparecen mediante `add object` en el archivo de tráfico civil se incluyen en el inventario.
+
+## Hallazgos
+
+- Entre los párrafos de puerto había 164 usos repetidos adicionales. Buena parte eran avisos de invasión, texto de plantilla o mensajes de control del frente. Veinticuatro descripciones de Living Universe terminaban en una puntuación de navegación de laboratorio.
+- Había 311 registros de noticias, todos sujetos a condiciones. La mayoría de los puertos principales compartía boletines cuyo contenido dependía de la guerra o de cadenas largas. Los candidatos de los CSV no equivalen al número de mensajes que aparecen en una visita.
+- Se resolvieron 110 combinaciones distintas de función y nombre de imagen. En 62 casos, una variante superaba el espacio asignado para ese uso. Ninguna referencia portuaria, retrato ni escena inventariada estaba ausente. La recurrencia de un mismo paisaje entre estaciones o de un motivo visual entre conversaciones se puede revisar en las columnas `recurso` y `referencias`.
+- El código de `Interface::ImageElement` usa el tamaño lógico del sprite cuando la definición de la interfaz solo da el centro. Tanto el paisaje global como el del puerto tienen este comportamiento. En conversaciones, `ConversationPanel` dibuja las escenas dentro de una columna de texto de 540 píxeles pero usa el ancho nativo del sprite. En noticias, el margen disponible para el retrato también cambia en pantallas estrechas. El problema se reproduce en los datos sin una interfaz personalizada del complemento. [Interfaz 0.11.4](https://github.com/endless-sky/endless-sky/blob/v0.11.4/data/_ui/interfaces.txt) · [Interface.cpp](https://github.com/endless-sky/endless-sky/blob/v0.11.4/source/Interface.cpp) · [ConversationPanel.cpp](https://github.com/endless-sky/endless-sky/blob/v0.11.4/source/ConversationPanel.cpp)
+- El panel portuario obtiene paisajes y retratos sin llamar al cargador bajo demanda. Hay 30 combinaciones de recurso y uso iniciales que pueden quedar en negro si se activa la carga diferida de imágenes. Los paisajes de aterrizaje y las escenas de conversación cuentan con sus propias solicitudes de carga. [SpaceportPanel.cpp](https://github.com/endless-sky/endless-sky/blob/v0.11.4/source/SpaceportPanel.cpp) · [SpriteLoadManager.cpp](https://github.com/endless-sky/endless-sky/blob/v0.11.4/source/image/SpriteLoadManager.cpp)
+- Los identificadores con `(BSG)` se usan para distinguir planetas y sistemas de homónimos de otros contenidos. Algunos también aparecían en prosa. El archivo de referencia tiene dos nombres portuarios con tilde.
+- El analizador general ya advertía sobre dos referencias a `projectile/ion bolt`, fuera de las imágenes portuarias analizadas. El motor oficial completaba la carga de recursos de la versión inicial.
+
+`comparacion_antes_despues.csv` contiene las métricas recalculadas con los mismos criterios. `auditoria_imagenes.csv` conserva la fase del inventario para comparar las variantes una por una.
