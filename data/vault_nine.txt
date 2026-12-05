@@ -93,7 +93,7 @@
 
 "mission" "BSG Colonial Vault Nine Plans"
 	"name" "Investigacion colonial: los planos Vault Nine"
-	"description" "Aterriza en Vault Nine en Coldwell para recuperar los planos del prototipo. Entreguelos a los ingenieros de Caprica (BSG). El fragmento apunta a un archivo mas profundo."
+	"description" "Aterriza en Vault Nine en Coldwell para recuperar los planos del prototipo. Entreguelos a los ingenieros de Caprica. El fragmento apunta a un archivo mas profundo."
 	"landing"
 	"non-blocking"
 	"repeat"

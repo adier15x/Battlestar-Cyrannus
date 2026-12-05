@@ -18,7 +18,7 @@
 		"conversation"
 			"scene" "scene/living_ports/scene_b31_picon"
 			"El mando ha autorizado tu comision de linea. Elige el casco que deseas llevar. Prepara la devolucion de tu escolta al hangar."
-			"Neris: Los modelos de linea especiales requieren un expediente firmado en Caprica (BSG)."
+			"Neris: Los modelos de linea especiales requieren un expediente firmado en Caprica."
 			"choice"
 				"Colonial Aesir"
 					"goto" "pick1"

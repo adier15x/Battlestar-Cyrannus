@@ -72,7 +72,7 @@
 "planet" "BSG Selene"
 	"display name" "selene"
 	"landscape" "land/hoth"
-	"description" "Un satelite deshabitado en Caprica. El hielo arrastrado por el viento cubre los antiguos marcadores topograficos. No hay respuestas de control de trafico y no hay surtidores de combustible ni equipos de reparacion."
+	"description" "Las marcas de las primeras mediciones de Caprica asoman a intervalos bajo el hielo. El ultimo refugio de los topografos lleva anos sin responder y la explanada carece de servicios."
 
 "planet" "Picon Orbital Yards"
 	"government" "BSG Colonial"
@@ -83,7 +83,7 @@
 		"services" "trading" "hire crew" "job board" "offers missions"
 		"news"
 		"description" "Los remolcadores pasan bajo los cascos sin cerrar. Tarek compara los itinerarios de instruccion con los partes de los equipos que prueban las primeras salidas."
-		"description" "Picon Orbital Yards organiza el trafico de Picon (BSG). Los turnos se anuncian por sectores del taller. Tripulaciones de transporte esperan junto a las piezas que aun necesitan un certificado de ensayo. Aqui se discute mas sobre tolerancias y horas de uso que sobre modelos nuevos."
+		"description" "Los montacargas entregan cada pieza a una bancada numerada. Los transportistas mantienen sus rampas abiertas hasta que el inspector firma la prueba."
 		"description" "Las oficinas de los astilleros reciben correspondencia de las familias y partes de vuelo de las escuelas. Los talleres trabajan por turnos."
 		"description" "Los trabajadores han dejado el acceso a cubierta abierto para naves con tripulaciones heridas. Las pruebas de maquinas se hacen lejos de ese atraque."
 			"to" "display"
@@ -103,7 +103,7 @@
 "planet" "BSG Drydock Moon"
 	"display name" "Luna Dique Seco"
 	"landscape" "land/geonosis"
-	"description" "Un satelite deshabitado en Picon. Rocas expuestas y cicatrices de impacto llenan el horizonte. Alrededor de una plataforma de aterrizaje vacia lejos de los muelles de trabajo hay estacas de reconocimiento."
+	"description" "Desde esta luna se calibraron los movimientos de los cascos de Picon. Las estacas se ven aun en la arista del crater, fuera de toda ruta de remolque."
 
 "planet" "Sagittaron Grain Exchange"
 	"government" "BSG Colonial"
@@ -131,7 +131,7 @@
 "planet" "BSG Harvest Moon"
 	"display name" "Luna de cosecha"
 	"landscape" "land/hoth"
-	"description" "Un satelite deshabitado en Sagittaron. El hielo arrastrado por el viento cubre los antiguos marcadores topograficos. No hay respuestas de control de trafico y no hay surtidores de combustible ni equipos de reparacion."
+	"description" "Los agrimensores de Sagittaron midieron aqui la luz de sus primeros invernaderos. La plataforma seca aun conserva una antena, pero no tiene personal ni servicios."
 
 "planet" "Cyrannus Transfer Terminal"
 	"government" "BSG Colonial"
@@ -157,7 +157,7 @@
 "planet" "BSG Cyrannus Ash"
 	"display name" "Ceniza de Cyrannus"
 	"landscape" "land/geonosis"
-	"description" "Un satelite deshabitado en Cyrannus. Rocas expuestas y cicatrices de impacto llenan el horizonte. Alrededor de una plataforma de aterrizaje vacia lejos de los muelles de trabajo hay estacas de reconocimiento."
+	"description" "Las rocas del corredor cubren un balizamiento antiguo. Queda una superficie firme para aterrizar lejos de las estacas, con el ultimo deposito vacio."
 
 "planet" "Virgon Transit Hub"
 	"government" "BSG Colonial"
@@ -177,7 +177,7 @@
 "planet" "BSG Virgon Cinder"
 	"display name" "ceniza virgen"
 	"landscape" "land/geonosis"
-	"description" "Un satelite deshabitado en Virgon. Rocas expuestas y cicatrices de impacto llenan el horizonte. Alrededor de una plataforma de aterrizaje vacia lejos de los muelles de trabajo hay estacas de reconocimiento."
+	"description" "La luna presenta al corredor un muro de escoria oscura. Los practicos de Virgon usan su silueta para estimar el rumbo; la pista no esta atendida."
 
 "planet" "Tauron Ore Exchange"
 	"government" "BSG Colonial"
@@ -204,7 +204,7 @@
 "planet" "BSG Tauron Pale"
 	"display name" "Tauron palido"
 	"landscape" "land/hoth"
-	"description" "Un satelite deshabitado en Tauron. El hielo arrastrado por el viento cubre los antiguos marcadores topograficos. No hay respuestas de control de trafico y no hay surtidores de combustible ni equipos de reparacion."
+	"description" "Una capa de polvo claro borra las marcas entre las visitas de los prospectores. La plataforma solo conserva las bases de un surtidor retirado."
 
 "planet" "Ragnar Salvage Anchorage"
 	"government" "BSG Cylon"
@@ -230,7 +230,7 @@
 "planet" "BSG Ragnar Ice"
 	"display name" "Hielo Ragnar"
 	"landscape" "land/hoth"
-	"description" "Un satelite deshabitado en Ragnar. El hielo arrastrado por el viento cubre los antiguos marcadores topograficos. No hay respuestas de control de trafico y no hay surtidores de combustible ni equipos de reparacion."
+	"description" "El hielo se mueve entre crestas que brillan al recibir las luces del deposito. El punto de aterrizaje esta mas alla del hielo y no tiene suministro."
 
 "planet" "Armistice Customs Ring"
 	"government" "BSG Cylon"
@@ -256,7 +256,7 @@
 "planet" "BSG Armistice White"
 	"display name" "Armisticio Blanco"
 	"landscape" "land/hoth"
-	"description" "Un satelite deshabitado en el Armisticio. El hielo arrastrado por el viento cubre los antiguos marcadores topograficos. No hay respuestas de control de trafico y no hay surtidores de combustible ni equipos de reparacion."
+	"description" "Lo que quedo del antiguo puesto de observacion marca las dos caras de una franja de hielo. Ninguno de los mandos mantiene un turno en la superficie."
 
 "planet" "Hera Convoy Anchorage"
 	"government" "BSG Cylon"
@@ -282,7 +282,7 @@
 "planet" "BSG Hera Slate"
 	"display name" "Pizarra Hera"
 	"landscape" "land/geonosis"
-	"description" "Un satelite deshabitado en Hera. Rocas expuestas y cicatrices de impacto llenan el horizonte. Alrededor de una plataforma de aterrizaje vacia lejos de los muelles de trabajo hay estacas de reconocimiento."
+	"description" "Las grietas negras de la roca fueron la referencia de los primeros convoyes de Hera. El plano de aterrizaje quedo separado por una cresta y permanece vacio."
 
 "planet" "Bastion Service Array"
 	"government" "BSG Cylon"
@@ -311,7 +311,7 @@
 "planet" "BSG Bastion Rime"
 	"display name" "Escarcha de bastion"
 	"landscape" "land/hoth"
-	"description" "Un satelite deshabitado en Bastion. El hielo arrastrado por el viento cubre los antiguos marcadores topograficos. No hay respuestas de control de trafico y no hay surtidores de combustible ni equipos de reparacion."
+	"description" "El hielo refleja el brillo de Bastion durante varias horas. Debajo de la luz se ve el basamento donde estuvo un retransmisor de la red, ahora desconectado."
 
 "planet" "Nexus Logistics Ring"
 	"government" "BSG Cylon"
@@ -338,7 +338,7 @@
 "planet" "BSG Nexus Umbra"
 	"display name" "Umbra del Nexo"
 	"landscape" "land/geonosis"
-	"description" "Un satelite deshabitado en Nexus. Rocas expuestas y cicatrices de impacto llenan el horizonte. Alrededor de una plataforma de aterrizaje vacia lejos de los muelles de trabajo hay estacas de reconocimiento."
+	"description" "Unos reflectores pasivos devuelven las senales del Nexo. El ultimo equipo de mantenimiento retiro sus baterias y dejo libre una plataforma de inspeccion."
 
 "planet" "Foundry Assembly Dock"
 	"government" "BSG Cylon"
@@ -365,7 +365,7 @@
 "planet" "BSG Foundry Shard"
 	"display name" "Fragmento de fundicion"
 	"landscape" "land/geonosis"
-	"description" "Un satelite deshabitado en Foundry. Rocas expuestas y cicatrices de impacto llenan el horizonte. Alrededor de una plataforma de aterrizaje vacia lejos de los muelles de trabajo hay estacas de reconocimiento."
+	"description" "La luna cortaba el campo de prueba de la Fundicion. Los tecnicos dejaron dos soportes para medir vibracion en el suelo, con las tomas selladas."
 
 "planet" "Cinder Repair Platform"
 	"government" "BSG Cylon"
@@ -385,7 +385,7 @@
 "planet" "BSG Cinder Frost"
 	"display name" "Escarcha de ceniza"
 	"landscape" "land/hoth"
-	"description" "Un satelite deshabitado en Cinder. El hielo arrastrado por el viento cubre los antiguos marcadores topograficos. No hay respuestas de control de trafico y no hay surtidores de combustible ni equipos de reparacion."
+	"description" "Los turnos viejos del deposito tomaron medidas del hielo antes de tender una baliza. El cable se retiro cuando la plataforma paso a usarse en orbita."
 
 "planet" "Vigil Listening Post"
 	"government" "BSG Colonial"
@@ -405,12 +405,12 @@
 "planet" "BSG Vigil Stone"
 	"display name" "Piedra de Vigilia"
 	"landscape" "land/geonosis"
-	"description" "Un satelite deshabitado en Vigil. Rocas expuestas y cicatrices de impacto llenan el horizonte. Alrededor de una plataforma de aterrizaje vacia lejos de los muelles de trabajo hay estacas de reconocimiento."
+	"description" "Las sombras de las estacas se estiran hacia Vigil Narrows. Los operadores de escucha las hicieron pintar para distinguirlas de un aterrizaje activo."
 
 "planet" "Needle Fuel Exchange"
 	"government" "BSG Free Berths"
 	"landscape" "land/colossus"
-	"description" "Las licitaciones rematan los buques civiles entre cruces. Las tripulaciones del muelle independientes aceptan ambas divisas de la flota y mantienen el canal de aproximacion despejado para llegadas danadas."
+	"description" "Los remolcadores abastecen a las naves civiles entre cruces. Las tripulaciones de ambas flotas pueden pagar el combustible en el muelle; la aproximacion queda libre para cascos averiados."
 	"port"
 		"recharges" "all"
 		"services" "trading" "hire crew" "offers missions"
@@ -424,7 +424,7 @@
 "planet" "BSG Needle Chalk"
 	"display name" "Tiza de aguja"
 	"landscape" "land/geonosis"
-	"description" "Un satelite deshabitado en Needle. Rocas expuestas y cicatrices de impacto llenan el horizonte. Alrededor de una plataforma de aterrizaje vacia lejos de los muelles de trabajo hay estacas de reconocimiento."
+	"description" "Las crestas blancas se ven desde la salida del cruce. Las tripulaciones de remolque las toman como referencia; la superficie no guarda combustible."
 
 "planet" "Mercy Cooperative Dock"
 	"government" "BSG Free Berths"
@@ -445,7 +445,7 @@
 "planet" "BSG Mercy Snow"
 	"display name" "Misericordia Nieve"
 	"landscape" "land/hoth"
-	"description" "Un satelite deshabitado en Mercy. El hielo arrastrado por el viento cubre los antiguos marcadores topograficos. No hay respuestas de control de trafico y no hay surtidores de combustible ni equipos de reparacion."
+	"description" "El hospital en orbita identifica un valle de nieve para comprobar su altimetro. No hay cobertura sanitaria ni una oficina de refugio en tierra."
 
 "planet" "Coldwell Ore Siding"
 	"government" "BSG Free Berths"
@@ -465,7 +465,7 @@
 "planet" "BSG Coldwell Silence"
 	"display name" "Silencio de Coldwell"
 	"landscape" "land/hoth"
-	"description" "Un satelite deshabitado en Coldwell. El hielo arrastrado por el viento cubre los antiguos marcadores topograficos. No hay respuestas de control de trafico y no hay surtidores de combustible ni equipos de reparacion."
+	"description" "Un grupo de prospectores dejo marcas junto a los arrastres de hielo. Su bascula se traslado al puerto de intercambio y el pozo permanece cerrado."
 
 "planet" "Blackglass Inspection Dock"
 	"government" "BSG Blackglass"
@@ -485,14 +485,14 @@
 "planet" "BSG Blackglass Rime"
 	"display name" "Escarcha de cristal negro"
 	"landscape" "land/hoth"
-	"description" "Un satelite deshabitado en Blackglass. El hielo arrastrado por el viento cubre los antiguos marcadores topograficos. No hay respuestas de control de trafico y no hay surtidores de combustible ni equipos de reparacion."
+	"description" "El antiguo puesto de relevo miraba hacia Coldwell. Solo quedan las bases de las antenas y el hielo que cubre la pista de inspeccion."
 
 "planet" "BSG Ledger Moon"
 	"display name" "Luna del libro mayor"
 	"landscape" "land/geonosis"
-	"description" "Una luna silenciosa debajo de la ruta del archivo. Los fosos de instrumentos vacios miran hacia un cielo cuyas constelaciones aun coinciden con los registros mas antiguos recuperados. No hay respuestas de acuerdo."
+	"description" "Se conserva la hilera de fosos donde alinearon los instrumentos antes de transmitir al archivo. Nadie ha reclamado el trabajo de aquellos agrimensores."
 
 "planet" "BSG Cairn"
 	"display name" "mojon"
 	"landscape" "land/hoth"
-	"description" "Una luna silenciosa debajo de la ruta del archivo. Los fosos de instrumentos vacios miran hacia un cielo cuyas constelaciones aun coinciden con los registros mas antiguos recuperados. No hay respuestas de acuerdo."
+	"description" "Un monton de piedras marca el extremo de la pista bajo la boveda del archivo. Los registros recuperados no dicen por que se abandono el lugar."

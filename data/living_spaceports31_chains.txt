@@ -1,6 +1,6 @@
 "mission" "B31 Chain passengers 1"
 	"name" "Los nombres que faltan 1/3"
-	"description" "Mara encuentra diecisiete pasajeros bajo una sola referencia de carga. No acusa a nadie: los formularios se copiaron durante una evacuacion. Nahla conserva las actas familiares en Sagittaron. Lleva estas copias y averigua si diecisiete personas siguen esperando que alguien pronuncie sus nombres. Destino de informe: Sagittaron (BSG). Recompensa: 25000 creditos."
+	"description" "Mara encuentra diecisiete pasajeros bajo una sola referencia de carga. No acusa a nadie: los formularios se copiaron durante una evacuacion. Nahla conserva las actas familiares en Sagittaron. Lleva estas copias y averigua si diecisiete personas siguen esperando que alguien pronuncie sus nombres. Destino de informe: Sagittaron. Recompensa: 25000 creditos."
 	"source" "Caprica (BSG)"
 	"destination" "Sagittaron (BSG)"
 	"minor"
@@ -78,7 +78,7 @@
 
 "mission" "B31 Chain passengers 3"
 	"name" "Los nombres que faltan 3/3"
-	"description" "Oren ha separado las identidades confirmadas de las que aun no lo estan. Mara necesita ambas listas. No debes adornar un resultado incompleto para que parezca una buena noticia. Lleva el registro a Caprica. Destino de informe: Caprica (BSG). Recompensa: 65000 creditos."
+	"description" "Oren ha separado las identidades confirmadas de las que aun no lo estan. Mara necesita ambas listas. No debes adornar un resultado incompleto para que parezca una buena noticia. Lleva el registro a Caprica. Destino de informe: Caprica. Recompensa: 65000 creditos."
 	"source" "Port Mercy"
 	"destination" "Caprica (BSG)"
 	"minor"
@@ -117,7 +117,7 @@
 
 "mission" "B31 Chain heat 1"
 	"name" "Calor prestado 1/3"
-	"description" "Iria ha recuperado rodamientos descartados por un inspector que confundio desgaste con fatiga. Picon puede ensayarlos en banco. Necesita una entrega documentada no un favor que desaparezca del inventario. Lleva cuatro toneladas al puerto militar. Destino de informe: Picon (BSG). Recompensa: 45000 creditos."
+	"description" "Iria ha recuperado rodamientos descartados por un inspector que confundio desgaste con fatiga. Picon puede ensayarlos en banco. Necesita una entrega documentada no un favor que desaparezca del inventario. Lleva cuatro toneladas al puerto militar. Destino de informe: Picon. Recompensa: 45000 creditos."
 	"source" "Forgewater Anchorage"
 	"destination" "Picon (BSG)"
 	"minor"

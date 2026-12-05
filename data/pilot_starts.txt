@@ -15,7 +15,7 @@
 		"scene" "scene/living_ports/scene_b31_picon"
 		"Caprica abre sus hangares a una nueva promocion. Se te han asignado 3.100.000 creditos para equipar tu primera nave: un Viper para interceptacion o un Raptor para reconocimiento y apoyo. El dinero no gastado quedara a tu disposicion. Pero ninguna compra sustituira la instruccion. Peregrine te espera al otro lado de la cubierta."
 		"name"
-		"Compra tu nave en el astillero y presentate en Caprica (BSG) para recibir la primera orden."
+		"Compra tu nave en el astillero y presentate en Caprica para recibir la primera orden."
 			"accept"
 	"set" "bsg33 native purchase start"
 

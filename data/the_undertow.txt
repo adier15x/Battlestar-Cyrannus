@@ -189,7 +189,7 @@
 				"text" "Control: Primer contacto con la patrulla. Indicativos previstos: False Rescue One / False Rescue Two."
 		"on" "kill"
 			"message"
-				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Caprica (BSG)."
+				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Caprica."
 	"on" "complete"
 		"bsg colonial military marks" "+=" "8"
 		"payment" "155000"

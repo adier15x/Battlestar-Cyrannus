@@ -191,7 +191,7 @@
 
 "mission" "BSG33 Colonial Veteran 1"
 	"name" "Veteranos 1/8 - El precio de una placa"
-	"description" "Escolta al correo por Estrecho de Virgon. Aterriza en Picon (BSG) para recibir el expediente y vuelve con el correo a Picon Orbital Yards. Regresa a bordo de tu nave de servicio autorizada."
+	"description" "Escolta al correo por Estrecho de Virgon. Aterriza en Picon para recibir el expediente y vuelve con el correo a Picon Orbital Yards. Regresa a bordo de tu nave de servicio autorizada."
 	"source" "Caprica (BSG)"
 	"waypoint" "Estrecho de Virgon"
 	"stopover" "Picon (BSG)"
@@ -3937,7 +3937,7 @@
 
 "mission" "BSG33 Colonial Initial Report"
 	"name" "Presentate al mando Colonial"
-	"description" "Has comprado tu primera nave equipada. Despega de la academia y aterriza en Caprica (BSG) en este mismo sistema para incorporarte al escuadron y recibir las operaciones iniciales. El oficial de guardia espera tu llegada."
+	"description" "Has comprado tu primera nave equipada. Despega de la academia y aterriza en Caprica en este mismo sistema para incorporarte al escuadron y recibir las operaciones iniciales. El oficial de guardia espera tu llegada."
 	"shipyard"
 	"minor"
 	"source" "BSG Colonial Flight Academy"
@@ -3949,7 +3949,7 @@
 		"not" "BSG33 Colonial Initial Report: done"
 	"on" "offer"
 		"conversation"
-			"La nave ya esta a tu nombre. El mando te espera en Caprica (BSG) a un corto vuelo desde la academia. Este primer traslado es una incorporacion no un despliegue al frente."
+			"La nave ya esta a tu nombre. El mando te espera en Caprica a un corto vuelo desde la academia. Este primer traslado es una incorporacion no un despliegue al frente."
 			"choice"
 				"Presentarme al escuadron."
 					"accept"

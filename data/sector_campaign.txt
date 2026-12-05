@@ -122,7 +122,7 @@
 				"text" "Control: Primer contacto con la patrulla. Indicativos previstos: Fuel Transport / Ordnance Transport."
 		"on" "kill"
 			"message"
-				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Caprica (BSG)."
+				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Caprica."
 	"npc"
 		"government" "BSG Cylon"
 		"system" "Cylon Foundry"
@@ -181,7 +181,7 @@
 				"text" "Control: Primer contacto con la patrulla. Indicativos previstos: Sector Defense Flagship / Defense Escort."
 		"on" "kill"
 			"message"
-				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Caprica (BSG)."
+				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Caprica."
 	"npc"
 		"government" "BSG Colonial"
 		"system" "Cinder Gate"
@@ -787,7 +787,7 @@
 
 "mission" "BSG Cylon Front 1"
 	"name" "Cylon Frente 1 - Cortar la linea de suministro"
-	"description" "Neutraliza el convoy de suministros enemigo en Sagittaron (BSG) y presentate en la base. Paga: 105.000 creditos."
+	"description" "Neutraliza el convoy de suministros enemigo en Sagittaron y presentate en la base. Paga: 105.000 creditos."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -835,7 +835,7 @@
 		"message"
 			"text" "Intendencia: Pago registrado. <payment>."
 	"on" "visit"
-		"dialog" "Cylon Frente 1 - Cortar la linea de suministro: Neutraliza el convoy de suministros enemigo en Sagittaron (BSG) y presentate en la base. Paga: 105.000 creditos."
+		"dialog" "Cylon Frente 1 - Cortar la linea de suministro: Neutraliza el convoy de suministros enemigo en Sagittaron y presentate en la base. Paga: 105.000 creditos."
 
 "mission" "BSG Cylon Front 2"
 	"name" "Cylon Frente 2 - Abra la puerta"
@@ -1141,7 +1141,7 @@
 
 "mission" "BSG Cylon Front 4"
 	"name" "Cylon Frente 4 - Lo que tenemos"
-	"description" "Despues de capturar Vigil Station decide si defender el deposito o atacar la reserva enemiga en Picon (BSG). Regrese a Vigil Station despues. Paga: 225.000 creditos."
+	"description" "Despues de capturar Vigil Station decide si defender el deposito o atacar la reserva enemiga en Picon. Regrese a Vigil Station despues. Paga: 225.000 creditos."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -1422,7 +1422,7 @@
 		"on" "assist"
 			"clear" "bsg wing cylon ember damaged"
 	"on" "visit"
-		"dialog" "Cylon Frente 4 - Lo que tenemos: Despues de capturar Vigil Station decide si defender el deposito o atacar la reserva enemiga en Picon (BSG). Regrese a Vigil Station despues. Paga: 225.000 creditos."
+		"dialog" "Cylon Frente 4 - Lo que tenemos: Despues de capturar Vigil Station decide si defender el deposito o atacar la reserva enemiga en Picon. Regrese a Vigil Station despues. Paga: 225.000 creditos."
 
 "fleet" "BSG Colonial Front Screen"
 	"government" "BSG Colonial"

@@ -230,7 +230,7 @@
 		"has" "B31 Chain passengers 3: done"
 	"name"
 		"word"
-			"Boletin de Caprica (BSG)"
+			"Boletin de Caprica"
 	"message"
 		"word"
 			"Mara corrige los formularios de atraque y conserva una columna abierta para quienes no han sido encontrados. No todos han vuelto dice. Pero ninguno volvera a desaparecer dentro de una referencia de carga. En los muelles comienzan a pedir manifiestos con nombres completos."

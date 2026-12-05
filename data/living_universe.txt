@@ -4792,7 +4792,7 @@
 
 "mission" "LV Colonial Supply Arc 3"
 	"name" "Las piezas que faltaban"
-	"description" "Los astilleros esperan piezas de calibracion. Entregar este cargamento no gana una batalla por si solo. Pero evita que una escolta salga con sus motores a medio reparar. Destino: Picon (BSG)."
+	"description" "Los astilleros esperan piezas de calibracion. Entregar este cargamento no gana una batalla por si solo. Pero evita que una escolta salga con sus motores a medio reparar. Destino: Picon."
 	"landing"
 	"repeat"
 	"source" "Forgewater Anchorage"

@@ -1,6 +1,6 @@
 "mission" "BSG Operaciones 01 Reconocimiento"
 	"name" "Cyrannus I - El vuelo que no era un ejercicio"
-	"description" "Reunete con el Raptor Testigo de Sagittaron en Sagittaron y acompanalo hasta Picon (BSG). La nave debe sobrevivir y estar en el sistema al aterrizar."
+	"description" "Reunete con el Raptor Testigo de Sagittaron en Sagittaron y acompanalo hasta Picon. La nave debe sobrevivir y estar en el sistema al aterrizar."
 	"landing"
 	"non-blocking"
 	"repeat"

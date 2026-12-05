@@ -1046,7 +1046,7 @@
 				"Regreso al barco."
 					"decline"
 			"label" "ledger"
-			"Los modulos de construccion parten de Caprica (BSG). Desde esta estacion parten las investigaciones de campo. Un contrato de construccion y un programa de investigacion pueden estar en marcha de forma independiente. Los departamentos completados permanecen registrados durante una interrupcion."
+			"Los modulos de construccion parten de Caprica. Desde esta estacion parten las investigaciones de campo. Un contrato de construccion y un programa de investigacion pueden estar en marcha de forma independiente. Los departamentos completados permanecen registrados durante una interrupcion."
 			"Taller: no construido. Contrato: 250.000 creditos 20 toneladas 3 dias despues de la entrega."
 				"to" "display"
 					"not" "bsg wayfarer colonial workshop ready"

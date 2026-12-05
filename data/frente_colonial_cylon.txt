@@ -489,6 +489,7 @@
 	"add" "link" "Caprica (BSG)"
 
 "planet" "Caprica (BSG)"
+	"display name" "Caprica"
 	"government" "BSG Colonial"
 	"landscape" "land/naboo"
 	"description" "Capital colonial y centro logistico. Sus astilleros reciben convoyes de Picon y Sagittaron."
@@ -514,6 +515,7 @@
 	"add" "outfitter" "BSG Colonial Missile Arsenal"
 
 "planet" "Picon (BSG)"
+	"display name" "Picon"
 	"government" "BSG Colonial"
 	"landscape" "land/corellia"
 	"description" "Los talleres de Picon exportan metales y maquinaria. Los convoyes que regresan traen comida de Sagittaron."
@@ -522,7 +524,7 @@
 		"services" "trading" "hire crew" "job board" "offers missions"
 		"news"
 		"description" "Los convoyes de Sagittaron traen el turno de alimentos con las bodegas separadas de las cajas del taller. Las familias reciben correspondencia cerca de la escuela."
-		"description" "Tarek Sorel trabaja entre los atraques de Picon (BSG). Instructor que sobrevivio a un accidente de entrenamiento y conserva los informes de cada cadete. Ensenar a regresar antes de ensenar a ganar. Fue instructor de Ada. Considera imprudente el optimismo de Mara."
+		"description" "Tarek Sorel trabaja entre los atraques de Picon. Instructor que sobrevivio a un accidente de entrenamiento y conserva los informes de cada cadete. Ensenar a regresar antes de ensenar a ganar. Fue instructor de Ada. Considera imprudente el optimismo de Mara."
 		"description" "Las oficinas de atraque reciben a las familias destinadas en Picon. Los talleres coordinan con Sagittaron el suministro de alimentos y materiales para las tripulaciones."
 		"description" "Los elevadores reservan prioridad a los autobuses de superficie. El taller publica la siguiente franja abierta para las naves que llegan con averias."
 			"to" "display"
@@ -539,6 +541,7 @@
 	"add" "outfitter" "BSG Colonial Missile Arsenal"
 
 "planet" "Sagittaron (BSG)"
+	"display name" "Sagittaron"
 	"government" "BSG Colonial"
 	"landscape" "land/lothal"
 	"description" "Mundo agricola y punto de partida de los convoyes de alimentos que abastecen el frente."
@@ -546,7 +549,7 @@
 		"recharges" "all"
 		"services" "trading" "hire crew" "job board" "offers missions"
 		"news"
-		"description" "Nahla Deren trabaja entre los atraques de Sagittaron (BSG). Organizo cooperativas de transporte cuando las requisiciones militares dejaron cosechas sin recoger. Conservar la autonomia de las comunidades y evitar que el hambre se trate como insubordinacion. Respeta a Sena. Exige a Mara que las listas civiles tengan nombres completos."
+		"description" "Nahla Deren trabaja entre los atraques de Sagittaron. Organizo cooperativas de transporte cuando las requisiciones militares dejaron cosechas sin recoger. Conservar la autonomia de las comunidades y evitar que el hambre se trate como insubordinacion. Respeta a Sena. Exige a Mara que las listas civiles tengan nombres completos."
 		"description" "Los trabajadores llegan de los campos con tapaderas de tela sobre los cestos. El consejo discute quien firma los embarques antes de que lleguen las escoltas."
 		"description" "La asamblea reserva una nave para trabajadores separados de sus familias. Su lista se conserva aparte de los permisos para el convoy."
 			"to" "display"
