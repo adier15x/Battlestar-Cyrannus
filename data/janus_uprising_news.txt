@@ -1,0 +1,252 @@
+news "BSG JU Colonial Brief"
+	location
+		planet "Caprica (BSG)" "Sagittaron Grain Exchange"
+	to show
+		not "bsg start test"
+		has "bsg start colonial"
+		not "bsg janus colonial proof"
+	name
+		word
+			"Boletin de la Flota"
+	message
+		word
+			"El parte colonial del armisticio documenta una patrulla cylon dentro del corredor fiscal. La comision de la Asamblea ha solicitado las ordenes de escolta anteriores al cruce."
+
+news "BSG JU Cylon Brief"
+	location
+		planet "Cylon Bastion" "Ferrum Relay Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg start cylon"
+		not "bsg janus cylon proof"
+	name
+		word
+			"Mesa de Senales"
+	message
+		word
+			"El informe del consejo registra una aproximacion colonial a la zona de inspeccion. Dos custodias solicitan las horas originales de la autorizacion de respuesta."
+
+news "BSG JU Sable Wages"
+	location
+		planet "Sable Mill Anchorage" "Alecto Fields Anchorage"
+	to show
+		not "bsg start test"
+		not "bsg janus public"
+		not "bsg janus collapsed"
+	name
+		word
+			"Libro de turnos"
+	message
+		word
+			"La oficina de garantias paga turnos extra por calentamiento de los hornos. Las cuadrillas preguntan por que los sellos preceden al ultimo presupuesto de la Flota."
+
+news "BSG JU Cold Inventory"
+	location
+		planet "Cold Crucible Anchorage" "Foundry Road Anchorage"
+	to show
+		not "bsg start test"
+		not "bsg janus public"
+		not "bsg janus collapsed"
+	name
+		word
+			"Hoja de custodia"
+	message
+		word
+			"Tres mangueras figuran en inventarios distintos. El almacenero retiene sus llaves hasta que la oficina que las solicito presente un sello local."
+
+news "BSG JU Colonial Lead"
+	location
+		planet "Forgewater Anchorage" "Picon Orbital Yards"
+	to show
+		not "bsg start test"
+		has "bsg start colonial"
+		has "bsg jano colonial resolved"
+		not "bsg janus public"
+		not "bsg janus collapsed"
+	name
+		word
+			"Amara Dain"
+	message
+		word
+			"La comision de Sagittaron ha concluido su audiencia. El proximo expediente compara garantias industriales. Los testigos de los hornos pueden dejar su aviso en Forgewater."
+
+news "BSG JU Cylon Lead"
+	location
+		planet "Murmur Shelf Anchorage" "Foundry Road Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg start cylon"
+		has "bsg jano cylon resolved"
+		not "bsg janus public"
+		not "bsg janus collapsed"
+	name
+		word
+			"Eir-3"
+	message
+		word
+			"La recomendacion de Axiom sigue vigente. Voy a cotejar otra copia del certificado de Oraculo. El operador de Murmur conserva la hora de la primera lectura."
+
+news "BSG JU Rebel Authority"
+	location
+		planet "Sable Mill Anchorage" "Alecto Fields Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg janus public"
+		not "bsg janus sable recovered"
+	name
+		word
+			"Inspeccion de Sable"
+	message
+		word
+			"La oficina de Sarn reclama los hornos en nombre del Directorio. El personal civil desmiente que hubiera una votacion. Los atraques de socorro siguen abiertos por la esclusa norte."
+
+news "BSG JU Rebel Shelter"
+	location
+		planet "Vigil Station" "Tethys Ice Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg janus public"
+		not "bsg janus sable recovered"
+	name
+		word
+			"Amara Dain"
+	message
+		word
+			"El albergue de Vigil reserva literas para los tecnicos que salieron de los hornos. Por favor, declara pasajeros y medicinas por separado."
+
+news "BSG JU Rebel Valve"
+	location
+		planet "Cold Crucible Anchorage" "Foundry Road Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg janus public"
+		not "bsg janus cold recovered"
+	name
+		word
+			"Mesa de operadores"
+	message
+		word
+			"Prisma-7 ha sellado la valvula principal con su reserva. La rampa civil sigue abierta. Tres operadores se negaron a certificar el cambio de custodia."
+
+news "BSG JU Rebel Three Fronts"
+	location
+		planet "Alecto Fields Anchorage" "Murmur Shelf Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg janus public"
+	name
+		word
+			"Despacho portuario"
+	message
+		word
+			"Las patrullas de ambas flotas continuan disputando el paso. El Directorio ha marcado sus propios convoyes con una tercera clave. Control publica por separado las tres rutas."
+
+news "BSG JU Sable Supply"
+	location
+		planet "Vigil Station" "Sable Mill Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg janus sable supply cut"
+		not "bsg janus sable recovered"
+	name
+		word
+			"Registro de cuadrillas"
+	message
+		word
+			"El consorcio ha perdido el aval de los remolcadores. Algunos capitanes han entregado sus ordenes a la junta para conservar el permiso civil."
+
+news "BSG JU Cold Supply"
+	location
+		planet "Cold Crucible Anchorage" "Murmur Shelf Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg janus cold supply cut"
+		not "bsg janus cold recovered"
+	name
+		word
+			"Eir-3"
+	message
+		word
+			"La valvula auxiliar despacha combustible solo a turno civil. Parte de la reserva del Directorio ha quedado varada a la entrada del sistema."
+
+news "BSG JU Sable Recovery"
+	location
+		planet "Vigil Station" "Sable Mill Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg janus sable recovered"
+		not "bsg janus sable rebuilt"
+	name
+		word
+			"Junta de cuadrillas"
+	message
+		word
+			"Sable vuelve a figurar en el registro colonial. La junta de trabajadores mantiene su propia lista de suministros. El taller reabre por turnos."
+
+news "BSG JU Cold Recovery"
+	location
+		planet "Cold Crucible Anchorage" "Foundry Road Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg janus cold recovered"
+		not "bsg janus cold rebuilt"
+	name
+		word
+			"Mesa de turnos"
+	message
+		word
+			"Cold Crucible responde de nuevo a las custodias cylon. Los relevos han jurado mantener una copia independiente de cada orden."
+
+news "BSG JU Public Findings"
+	location
+		planet "Vigil Station" "Foundry Road Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg janus collapsed"
+		has "bsg janus public findings"
+	name
+		word
+			"Secretaria del tribunal"
+	message
+		word
+			"Los contratos de la reserva ya se pueden consultar. Las ordenes de detencion siguen su curso. Cada Flota conserva sus patrullas de frontera."
+
+news "BSG JU Protected Findings"
+	location
+		planet "Vigil Station" "Foundry Road Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg janus collapsed"
+		has "bsg janus protected findings"
+	name
+		word
+			"Secretaria del tribunal"
+	message
+		word
+			"Dos custodias separadas conservan los originales. Los testigos pueden presentar sus recibos sin firmar una cesion general de la declaracion."
+
+news "BSG JU Sable Rebuilt"
+	location
+		planet "Sable Mill Anchorage" "Vigil Station"
+	to show
+		not "bsg start test"
+		has "bsg janus sable rebuilt"
+	name
+		word
+			"Mesa civil"
+	message
+		word
+			"Se ha abierto una segunda mesa de trabajo para piezas de remolcador. Los antiguos cupos de Sarn siguen bajo investigacion."
+
+news "BSG JU Cold Rebuilt"
+	location
+		planet "Cold Crucible Anchorage" "Foundry Road Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg janus cold rebuilt"
+	name
+		word
+			"Sala de valvulas"
+	message
+		word
+			"La red secundaria ya tiene guardia propia. Los dos depositos averiados permanecen aislados y la capacidad total sigue por debajo del turno de antes de la toma."
