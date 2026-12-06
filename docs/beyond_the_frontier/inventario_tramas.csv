@@ -1,0 +1,31 @@
+perspectiva,trama,id,titulo,origen,destino,escalas,saltos_min,saltos_max,objetivos,creditos
+Colonial,La deuda de Tauron,BF Tauron Origin,La deuda de Tauron,Tauron Ore Exchange,Pelagos Anchorage,,1,1,cargo,34000
+Colonial,La deuda de Tauron,BF Tauron Pursuit,Una firma en la radio,Harvest Road | Pelagos,Tauron Ore Exchange,,1,1,evade,22000
+Colonial,La deuda de Tauron,BF Tauron Renewal,La cuenta de Salma,Alecto Fields | Tylium Steps,Sable Mill Anchorage,,1,2,evade | evade,22000
+Colonial,La deuda de Tauron,BF Tauron Settlement,El cierre de la cuenta,Sable Mill Anchorage,Sable Mill Anchorage,,0,0,,62000
+Colonial,El convoy que nunca llego,BF Convoy Trace,El convoy que nunca llego,Harvest Road Anchorage,Kestrel Basin Anchorage,Alecto Fields,2,2,board save,42000
+Colonial,El convoy que nunca llego,BF Convoy Witness,Una plaza sin manifiesto,Kestrel Basin Anchorage,Harvest Road Anchorage,,1,1,passengers,51000
+Colonial,Ecos de la Primera Guerra,BF Echoes Survey,Ecos de la Primera Guerra,Sable Mill Anchorage,BSG Vigil Stone,,1,1,passengers,29000
+Colonial,Ecos de la Primera Guerra,BF Echoes Deposit,El turno borrado,BSG Vigil Stone,Silent Meridian Anchorage,,1,1,cargo,48000
+Colonial,Dos turnos de aire,BF Dawn Pressure,Dos turnos de aire,Demeter Reach Anchorage,Pelagos Anchorage,Pelagos,1,1,passengers | assist save,53000
+Colonial,Dos turnos de aire,BF Dawn Return,Un taller en garantia,Pelagos Anchorage,Demeter Reach Anchorage,,1,1,cargo,37000
+Cylon,El cazador de ecos,BF Echo Origin,El cazador de ecos,Cold Crucible Anchorage,Murmur Shelf Anchorage,,1,1,cargo,34000
+Cylon,El cazador de ecos,BF Echo Pursuit,La orden de devolucion,Cold Crucible | Red Silo,Murmur Shelf Anchorage,,1,2,evade,22000
+Cylon,El cazador de ecos,BF Echo Renewal,La segunda firma,Ash Refinery | Broken Halo,Obsidian Works Anchorage,,1,1,evade | evade,22000
+Cylon,El cazador de ecos,BF Echo Settlement,Derecho de custodia,Obsidian Works Anchorage,Obsidian Works Anchorage,,0,0,,62000
+Cylon,El nodo silencioso,BF Node Field,El nodo silencioso,Ferrum Relay Anchorage,Foundry Road Anchorage,Foundry Road,1,1,assist save,41000
+Cylon,El nodo silencioso,BF Node Review,La orden caducada,Foundry Road Anchorage,Cold Crucible Anchorage,Red Silo,2,2,waypoint | cargo,56000
+Cylon,Fragmentos de identidad,BF Fragments Read,Fragmentos de identidad,Nocturne Well Anchorage,Dark Sound Anchorage,Dark Sound,1,1,board save,36000
+Cylon,Fragmentos de identidad,BF Fragments Route,Testigos del apagado,Dark Sound Anchorage,Last Lantern Anchorage,,1,1,cargo | passengers,46500
+Cylon,La escoria que vuelve,BF Heat Observe,La escoria que vuelve,Ash Refinery Anchorage,Obsidian Works Anchorage,Murmur Shelf,2,2,waypoint | cargo,44000
+Cylon,La escoria que vuelve,BF Heat Refit,La cuna de reserva,Obsidian Works Anchorage,Broken Halo Anchorage,Obsidian Works,1,1,save accompany,58000
+Compartida,El corredor sin firma (perspectiva colonial),BF Lantern Colonial Rescue,El corredor sin firma,Lantern Anchorage,Lantern Anchorage,Asterion Rim,4,4,waypoint | assist save,52000
+Compartida,El corredor sin firma (perspectiva colonial),BF Lantern Colonial Witnesses,Plazas con custodia civil,Lantern Anchorage,Asterion Rim Anchorage,,2,2,passengers,46000
+Compartida,El corredor sin firma (perspectiva cylon),BF Lantern Cylon Verify,"Dos transmisiones, una salida",Lantern Anchorage,Lantern Anchorage,Ferrum Relay,2,2,waypoint | scan outfits save,55000
+Compartida,El corredor sin firma (perspectiva cylon),BF Lantern Cylon Key,Custodia del emisor,Lantern Anchorage,Ferrum Relay Anchorage,,1,1,cargo,42000
+Hallazgo,Las flechas de la helada,BF Discovery Frost,Las flechas de la helada,BSG Cinder Frost,BSG Cinder Frost,,0,0,,0
+Hallazgo,La marca de retorno,BF Discovery Chalk,La marca de retorno,BSG Needle Chalk,BSG Needle Chalk,,0,0,,0
+Hallazgo,Bajo la pista de Coldwell,BF Discovery Silence,Bajo la pista de Coldwell,BSG Coldwell Silence,BSG Coldwell Silence,,0,0,,0
+Hallazgo,Tres golpes de taller,BF Discovery Shard,Tres golpes de taller,BSG Foundry Shard,BSG Foundry Shard,,0,0,,0
+Hallazgo,Una luz entre dos turnos,BF Discovery Lantern Relay,Una luz entre dos turnos,Lantern Reach,Lantern Anchorage,,0,0,,9000
+Hallazgo,El eco entre dos compases,BF Discovery Dark,El eco entre dos compases,Nocturne Well,Last Lantern Anchorage,Nocturne Well,1,1,board save,19000

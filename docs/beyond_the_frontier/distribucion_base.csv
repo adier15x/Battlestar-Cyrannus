@@ -1,0 +1,52 @@
+sistema,lugares_asociados,ofertas_fijas,enlaces
+Alecto Fields,Alecto Fields Anchorage,3,Harvest Road | Kestrel Basin | Sable Mill | Tylium Steps
+Armisticio,Armistice Customs Ring | Armistice Station | BSG Armistice White,2,Forgewater | Nexo Cylon | Picon (BSG) | Unlit Archive
+Ash Refinery,Ash Refinery Anchorage,13,Broken Halo | Murmur Shelf | Obsidian Works | Vector Quarry
+Asterion Rim,Asterion Rim Anchorage,3,Cinder Gate | Ragnar Belt | Sector Cylon | Wayfarer Hollow
+Blackglass Drift,BSG Blackglass Rime | Blackglass Inspection Dock | Blackglass Relay,5,Coldwell | Mercy Reach
+Broken Halo,Broken Halo Anchorage,3,Ash Refinery | Last Lantern | Nocturne Well | Obsidian Works
+Caprica (BSG),BSG Colonial Flight Academy | BSG Selene | Caprica (BSG) | Caprica Highport,178,Corredor de Cyrannus | Limen | Picon (BSG) | Sagittaron (BSG)
+Cinder Gate,BSG Cinder Frost | Cinder Anchorage | Cinder Repair Platform,2,Asterion Rim | Silent Meridian | Umbral de Hera | Wayfarer Hollow
+Cold Crucible,Cold Crucible Anchorage,3,Foundry Road | Murmur Shelf | Red Silo
+Coldwell,BSG Coldwell Silence | Coldwell Exchange | Coldwell Ore Siding | Vault Nine,7,Blackglass Drift | Mercy Reach | Needle Crossing
+Corredor de Cyrannus,BSG Cyrannus Ash | Cyrannus Transfer Terminal | Puesto de Cyrannus,1,Caprica (BSG) | Picon (BSG) | Tylium Steps
+Cylon Foundry,BSG Foundry Shard | Cylon Foundry | Foundry Assembly Dock,5,Vector Quarry | Wayfarer Hollow
+Cyrannus Fleet Range,Fleet Control,3,Cyrannus Proving Ground
+Cyrannus Proving Ground,Test Anchorage | Test Haven | Test Range,14,Cyrannus Fleet Range | Cyrannus Skirmish Range
+Cyrannus Skirmish Range,Skirmish Control,4,Cyrannus Proving Ground
+Dark Sound,Dark Sound Anchorage,3,Last Lantern | Nocturne Well
+Demeter Reach,Demeter Reach Anchorage,3,Pelagos
+Estrecho de Virgon,BSG Virgon Cinder | Baliza de Virgon | Virgon Transit Hub,1,Picon (BSG)
+Ferrum Relay,Ferrum Relay Anchorage,7,Foundry Road | Lantern Reach | Red Silo | Sector Cylon
+Forgewater,BC Forgewater Repair Dock | Forgewater Anchorage,16,Armisticio | Ragnar Belt | Tylium Steps | Vigil Narrows
+Foundry Road,Foundry Road Anchorage,7,Cold Crucible | Ferrum Relay | Red Silo
+Harvest Road,Harvest Road Anchorage,4,Alecto Fields | Kestrel Basin | Paso de Tauron | Sagittaron (BSG)
+Kestrel Basin,Kestrel Basin Anchorage,6,Alecto Fields | Harvest Road | Sagittaron (BSG)
+Lantern Reach,Lantern Anchorage,0,Ferrum Relay | Nexo Cylon | Sector Cylon | Unlit Archive
+Last Lantern,Last Lantern Anchorage,3,Broken Halo | Dark Sound | Nocturne Well | Obsidian Works
+Limen,,0,
+Mercy Reach,BSG Mercy Snow | Mercy Cooperative Dock | Port Mercy,23,Blackglass Drift | Coldwell | Needle Crossing
+Murmur Shelf,Murmur Shelf Anchorage,3,Ash Refinery | Cold Crucible | Obsidian Works | Vector Quarry
+Needle Crossing,BSG Needle Chalk | Needle Anchorage | Needle Fuel Exchange,6,Coldwell | Mercy Reach | Tethys Ice | Umbral de Hera
+Nexo Cylon,BSG Nexus Umbra | Nexo Cylon | Nexus Logistics Ring,6,Armisticio | Lantern Reach | Unlit Archive
+Nocturne Well,Nocturne Well Anchorage,6,Broken Halo | Dark Sound | Last Lantern
+Obsidian Works,BC Obsidian Separation Plant | Obsidian Works Anchorage,7,Ash Refinery | Broken Halo | Last Lantern | Murmur Shelf
+Palimpsest Approach,BSG Ledger Moon,0,
+Palimpsest Vault,BSG Cairn | Palimpsest Archive,0,
+Paso de Tauron,BSG Tauron Pale | Puerto de Tauron | Tauron Ore Exchange,1,Harvest Road | Pelagos | Sable Mill | Sagittaron (BSG)
+Pelagos,Pelagos Anchorage,7,Demeter Reach | Paso de Tauron
+Picon (BSG),BSG Drydock Moon | Picon (BSG) | Picon Orbital Yards,32,Armisticio | Caprica (BSG) | Corredor de Cyrannus | Estrecho de Virgon
+Ragnar Belt,BSG Ragnar Ice | Ragnar Depot | Ragnar Salvage Anchorage,1,Asterion Rim | Forgewater | Unlit Archive | Vigil Narrows
+Red Silo,Red Silo Anchorage,6,Cold Crucible | Ferrum Relay | Foundry Road | Vector Quarry
+Sable Mill,Sable Mill Anchorage,3,Alecto Fields | Paso de Tauron | Tethys Ice | Vigil Narrows
+Sagittaron (BSG),BSG Harvest Moon | Sagittaron (BSG) | Sagittaron Grain Exchange,12,Caprica (BSG) | Harvest Road | Kestrel Basin | Paso de Tauron
+Sector Cylon,BSG Bastion Rime | BSG Cylon Flight Academy | Bastion Service Array | Cylon Bastion,195,Asterion Rim | Ferrum Relay | Lantern Reach | Wayfarer Hollow
+Silent Meridian,Silent Meridian Anchorage,7,Cinder Gate | Tethys Ice | Umbral de Hera | Vigil Narrows
+Sol,,0,
+Tethys Ice,Tethys Ice Anchorage,14,Needle Crossing | Sable Mill | Silent Meridian | Umbral de Hera
+Tylium Steps,BC Tylium Extraction Ring | Tylium Steps Anchorage,8,Alecto Fields | Corredor de Cyrannus | Forgewater | Vigil Narrows
+Umbral de Hera,BSG Hera Slate | Hera Convoy Anchorage | Puesto de Hera,1,Cinder Gate | Needle Crossing | Silent Meridian | Tethys Ice
+Unlit Archive,Unlit Archive Anchorage,8,Armisticio | Lantern Reach | Nexo Cylon | Ragnar Belt
+Vector Quarry,Vector Quarry Anchorage,14,Ash Refinery | Cylon Foundry | Murmur Shelf | Red Silo
+Vigil Narrows,BSG Vigil Stone | Vigil Listening Post | Vigil Station,2,Forgewater | Ragnar Belt | Sable Mill | Silent Meridian | Tylium Steps
+Wayfarer Hollow,Wayfarer Anchorage,113,Asterion Rim | Cinder Gate | Cylon Foundry | Sector Cylon

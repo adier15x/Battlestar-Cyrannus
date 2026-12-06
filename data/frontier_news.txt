@@ -1,0 +1,361 @@
+news "BF tauron lead"
+	location
+		planet "Tauron Ore Exchange" "Pelagos Anchorage"
+	to show
+		not "bsg start test"
+		has "BSG32 Colonial Flight 6: done"
+		not "BF Tauron Origin: done"
+	name
+		word
+			"Leda Quill"
+	message
+		word
+			"Tengo un vale abierto en la Bolsa de Tauron. Si alguien puede llevar una copia a Pelagos, una familia podra conservar sus filtros."
+
+news "BF tauron settlement"
+	location
+		planet "Tauron Ore Exchange" "Sable Mill Anchorage"
+	to show
+		not "bsg start test"
+		has "bf tauron settlement"
+	name
+		word
+			"Boletin de la cooperativa"
+	message
+		word
+			"La Casa Varda ha aceptado una garantia civil. Los filtros del proximo turno ya tienen destinatario."
+
+news "BF tauron public"
+	location
+		planet "Tauron Ore Exchange" "Sable Mill Anchorage"
+	to show
+		not "bsg start test"
+		has "bf tauron public"
+	name
+		word
+			"Registro del arbitro"
+	message
+		word
+			"Las facturas de los mayoristas estan a disposicion del muelle. La Casa Varda presentara sus apelaciones en tierra."
+
+news "BF convoy lead"
+	location
+		planet "Harvest Road Anchorage" "Alecto Fields Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg start colonial"
+		not "BF Convoy Trace: done"
+	name
+		word
+			"Amalia Korr"
+	message
+		word
+			"Un registrador emite todavia en Alecto. Si alguien pregunta por el cuarto carguero, que venga a verme a Harvest Road."
+
+news "BF convoy private"
+	location
+		planet "Harvest Road Anchorage"
+	to show
+		not "bsg start test"
+		has "bf convoy sealed"
+	name
+		word
+			"Oficina de arribos"
+	message
+		word
+			"Las familias del convoy ya pueden presentar una solicitud en persona. La lista de los tres testigos queda en el archivo reservado."
+
+news "BF convoy names"
+	location
+		planet "Harvest Road Anchorage"
+	to show
+		not "bsg start test"
+		has "bf convoy named"
+	name
+		word
+			"Oficina de arribos"
+	message
+		word
+			"Los tres testigos han autorizado la lista del convoy. Las familias pueden comprobar sus propias solicitudes por escrito."
+
+news "BF vigil lead"
+	location
+		planet "Sable Mill Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg start colonial"
+		not "BF Echoes Survey: done"
+	name
+		word
+			"Daria Ren"
+	message
+		word
+			"Necesito una litera para las mediciones de la pista vieja de Vigil. Pregunta en Sable Mill por la que trae un metro de carpintero."
+
+news "BF vigil record"
+	location
+		planet "Silent Meridian Anchorage"
+	to show
+		not "bsg start test"
+		has "bf vigil plaque"
+	name
+		word
+			"Registro del muelle"
+	message
+		word
+			"La placa nueva recoge a las cuadrillas que guiaron los aterrizajes de Vigil. Junto a cada horario figura la medicion sellada por Daria."
+
+news "BF demeter lead"
+	location
+		planet "Demeter Reach Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg start colonial"
+		not "BF Dawn Pressure: done"
+	name
+		word
+			"Nela"
+	message
+		word
+			"Solo tengo aire para el turno de superficie. Si vas a Pelagos busco un remolcador que aguanta con un solo banco."
+
+news "BF demeter repaired"
+	location
+		planet "Demeter Reach Anchorage" "Pelagos Anchorage"
+	to show
+		not "bsg start test"
+		has "bf demeter pump repaired"
+	name
+		word
+			"Cooperativa de Demeter"
+	message
+		word
+			"El banco de repuesto ya esta conectado. La cooperativa puede volver a prestar aire a los transportes pequenos."
+
+news "BF eco lead"
+	location
+		planet "Cold Crucible Anchorage" "Murmur Shelf Anchorage"
+	to show
+		not "bsg start test"
+		has "BSG32 Cylon Flight 6: done"
+		not "BF Echo Origin: done"
+	name
+		word
+			"Orison"
+	message
+		word
+			"Hay tres recibos incompatibles en Cold Crucible. Sus propietarios quieren que podamos leerlos en Murmur Shelf."
+
+news "BF eco archive"
+	location
+		planet "Obsidian Works Anchorage" "Murmur Shelf Anchorage"
+	to show
+		not "bsg start test"
+		has "bf eco settlement"
+	name
+		word
+			"Mesa de revision"
+	message
+		word
+			"El indice de cotejos queda disponible. Las memorias originales siguen selladas y su traslado exige consentimiento."
+
+news "BF eco custody"
+	location
+		planet "Obsidian Works Anchorage" "Murmur Shelf Anchorage"
+	to show
+		not "bsg start test"
+		has "bf eco public"
+	name
+		word
+			"Mesa de revision"
+	message
+		word
+			"La mesa ha devuelto las copias de memoria. La autorizacion comun de la Custodia se revoco."
+
+news "BF node lead"
+	location
+		planet "Ferrum Relay Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg start cylon"
+		not "BF Node Field: done"
+	name
+		word
+			"Orison"
+	message
+		word
+			"Faro-12 dejo una orden de mantenimiento sin confirmar. Busco quien pueda asistirlo en Foundry Road."
+
+news "BF node temporary"
+	location
+		planet "Cold Crucible Anchorage"
+	to show
+		not "bsg start test"
+		has "bf node review"
+	name
+		word
+			"Foro de Cold Crucible"
+	message
+		word
+			"Una frecuencia del Silo atendera las solicitudes hasta que concluya la revision del sello."
+
+news "BF node two replies"
+	location
+		planet "Cold Crucible Anchorage"
+	to show
+		not "bsg start test"
+		has "bf node narrow"
+	name
+		word
+			"Foro de Cold Crucible"
+	message
+		word
+			"El relevo recupero su registro. A partir de hoy hacen falta dos respuestas para ejecutar una orden individual."
+
+news "BF fragments lead"
+	location
+		planet "Nocturne Well Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg start cylon"
+		not "BF Fragments Read: done"
+	name
+		word
+			"Quilla-17"
+	message
+		word
+			"Mi reloj registra un apagado que se atribuyo a otra unidad. Si visitas Nocturne puedo darte la posicion de la caja."
+
+news "BF fragments filed"
+	location
+		planet "Last Lantern Anchorage"
+	to show
+		not "bsg start test"
+		has "bf fragments filed"
+	name
+		word
+			"Foro de Last Lantern"
+	message
+		word
+			"Ya constan dos declaraciones sobre el apagado. La tercera permanece bajo custodia de su firmante."
+
+news "BF slag blockade"
+	location
+		planet "Obsidian Works Anchorage" "Ash Refinery Anchorage"
+	to show
+		not "bsg start test"
+		has "bf slag separated"
+		has "bsg evolution obsidian shortage"
+	name
+		word
+			"Control de carga"
+	message
+		word
+			"La falta de equipo impide devolver todos los vagones. Los lotes calientes y frios tienen turnos de descarga distintos."
+
+news "BF slag opened"
+	location
+		planet "Obsidian Works Anchorage" "Broken Halo Anchorage"
+	to show
+		not "bsg start test"
+		has "bf slag escorted"
+		not "bsg evolution obsidian shortage"
+	name
+		word
+			"Control de carga"
+	message
+		word
+			"Hay una cuna de reserva operativa en Broken Halo. Admitira los equipos que no requieren mesa termica."
+
+news "BF lantern colonial lead"
+	location
+		planet "Lantern Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg start colonial"
+		not "BF Lantern Colonial Rescue: done"
+	name
+		word
+			"Iria Solan"
+	message
+		word
+			"Siete Campanas no ha respondido desde Asterion. Si puedes auxiliar un carguero, la mesa civil tiene su ultima posicion."
+
+news "BF lantern cylon lead"
+	location
+		planet "Lantern Anchorage"
+	to show
+		not "bsg start test"
+		has "bsg start cylon"
+		not "BF Lantern Cylon Verify: done"
+	name
+		word
+			"Iria Solan"
+	message
+		word
+			"Tengo dos recibos para un solo emisor. Si tu DRADIS puede leer equipos, ven a la oficina de Lantern."
+
+news "BF lantern civil"
+	location
+		planet "Lantern Anchorage" "Asterion Rim Anchorage"
+	to show
+		not "bsg start test"
+		has "bf lantern civil berths"
+	name
+		word
+			"Mesa de traslado"
+	message
+		word
+			"Los cuatro primeros vecinos ya tienen alta. La siguiente camilla seguira reservada para el turno civil."
+
+news "BF lantern joint"
+	location
+		planet "Lantern Anchorage" "Ferrum Relay Anchorage"
+	to show
+		not "bsg start test"
+		has "bf lantern joint custody"
+	name
+		word
+			"Mesa de cotejo"
+	message
+		word
+			"El emisor tiene dos firmas. La oficina de Lantern puede comprobar el turno de Ferrum antes de abrir su corredor."
+
+news "BF lantern local"
+	location
+		planet "Lantern Anchorage" "Ferrum Relay Anchorage"
+	to show
+		not "bsg start test"
+		has "bf lantern local custody"
+	name
+		word
+			"Mesa de cotejo"
+	message
+		word
+			"Ferrum custodia el emisor y fecha los avisos. Las peticiones pueden consultarse desde Lantern."
+
+news "BF chalk chart"
+	location
+		planet "Needle Anchorage"
+	to show
+		not "bsg start test"
+		has "bf discovered chalk"
+	name
+		word
+			"Capitania de Needle"
+	message
+		word
+			"Tres balizas antiguas salen de la lista de rescates. Un registro de la pista de sal permitio comprobar sus nombres."
+
+news "BF lantern window"
+	location
+		planet "Lantern Anchorage"
+	to show
+		not "bsg start test"
+		has "bf discovered lantern relay"
+	name
+		word
+			"Oficina de atraques"
+	message
+		word
+			"Los remolcadores lentos ya tienen una ventana de entrada que pueden leer desde la baliza del corredor."

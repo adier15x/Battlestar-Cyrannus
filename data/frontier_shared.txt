@@ -1,0 +1,152 @@
+mission "BF Lantern Colonial Rescue"
+	name "El corredor sin firma"
+	description "Auxilia a la nave hospital Siete Campanas en Asterion Rim y regresa a Lantern Anchorage."
+	landing
+	minor
+	repeat
+	source "Lantern Anchorage"
+	destination "Lantern Anchorage"
+	waypoint "Asterion Rim"
+	clearance
+	to offer
+		not "bsg start test"
+		has "bsg start colonial"
+		not "BF Lantern Colonial Rescue: active"
+		not "BF Lantern Colonial Rescue: done"
+	npc assist save
+		system "Asterion Rim"
+		government "BSG Colonial"
+		personality derelict staying
+		ship "Colonial Freighter" "Siete Campanas"
+		on assist
+			message
+				text "Siete Campanas: Podemos volver a mover las camillas. El proximo turno tiene plaza en Lantern."
+	on offer
+		conversation
+			"Iria Solan ha despejado el corredor medico de Lantern. El carguero que llevaba las sillas de evacuacion se quedo sin bombas en Asterion Rim. Su matricula sigue declarada en custodia militar."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 52000
+		set "bf lantern colonial rescued"
+		dialog "Iria acredita a la tripulacion como servicio de rescate. Lantern reserva una camilla sin matricula hasta que reabra la ventanilla civil."
+		log "Cyrannus - Frontera" "El corredor sin firma" "Iria acredita a la tripulacion como servicio de rescate. Lantern reserva una camilla sin matricula hasta que reabra la ventanilla civil."
+
+mission "BF Lantern Colonial Witnesses"
+	name "Plazas con custodia civil"
+	description "Lleva a cuatro evacuados desde Lantern al atraque de Asterion Rim."
+	landing
+	minor
+	repeat
+	source "Lantern Anchorage"
+	destination "Asterion Rim Anchorage"
+	clearance
+	passengers 4
+	blocked "Iria necesita cuatro literas libres para el traslado de los vecinos."
+	to offer
+		not "bsg start test"
+		has "bsg start colonial"
+		has "BF Lantern Colonial Rescue: done"
+		not "BF Lantern Colonial Witnesses: active"
+		not "BF Lantern Colonial Witnesses: done"
+	on offer
+		conversation
+			"La intendencia militar reclama los asientos vacios. Iria tiene cuatro vecinos con el alta firmada y una autorizacion civil para regresar a Asterion."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 46000
+		set "bf lantern civil berths"
+		dialog "Las cuatro altas se entregan a los vecinos. La autoridad de Lantern publica un turno de traslado civil con plazas separadas de las patrullas."
+		log "Cyrannus - Frontera" "Plazas con custodia civil" "Las cuatro altas se entregan a los vecinos. La autoridad de Lantern publica un turno de traslado civil con plazas separadas de las patrullas."
+
+mission "BF Lantern Cylon Verify"
+	name "Dos transmisiones, una salida"
+	description "Escanea el equipamiento de Vigia de Muelle en Ferrum Relay. Regresa a Lantern con la lectura del dispositivo de identificacion."
+	landing
+	minor
+	repeat
+	source "Lantern Anchorage"
+	destination "Lantern Anchorage"
+	waypoint "Ferrum Relay"
+	clearance
+	to offer
+		not "bsg start test"
+		has "bsg start cylon"
+		not "BF Lantern Cylon Verify: active"
+		not "BF Lantern Cylon Verify: done"
+	to accept
+		has "flagship attribute: outfit scan power"
+	blocked "Iria Solan busca una nave con un escaner de equipamiento para cotejar las dos autorizaciones."
+	npc "scan outfits" save
+		system "Ferrum Relay"
+		government "BSG Cylon"
+		personality staying timid
+		ship "Cylon Heavy Raider" "Vigia de Muelle"
+		on "scan outfits"
+			message
+				text "Vigia de Muelle: Lectura recibida. Compara el emisor con el recibo que tiene Iria."
+	on offer
+		conversation
+			"Iria Solan tiene dos autorizaciones para el mismo corredor medico. Escanea el equipamiento de Vigia de Muelle en Ferrum Relay. El modelo real del emisor consta en su inventario, y una de las dos firmas usa otro equipo."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 55000
+		set "bf lantern signatures checked"
+		dialog "El cotejo invalida la copia que prestaba la identidad del corredor a las patrullas. Iria no difunde el numero de serie del emisor."
+		log "Cyrannus - Frontera" "Dos transmisiones, una salida" "El cotejo invalida la copia que prestaba la identidad del corredor a las patrullas. Iria no difunde el numero de serie del emisor."
+
+mission "BF Lantern Cylon Key"
+	name "Custodia del emisor"
+	description "Lleva la llave de custodia a Ferrum Relay. La mesa de cotejo espera el recibo de Lantern."
+	landing
+	minor
+	repeat
+	source "Lantern Anchorage"
+	destination "Ferrum Relay Anchorage"
+	clearance
+	cargo "llave de custodia del corredor" 1
+	to offer
+		not "bsg start test"
+		has "bsg start cylon"
+		has "BF Lantern Cylon Verify: done"
+		not "BF Lantern Cylon Key: active"
+		not "BF Lantern Cylon Key: done"
+	on offer
+		conversation
+			"Iria entrega la llave sin el numero de serie. Ferrum puede registrar una pareja de custodios o reservar la emision a la mesa local."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 42000
+		conversation
+			"La mesa pide una orden que puedan verificar sus tecnicos sobre quien custodiara el corredor."
+			choice
+				"Registrar una custodia civil y una cylon."
+					goto future1
+				"Devolver el control de emision a la mesa local."
+					goto future2
+			label future1
+			action
+				set "bf lantern joint custody"
+			"Cada parte conserva una firma y puede comprobar la otra antes de que salga el primer transporte."
+				accept
+			label future2
+			action
+				set "bf lantern local custody"
+			"La mesa conserva el emisor. Cada peticion de transito queda fechada en su libro accesible desde Lantern."
+				accept
+		log "Cyrannus - Frontera" "Custodia del emisor" "La mesa pide una orden que puedan verificar sus tecnicos sobre quien custodiara el corredor."
