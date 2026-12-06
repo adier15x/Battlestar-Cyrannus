@@ -1,0 +1,145 @@
+mission "BSG JU Colonial Contracts"
+	name "Las cuentas del horno"
+	description "Escanea la bodega de Cartulario de Sable y lleva una copia del manifiesto a Alecto."
+	landing
+	minor
+	repeat
+	source "Vigil Listening Post"
+	destination "Alecto Fields Anchorage"
+	clearance
+	blocked "Instala un escaner de carga antes de aceptar en Vigil Listening Post."
+	to offer
+		has "bsg start colonial"
+		not "bsg start test"
+		not "BSG JU Colonial Contracts: active"
+		not "BSG JU Colonial Contracts: done"
+		not "bsg32 sortie active"
+		has "bsg janus public"
+		not "bsg janus sable recovered"
+	to accept
+		has "flagship attribute: cargo scan power"
+	npc "scan cargo" save
+		government "BSG Janus Directorate"
+		system "Sable Mill"
+		personality staying timid
+		ship "BSG Colonial Bulk Freighter" "Cartulario de Sable"
+		on "scan cargo"
+			message
+				text "Cartulario de Sable: La caja de facturas figura en un lote de recambios. La lectura es suficiente."
+	on offer
+		conversation
+			"Amara: El Cartulario transporta el inventario de los lotes comprometidos. Lee su bodega sin abordarlo. Si sus inspectores entregan el recibo, las familias podran reclamar las cajas que se desviaron."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 39000
+		set "bsg janus industrial claim"
+		dialog "Los pagos anuales preceden al incidente del armisticio. La administracion del consorcio separo el dinero para los hornos antes de que el consejo conociera la primera alerta."
+		log "Cyrannus - Guerra del Pacto" "Las cuentas del horno" "Los pagos anuales preceden al incidente del armisticio. La administracion del consorcio separo el dinero para los hornos antes de que el consejo conociera la primera alerta."
+
+mission "BSG JU Cylon Counterfeit"
+	name "Un emisor de dos talleres"
+	description "Escanea el equipamiento del enlace Empalme en Cold Crucible y entrega la lectura a Murmur Shelf."
+	landing
+	minor
+	repeat
+	source "Foundry Road Anchorage"
+	destination "Murmur Shelf Anchorage"
+	clearance
+	blocked "Instala un escaner de equipamiento antes de aceptar en Foundry Road."
+	to offer
+		has "bsg start cylon"
+		not "bsg start test"
+		not "BSG JU Cylon Counterfeit: active"
+		not "BSG JU Cylon Counterfeit: done"
+		not "bsg32 sortie active"
+		has "bsg janus public"
+		not "bsg janus cold recovered"
+	to accept
+		has "flagship attribute: outfit scan power"
+	npc "scan outfits" save
+		government "BSG Janus Directorate"
+		system "Cold Crucible"
+		personality staying timid
+		ship "BSG JU Spectre Refit" "Empalme"
+		on "scan outfits"
+			message
+				text "Murmur: Identificamos dos registros de fabricacion. Conserva ese resultado."
+	on offer
+		conversation
+			"Eir-3: El astillero colonial declara haber reciclado un emisor de flota. La custodia lo ha visto transmitiendo desde un casco cylon. Escanea el equipo e identifica su firma de fabricacion."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 39000
+		set "bsg janus relay identified"
+		dialog "La lectura localiza el puente de comunicaciones de un lote colonial declarado como chatarra. El cajetin del emisor pertenece a la red de Prisma. Los operadores de Murmur publican que instrucciones deben rechazarse."
+		log "Cyrannus - Guerra del Pacto" "Un emisor de dos talleres" "La lectura localiza el puente de comunicaciones de un lote colonial declarado como chatarra. El cajetin del emisor pertenece a la red de Prisma. Los operadores de Murmur publican que instrucciones deben rechazarse."
+
+mission "BSG JU Colonial Silence"
+	name "Un pulso fuera de turno"
+	description "Pasa por Tethys Ice y conserva el pulso sin indicativo para la mesa de cartografia."
+	landing
+	minor
+	repeat
+	source "Vigil Station"
+	destination "Vigil Station"
+	clearance
+	waypoint "Tethys Ice"
+	to offer
+		has "bsg start colonial"
+		not "bsg start test"
+		not "BSG JU Colonial Silence: active"
+		not "BSG JU Colonial Silence: done"
+		not "bsg32 sortie active"
+		has "bsg janus collapsed"
+	on offer
+		conversation
+			"Neris: Durante la reconstruccion un controlador de Tethys anoto una senal que no regreso en el mismo orden. Ve hasta la baliza y trae la secuencia. No tenemos un lugar al que dirigir la respuesta."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 19000
+		set "bsg janus colonial anomaly"
+		dialog "El pulso no coincide con fraudes de identificacion ni con los relojes de la guerra. El registro queda en el archivo de cartografia. La mesa mantiene suspendida la respuesta hasta que pueda comparar los datos."
+		log "Cyrannus - Guerra del Pacto" "Un pulso fuera de turno" "El pulso no coincide con fraudes de identificacion ni con los relojes de la guerra. El registro queda en el archivo de cartografia. La mesa mantiene suspendida la respuesta hasta que pueda comparar los datos."
+
+mission "BSG JU Cylon Silence"
+	name "El eco sin contador"
+	description "Cruza Red Silo y coteja el eco sin contador con la ronda de los depositos."
+	landing
+	minor
+	repeat
+	source "Foundry Road Anchorage"
+	destination "Foundry Road Anchorage"
+	clearance
+	waypoint "Red Silo"
+	to offer
+		has "bsg start cylon"
+		not "bsg start test"
+		not "BSG JU Cylon Silence: active"
+		not "BSG JU Cylon Silence: done"
+		not "bsg32 sortie active"
+		has "bsg janus collapsed"
+	on offer
+		conversation
+			"Vigil-6: Una consignacion antigua de Red Silo aparece con dos tiempos incompatibles. Busca la baliza sin tomar su codificacion por una autorizacion."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 19000
+		set "bsg janus cylon anomaly"
+		dialog "El eco usa un intervalo anterior a cualquier reloj del relevo. Su origen queda sin asignar. Eir guarda la lectura fuera de los expedientes de Prisma para que los observadores puedan cotejarla por separado."
+		log "Cyrannus - Guerra del Pacto" "El eco sin contador" "El eco usa un intervalo anterior a cualquier reloj del relevo. Su origen queda sin asignar. Eir guarda la lectura fuera de los expedientes de Prisma para que los observadores puedan cotejarla por separado."

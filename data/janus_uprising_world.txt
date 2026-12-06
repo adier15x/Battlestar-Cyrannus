@@ -1,0 +1,237 @@
+# The clandestine cell owns no public territory. The Directorate only receives
+# fleets and installations through the exposure event.
+
+government "BSG Janus Directorate"
+	"display name" "Directorio de Jano"
+	color .83 .46 .18
+	reputation
+		"player reputation" -50
+		min -100
+		max -1
+	"attitude toward"
+		"BSG Colonial" -1
+		"BSG Cylon" -1
+		"BSG Sagittaron Assembly" -1
+		"BSG Red Silo Custody" -1
+
+ship "Cylon Spectre" "BSG JU Spectre Refit"
+	"display name" "Spectre de custodia"
+	outfits
+		"BSG Colonial DRADIS Pasivo" 1
+		"Hyperdrive" 1
+		"LP072a Battery Pack" 1
+		"Fission Reactor" 1
+		"A250 Atomic Thruster" 1
+		"A255 Atomic Steering" 1
+		"D23-QP Shield Generator" 1
+		"Liquid Nitrogen Cooler" 1
+		"Biter Medium Cannon Battery" 6
+		"Anti-Missile Turret" 2
+	description "La custodia intercambio el lector integrado por un DRADIS colonial. Sacrifica la lectura de carga a cambio de identificar equipos desde mas lejos."
+
+fleet "BSG JU Sable Patrol"
+	government "BSG Janus Directorate"
+	personality staying
+	variant 4
+		"Colonial Viper"
+		"Cylon Raider"
+	variant 2
+		"Colonial Maul"
+		"Cylon Heavy Raider"
+
+fleet "BSG JU Cold Patrol"
+	government "BSG Janus Directorate"
+	personality staying
+	variant 4
+		"Cylon Raider"
+		"Colonial Raptor"
+	variant 2
+		"BSG JU Spectre Refit"
+		"Colonial Viper"
+
+fleet "BSG JU Reserve Squadron"
+	government "BSG Janus Directorate"
+	personality staying
+	variant 4
+		"Colonial Glaive"
+		"Cylon Raider"
+	variant 2
+		"Cylon Liche"
+		"Colonial Viper"
+
+fleet "BSG JU Joint Command"
+	government "BSG Janus Directorate"
+	personality staying launching
+	variant 4
+		"Colonial Battlestar"
+		"Cylon Raider" 2
+	variant 1
+		"Cylon Basestar"
+		"Colonial Viper" 2
+
+fleet "BSG JU Requisition Trains"
+	government "BSG Janus Directorate"
+	personality staying timid
+	cargo 2
+	commodities "Tylium" "Industrial" "Equipment"
+	variant 3
+		"BSG Fleet Supply Tanker"
+		"Cylon Heavy Raider"
+	variant 1
+		"BSG Cylon Logistics Carrier"
+		"Colonial Raptor"
+
+fleet "BSG JU Colonial Screen"
+	government "BSG Colonial"
+	personality staying
+	variant
+		"Colonial Viper"
+		"Colonial Raptor"
+
+fleet "BSG JU Cylon Screen"
+	government "BSG Cylon"
+	personality staying
+	variant
+		"Cylon Raider"
+		"Cylon Heavy Raider"
+
+fleet "BSG JU Vigil Relief"
+	government "BSG Colonial"
+	personality timid
+	cargo 1
+	commodities "Food" "Medical"
+	variant
+		"BSG Relief Transport"
+
+fleet "BSG JU Foundry Relief"
+	government "BSG Cylon"
+	personality timid
+	cargo 1
+	commodities "Equipment" "Industrial"
+	variant
+		"BSG Cylon Logistics Carrier"
+
+event "BSG JU Public Uprising"
+	set "bsg janus public"
+	system "Sable Mill"
+		government "BSG Janus Directorate"
+		trade "Equipment" 540
+		trade "Tylium" 980
+		remove fleet "BSG11 Colonial Dock Service"
+		remove fleet "LV Colonial Industry"
+		add fleet "BSG JU Sable Patrol" 7400
+		add fleet "BSG JU Reserve Squadron" 15600
+		add fleet "BSG JU Joint Command" 23600
+		add fleet "BSG JU Requisition Trains" 16200
+		add fleet "BSG JU Colonial Screen" 10200
+		add fleet "BSG JU Cylon Screen" 15700
+	planet "Sable Mill Anchorage"
+		government "BSG Janus Directorate"
+		"required reputation" -100
+		bribe 0
+		remove outfitter "BSG Industrial Equipment"
+		description "La oficina militar controla los hornos y ha embargado la tienda de piezas. Las cuadrillas civiles mantienen abierto el atraque bajo un acuerdo de paso. Los transportes de socorro usan la esclusa norte."
+	system "Cold Crucible"
+		government "BSG Janus Directorate"
+		trade "Equipment" 850
+		trade "Tylium" 990
+		remove fleet "LV Cylon Security"
+		remove fleet "LV Cylon Food"
+		add fleet "BSG JU Cold Patrol" 7600
+		add fleet "BSG JU Reserve Squadron" 16200
+		add fleet "BSG JU Joint Command" 25200
+		add fleet "BSG JU Requisition Trains" 17200
+		add fleet "BSG JU Colonial Screen" 15800
+		add fleet "BSG JU Cylon Screen" 10400
+	planet "Cold Crucible Anchorage"
+		government "BSG Janus Directorate"
+		"required reputation" -100
+		bribe 0
+		remove outfitter "BSG Industrial Equipment"
+		description "El Directorio ha ocupado la valvula principal y el almacen de piezas. La custodia civil conserva la rampa de mantenimiento y permite atraques para los transportes de servicio."
+	system "Vigil Narrows"
+		add fleet "BSG JU Vigil Relief" 8400
+	system "Foundry Road"
+		add fleet "BSG JU Foundry Relief" 8600
+
+event "BSG JU Sable Supply Cut"
+	set "bsg janus sable supply cut"
+	system "Sable Mill"
+		remove fleet "BSG JU Joint Command"
+		remove fleet "BSG JU Requisition Trains"
+
+event "BSG JU Cold Supply Cut"
+	set "bsg janus cold supply cut"
+	system "Cold Crucible"
+		remove fleet "BSG JU Joint Command"
+		remove fleet "BSG JU Requisition Trains"
+
+event "BSG JU Sable Recovery"
+	set "bsg janus sable recovered"
+	system "Sable Mill"
+		government "BSG Colonial"
+		trade "Equipment" 375
+		trade "Tylium" 940
+		remove fleet "BSG JU Sable Patrol"
+		remove fleet "BSG JU Reserve Squadron"
+		remove fleet "BSG JU Joint Command"
+		remove fleet "BSG JU Requisition Trains"
+		remove fleet "BSG JU Colonial Screen"
+		remove fleet "BSG JU Cylon Screen"
+		add fleet "BSG11 Colonial Dock Service" 7600
+			"to spawn"
+				not "bsg start test"
+		add fleet "LV Colonial Industry" 8900
+		add fleet "BSG JU Vigil Relief" 13000
+	planet "Sable Mill Anchorage"
+		government "BSG Colonial"
+		"required reputation" 0
+		bribe .05
+		add outfitter "BSG Industrial Equipment"
+		description "Una junta de cuadrillas y enlaces coloniales controla el atraque. El taller vende repuestos civiles. La mitad de los hornos sigue apagada y quedan dormitorios precarios en la esclusa norte."
+
+event "BSG JU Cold Recovery"
+	set "bsg janus cold recovered"
+	system "Cold Crucible"
+		government "BSG Cylon"
+		trade "Equipment" 725
+		trade "Tylium" 945
+		remove fleet "BSG JU Cold Patrol"
+		remove fleet "BSG JU Reserve Squadron"
+		remove fleet "BSG JU Joint Command"
+		remove fleet "BSG JU Requisition Trains"
+		remove fleet "BSG JU Colonial Screen"
+		remove fleet "BSG JU Cylon Screen"
+		add fleet "LV Cylon Security" 6900
+		add fleet "LV Cylon Food" 8900
+		add fleet "BSG JU Foundry Relief" 13000
+	planet "Cold Crucible Anchorage"
+		government "BSG Cylon"
+		"required reputation" 0
+		bribe .05
+		add outfitter "BSG Industrial Equipment"
+		description "Tres operadores mantienen abierta la red de combustible. El almacen vende repuestos civiles y la mitad de las conexiones sigue aislada. Cada unidad firma por separado sus relevos."
+
+event "BSG JU Collapse"
+	set "bsg janus collapsed"
+	clear "bsg janus public"
+	system "Vigil Narrows"
+		remove fleet "BSG JU Vigil Relief"
+		add fleet "BSG JU Vigil Relief" 16000
+	system "Foundry Road"
+		remove fleet "BSG JU Foundry Relief"
+		add fleet "BSG JU Foundry Relief" 16400
+
+event "BSG JU Sable Reconstruction"
+	set "bsg janus sable rebuilt"
+	system "Sable Mill"
+		trade "Equipment" 325
+	planet "Sable Mill Anchorage"
+		description "Dos hornos nuevos abastecen a los remolcadores. La esclusa norte conserva las literas de emergencia y la junta publica que lineas siguen sin recuperar capacidad."
+
+event "BSG JU Cold Reconstruction"
+	set "bsg janus cold rebuilt"
+	system "Cold Crucible"
+		trade "Equipment" 680
+	planet "Cold Crucible Anchorage"
+		description "La red secundaria ya distribuye combustible. Las conexiones siguen bajo custodia rotativa, con trazas publicas de cada relevo. Dos depositos averiados esperan ser reemplazados."

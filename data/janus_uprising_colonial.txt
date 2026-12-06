@@ -1,0 +1,245 @@
+mission "BSG JU Colonial Archive"
+	name "El turno sin escolta"
+	description "Lleva el libro de relevos de Sagittaron a Alecto para cotejar las guardias del armisticio."
+	landing
+	minor
+	repeat
+	source "Sagittaron Grain Exchange"
+	destination "Alecto Fields Anchorage"
+	clearance
+	cargo "libro de relevos de Sagittaron" 1
+	to offer
+		has "bsg start colonial"
+		not "bsg start test"
+		not "BSG JU Colonial Archive: active"
+		not "BSG JU Colonial Archive: done"
+		not "bsg32 sortie active"
+		has "BSG32 Colonial Flight 6: done"
+		not "bsg janus public"
+		not "bsg janus collapsed"
+	on offer
+		conversation
+			"Amara Dain: Una buzonera de la epoca del armisticio conserva los relevos que pagaron las cooperativas. El parte de flota culpa al primer caza cylon que cruzo el corredor."
+			"Neris: Ese caza existio. Lo que no cuadra es que alguien cambiara nuestro turno de escolta antes de detectarlo. Que Alecto conserve una copia."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 24000
+		set "bsg janus colonial archives"
+		dialog "La copia separa la alerta militar de la orden de relevo. Un inspector de astilleros habia retirado la escolta horas antes de que las dos redes acusaran a la otra de cruzar el limite."
+		log "Cyrannus - Guerra del Pacto" "El turno sin escolta" "La copia separa la alerta militar de la orden de relevo. Un inspector de astilleros habia retirado la escolta horas antes de que las dos redes acusaran a la otra de cruzar el limite."
+
+mission "BSG JU Colonial Exposure"
+	name "Las dos facturas"
+	description "Aborda Libro de Garantias en Sable Mill. Entrega las facturas a la junta civil de Alecto."
+	landing
+	minor
+	repeat
+	source "Forgewater Anchorage"
+	destination "Alecto Fields Anchorage"
+	clearance
+	to offer
+		has "bsg start colonial"
+		not "bsg start test"
+		not "BSG JU Colonial Exposure: active"
+		not "BSG JU Colonial Exposure: done"
+		not "bsg32 sortie active"
+		has "bsg jano colonial resolved"
+		not "bsg janus public"
+		not "bsg janus collapsed"
+	npc board save
+		government "BSG Wayfarer Lockdown"
+		system "Sable Mill"
+		personality derelict staying
+		ship "Wayfarer Sealed Recorder" "Libro de Garantias"
+		on board
+			message
+				text "Libro de Garantias: Se ha recuperado la copia de solo lectura."
+	on offer
+		conversation
+			"Neris: Rell espera juicio por el grano y las reservas medicas. Su declaracion senala un deposito de garantias que su oficina nunca pudo tocar."
+			"Amara: La contraalmirante Livia Sarn emitio esos certificados durante el armisticio. Mantuvo los hornos de Sable ocupados y se aseguro de que el consejo pagara cada turno adicional."
+			"Neris: El registro flotante aun usa el precinto de su consorcio. Recupera el libro antes de que la guardia aduanera lo retire."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 52000
+		event "BSG JU Public Uprising" 0
+		set "bsg janus colonial proof"
+		dialog "Los sellos aseguran la misma reserva a las dos flotas. La oficina de Sarn retiro la escolta y cobro el rearme. La firma cylon certifico el cruce como una orden enemiga. La junta publica ambas facturas. Sable y Cold Crucible desconocen a sus gobiernos. Sus antiguos socios salen bajo una sola insignia."
+		log "Cyrannus - Guerra del Pacto" "Las dos facturas" "Los sellos aseguran la misma reserva a las dos flotas. La oficina de Sarn retiro la escolta y cobro el rearme. La firma cylon certifico el cruce como una orden enemiga. La junta publica ambas facturas. Sable y Cold Crucible desconocen a sus gobiernos. Sus antiguos socios salen bajo una sola insignia."
+
+mission "BSG JU Colonial Evacuation"
+	name "La esclusa norte"
+	description "Escolta al transporte civil Relevo del Horno desde Sable Mill hasta Vigil Station."
+	landing
+	minor
+	repeat
+	source "Alecto Fields Anchorage"
+	destination "Vigil Station"
+	clearance
+	to offer
+		has "bsg start colonial"
+		not "bsg start test"
+		not "BSG JU Colonial Evacuation: active"
+		not "BSG JU Colonial Evacuation: done"
+		not "bsg32 sortie active"
+		has "BSG JU Colonial Exposure: done"
+		has "bsg janus public"
+	npc save accompany
+		government "BSG Colonial"
+		system "Sable Mill"
+		personality escort timid
+		ship "BSG Relief Transport" "Relevo del Horno"
+	on offer
+		conversation
+			"Amara: La autoridad de Sable ha cerrado las oficinas del consejo. Las cuadrillas siguen en su muelle y han cargado a los medicos con los tecnicos que se negaron a firmar."
+			"Neris: Yo vole junto a Sarn. Todavia conozco sus frecuencias de servicio. Usa la esclusa norte y lleva al Relevo a Vigil. La pista de carga quedara libre cuando se marche."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 68000
+		event "BSG JU Sable Supply Cut" 0
+		dialog "El Relevo llega a Vigil con sus tecnicos. La oficina de Sarn pierde a quienes mantenian certificada su linea de combustible. Amara suspende el aval de los convoyes militares. Los remolcadores de Jano abandonan Sable."
+		log "Cyrannus - Guerra del Pacto" "La esclusa norte" "El Relevo llega a Vigil con sus tecnicos. La oficina de Sarn pierde a quienes mantenian certificada su linea de combustible. Amara suspende el aval de los convoyes militares. Los remolcadores de Jano abandonan Sable."
+
+mission "BSG JU Colonial Recovery"
+	name "El horno sin almirante"
+	description "Inutiliza la nave de enlace Correa de Acero en Sable Mill y aterriza para entregar el atraque a las cuadrillas."
+	landing
+	minor
+	repeat
+	source "Vigil Station"
+	destination "Sable Mill Anchorage"
+	clearance
+	to offer
+		has "bsg start colonial"
+		not "bsg start test"
+		not "BSG JU Colonial Recovery: active"
+		not "BSG JU Colonial Recovery: done"
+		not "bsg32 sortie active"
+		has "BSG JU Colonial Evacuation: done"
+		has "bsg janus public"
+	npc disable
+		government "BSG Janus Directorate"
+		system "Sable Mill"
+		personality staying heroic
+		ship "Cylon Heavy Raider" "Correa de Acero"
+		on disable
+			message
+				text "Correa de Acero: El enlace de mando ha dejado de responder."
+	on offer
+		conversation
+			"Neris: Correa de Acero lleva las ultimas ordenes de la contraalmirante. La guardia del horno ha rechazado una de ellas. Si apartas la nave, la oficina civil podra mantener abierta la esclusa."
+			"Amara: Los residentes han elegido sus propios enlaces. La Flota recuperara el control exterior y la junta se hara cargo de los suministros."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 76000
+		event "BSG JU Sable Recovery" 0
+		dialog "La junta abre el puerto y restituye los repuestos civiles. Sarn ha evacuado a su estado mayor hacia Cold Crucible. El negocio del rearme ha perdido su taller, aunque todavia conserva el combustible y los sellos del Directorio."
+		log "Cyrannus - Guerra del Pacto" "El horno sin almirante" "La junta abre el puerto y restituye los repuestos civiles. Sarn ha evacuado a su estado mayor hacia Cold Crucible. El negocio del rearme ha perdido su taller, aunque todavia conserva el combustible y los sellos del Directorio."
+
+mission "BSG JU Colonial Settlement"
+	name "Los ultimos fiadores"
+	description "Reabastece en Lantern Anchorage, aborda el registro Acta de Retiro en Cold Crucible y presenta los documentos en Foundry Road."
+	landing
+	minor
+	repeat
+	source "Sable Mill Anchorage"
+	destination "Foundry Road Anchorage"
+	clearance
+		planet "Lantern Anchorage"
+	stopover "Lantern Anchorage"
+	to offer
+		has "bsg start colonial"
+		not "bsg start test"
+		not "BSG JU Colonial Settlement: active"
+		not "BSG JU Colonial Settlement: done"
+		not "bsg32 sortie active"
+		has "BSG JU Colonial Recovery: done"
+		has "bsg janus public"
+	npc board save
+		government "BSG Wayfarer Lockdown"
+		system "Cold Crucible"
+		personality derelict staying
+		ship "Wayfarer Sealed Recorder" "Acta de Retiro"
+		on board
+			message
+				text "Acta de Retiro: Se ha recuperado la copia de solo lectura."
+	on offer
+		conversation
+			"Neris: Los antiguos socios de Sarn no obtendran combustible sin la orden de Prisma-7. Las cuadrillas de Cold Crucible ofrecen una corta ventana para retirar el acta."
+			"Amara: La oficina civil de Lantern accede a sellar el primer tramo y a reabastecerte. Las patrullas mantienen sus ordenes fuera del muelle."
+			"Amara: Un remolcador civil dejo el registro bajo sello de abordaje. Necesitamos que la orden de cese sobreviva a quienes pretenden negarla."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 92000
+		event "BSG JU Cold Recovery" 0
+		event "BSG JU Collapse" 0
+		conversation
+			"Los operadores de Cold Crucible revocan la llave de Prisma. Sarn queda bajo custodia de su propia guardia. Para entregarla a un tribunal necesitan un acta autenticada. Las flotas colonial y cylon vuelven a disputar sus propios corredores."
+			choice
+				"Publicar los contratos y custodiar los nombres de los testigos."
+					goto decision0
+				"Depositar una copia sellada ante dos magistrados."
+					goto decision1
+			label decision0
+			action
+				set "bsg janus public findings"
+			"Amara publica las garantias. El tribunal recibe un indice reservado para que sus testigos puedan declarar."
+				accept
+			label decision1
+			action
+				set "bsg janus protected findings"
+			"Neris entrega dos copias. Ninguna oficina militar podra retirarlas sin el consentimiento de los dos magistrados."
+				accept
+		log "Cyrannus - Guerra del Pacto" "Los ultimos fiadores" "Los operadores de Cold Crucible revocan la llave de Prisma. Sarn queda bajo custodia de su propia guardia. Para entregarla a un tribunal necesitan un acta autenticada. Las flotas colonial y cylon vuelven a disputar sus propios corredores."
+
+mission "BSG JU Colonial Rebuild"
+	name "Hornadas de regreso"
+	description "Lleva tres toneladas de juntas a los dos hornos que Sable puede volver a encender."
+	landing
+	non-blocking
+	repeat
+	source "Vigil Listening Post"
+	destination "Sable Mill Anchorage"
+	clearance
+	cargo "juntas de los hornos" 3
+	to offer
+		has "bsg start colonial"
+		not "bsg start test"
+		not "BSG JU Colonial Rebuild: active"
+		not "BSG JU Colonial Rebuild: done"
+		not "bsg32 sortie active"
+		has "bsg janus collapsed"
+		has "bsg janus sable recovered"
+	on offer
+		conversation
+			"Amara: La primera hornada ira a los remolcadores. La segunda depende de estas juntas. El consejo y la Flota ya han pedido que desviemos la primera a sus patrullas."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 36000
+		event "BSG JU Sable Reconstruction" 0
+		dialog "La junta abre las dos mesas de trabajo. Una se dedica a la ruta civil y la otra recibe contratos de la Flota con auditoria. La factura del resto de los hornos sigue sin cubrirse."
+		log "Cyrannus - Guerra del Pacto" "Hornadas de regreso" "La junta abre las dos mesas de trabajo. Una se dedica a la ruta civil y la otra recibe contratos de la Flota con auditoria. La factura del resto de los hornos sigue sin cubrirse."

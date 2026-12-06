@@ -1,0 +1,17 @@
+mision,titulo,perspectiva,origen,destino,escalas,objetivos_npc,eventos
+BSG JU Colonial Archive,El turno sin escolta,colonial,Sagittaron Grain Exchange,Alecto Fields Anchorage,,,
+BSG JU Colonial Exposure,Las dos facturas,colonial,Forgewater Anchorage,Alecto Fields Anchorage,,board / save,BSG JU Public Uprising
+BSG JU Colonial Evacuation,La esclusa norte,colonial,Alecto Fields Anchorage,Vigil Station,,save / accompany,BSG JU Sable Supply Cut
+BSG JU Colonial Recovery,El horno sin almirante,colonial,Vigil Station,Sable Mill Anchorage,,disable,BSG JU Sable Recovery
+BSG JU Colonial Settlement,Los ultimos fiadores,colonial,Sable Mill Anchorage,Foundry Road Anchorage,Lantern Anchorage,board / save,BSG JU Cold Recovery | BSG JU Collapse
+BSG JU Colonial Rebuild,Hornadas de regreso,colonial,Vigil Listening Post,Sable Mill Anchorage,,,BSG JU Sable Reconstruction
+BSG JU Cylon Archive,El permiso duplicado,cylon,Ferrum Relay Anchorage,Foundry Road Anchorage,,,
+BSG JU Cylon Exposure,La firma que llego primero,cylon,Murmur Shelf Anchorage,Foundry Road Anchorage,,assist / save,BSG JU Public Uprising
+BSG JU Cylon Custody,Los depositos que no votaron,cylon,Foundry Road Anchorage,Murmur Shelf Anchorage,Cold Crucible Anchorage,,BSG JU Cold Supply Cut
+BSG JU Cylon Recovery,Firmas revocadas,cylon,Murmur Shelf Anchorage,Cold Crucible Anchorage,,board / save,BSG JU Cold Recovery
+BSG JU Cylon Settlement,Un contrato sin quorum,cylon,Cold Crucible Anchorage,Vigil Station,Lantern Anchorage,disable,BSG JU Sable Recovery | BSG JU Collapse
+BSG JU Cylon Rebuild,Una red para el relevo,cylon,Foundry Road Anchorage,Cold Crucible Anchorage,,,BSG JU Cold Reconstruction
+BSG JU Colonial Contracts,Las cuentas del horno,colonial,Vigil Listening Post,Alecto Fields Anchorage,,scan cargo / save,
+BSG JU Cylon Counterfeit,Un emisor de dos talleres,cylon,Foundry Road Anchorage,Murmur Shelf Anchorage,,scan outfits / save,
+BSG JU Colonial Silence,Un pulso fuera de turno,colonial,Vigil Station,Vigil Station,,,
+BSG JU Cylon Silence,El eco sin contador,cylon,Foundry Road Anchorage,Foundry Road Anchorage,,,

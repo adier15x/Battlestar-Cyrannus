@@ -1,0 +1,117 @@
+mision,depende_de,operador,tipo
+BSG JU Colonial Archive,bsg start colonial,has,condicion
+BSG JU Colonial Archive,bsg start test,not,condicion
+BSG JU Colonial Archive,BSG JU Colonial Archive: active,not,condicion
+BSG JU Colonial Archive,BSG JU Colonial Archive: done,not,condicion
+BSG JU Colonial Archive,bsg32 sortie active,not,condicion
+BSG JU Colonial Archive,BSG32 Colonial Flight 6,has,mision
+BSG JU Colonial Archive,bsg janus public,not,condicion
+BSG JU Colonial Archive,bsg janus collapsed,not,condicion
+BSG JU Colonial Exposure,bsg start colonial,has,condicion
+BSG JU Colonial Exposure,bsg start test,not,condicion
+BSG JU Colonial Exposure,BSG JU Colonial Exposure: active,not,condicion
+BSG JU Colonial Exposure,BSG JU Colonial Exposure: done,not,condicion
+BSG JU Colonial Exposure,bsg32 sortie active,not,condicion
+BSG JU Colonial Exposure,bsg jano colonial resolved,has,condicion
+BSG JU Colonial Exposure,bsg janus public,not,condicion
+BSG JU Colonial Exposure,bsg janus collapsed,not,condicion
+BSG JU Colonial Evacuation,bsg start colonial,has,condicion
+BSG JU Colonial Evacuation,bsg start test,not,condicion
+BSG JU Colonial Evacuation,BSG JU Colonial Evacuation: active,not,condicion
+BSG JU Colonial Evacuation,BSG JU Colonial Evacuation: done,not,condicion
+BSG JU Colonial Evacuation,bsg32 sortie active,not,condicion
+BSG JU Colonial Evacuation,BSG JU Colonial Exposure,has,mision
+BSG JU Colonial Evacuation,bsg janus public,has,condicion
+BSG JU Colonial Recovery,bsg start colonial,has,condicion
+BSG JU Colonial Recovery,bsg start test,not,condicion
+BSG JU Colonial Recovery,BSG JU Colonial Recovery: active,not,condicion
+BSG JU Colonial Recovery,BSG JU Colonial Recovery: done,not,condicion
+BSG JU Colonial Recovery,bsg32 sortie active,not,condicion
+BSG JU Colonial Recovery,BSG JU Colonial Evacuation,has,mision
+BSG JU Colonial Recovery,bsg janus public,has,condicion
+BSG JU Colonial Settlement,bsg start colonial,has,condicion
+BSG JU Colonial Settlement,bsg start test,not,condicion
+BSG JU Colonial Settlement,BSG JU Colonial Settlement: active,not,condicion
+BSG JU Colonial Settlement,BSG JU Colonial Settlement: done,not,condicion
+BSG JU Colonial Settlement,bsg32 sortie active,not,condicion
+BSG JU Colonial Settlement,BSG JU Colonial Recovery,has,mision
+BSG JU Colonial Settlement,bsg janus public,has,condicion
+BSG JU Colonial Rebuild,bsg start colonial,has,condicion
+BSG JU Colonial Rebuild,bsg start test,not,condicion
+BSG JU Colonial Rebuild,BSG JU Colonial Rebuild: active,not,condicion
+BSG JU Colonial Rebuild,BSG JU Colonial Rebuild: done,not,condicion
+BSG JU Colonial Rebuild,bsg32 sortie active,not,condicion
+BSG JU Colonial Rebuild,bsg janus collapsed,has,condicion
+BSG JU Colonial Rebuild,bsg janus sable recovered,has,condicion
+BSG JU Cylon Archive,bsg start cylon,has,condicion
+BSG JU Cylon Archive,bsg start test,not,condicion
+BSG JU Cylon Archive,BSG JU Cylon Archive: active,not,condicion
+BSG JU Cylon Archive,BSG JU Cylon Archive: done,not,condicion
+BSG JU Cylon Archive,bsg32 sortie active,not,condicion
+BSG JU Cylon Archive,BSG32 Cylon Flight 6,has,mision
+BSG JU Cylon Archive,bsg janus public,not,condicion
+BSG JU Cylon Archive,bsg janus collapsed,not,condicion
+BSG JU Cylon Exposure,bsg start cylon,has,condicion
+BSG JU Cylon Exposure,bsg start test,not,condicion
+BSG JU Cylon Exposure,BSG JU Cylon Exposure: active,not,condicion
+BSG JU Cylon Exposure,BSG JU Cylon Exposure: done,not,condicion
+BSG JU Cylon Exposure,bsg32 sortie active,not,condicion
+BSG JU Cylon Exposure,bsg jano cylon resolved,has,condicion
+BSG JU Cylon Exposure,bsg janus public,not,condicion
+BSG JU Cylon Exposure,bsg janus collapsed,not,condicion
+BSG JU Cylon Custody,bsg start cylon,has,condicion
+BSG JU Cylon Custody,bsg start test,not,condicion
+BSG JU Cylon Custody,BSG JU Cylon Custody: active,not,condicion
+BSG JU Cylon Custody,BSG JU Cylon Custody: done,not,condicion
+BSG JU Cylon Custody,bsg32 sortie active,not,condicion
+BSG JU Cylon Custody,BSG JU Cylon Exposure,has,mision
+BSG JU Cylon Custody,bsg janus public,has,condicion
+BSG JU Cylon Recovery,bsg start cylon,has,condicion
+BSG JU Cylon Recovery,bsg start test,not,condicion
+BSG JU Cylon Recovery,BSG JU Cylon Recovery: active,not,condicion
+BSG JU Cylon Recovery,BSG JU Cylon Recovery: done,not,condicion
+BSG JU Cylon Recovery,bsg32 sortie active,not,condicion
+BSG JU Cylon Recovery,BSG JU Cylon Custody,has,mision
+BSG JU Cylon Recovery,bsg janus public,has,condicion
+BSG JU Cylon Settlement,bsg start cylon,has,condicion
+BSG JU Cylon Settlement,bsg start test,not,condicion
+BSG JU Cylon Settlement,BSG JU Cylon Settlement: active,not,condicion
+BSG JU Cylon Settlement,BSG JU Cylon Settlement: done,not,condicion
+BSG JU Cylon Settlement,bsg32 sortie active,not,condicion
+BSG JU Cylon Settlement,BSG JU Cylon Recovery,has,mision
+BSG JU Cylon Settlement,bsg janus public,has,condicion
+BSG JU Cylon Rebuild,bsg start cylon,has,condicion
+BSG JU Cylon Rebuild,bsg start test,not,condicion
+BSG JU Cylon Rebuild,BSG JU Cylon Rebuild: active,not,condicion
+BSG JU Cylon Rebuild,BSG JU Cylon Rebuild: done,not,condicion
+BSG JU Cylon Rebuild,bsg32 sortie active,not,condicion
+BSG JU Cylon Rebuild,bsg janus collapsed,has,condicion
+BSG JU Cylon Rebuild,bsg janus cold recovered,has,condicion
+BSG JU Colonial Contracts,bsg start colonial,has,condicion
+BSG JU Colonial Contracts,bsg start test,not,condicion
+BSG JU Colonial Contracts,BSG JU Colonial Contracts: active,not,condicion
+BSG JU Colonial Contracts,BSG JU Colonial Contracts: done,not,condicion
+BSG JU Colonial Contracts,bsg32 sortie active,not,condicion
+BSG JU Colonial Contracts,bsg janus public,has,condicion
+BSG JU Colonial Contracts,bsg janus sable recovered,not,condicion
+BSG JU Colonial Contracts,flagship attribute: cargo scan power,has,condicion
+BSG JU Cylon Counterfeit,bsg start cylon,has,condicion
+BSG JU Cylon Counterfeit,bsg start test,not,condicion
+BSG JU Cylon Counterfeit,BSG JU Cylon Counterfeit: active,not,condicion
+BSG JU Cylon Counterfeit,BSG JU Cylon Counterfeit: done,not,condicion
+BSG JU Cylon Counterfeit,bsg32 sortie active,not,condicion
+BSG JU Cylon Counterfeit,bsg janus public,has,condicion
+BSG JU Cylon Counterfeit,bsg janus cold recovered,not,condicion
+BSG JU Cylon Counterfeit,flagship attribute: outfit scan power,has,condicion
+BSG JU Colonial Silence,bsg start colonial,has,condicion
+BSG JU Colonial Silence,bsg start test,not,condicion
+BSG JU Colonial Silence,BSG JU Colonial Silence: active,not,condicion
+BSG JU Colonial Silence,BSG JU Colonial Silence: done,not,condicion
+BSG JU Colonial Silence,bsg32 sortie active,not,condicion
+BSG JU Colonial Silence,bsg janus collapsed,has,condicion
+BSG JU Cylon Silence,bsg start cylon,has,condicion
+BSG JU Cylon Silence,bsg start test,not,condicion
+BSG JU Cylon Silence,BSG JU Cylon Silence: active,not,condicion
+BSG JU Cylon Silence,BSG JU Cylon Silence: done,not,condicion
+BSG JU Cylon Silence,bsg32 sortie active,not,condicion
+BSG JU Cylon Silence,bsg janus collapsed,has,condicion

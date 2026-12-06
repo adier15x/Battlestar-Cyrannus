@@ -1,4 +1,5 @@
 "outfit" "Undertow Siphon"
+	"display name" "Sifon de los Zha'kor"
 	"category" "Guns"
 	"cost" "450000"
 	"thumbnail" "outfit/heavy laser"
@@ -20,6 +21,7 @@
 	"description" "Un pulso de supresion que debilita el escudo objetivo al impactar."
 
 "outfit" "Undertow Extraction Turret"
+	"display name" "Torre de extraccion Zha'kor"
 	"category" "Turrets"
 	"cost" "1200000"
 	"thumbnail" "outfit/t2 weaponry/r2 laserturret"
@@ -42,6 +44,7 @@
 	"description" "Una torreta de mayor alcance que elimina los escudos antes de atacar el casco."
 
 "ship" "Undertow Leech"
+	"display name" "Sanguijuela Zha'kor"
 	"sprite" "ship/model 8"
 		"scale" "0.979592"
 	"thumbnail" "thumbnail/model 8"
@@ -82,6 +85,7 @@
 	"final explode" "final explosion small"
 
 "ship" "Undertow Husk"
+	"display name" "Coraza Zha'kor"
 	"sprite" "ship/model 16"
 		"scale" "1.616162"
 	"thumbnail" "thumbnail/model 16"
@@ -126,6 +130,7 @@
 	"final explode" "final explosion medium"
 
 "ship" "Undertow Maw"
+	"display name" "Fauce Zha'kor"
 	"sprite" "ship/model 64"
 		"scale" "1.949686"
 	"thumbnail" "thumbnail/model 64"
@@ -187,6 +192,9 @@
 	"to" "offer"
 		"reputation: BSG Colonial" ">=" "0"
 		"has" "BSG Colonial Archive Recovery: done"
+		"or"
+			"has" "bsg janus collapsed"
+			"has" "bsg undertow invasion active"
 		"not" "BSG Colonial Undertow Prelude 1: active"
 		"not" "BSG Colonial Undertow Prelude 1: done"
 		"not" "bsg undertow defeated"
@@ -275,6 +283,9 @@
 	"to" "offer"
 		"reputation: BSG Cylon" ">=" "0"
 		"has" "BSG Cylon Archive Recovery: done"
+		"or"
+			"has" "bsg janus collapsed"
+			"has" "bsg undertow invasion active"
 		"not" "BSG Cylon Undertow Prelude 1: active"
 		"not" "BSG Cylon Undertow Prelude 1: done"
 		"not" "bsg undertow defeated"

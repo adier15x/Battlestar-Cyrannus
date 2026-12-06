@@ -1,0 +1,244 @@
+mission "BSG JU Cylon Archive"
+	name "El permiso duplicado"
+	description "Transporta a una operadora y su registro de consentimiento desde Ferrum hasta Foundry Road."
+	landing
+	minor
+	repeat
+	source "Ferrum Relay Anchorage"
+	destination "Foundry Road Anchorage"
+	clearance
+	cargo "registro de consentimiento" 1
+	passengers 1
+	to offer
+		has "bsg start cylon"
+		not "bsg start test"
+		not "BSG JU Cylon Archive: active"
+		not "BSG JU Cylon Archive: done"
+		not "bsg32 sortie active"
+		has "BSG32 Cylon Flight 6: done"
+		not "bsg janus public"
+		not "bsg janus collapsed"
+	on offer
+		conversation
+			"Vigil-6: El parte original identifica una patrulla colonial real. Luego dice que cada nodo autorizo la respuesta. Una operadora recuerda que su terminal no recibio la votacion."
+			"Eir-3: Lleva su declaracion al relevo de Foundry. Conserva una copia que pueda reclamar si decide retirarla."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 24000
+		set "bsg janus cylon archives"
+		dialog "La operadora compara las dos firmas. El archivo central conservo una certificacion antigua y la trato como aprobacion. Los otros nodos respondieron a un parte que daba por hecho un acuerdo previo."
+		log "Cyrannus - Guerra del Pacto" "El permiso duplicado" "La operadora compara las dos firmas. El archivo central conservo una certificacion antigua y la trato como aprobacion. Los otros nodos respondieron a un parte que daba por hecho un acuerdo previo."
+
+mission "BSG JU Cylon Exposure"
+	name "La firma que llego primero"
+	description "Auxilia al nodo Cuarto Testigo en Cold Crucible. Lleva su certificacion original a Foundry Road."
+	landing
+	minor
+	repeat
+	source "Murmur Shelf Anchorage"
+	destination "Foundry Road Anchorage"
+	clearance
+	to offer
+		has "bsg start cylon"
+		not "bsg start test"
+		not "BSG JU Cylon Exposure: active"
+		not "BSG JU Cylon Exposure: done"
+		not "bsg32 sortie active"
+		has "bsg jano cylon resolved"
+		not "bsg janus public"
+		not "bsg janus collapsed"
+	npc assist save
+		government "BSG Cylon"
+		system "Cold Crucible"
+		personality derelict staying
+		ship "Cylon Heavy Raider" "Cuarto Testigo"
+		on assist
+			message
+				text "Cuarto Testigo: Mi reloj no pertenece a su red. Puedes llevar su lectura al relevo."
+	on offer
+		conversation
+			"Eir-3: Oraculo-12 admitio que mantuvo los sellos de Jano. Su declaracion ante el consejo guarda la hora en que retiro su propia firma."
+			"Vigil-6: El custodio Prisma-7 sustituyo esa firma y mantuvo enlazadas las reservas de Cold Crucible. Cuarto Testigo conserva una copia local de la primera orden de combate. Auxilialo antes de que borren su reloj."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 52000
+		event "BSG JU Public Uprising" 0
+		set "bsg janus cylon proof"
+		dialog "El registro local contiene una autorizacion emitida antes de la votacion. Prisma preparo la respuesta mientras la oficina de Sarn retiraba una escolta colonial. Encontraron dos patrullas reales para dar credito a partes manipulados. Axiom publica la prueba. Dos autoridades se declaran Directorio y movilizan sus reservas."
+		log "Cyrannus - Guerra del Pacto" "La firma que llego primero" "El registro local contiene una autorizacion emitida antes de la votacion. Prisma preparo la respuesta mientras la oficina de Sarn retiraba una escolta colonial. Encontraron dos patrullas reales para dar credito a partes manipulados. Axiom publica la prueba. Dos autoridades se declaran Directorio y movilizan sus reservas."
+
+mission "BSG JU Cylon Custody"
+	name "Los depositos que no votaron"
+	description "Lleva la llave de cotejo a Cold Crucible. Haz escala en el atraque civil y deposita los sellos en Murmur Shelf."
+	landing
+	minor
+	repeat
+	source "Foundry Road Anchorage"
+	destination "Murmur Shelf Anchorage"
+	clearance
+		planet "Cold Crucible Anchorage"
+	cargo "lector aislado de valvula" 2
+	stopover "Cold Crucible Anchorage"
+	to offer
+		has "bsg start cylon"
+		not "bsg start test"
+		not "BSG JU Cylon Custody: active"
+		not "BSG JU Cylon Custody: done"
+		not "bsg32 sortie active"
+		has "BSG JU Cylon Exposure: done"
+		has "bsg janus public"
+	on offer
+		conversation
+			"Eir-3: Prisma controla la valvula por una orden de emergencia. La rampa civil sigue disponible. Lleva un lector aislado para que cada operador pueda retirar su firma."
+			"Vigil-6: Deposita las revocaciones en Murmur. Una firma emitida en presencia de su propietario vale mas que la orden de un nodo ausente."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 68000
+		event "BSG JU Cold Supply Cut" 0
+		dialog "Murmur verifica las revocaciones. La linea civil toma la valvula auxiliar. Los convoyes del Directorio pierden acceso a la reserva y las formaciones pesadas abandonan Cold Crucible."
+		log "Cyrannus - Guerra del Pacto" "Los depositos que no votaron" "Murmur verifica las revocaciones. La linea civil toma la valvula auxiliar. Los convoyes del Directorio pierden acceso a la reserva y las formaciones pesadas abandonan Cold Crucible."
+
+mission "BSG JU Cylon Recovery"
+	name "Firmas revocadas"
+	description "Aborda Registro Umbral en Cold Crucible y aterriza para entregar las revocaciones a los operadores."
+	landing
+	minor
+	repeat
+	source "Murmur Shelf Anchorage"
+	destination "Cold Crucible Anchorage"
+	clearance
+	to offer
+		has "bsg start cylon"
+		not "bsg start test"
+		not "BSG JU Cylon Recovery: active"
+		not "BSG JU Cylon Recovery: done"
+		not "bsg32 sortie active"
+		has "BSG JU Cylon Custody: done"
+		has "bsg janus public"
+	npc board save
+		government "BSG Wayfarer Lockdown"
+		system "Cold Crucible"
+		personality derelict staying
+		ship "Wayfarer Sealed Recorder" "Registro Umbral"
+		on board
+			message
+				text "Registro Umbral: Se ha recuperado la copia de solo lectura."
+	on offer
+		conversation
+			"Eir-3: El modulo de control conserva una segunda llave fuera de la valvula. Prisma la ha dejado en un registrador desconectado."
+			"Vigil-6: La custodia exigira las tres revocaciones y esa llave. Solo entonces podra publicar la lista de unidades que conservan acceso."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 76000
+		event "BSG JU Cold Recovery" 0
+		dialog "Los operadores excluyen a Prisma de la valvula principal. La refineria vuelve al servicio cylon con una custodia rotativa. La fuerza del Directorio busca repuestos en Sable, donde los contratos de Sarn siguen en vigor."
+		log "Cyrannus - Guerra del Pacto" "Firmas revocadas" "Los operadores excluyen a Prisma de la valvula principal. La refineria vuelve al servicio cylon con una custodia rotativa. La fuerza del Directorio busca repuestos en Sable, donde los contratos de Sarn siguen en vigor."
+
+mission "BSG JU Cylon Settlement"
+	name "Un contrato sin quorum"
+	description "Haz escala en Lantern Anchorage e inutiliza el enlace Libro Mayor en Sable Mill. Lleva el certificado de revocacion a los inspectores de Vigil."
+	landing
+	minor
+	repeat
+	source "Cold Crucible Anchorage"
+	destination "Vigil Station"
+	clearance
+		planet "Lantern Anchorage"
+	cargo "certificado de revocacion" 1
+	stopover "Lantern Anchorage"
+	to offer
+		has "bsg start cylon"
+		not "bsg start test"
+		not "BSG JU Cylon Settlement: active"
+		not "BSG JU Cylon Settlement: done"
+		not "bsg32 sortie active"
+		has "BSG JU Cylon Recovery: done"
+		has "bsg janus public"
+	npc disable
+		government "BSG Janus Directorate"
+		system "Sable Mill"
+		personality staying heroic
+		ship "Colonial Glaive" "Libro Mayor"
+		on disable
+			message
+				text "Libro Mayor: El enlace de mando ha dejado de responder."
+	on offer
+		conversation
+			"Vigil-6: Sarn todavia puede pagar los hornos y exigir una fragata por cada turno. Prisma se aferra al contrato aunque se haya quedado sin valvula."
+			"Eir-3: La mesa de Lantern prestara sus llaves de paso. Te espera en el atraque civil. El acuerdo se limita a esa escala."
+			"Eir-3: El enlace Libro Mayor retransmite los pagos. Las cuadrillas de Sable cortaran el relevo si deja de recibir ordenes. Entrega su revocacion a los inspectores de Vigil. La ruta sigue en disputa."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 92000
+		event "BSG JU Sable Recovery" 0
+		event "BSG JU Collapse" 0
+		conversation
+			"Los inspectores desautorizan el ultimo contrato y las cuadrillas recuperan la esclusa. Las unidades de Prisma lo separan de la custodia. La guardia colonial reconoce la detencion de Sarn. Las dos redes preparan patrullas propias para el siguiente cruce."
+			choice
+				"Abrir el indice de autorizaciones al consejo y a los operadores."
+					goto decision0
+				"Depositar certificados separados en dos custodias."
+					goto decision1
+			label decision0
+			action
+				set "bsg janus public findings"
+			"Eir publica la secuencia de votos. Cada unidad puede verificar quien emitio una firma en su nombre."
+				accept
+			label decision1
+			action
+				set "bsg janus protected findings"
+			"Cada custodia devuelve un recibo independiente. El consejo pierde la facultad de borrar una declaracion unilateralmente."
+				accept
+		log "Cyrannus - Guerra del Pacto" "Un contrato sin quorum" "Los inspectores desautorizan el ultimo contrato y las cuadrillas recuperan la esclusa. Las unidades de Prisma lo separan de la custodia. La guardia colonial reconoce la detencion de Sarn. Las dos redes preparan patrullas propias para el siguiente cruce."
+
+mission "BSG JU Cylon Rebuild"
+	name "Una red para el relevo"
+	description "Traslada dos equipos de valvulas para restaurar la red secundaria."
+	landing
+	minor
+	repeat
+	source "Foundry Road Anchorage"
+	destination "Cold Crucible Anchorage"
+	clearance
+	cargo "equipos de valvulas" 2
+	to offer
+		has "bsg start cylon"
+		not "bsg start test"
+		not "BSG JU Cylon Rebuild: active"
+		not "BSG JU Cylon Rebuild: done"
+		not "bsg32 sortie active"
+		has "bsg janus collapsed"
+		has "bsg janus cold recovered"
+	on offer
+		conversation
+			"Eir-3: Hay combustible en los depositos. Quedan tres conexiones cortadas. Si reconstruimos la red secundaria los turnos podran responder aunque se vuelva a perder la principal."
+			choice
+				"Acepto la operacion."
+					accept
+				"Volvere cuando este listo."
+					defer
+	on complete
+		payment 36000
+		event "BSG JU Cold Reconstruction" 0
+		dialog "La red secundaria vuelve a distribuir combustible. Las custodias mantienen trazas separadas de los traslados. Dos depositos siguen apartados de la circulacion."
+		log "Cyrannus - Guerra del Pacto" "Una red para el relevo" "La red secundaria vuelve a distribuir combustible. Las custodias mantienen trazas separadas de los traslados. Dos depositos siguen apartados de la circulacion."
