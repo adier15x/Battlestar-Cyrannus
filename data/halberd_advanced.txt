@@ -5,6 +5,7 @@
 	"thumbnail" "thumbnail/cyrannus_halberd_new"
 		"scale" "1.230769"
 	"attributes"
+		"turn multiplier" "-0.035"
 		"bsg computer capacity" "2"
 		"bsg ew sensor channel" "1"
 		"bsg ew control channel" "1"
