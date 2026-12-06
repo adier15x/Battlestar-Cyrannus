@@ -1,0 +1,20 @@
+# Auditoría inicial de Combat Evolution
+
+Base fijada en `52e7aef4e547a469182a237d34ea000e55e3c0c3`. Incluye Campaign Evolution, Electronic Warfare 02 y Living Ports. La AppImage oficial de Endless Sky 0.11.4 cargó sus recursos. Se cotejaron contra el motor 221 modelos y variantes. Se reconstruyó además una definición de misión en línea que la exportación no lista. El inventario incluye 279 equipamientos del complemento o instalados en sus naves, 159 registros de armas o submuniciones y las 16 computadoras de EW02.
+
+## Problemas confirmados
+
+- Las parejas Viper/Raider, Rhino/Marauder, Glaive/Spectre, Halberd/Liche, Vanir/Hel y Battlestar/Basestar repiten gran parte de su envolvente original. Por ejemplo, Glaive y Spectre estándar comparten 5.800 de escudo, 8.500 de casco, masa equipada 693, velocidad nominal 918,75 y la misma reserva de canales.
+- Diez versiones Advanced dominan a su propia base en los ejes nominales de movilidad, defensa, energía y cómputo del primer cribado. El hallazgo no considera el coste ni la licencia. Se comprueba por separado si conservar el estándar tiene una ventaja de uso.
+- El armamento balístico `-P` perfora un 15 % de escudo y cuesta más en energía. Comparten dispersión con el estándar pese a describirse como cargas de precisión. La ventaja de perforación existe y se conserva.
+- Los Raptor y Heavy Raider estándar tienen dos unidades informáticas, una ocupada por DRADIS. Vanir y Hel estándar conservan una unidad libre. En ambos pares una defensa de dos unidades exige sacrificar otro sistema incluso si queda espacio físico. Glaive y Spectre tienen canales de emisor sin el montaje frontal que requieren los dos emisores.
+- El Battlestar y el Basestar mantienen 16 y 24 bahías, respectivamente, con el mismo escudo, casco, masa y velocidad. El armamento XL original tiene dos salvas especializadas de 1.210 DPS de escudo o casco en su fase favorable, antes de contar impacto real, recarga de munición y defensa antimisiles. Las armas de línea de mucho alcance necesitan límites distintos a las balísticas de escolta.
+- El stock no arrojó capacidad negativa en el análisis inicial. La mayoría de las configuraciones prioritarias muestran superávit nominal de energía y una envolvente térmica holgada. Margen grande no demuestra que la reserva adicional sea útil ni que todos los movimientos, combates y daños se puedan sostener.
+
+## Impacto en partidas
+
+Endless Sky guarda atributos de casco y equipamiento en las naves ya adquiridas. Aplicar el parche deja los atributos guardados en esas naves, mientras las definiciones de los outfits cambian para modelos equipados y comprados. Se preservan los identificadores, los requisitos de licencia y los ajustes de stock que no afectan al objetivo del rebalance. No se ajustan las partidas del jugador. Una nave nueva mostrará todos los valores de fábrica de Combat Evolution.
+
+## Investigación aplicada
+
+La especialización de BSG Online se verifica a partir del catálogo existente y el anuncio de lanzamiento. La defensa colonial, la reserva de ataque cylon, el reconocimiento antes de comprometer una flota y el coste de dedicar una nave a su escuadrón se inspiran en el manual de Deadlock, sus expansiones y las escoltas de Blood & Chrome. Se traducen a monturas, autonomía, capacidad informática, antimisiles y logística nativa. [Bigpoint](https://www.prnewswire.co.uk/news-releases/bigpoint-launches-battlestar-galactica-online-humans-and-cylons-battle-for-control-of-the-universe-156726285.html) · [Clasificación histórica y fuentes del repositorio](../electronic_warfare/01_auditoria/fuentes_historicas.md) · [Manual oficial de Deadlock](https://cdn.akamai.steamstatic.com/steam/apps/544610/manuals/BSG_Deadlock_manual_EBOOK_Final.pdf#page=24) · [Anabasis](https://www.slitherine.com/game/battlestar-galactica-deadlock-anabasis) · [Armistice](https://www.slitherine.com/game/battlestar-galactica-deadlock-armistice) · [Blood & Chrome](https://www.universalpicturesathome.com/movies/battlestar-galactica-blood-chrome) · [Serie de 2004](https://www.paramountplus.com/shows/battlestar-galactica/)
