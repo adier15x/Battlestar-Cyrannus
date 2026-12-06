@@ -331,7 +331,7 @@
 			"Boletin de Silent Meridian Anchorage"
 	"message"
 		"word"
-			"Ada dibuja dos rutas con trazos distintos. Una corresponde a datos comprobados. La otra a una interpretacion pendiente. La nueva carta no regala una nave ni adelanta Undertow. Te deja una promesa mas pequena: la proxima expedicion sabra por que eligio su rumbo."
+			"Ada dibuja dos rutas con trazos distintos. Una corresponde a datos comprobados. La otra a una interpretacion pendiente. Ada deja la carta junto al mapa de salto. La proxima expedicion sabra por que eligio su rumbo."
 	"portrait" "portart/portrait/thumbnail_b31_ada"
 
 "news" "B31 Secret report 0"
@@ -471,7 +471,7 @@
 			"Oren Sava"
 	"message"
 		"word"
-			"Las noticias de Undertow han llenado Port Mercy. Oren separa medicamentos por dosis y no por bandera. Necesitamos que las rutas sigan abiertas. No una explicacion elegante para cuando cierren."
+			"Las noticias de los Zha'kor han llenado Port Mercy. Oren separa medicamentos por dosis y no por bandera. Necesitamos que las rutas sigan abiertas. No una explicacion elegante para cuando cierren."
 	"portrait" "portart/portrait/thumbnail_b31_oren"
 
 "news" "B31 Reaction report 4"

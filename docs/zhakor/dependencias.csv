@@ -1,0 +1,219 @@
+mision,ambito,tipo,condicion,alternativa
+BSG Colonial Undertow 22,offer,has,bsg undertow finale released,False
+BSG Colonial Undertow 22,offer,has,bsg zhakor breach confirmed,True
+BSG Colonial Undertow 22,offer,has,bsg undertow invasion active,True
+BSG Colonial Undertow 22,offer,reputation: BSG Colonial,>= 0,False
+BSG Colonial Undertow 22,offer,has,BSG Colonial Archive Recovery: done,False
+BSG Colonial Undertow 22,offer,not,BSG Colonial Undertow 22: active,False
+BSG Colonial Undertow 22,offer,not,BSG Colonial Undertow 22: done,False
+BSG Colonial Undertow 22,offer,not,bsg undertow route cylon,False
+BSG Colonial Undertow 22,offer,not,bsg undertow defeated,False
+BSG Colonial Undertow 23,offer,has,bsg undertow finale released,False
+BSG Colonial Undertow 23,offer,reputation: BSG Colonial,>= 0,False
+BSG Colonial Undertow 23,offer,has,BSG Colonial Undertow 22: done,False
+BSG Colonial Undertow 23,offer,not,bsg zhakor breach confirmed,True
+BSG Colonial Undertow 23,offer,has,BSG ZK Colonial Evacuation: done,True
+BSG Colonial Undertow 23,offer,not,BSG Colonial Undertow 23: active,False
+BSG Colonial Undertow 23,offer,not,BSG Colonial Undertow 23: done,False
+BSG Colonial Undertow 23,offer,not,bsg wing colonial deployed,False
+BSG Colonial Undertow 23,accept,not,bsg wing colonial deployed,False
+BSG Colonial Undertow 24,offer,has,bsg undertow finale released,False
+BSG Colonial Undertow 24,offer,reputation: BSG Colonial,>= 0,False
+BSG Colonial Undertow 24,offer,has,BSG Colonial Undertow 23: done,False
+BSG Colonial Undertow 24,offer,not,BSG Colonial Undertow 24: active,False
+BSG Colonial Undertow 24,offer,not,BSG Colonial Undertow 24: done,False
+BSG Colonial Undertow 25,offer,has,bsg undertow finale released,False
+BSG Colonial Undertow 25,offer,reputation: BSG Colonial,>= 0,False
+BSG Colonial Undertow 25,offer,has,BSG Colonial Vault Sortie 2: done,False
+BSG Colonial Undertow 25,offer,not,bsg zhakor breach confirmed,True
+BSG Colonial Undertow 25,offer,has,BSG ZK Colonial Other Shore: done,True
+BSG Colonial Undertow 25,offer,not,BSG Colonial Undertow 25: active,False
+BSG Colonial Undertow 25,offer,not,BSG Colonial Undertow 25: done,False
+BSG Colonial Undertow 25,offer,not,bsg wing colonial deployed,False
+BSG Colonial Undertow 25,accept,not,bsg wing colonial deployed,False
+BSG Cylon Undertow 22,offer,has,bsg undertow finale released,False
+BSG Cylon Undertow 22,offer,has,bsg zhakor breach confirmed,True
+BSG Cylon Undertow 22,offer,has,bsg undertow invasion active,True
+BSG Cylon Undertow 22,offer,reputation: BSG Cylon,>= 0,False
+BSG Cylon Undertow 22,offer,has,BSG Cylon Archive Recovery: done,False
+BSG Cylon Undertow 22,offer,not,BSG Cylon Undertow 22: active,False
+BSG Cylon Undertow 22,offer,not,BSG Cylon Undertow 22: done,False
+BSG Cylon Undertow 22,offer,not,bsg undertow route colonial,False
+BSG Cylon Undertow 22,offer,not,bsg undertow defeated,False
+BSG Cylon Undertow 23,offer,has,bsg undertow finale released,False
+BSG Cylon Undertow 23,offer,reputation: BSG Cylon,>= 0,False
+BSG Cylon Undertow 23,offer,has,BSG Cylon Undertow 22: done,False
+BSG Cylon Undertow 23,offer,not,bsg zhakor breach confirmed,True
+BSG Cylon Undertow 23,offer,has,BSG ZK Cylon Separation: done,True
+BSG Cylon Undertow 23,offer,not,BSG Cylon Undertow 23: active,False
+BSG Cylon Undertow 23,offer,not,BSG Cylon Undertow 23: done,False
+BSG Cylon Undertow 23,offer,not,bsg wing cylon deployed,False
+BSG Cylon Undertow 23,accept,not,bsg wing cylon deployed,False
+BSG Cylon Undertow 24,offer,has,bsg undertow finale released,False
+BSG Cylon Undertow 24,offer,reputation: BSG Cylon,>= 0,False
+BSG Cylon Undertow 24,offer,has,BSG Cylon Undertow 23: done,False
+BSG Cylon Undertow 24,offer,not,BSG Cylon Undertow 24: active,False
+BSG Cylon Undertow 24,offer,not,BSG Cylon Undertow 24: done,False
+BSG Cylon Undertow 25,offer,has,bsg undertow finale released,False
+BSG Cylon Undertow 25,offer,reputation: BSG Cylon,>= 0,False
+BSG Cylon Undertow 25,offer,has,BSG Cylon Vault Sortie 2: done,False
+BSG Cylon Undertow 25,offer,not,bsg zhakor breach confirmed,True
+BSG Cylon Undertow 25,offer,has,BSG ZK Cylon Other Shore: done,True
+BSG Cylon Undertow 25,offer,not,BSG Cylon Undertow 25: active,False
+BSG Cylon Undertow 25,offer,not,BSG Cylon Undertow 25: done,False
+BSG Cylon Undertow 25,offer,not,bsg wing cylon deployed,False
+BSG Cylon Undertow 25,accept,not,bsg wing cylon deployed,False
+BSG Colonial Vault Sortie 1,offer,has,bsg undertow finale released,False
+BSG Colonial Vault Sortie 1,offer,not,bsg undertow defeated,False
+BSG Colonial Vault Sortie 1,offer,reputation: BSG Colonial,>= 0,False
+BSG Colonial Vault Sortie 1,offer,has,BSG Colonial Undertow 24: done,False
+BSG Colonial Vault Sortie 1,offer,not,BSG Colonial Vault Sortie 1: active,False
+BSG Colonial Vault Sortie 1,offer,not,BSG Colonial Vault Sortie 1: done,False
+BSG Colonial Vault Sortie 1,offer,not,BSG Colonial Undertow 25: active,False
+BSG Colonial Vault Sortie 1,offer,not,BSG Colonial Undertow 25: done,False
+BSG Colonial Vault Sortie 2,offer,has,bsg undertow finale released,False
+BSG Colonial Vault Sortie 2,offer,not,bsg undertow defeated,False
+BSG Colonial Vault Sortie 2,offer,reputation: BSG Colonial,>= 0,False
+BSG Colonial Vault Sortie 2,offer,has,BSG Colonial Vault Sortie 1: done,False
+BSG Colonial Vault Sortie 2,offer,not,BSG Colonial Vault Sortie 2: active,False
+BSG Colonial Vault Sortie 2,offer,not,BSG Colonial Vault Sortie 2: done,False
+BSG Colonial Vault Sortie 2,offer,not,BSG Colonial Undertow 25: active,False
+BSG Colonial Vault Sortie 2,offer,not,BSG Colonial Undertow 25: done,False
+BSG Cylon Vault Sortie 1,offer,has,bsg undertow finale released,False
+BSG Cylon Vault Sortie 1,offer,not,bsg undertow defeated,False
+BSG Cylon Vault Sortie 1,offer,reputation: BSG Cylon,>= 0,False
+BSG Cylon Vault Sortie 1,offer,has,BSG Cylon Undertow 24: done,False
+BSG Cylon Vault Sortie 1,offer,not,BSG Cylon Vault Sortie 1: active,False
+BSG Cylon Vault Sortie 1,offer,not,BSG Cylon Vault Sortie 1: done,False
+BSG Cylon Vault Sortie 1,offer,not,BSG Cylon Undertow 25: active,False
+BSG Cylon Vault Sortie 1,offer,not,BSG Cylon Undertow 25: done,False
+BSG Cylon Vault Sortie 2,offer,has,bsg undertow finale released,False
+BSG Cylon Vault Sortie 2,offer,not,bsg undertow defeated,False
+BSG Cylon Vault Sortie 2,offer,reputation: BSG Cylon,>= 0,False
+BSG Cylon Vault Sortie 2,offer,has,BSG Cylon Vault Sortie 1: done,False
+BSG Cylon Vault Sortie 2,offer,not,BSG Cylon Vault Sortie 2: active,False
+BSG Cylon Vault Sortie 2,offer,not,BSG Cylon Vault Sortie 2: done,False
+BSG Cylon Vault Sortie 2,offer,not,BSG Cylon Undertow 25: active,False
+BSG Cylon Vault Sortie 2,offer,not,BSG Cylon Undertow 25: done,False
+BSG Colonial Undertow Prelude 1,offer,reputation: BSG Colonial,>= 0,False
+BSG Colonial Undertow Prelude 1,offer,has,BSG Colonial Archive Recovery: done,False
+BSG Colonial Undertow Prelude 1,offer,not,BSG Colonial Undertow Prelude 1: active,False
+BSG Colonial Undertow Prelude 1,offer,not,BSG Colonial Undertow Prelude 1: done,False
+BSG Colonial Undertow Prelude 1,offer,not,bsg undertow defeated,False
+BSG Colonial Undertow Prelude 1,offer,has,flagship attribute: cargo scan power,False
+BSG Colonial Undertow Prelude 2,offer,reputation: BSG Colonial,>= 0,False
+BSG Colonial Undertow Prelude 2,offer,has,BSG Colonial Undertow Prelude 1: done,False
+BSG Colonial Undertow Prelude 2,offer,not,BSG Colonial Undertow Prelude 2: active,False
+BSG Colonial Undertow Prelude 2,offer,not,BSG Colonial Undertow Prelude 2: done,False
+BSG Colonial Undertow Prelude 2,offer,not,bsg undertow defeated,False
+BSG Cylon Undertow Prelude 1,offer,reputation: BSG Cylon,>= 0,False
+BSG Cylon Undertow Prelude 1,offer,has,BSG Cylon Archive Recovery: done,False
+BSG Cylon Undertow Prelude 1,offer,not,BSG Cylon Undertow Prelude 1: active,False
+BSG Cylon Undertow Prelude 1,offer,not,BSG Cylon Undertow Prelude 1: done,False
+BSG Cylon Undertow Prelude 1,offer,not,bsg undertow defeated,False
+BSG Cylon Undertow Prelude 1,offer,has,flagship attribute: cargo scan power,False
+BSG Cylon Undertow Prelude 2,offer,reputation: BSG Cylon,>= 0,False
+BSG Cylon Undertow Prelude 2,offer,has,BSG Cylon Undertow Prelude 1: done,False
+BSG Cylon Undertow Prelude 2,offer,not,BSG Cylon Undertow Prelude 2: active,False
+BSG Cylon Undertow Prelude 2,offer,not,BSG Cylon Undertow Prelude 2: done,False
+BSG Cylon Undertow Prelude 2,offer,not,bsg undertow defeated,False
+BSG Colonial Undertow Prelude 3,offer,reputation: BSG Colonial,>= 0,False
+BSG Colonial Undertow Prelude 3,offer,has,BSG Colonial Undertow Prelude 2: done,False
+BSG Colonial Undertow Prelude 3,offer,not,BSG Colonial Undertow Prelude 3: active,False
+BSG Colonial Undertow Prelude 3,offer,not,BSG Colonial Undertow Prelude 3: done,False
+BSG Colonial Undertow Prelude 3,offer,not,bsg undertow defeated,False
+BSG Cylon Undertow Prelude 3,offer,reputation: BSG Cylon,>= 0,False
+BSG Cylon Undertow Prelude 3,offer,has,BSG Cylon Undertow Prelude 2: done,False
+BSG Cylon Undertow Prelude 3,offer,not,BSG Cylon Undertow Prelude 3: active,False
+BSG Cylon Undertow Prelude 3,offer,not,BSG Cylon Undertow Prelude 3: done,False
+BSG Cylon Undertow Prelude 3,offer,not,bsg undertow defeated,False
+BSG ZK Colonial Rupture,offer,has,bsg undertow finale released,False
+BSG ZK Colonial Rupture,offer,has,BSG Colonial Archive Recovery: done,False
+BSG ZK Colonial Rupture,offer,reputation: BSG Colonial,>= 0,False
+BSG ZK Colonial Rupture,offer,not,BSG ZK Colonial Rupture: active,False
+BSG ZK Colonial Rupture,offer,not,BSG ZK Cylon Rupture: active,False
+BSG ZK Colonial Rupture,offer,not,bsg zhakor breach confirmed,False
+BSG ZK Colonial Rupture,offer,not,bsg undertow invasion active,False
+BSG ZK Colonial Rupture,offer,not,bsg undertow route cylon,False
+BSG ZK Colonial Rupture,offer,not,bsg undertow defeated,False
+BSG ZK Cylon Rupture,offer,has,bsg undertow finale released,False
+BSG ZK Cylon Rupture,offer,has,BSG Cylon Archive Recovery: done,False
+BSG ZK Cylon Rupture,offer,reputation: BSG Cylon,>= 0,False
+BSG ZK Cylon Rupture,offer,not,BSG ZK Cylon Rupture: active,False
+BSG ZK Cylon Rupture,offer,not,BSG ZK Colonial Rupture: active,False
+BSG ZK Cylon Rupture,offer,not,bsg zhakor breach confirmed,False
+BSG ZK Cylon Rupture,offer,not,bsg undertow invasion active,False
+BSG ZK Cylon Rupture,offer,not,bsg undertow route colonial,False
+BSG ZK Cylon Rupture,offer,not,bsg undertow defeated,False
+BSG ZK Colonial Evacuation,offer,has,bsg zhakor breach confirmed,False
+BSG ZK Colonial Evacuation,offer,has,BSG Colonial Undertow 22: done,False
+BSG ZK Colonial Evacuation,offer,has,event: BSG ZK Corridor Attack,False
+BSG ZK Colonial Evacuation,offer,not,BSG ZK Colonial Evacuation: active,False
+BSG ZK Colonial Evacuation,offer,not,BSG ZK Colonial Evacuation: done,False
+BSG ZK Colonial Evacuation,offer,not,BSG Colonial Undertow 23: done,False
+BSG ZK Colonial Evacuation,offer,not,bsg undertow defeated,False
+BSG ZK Cylon Separation,offer,has,bsg zhakor breach confirmed,False
+BSG ZK Cylon Separation,offer,has,BSG Cylon Undertow 22: done,False
+BSG ZK Cylon Separation,offer,has,event: BSG ZK Corridor Attack,False
+BSG ZK Cylon Separation,offer,not,BSG ZK Cylon Separation: active,False
+BSG ZK Cylon Separation,offer,not,BSG ZK Cylon Separation: done,False
+BSG ZK Cylon Separation,offer,not,BSG Cylon Undertow 23: done,False
+BSG ZK Cylon Separation,offer,not,bsg undertow defeated,False
+BSG ZK Colonial Other Shore,offer,has,bsg zhakor aperture open,False
+BSG ZK Colonial Other Shore,offer,has,BSG Colonial Vault Sortie 2: done,False
+BSG ZK Colonial Other Shore,offer,not,BSG ZK Colonial Other Shore: active,False
+BSG ZK Colonial Other Shore,offer,not,BSG ZK Colonial Other Shore: done,False
+BSG ZK Colonial Other Shore,offer,not,BSG Colonial Undertow 25: active,False
+BSG ZK Colonial Other Shore,offer,not,bsg undertow defeated,False
+BSG ZK Cylon Other Shore,offer,has,bsg zhakor aperture open,False
+BSG ZK Cylon Other Shore,offer,has,BSG Cylon Vault Sortie 2: done,False
+BSG ZK Cylon Other Shore,offer,not,BSG ZK Cylon Other Shore: active,False
+BSG ZK Cylon Other Shore,offer,not,BSG ZK Cylon Other Shore: done,False
+BSG ZK Cylon Other Shore,offer,not,BSG Cylon Undertow 25: active,False
+BSG ZK Cylon Other Shore,offer,not,bsg undertow defeated,False
+BSG ZK Reopen Study,offer,has,bsg zhakor breach confirmed,False
+BSG ZK Reopen Study,offer,has,BSG Colonial Vault Sortie 2: done,True
+BSG ZK Reopen Study,offer,has,BSG Cylon Vault Sortie 2: done,True
+BSG ZK Reopen Study,offer,not,BSG Colonial Undertow 25: active,False
+BSG ZK Reopen Study,offer,not,BSG Cylon Undertow 25: active,False
+BSG ZK Reopen Study,offer,not,event: BSG ZK Controlled Aperture,False
+BSG ZK Reopen Study,offer,not,bsg undertow defeated,False
+BSG ZK Contain Expedition,offer,has,bsg undertow defeated,False
+BSG ZK Contain Expedition,offer,has,event: BSG ZK Corridor Attack,False
+BSG ZK Contain Expedition,offer,not,event: BSG ZK Expedition Contained,False
+BSG ZK Close Crossing,offer,has,bsg undertow defeated,False
+BSG ZK Close Crossing,offer,has,bsg zhakor aperture open,False
+BSG ZK Close Crossing,offer,not,event: BSG ZK Seal Aperture,False
+BSG ZK Echo Survey,offer,has,BSG Colonial Ghost 08: done,False
+BSG ZK Echo Survey,offer,not,BSG ZK Echo Survey: active,False
+BSG ZK Echo Survey,offer,not,BSG ZK Echo Survey: done,False
+BSG ZK Echo Survey,offer,not,bsg zhakor breach confirmed,False
+BSG ZK Echo Survey,offer,not,bsg undertow invasion active,False
+BSG ZK Echo Survey,offer,not,bsg undertow defeated,False
+BSG ZK Mute Worlds,offer,has,BSG ZK Echo Survey: done,True
+BSG ZK Mute Worlds,offer,has,BSG Colonial Archive Recovery: done,True
+BSG ZK Mute Worlds,offer,not,BSG ZK Mute Worlds: active,False
+BSG ZK Mute Worlds,offer,not,BSG ZK Mute Worlds: done,False
+BSG ZK Mute Worlds,offer,not,bsg undertow defeated,False
+BSG ZK Ferrum Audit,offer,has,BSG Cylon Ghost 08: done,False
+BSG ZK Ferrum Audit,offer,not,BSG ZK Ferrum Audit: active,False
+BSG ZK Ferrum Audit,offer,not,BSG ZK Ferrum Audit: done,False
+BSG ZK Ferrum Audit,offer,not,bsg zhakor breach confirmed,False
+BSG ZK Ferrum Audit,offer,not,bsg undertow invasion active,False
+BSG ZK Ferrum Audit,offer,not,bsg undertow defeated,False
+BSG ZK Missing Sounder,offer,has,BSG ZK Ferrum Audit: done,True
+BSG ZK Missing Sounder,offer,has,BSG ZK Mute Worlds: done,True
+BSG ZK Missing Sounder,offer,has,BSG Cylon Archive Recovery: done,True
+BSG ZK Missing Sounder,offer,not,BSG ZK Missing Sounder: active,False
+BSG ZK Missing Sounder,offer,not,BSG ZK Missing Sounder: done,False
+BSG ZK Missing Sounder,offer,not,bsg undertow invasion active,False
+BSG ZK Missing Sounder,offer,not,bsg undertow defeated,False
+BSG ZK Silent Receiver,offer,has,bsg undertow defeated,False
+BSG ZK Silent Receiver,offer,not,BSG ZK Silent Receiver: active,False
+BSG ZK Silent Receiver,offer,not,BSG ZK Silent Receiver: done,False
+BSG ZK Observer Inspection,offer,has,bsg zhakor breach confirmed,False
+BSG ZK Observer Inspection,offer,has,flagship attribute: outfit scan power,False
+BSG ZK Observer Inspection,offer,not,BSG ZK Observer Inspection: active,False
+BSG ZK Observer Inspection,offer,not,BSG ZK Observer Inspection: done,False
+BSG ZK Observer Inspection,offer,not,bsg undertow invasion active,False
+BSG ZK Observer Inspection,offer,not,bsg undertow defeated,False

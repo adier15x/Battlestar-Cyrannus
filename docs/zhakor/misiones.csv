@@ -1,0 +1,34 @@
+id,nombre_visible,archivo,origen,destino,paso,escalas,objetivos_npc,recompensa
+BSG Colonial Undertow 22,Colonial XXII - La oscuridad paciente,data/the_undertow.txt,Caprica (BSG),Caprica (BSG),Coldwell,,assist save accompany | kill,155000
+BSG Colonial Undertow 23,Colonial XXIII - La batalla de una frecuencia,data/the_undertow.txt,Caprica (BSG),Port Mercy,Needle Crossing,,save accompany | save | kill,190000
+BSG Colonial Undertow 24,Colonial XXIV - El siglo perdido,data/the_undertow.txt,Port Mercy,Port Mercy,Blackglass Drift,,board,235000
+BSG Colonial Undertow 25,Colonial XXV - La ultima luz del palimpsesto,data/the_undertow.txt,Port Mercy,Port Mercy,Palimpsest Vault,,save | kill,425000
+BSG Cylon Undertow 22,Cylon XXII - La oscuridad del paciente,data/the_undertow.txt,Cylon Bastion,Cylon Bastion,Coldwell,,assist save accompany | kill,155000
+BSG Cylon Undertow 23,Cylon XXIII - La batalla de una frecuencia,data/the_undertow.txt,Cylon Bastion,Port Mercy,Needle Crossing,,save accompany | save | kill,190000
+BSG Cylon Undertow 24,Cylon XXIV - El siglo perdido,data/the_undertow.txt,Port Mercy,Port Mercy,Blackglass Drift,,board,235000
+BSG Cylon Undertow 25,Cylon XXV - La ultima luz del palimpsesto,data/the_undertow.txt,Port Mercy,Port Mercy,Palimpsest Vault,,save | kill,425000
+BSG Colonial Vault Sortie 1,Palimpsesto I - Romper el piquete,data/the_undertow.txt,Port Mercy,Port Mercy,Palimpsest Approach,,kill,175000
+BSG Colonial Vault Sortie 2,Palimpsesto II - Fijar el entramado,data/the_undertow.txt,Port Mercy,Port Mercy,Palimpsest Vault,,save | kill,225000
+BSG Cylon Vault Sortie 1,Palimpsesto I - Romper el piquete,data/the_undertow.txt,Port Mercy,Port Mercy,Palimpsest Approach,,kill,175000
+BSG Cylon Vault Sortie 2,Palimpsesto II - Fijar el entramado,data/the_undertow.txt,Port Mercy,Port Mercy,Palimpsest Vault,,save | kill,225000
+BSG Colonial Undertow Prelude 1,Preludio colonial - Senal hueca,data/undertow_prelude.txt,Caprica (BSG),Port Mercy,Coldwell,,scan cargo,65000
+BSG Colonial Undertow Prelude 2,Preludio colonial: lo que deja atras,data/undertow_prelude.txt,Port Mercy,Port Mercy,Needle Crossing,,board,135000
+BSG Cylon Undertow Prelude 1,Cylon Preludio - Senal hueca,data/undertow_prelude.txt,Cylon Bastion,Port Mercy,Coldwell,,scan cargo,65000
+BSG Cylon Undertow Prelude 2,Cylon Preludio: lo que deja atras,data/undertow_prelude.txt,Port Mercy,Port Mercy,Needle Crossing,,board,135000
+BSG Colonial Undertow Prelude 3,Preludio colonial - La ultima luz,data/undertow_prelude.txt,Port Mercy,Port Mercy,Coldwell,,scan outfits | kill,110000
+BSG Cylon Undertow Prelude 3,Cylon Preludio - La ultima luz,data/undertow_prelude.txt,Port Mercy,Port Mercy,Coldwell,,scan outfits | kill,110000
+BSG ZK Colonial Rupture,La llamada que vuelve,data/zhakor_campaign.txt,Caprica (BSG),Coldwell Exchange,,,,70000
+BSG ZK Cylon Rupture,Una coordenada en disputa,data/zhakor_campaign.txt,Cylon Bastion,Coldwell Exchange,Nexo Cylon,,,68000
+BSG ZK Colonial Evacuation,Una cama por persona,data/zhakor_campaign.txt,Coldwell Exchange,Mercy Cooperative Dock,,,,84000
+BSG ZK Cylon Separation,Dos copias independientes,data/zhakor_campaign.txt,Nexus Logistics Ring,Port Mercy,Cinder Gate,,,88000
+BSG ZK Colonial Other Shore,Al otro lado del umbral,data/zhakor_campaign.txt,Port Mercy,Port Mercy,,Baliza de regreso,,138000
+BSG ZK Cylon Other Shore,El peaje de la sincronizacion,data/zhakor_campaign.txt,Port Mercy,Port Mercy,BSG ZK Second Sky,,assist,145000
+BSG ZK Reopen Study,,data/zhakor_campaign.txt,Port Mercy,,,,,
+BSG ZK Contain Expedition,,data/zhakor_campaign.txt,Port Mercy,,,,,
+BSG ZK Close Crossing,,data/zhakor_campaign.txt,Port Mercy,,,,,
+BSG ZK Echo Survey,Dos minutos de diferencia,data/zhakor_exploration.txt,Vigil Listening Post,Silent Meridian Anchorage,,,,46000
+BSG ZK Mute Worlds,Los mundos mudos,data/zhakor_exploration.txt,Unlit Archive Anchorage,Port Mercy,,,,54000
+BSG ZK Ferrum Audit,Un turno que no existio,data/zhakor_exploration.txt,Ferrum Relay Anchorage,Nexus Logistics Ring,,,,49500
+BSG ZK Missing Sounder,Los testigos del sondaje,data/zhakor_exploration.txt,Coldwell Exchange,Coldwell Exchange,,,assist,62000
+BSG ZK Silent Receiver,El precio del silencio,data/zhakor_exploration.txt,Coldwell Exchange,Mercy Cooperative Dock,,,,52000
+BSG ZK Observer Inspection,Una firma sin nombre,data/zhakor_exploration.txt,Coldwell Exchange,Coldwell Exchange,,,scan outfits,69000

@@ -1,0 +1,251 @@
+mission "BSG ZK Colonial Rupture"
+	name "La llamada que vuelve"
+	description "Lleva a tres observadores de Caprica al Intercambio de Coldwell. Aterriza junto al puesto de mando civil."
+	landing
+	non-blocking
+	repeat
+	source "Caprica (BSG)"
+	destination "Coldwell Exchange"
+	passengers 3
+	to offer
+		has "bsg undertow finale released"
+		has "BSG Colonial Archive Recovery: done"
+		"reputation: BSG Colonial" >= 0
+		not "BSG ZK Colonial Rupture: active"
+		not "BSG ZK Cylon Rupture: active"
+		not "bsg zhakor breach confirmed"
+		not "bsg undertow invasion active"
+		not "bsg undertow route cylon"
+		not "bsg undertow defeated"
+	on offer
+		conversation
+			"El puesto medico de Coldwell recibe sus propios partes de evacuacion. Los nombres de los pacientes coinciden. En la grabacion, la cooperativa declara que las camas nunca llegaron a instalarse."
+			"Tres observadores civiles esperan transporte. El mando militar quiere un testigo presente antes de declarar zona de combate."
+			"El archivo de Jano guarda horas de emision de la rebelion. Los observadores quieren poner esas horas junto a los nuevos partes. Por ahora, solo tienen dos relojes y una coincidencia."
+				to display
+					has "bsg janus collapsed"
+			choice
+				"Llevare a los observadores."
+					accept
+				"Reservadles sitio para otro vuelo."
+					defer
+	on enter Coldwell
+		dialog "Dos lectores calibrados devuelven posiciones incompatibles para el mismo pulso. Desde lejos, un casco sin transpondedor sigue la curva y desaparece antes de que el radar alcance a darle rumbo."
+	on complete
+		event "BSG ZK Local Breach" 0
+		payment 70000
+		dialog "Los observadores firman la lectura a mano. El puesto civil guarda una copia y envia la otra a Caprica. Dos naves sin transpondedor siguen el perfil electrico del mensajero de socorro."
+
+mission "BSG ZK Cylon Rupture"
+	name "Una coordenada en disputa"
+	description "Lleva los relojes aislados de Cylon Bastion al Intercambio de Coldwell. Compara el mismo pulso fuera de la red."
+	landing
+	non-blocking
+	repeat
+	source "Cylon Bastion"
+	destination "Coldwell Exchange"
+	waypoint "Nexo Cylon"
+	cargo "Relojes de consenso" 2
+	to offer
+		has "bsg undertow finale released"
+		has "BSG Cylon Archive Recovery: done"
+		"reputation: BSG Cylon" >= 0
+		not "BSG ZK Cylon Rupture: active"
+		not "BSG ZK Colonial Rupture: active"
+		not "bsg zhakor breach confirmed"
+		not "bsg undertow invasion active"
+		not "bsg undertow route colonial"
+		not "bsg undertow defeated"
+	on offer
+		conversation
+			"Un reloj del Bastion coincidio con una respuesta que todavia no habia recibido. Nexus propone retirar los emisores del circuito y comparar los desfases en Coldwell. El mando ha separado ese resultado del consenso general."
+			"Nexus conserva copias aisladas del trafico de Jano. La custodia estudiara si el desfase ya estaba presente antes de la rebelion."
+				to display
+					has "bsg janus collapsed"
+			choice
+				"Llevare la pareja de relojes."
+					accept
+				"Conservad ambos tiempos por separado."
+					defer
+	on enter Coldwell
+		dialog "El reloj independiente marca el desfase esperado. Una silueta cruza el haz y desaparece en un punto sin destino de salto. Ninguna de las dos redes reconoce su firma."
+	on complete
+		event "BSG ZK Local Breach" 0
+		payment 68000
+		dialog "Custodia de Coldwell conserva las dos mediciones. Hay indicios de un cruce. El mensajero de la cooperativa acaba de perder contacto y su indicativo sigue respondiendo desde otro punto."
+
+mission "BSG ZK Colonial Evacuation"
+	name "Una cama por persona"
+	description "Recoge a seis evacuados en el Intercambio de Coldwell y trasladalos a Mercy Cooperative Dock."
+	landing
+	non-blocking
+	repeat
+	source "Coldwell Exchange"
+	destination "Mercy Cooperative Dock"
+	passengers 6
+	to offer
+		has "bsg zhakor breach confirmed"
+		has "BSG Colonial Undertow 22: done"
+		has "event: BSG ZK Corridor Attack"
+		not "BSG ZK Colonial Evacuation: active"
+		not "BSG ZK Colonial Evacuation: done"
+		not "BSG Colonial Undertow 23: done"
+		not "bsg undertow defeated"
+	on offer
+		conversation
+			"El supervisor de la mina quiere recuperar sus remolcadores. La enfermera deja delante de el seis fichas de traslado. Son los ultimos de su turno que aun pueden moverse sin camilla."
+			choice
+				"Los llevo al muelle cooperativo."
+					accept
+				"Guardales una plaza. Volvere."
+					defer
+	on complete
+		payment 84000
+		dialog "La enfermera entrega seis fichas a la responsable del refugio. Ninguna tiene un destino definitivo. Los enviados se reunen ahora en Caprica para pedir una escolta."
+
+mission "BSG ZK Cylon Separation"
+	name "Dos copias independientes"
+	description "Traslada las memorias aisladas de Nexus Logistics Ring a Port Mercy. Pasa por Cinder Gate para dejar su parte de ruta."
+	landing
+	non-blocking
+	repeat
+	source "Nexus Logistics Ring"
+	destination "Port Mercy"
+	waypoint "Cinder Gate"
+	cargo "Registros de continuidad" 4
+	to offer
+		has "bsg zhakor breach confirmed"
+		has "BSG Cylon Undertow 22: done"
+		has "event: BSG ZK Corridor Attack"
+		not "BSG ZK Cylon Separation: active"
+		not "BSG ZK Cylon Separation: done"
+		not "BSG Cylon Undertow 23: done"
+		not "bsg undertow defeated"
+	on offer
+		conversation
+			"Dos operadores del mismo relevo presentaron ordenes que se cancelaban entre si. Uno perdio el acceso cuando insistio en verificar la fuente. El otro autorizo el duplicado y entrego su llave."
+			"Port Mercy mantiene un lector independiente. Si los registros discrepan, las dos copias seguiran disponibles."
+			choice
+				"Llevare los registros bajo custodia."
+					accept
+				"Conservadlos en el cajon de aislamiento."
+					defer
+	on complete
+		payment 88000
+		dialog "El lector local conserva las dos ordenes con firmas distintas. La delegacion pide una escolta en el Bastion. Sus enviados llevaran consigo ambas versiones."
+
+mission "BSG ZK Colonial Other Shore"
+	name "Al otro lado del umbral"
+	description "Atraviesa el Umbral del Palimpsesto, desembarca dos especialistas en la Baliza de regreso y entrega los datos en Port Mercy."
+	landing
+	non-blocking
+	repeat
+	source "Port Mercy"
+	destination "Port Mercy"
+	stopover "Baliza de regreso"
+	passengers 2
+	to offer
+		has "bsg zhakor aperture open"
+		has "BSG Colonial Vault Sortie 2: done"
+		not "BSG ZK Colonial Other Shore: active"
+		not "BSG ZK Colonial Other Shore: done"
+		not "BSG Colonial Undertow 25: active"
+		not "bsg undertow defeated"
+	on offer
+		conversation
+			"Los ingenieros recuperaron una baliza de pruebas colocada al otro lado. Yria quiere dos lecturas del mismo cielo antes de aceptar que el Ancla puede cerrar el camino."
+			"La capsula tiene combustible. Desembarca a sus dos especialistas para que calibren la baliza y traelos de vuelta con las lecturas."
+			choice
+				"Preparad el equipo para embarcar."
+					accept
+				"La baliza puede esperar."
+					defer
+	on stopover
+		dialog "Los tecnicos desmontan el emisor. Las dos estrellas describen firmas distintas para la misma posicion. Yria guarda los graficos por separado y asegura el combustible que necesitareis para volver."
+	on complete
+		payment 138000
+		dialog "Las dos lecturas dan al mando una ventana para actuar. La expedicion que vemos depende del Ancla de este lado. El resto del cielo sigue sin cartografiar."
+
+mission "BSG ZK Cylon Other Shore"
+	name "El peaje de la sincronizacion"
+	description "Cruza el Umbral del Palimpsesto. Auxilia la capsula aislada, verifica la frecuencia y regresa a Port Mercy."
+	landing
+	non-blocking
+	repeat
+	source "Port Mercy"
+	destination "Port Mercy"
+	waypoint "BSG ZK Second Sky"
+	to offer
+		has "bsg zhakor aperture open"
+		has "BSG Cylon Vault Sortie 2: done"
+		not "BSG ZK Cylon Other Shore: active"
+		not "BSG ZK Cylon Other Shore: done"
+		not "BSG Cylon Undertow 25: active"
+		not "bsg undertow defeated"
+	on offer
+		conversation
+			"Una capsula de prueba ha cruzado con la fuente desconectada. Sus transmisiones repiten la hora que llevabamos al salir. A bordo queda una unidad de memoria con un reloj independiente."
+			"Dale energia a la capsula para liberar su lector. La Baliza de regreso tiene combustible si necesitas esperar fuera del alcance del relevo."
+			choice
+				"Cruzare con la red aislada."
+					accept
+				"Conservad el umbral en observacion."
+					defer
+	npc assist
+		government "BSG Survey Target"
+		system "BSG ZK Second Sky"
+		personality derelict staying uninterested
+		ship "Free Berths Courier" "Capsula de verificacion"
+		on assist
+			dialog "El reloj independizado mide un segundo patron de retorno. Las senales de la capsula y las de la Baliza solo coinciden cuando el Ancla transmite. Cortas el enlace antes de copiar el registro."
+	on complete
+		payment 145000
+		dialog "La lectura permite fijar la frecuencia de retorno con una sola referencia aislada. El colectivo autoriza interrumpir el Ancla local. Lo ocurrido fuera de nuestro alcance queda en el registro como una pregunta."
+
+mission "BSG ZK Reopen Study"
+	landing
+	invisible
+	non-blocking
+	repeat
+	source "Port Mercy"
+	to offer
+		has "bsg zhakor breach confirmed"
+		or
+			has "BSG Colonial Vault Sortie 2: done"
+			has "BSG Cylon Vault Sortie 2: done"
+		not "BSG Colonial Undertow 25: active"
+		not "BSG Cylon Undertow 25: active"
+		not "event: BSG ZK Controlled Aperture"
+		not "bsg undertow defeated"
+	on offer
+		event "BSG ZK Controlled Aperture" 0
+		fail
+
+mission "BSG ZK Contain Expedition"
+	landing
+	invisible
+	non-blocking
+	repeat
+	source "Port Mercy"
+	to offer
+		has "bsg undertow defeated"
+		has "event: BSG ZK Corridor Attack"
+		not "event: BSG ZK Expedition Contained"
+	on offer
+		clear "bsg undertow joint defense signed"
+		event "BSG ZK Expedition Contained" 0
+		fail
+
+mission "BSG ZK Close Crossing"
+	landing
+	invisible
+	non-blocking
+	repeat
+	source "Port Mercy"
+	to offer
+		has "bsg undertow defeated"
+		has "bsg zhakor aperture open"
+		not "event: BSG ZK Seal Aperture"
+	on offer
+		event "BSG ZK Seal Aperture" 0
+		fail

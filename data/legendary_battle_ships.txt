@@ -176,6 +176,7 @@
 		"scale" "2.888889"
 	"thumbnail" "thumbnail/model 512"
 		"scale" "0.740741"
+	"uncapturable"
 	"attributes"
 		"category" "Superheavy"
 		"cost" "70000000"

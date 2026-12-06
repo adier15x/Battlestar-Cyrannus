@@ -1,0 +1,7 @@
+modelo,archivo,sprite,miniatura,armas_y_outfits_declarados,hangar
+Undertow Eclipse,data/legendary_battle_ships.txt,ship/model 512,thumbnail/model 512,Undertow Extraction Turret 6 | Double Plasma Core 2 | A370 Atomic Thruster 1 | A375 Atomic Steering 1 | Large Heat Shunt 6 | Hyperdrive 1 | Large Battery Module 1,
+Undertow Echo,data/the_undertow.txt,ship/pug enfolta,thumbnail/pug enfolta,Archive Lance 1 | Heavy Laser Turret 1 | Fusion Reactor 1 | A250 Atomic Thruster 1 | A255 Atomic Steering 1 | Large Heat Shunt 2 | Hyperdrive 1,
+Undertow Anchor,data/the_undertow.txt,ship/world-ship e,thumbnail/world-ship e,Archive Lance 4 | Heavy Laser Turret 4 | Heavy Anti-Missile Turret 2 | Triple Plasma Core 2 | Large Heat Shunt 9 | Large Battery Module 1 | Archive Aegis 1 | Archive Vector Drive 1 | Archive Gyro Matrix 1 | Hyperdrive 1,
+Undertow Leech,data/undertow_prelude.txt,ship/model 8,thumbnail/model 8,Undertow Siphon 2 | P2 Power Converter 1 | A120 Atomic Thruster 1 | A125 Atomic Steering 1 | Small Heat Shunt 1 | Hyperdrive 1,
+Undertow Husk,data/undertow_prelude.txt,ship/model 16,thumbnail/model 16,Undertow Siphon 1 | Undertow Extraction Turret 2 | Fusion Reactor 1 | A250 Atomic Thruster 1 | A255 Atomic Steering 1 | Small Heat Shunt 2 | Hyperdrive 1,
+Undertow Maw,data/undertow_prelude.txt,ship/model 64,thumbnail/model 64,Undertow Siphon 2 | Undertow Extraction Turret 4 | Double Plasma Core 2 | A370 Atomic Thruster 1 | A375 Atomic Steering 1 | Large Heat Shunt 4 | Hyperdrive 1,

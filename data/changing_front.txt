@@ -3116,12 +3116,10 @@
 "event" "BSG Colonial Three Lights Distress"
 	"clear" "bsg colonial distress pending"
 	"set" "bsg undertow finale released"
-	"set" "bsg undertow invasion active"
 
 "event" "BSG Cylon Three Lights Distress"
 	"clear" "bsg cylon distress pending"
 	"set" "bsg undertow finale released"
-	"set" "bsg undertow invasion active"
 
 "mission" "BSG Colonial Three Lights Save Bridge"
 	"landing"
