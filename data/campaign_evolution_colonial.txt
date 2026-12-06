@@ -19,7 +19,7 @@
 		"not" "bsg wing colonial deployed"
 	"on" "offer"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"El convoy de mineral ya ha tomado el salto directo. La ultima lanzadera del relevo sigue en Vigil Narrows con familias y dos tecnicos de refineria. El encargado del muelle quiere enviar primero las piezas. La responsable del refugio acaba de entregar la lista de pasajeros."
 			"Reunete con Lista de Guardia en Vigil Narrows y llevala hasta Forgewater. Si llega un Raider, contiene el ataque hasta que la lanzadera pueda saltar. Forgewater se encargara de las piezas cuando haya sitio en cubierta."
 			"choice"

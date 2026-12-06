@@ -1,6 +1,6 @@
 "mission" "BSG Narrative Colonial Service 1"
 	"name" "La ultima firma"
-	"description" "Presta asistencia a Testigo de Virgon en Estrecho de Virgon. Entrega el informe en Caprica (BSG)."
+	"description" "Presta asistencia a Testigo de Virgon en Estrecho de Virgon. Entrega el informe en Caprica."
 	"landing"
 	"non-blocking"
 	"repeat"
@@ -51,7 +51,7 @@
 
 "mission" "BSG Narrative Colonial Service 2"
 	"name" "Una responsabilidad compartida"
-	"description" "Acompana a Transporte de la junta por Sagittaron (BSG) y regresa con la unidad. Entrega el informe en Caprica (BSG)."
+	"description" "Acompana a Transporte de la junta por Sagittaron y regresa con la unidad. Entrega el informe en Caprica."
 	"landing"
 	"non-blocking"
 	"repeat"

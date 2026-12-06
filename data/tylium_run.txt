@@ -56,7 +56,7 @@
 				"text" "Control: Primer contacto con la patrulla. Indicativos previstos: Cylon Mining Interceptor / Cylon Mining Raider."
 		"on" "kill"
 			"message"
-				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Caprica (BSG)."
+				"text" "Control: La patrulla ha dejado de responder. Nuestro punto de reunion sigue en Caprica."
 	"on" "complete"
 		"payment" "125000"
 		"dialog" "El barco de extraccion sobrevivio. Su envio se encuentra a bordo de un carguero en Ragnar Belt. Acepta la escolta del convoy en la bolsa de trabajo de Caprica."

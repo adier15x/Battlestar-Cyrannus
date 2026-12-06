@@ -1,0 +1,53 @@
+start "living_ports_forgewater_test"
+	name "Living Ports Fixture"
+	description "Test scenario"
+	thumbnail "portart/land/scene_b31_forgewater"
+	date 24 11 3013
+	system Forgewater
+	planet "Forgewater Anchorage"
+	ship "Star Barge"
+	account
+		credits 100000
+	set "living ports fixture"
+	conversation
+		"Living Ports fixture."
+		name
+		"Welcome to Forgewater."
+			accept
+
+test "Living Ports - Forgewater visit"
+	status active
+	sequence
+		input
+			key n
+		input
+			key up
+		input
+			key s
+		assert
+			"living ports fixture" == 1
+			"event: BSG Port Picon Records Open" == 1
+			"event: BSG Port Bastion Exchange Open" == 1
+			"event: BSG Port Picon Records Close" == 0
+			"scheduled event: BSG Port Picon Records Close" == 4
+		input
+			key a
+		input
+			key Tab
+		input
+			key b
+		input
+			key Return
+		input
+			key Return
+		input
+			key p
+		input
+			key Return
+		input
+			key Return
+		input
+			key Return
+		assert
+			"bsg port heard forgewater_iria" == 1
+		debug "LIVING_PORTS_FORGEWATER_OK"

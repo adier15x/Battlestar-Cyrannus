@@ -49,7 +49,7 @@
 		"zoom" "1.220"
 
 planet "BC Tylium Extraction Ring"
-	"display name" "Anillo de extracción"
+	"display name" "Anillo de extraccion"
 	attributes station
 	government "BSG Colonial"
 	landscape "land/space6"

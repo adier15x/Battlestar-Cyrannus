@@ -6,7 +6,7 @@
 		"not" "bsg31 interception reissued"
 	"on" "offer"
 		"conversation"
-			"scene" "scene/lv_colonial_command"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
 			"El oficial de operaciones revisa tu transpondedor. El contrato conserva las dos firmas: Tauron Raider y Tauron Escort. Una nave inmovilizada no es una baja confirmada. Si las coordenadas de tu orden han quedado obsoletas puedo archivarla sin sancion y emitir una nueva. No puedo conceder bajas que el registro no conserva."
 			"choice"
 				"Reemitir la orden. Acepto repetir los dos objetivos."

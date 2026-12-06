@@ -1,0 +1,9 @@
+# Limitaciones
+
+- La versión de referencia es Endless Sky 0.11.4. Falta una prueba en Android y en el dispositivo donde se reprodujo el desbordamiento. Las medidas derivan de los paneles de esa versión y el motor se verificó en Linux.
+- Las noticias se eligen al azar entre candidatos elegibles al abrir el puerto. Los recuentos del inventario aplican filtros iniciales explícitos de lugar y servicio. La fecha, las condiciones de campaña, el estado del jugador y los filtros especiales afectan la disponibilidad real. Los puertos pequeños y las ubicaciones deshabitadas pueden tener pocos avisos o carecer de servicio de noticias.
+- Los eventos fechados se registran al iniciar un piloto. Una partida que ya existía al instalar Living Ports puede acceder a sus encuentros, encargos y noticias con filtros persistentes anteriores, pero no recibe automáticamente estas dos ventanas nuevas del calendario. Se evitó editar partidas o introducir una misión de migración.
+- Las rutas y los destinos se evalúan respecto del mapa inicial. Las condiciones dinámicas de acceso y el gobierno pueden afectar la disponibilidad en partidas concretas.
+- Persisten bloques repetidos donde se anuncia el mismo estado de control de un sistema o se resume el mismo estado de un depósito. Se mantuvieron los avisos compartidos que comunican la misma política regional de forma deliberada.
+- Se conservan dos advertencias de resolución de `projectile/ion bolt` detectadas tanto en la base como en la rama. Se refieren a efectos externos al alcance portuario. La carga oficial de recursos se completó sin errores.
+- La validación de compatibilidad usa perfiles nuevos y una partida sintética anterior a los estados nuevos. Las combinaciones completas de decisiones de campaña, todos los destinos y los ciclos de partida de cada encargo requieren un recorrido de juego más largo.
