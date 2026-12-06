@@ -1,0 +1,7 @@
+id,estados,cambios
+BSG ZK Local Breach,set bsg zhakor breach confirmed,system Coldwell
+BSG ZK Corridor Attack,set bsg undertow invasion active,system Coldwell | planet Coldwell Ore Siding | system Needle Crossing | planet Needle Fuel Exchange | system Mercy Reach
+BSG ZK Corridor Relief,set bsg zhakor relief corridor,system Needle Crossing | planet Needle Fuel Exchange
+BSG ZK Controlled Aperture,set bsg zhakor aperture open,planet BSG ZK Aperture | system Palimpsest Vault | system BSG ZK Second Sky
+BSG ZK Seal Aperture,clear bsg zhakor aperture open,planet BSG ZK Aperture | system BSG ZK Second Sky
+BSG ZK Expedition Contained,clear bsg undertow invasion active | set bsg zhakor rebuilding,system Coldwell | planet Coldwell Ore Siding | system Needle Crossing

@@ -1,0 +1,157 @@
+fleet "BSG ZK Probes"
+	government "BSG The Undertow"
+	personality heroic staying
+	cargo 0
+	variant 3
+		"Undertow Leech"
+	variant 1
+		"Undertow Echo"
+
+fleet "BSG ZK Blockade"
+	government "BSG The Undertow"
+	personality heroic staying
+	cargo 0
+	variant 3
+		"Undertow Husk"
+		"Undertow Leech"
+	variant 2
+		"Undertow Maw"
+		"Undertow Leech"
+	variant 1
+		"Undertow Echo" 2
+
+fleet "BSG ZK Aperture Guard"
+	government "BSG The Undertow"
+	personality heroic staying
+	cargo 0
+	variant 3
+		"Undertow Husk"
+	variant 2
+		"Undertow Echo"
+		"Undertow Leech"
+	variant 1
+		"Undertow Maw"
+
+fleet "BSG ZK Repair Convoy"
+	government "BSG Free Berths"
+	personality timid
+	cargo 2
+	variant 3
+		"Free Berths Courier"
+		"BSG Rescue Shuttle"
+	variant 1
+		"Free Berths Courier" 2
+
+event "BSG ZK Local Breach"
+	set "bsg zhakor breach confirmed"
+	system "Coldwell"
+		add fleet "BSG ZK Probes" 10500
+
+event "BSG ZK Corridor Attack"
+	set "bsg undertow invasion active"
+	system "Coldwell"
+		remove fleet "BSG ZK Probes"
+		trade "Medical" 1040
+	planet "Coldwell Ore Siding"
+		government "BSG The Undertow"
+		remove outfitter "BSG Industrial Equipment"
+		description "El anillo de servicio perdio presion durante la evacuacion. Una unidad extrana permanece acoplada al transmisor. El Intercambio de Coldwell sigue recibiendo naves con combustible y un practico."
+	system "Needle Crossing"
+		add fleet "BSG ZK Blockade" 7800
+		trade "Medical" 970
+	planet "Needle Fuel Exchange"
+		remove outfitter "BSG Industrial Equipment"
+		description "El deposito auxiliar se vacio para sacar a las familias del cinturon. Queda combustible de emergencia. Los talleres suspendieron la venta de equipos."
+	system "Mercy Reach"
+		add fleet "BSG ZK Repair Convoy" 9300
+
+event "BSG ZK Corridor Relief"
+	set "bsg zhakor relief corridor"
+	system "Needle Crossing"
+		remove fleet "BSG ZK Blockade"
+		add fleet "BSG ZK Repair Convoy" 8800
+		trade "Medical" 870
+	planet "Needle Fuel Exchange"
+		description "Los remolcadores reabrieron el surtidor principal. Faltan herramientas para el taller y las escoltas aun comprueban los codigos antes de autorizar una salida."
+
+system "BSG ZK Second Sky"
+	"display name" "Cielo de retorno"
+	pos -1625 410
+	hidden
+	inaccessible
+	government "BSG The Undertow"
+	habitable 800
+	haze "haze/cyrannus_frontier_indigo"
+	object
+		sprite star/k0
+		period 10
+	object "Baliza de regreso"
+		sprite "planet/station-agffa/alliancestation3"
+		distance 560
+		period 205
+
+planet "Baliza de regreso"
+	government "BSG Free Berths"
+	landscape "land/colossus"
+	description "La capsula de atraque mira a una estrella que el reloj identifica como la del Palimpsesto. La carta muestra su espectro al lado de una medicion obtenida en casa. Entre ambas hay una diferencia que los tecnicos no saben fechar."
+	spaceport "La capsula esta vacia. Un deposito de emergencia alimenta la baliza y permite repostar antes de volver."
+	port
+		recharges fuel
+
+planet "BSG ZK Aperture"
+	government "BSG Free Berths"
+	to know
+		has "bsg zhakor aperture open"
+	spaceport ""
+	wormhole "BSG ZK Aperture"
+
+wormhole "BSG ZK Aperture"
+	"display name" "Umbral del Palimpsesto"
+	mappable
+	link "Palimpsest Vault" "BSG ZK Second Sky"
+	link "BSG ZK Second Sky" "Palimpsest Vault"
+
+event "BSG ZK Controlled Aperture"
+	set "bsg zhakor aperture open"
+	visit "BSG ZK Second Sky"
+	"visit planet" "BSG ZK Aperture"
+	planet "BSG ZK Aperture"
+		spaceport ""
+	system "Palimpsest Vault"
+		add object "BSG ZK Aperture"
+			sprite planet/wormhole
+			distance 1190
+			period 540
+	system "BSG ZK Second Sky"
+		remove inaccessible
+		remove hidden
+		add object "BSG ZK Aperture"
+			sprite planet/wormhole
+			distance 980
+			period 430
+		add fleet "BSG ZK Aperture Guard" 9600
+
+event "BSG ZK Seal Aperture"
+	clear "bsg zhakor aperture open"
+	unvisit "BSG ZK Second Sky"
+	"unvisit planet" "BSG ZK Aperture"
+	planet "BSG ZK Aperture"
+		spaceport ""
+	system "BSG ZK Second Sky"
+		remove fleet "BSG ZK Aperture Guard"
+		hidden
+		inaccessible
+
+event "BSG ZK Expedition Contained"
+	clear "bsg undertow invasion active"
+	set "bsg zhakor rebuilding"
+	system "Coldwell"
+		remove fleet "BSG ZK Probes"
+		add fleet "BSG ZK Repair Convoy" 9300
+		trade "Medical" 990
+	planet "Coldwell Ore Siding"
+		government "BSG Free Berths"
+		description "Se ha reabierto la esclusa de salvamento. El taller de mineral sigue sin maquinas y las cuadrillas duermen cerca de la balanza para volver a trabajar al primer turno."
+	system "Needle Crossing"
+		remove fleet "BSG ZK Blockade"
+		trade "Medical" 840

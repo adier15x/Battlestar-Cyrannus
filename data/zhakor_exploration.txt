@@ -1,0 +1,194 @@
+mission "BSG ZK Echo Survey"
+	name "Dos minutos de diferencia"
+	description "Lleva dos tecnicos de Vigil Listening Post a Silent Meridian Anchorage con sus relojes de referencia."
+	landing
+	non-blocking
+	repeat
+	source "Vigil Listening Post"
+	destination "Silent Meridian Anchorage"
+	passengers 2
+	to offer
+		has "BSG Colonial Ghost 08: done"
+		not "BSG ZK Echo Survey: active"
+		not "BSG ZK Echo Survey: done"
+		not "bsg zhakor breach confirmed"
+		not "bsg undertow invasion active"
+		not "bsg undertow defeated"
+	on offer
+		conversation
+			"Una antena de Silent Meridian recibe la misma transmision dos minutos antes de que Vigil la emita. Dos tecnicos desean medir el retardo juntos, con relojes que nunca hayan tocado la red militar."
+			choice
+				"Los llevare a Silent Meridian."
+					accept
+				"Volvere si tengo sitio."
+					defer
+	on complete
+		payment 46000
+		dialog "Los relojes coinciden. Las antenas apuntaban a la misma estrella, pero una de las dos lecturas situaba el transmisor detras de una masa que no aparece en las cartas. Los tecnicos reservan una copia en Unlit Archive."
+		log "Cyrannus" "Silent Meridian" "Dos relojes aislados confirmaron que el error no venia de la red de Vigil. Queda una copia en Unlit Archive."
+
+mission "BSG ZK Mute Worlds"
+	name "Los mundos mudos"
+	description "Lleva los cilindros de Unlit Archive Anchorage a Port Mercy. Pasan por el laboratorio de ahi antes de volver al deposito."
+	landing
+	non-blocking
+	repeat
+	source "Unlit Archive Anchorage"
+	destination "Port Mercy"
+	cargo "Cilindros de ceramica" 2
+	to offer
+		or
+			has "BSG ZK Echo Survey: done"
+			has "BSG Colonial Archive Recovery: done"
+		not "BSG ZK Mute Worlds: active"
+		not "BSG ZK Mute Worlds: done"
+		not "bsg undertow defeated"
+	on offer
+		conversation
+			"La conservadora Yria sacude tres cilindros de una excavacion. Uno sigue marcando una agenda de obtencion de muestras. Sus autores usaban el mismo formato de evacuacion que el Palimpsesto. Las fechas son ilegibles."
+			choice
+				"Llevare los cilindros al laboratorio."
+					accept
+				"Hay que protegerlos del polvo. Volvere."
+					defer
+	on complete
+		payment 54000
+		dialog "Yria encuentra dos catastrofes distintas en los cilindros. Una ciudad pierde sus transmisores y se dispersa en grupos pequenos. Otra sigue emitiendo despues de que nadie responda. El laboratorio se queda con ambas copias."
+
+mission "BSG ZK Ferrum Audit"
+	name "Un turno que no existio"
+	description "Transporta tres toneladas de memorias de Ferrum Relay Anchorage a Nexus Logistics Ring."
+	landing
+	non-blocking
+	repeat
+	source "Ferrum Relay Anchorage"
+	destination "Nexus Logistics Ring"
+	cargo "Memorias de reloj" 3
+	to offer
+		has "BSG Cylon Ghost 08: done"
+		not "BSG ZK Ferrum Audit: active"
+		not "BSG ZK Ferrum Audit: done"
+		not "bsg zhakor breach confirmed"
+		not "bsg undertow invasion active"
+		not "bsg undertow defeated"
+	on offer
+		conversation
+			"Custodia de Ferrum: Dos operarios recuerdan una intervencion que nunca recibio turno. Pueden recitar los mismos numeros, incluidos los errores. Solicito que Nexus compare sus memorias con el reloj retirado."
+			choice
+				"Transportare las copias desconectadas."
+					accept
+				"Guarda el lote en cuarentena."
+					defer
+	on complete
+		payment 49500
+		dialog "Nexus separa un recuerdo ajeno de las copias. Contiene referencias a una antena apuntando hacia una estrella conocida desde una posicion que nunca ocuparon. Queda archivado junto a la referencia de Ferrum."
+		log "Cyrannus" "Ferrum Relay" "Nexus encontro una referencia astronomica imposible en un recuerdo compartido."
+
+mission "BSG ZK Missing Sounder"
+	name "Los testigos del sondaje"
+	description "Auxilia al carguero de muestreo averiado en Coldwell y lleva su registro al Intercambio de Coldwell."
+	landing
+	non-blocking
+	repeat
+	source "Coldwell Exchange"
+	destination "Coldwell Exchange"
+	to offer
+		or
+			has "BSG ZK Ferrum Audit: done"
+			has "BSG ZK Mute Worlds: done"
+			has "BSG Cylon Archive Recovery: done"
+		not "BSG ZK Missing Sounder: active"
+		not "BSG ZK Missing Sounder: done"
+		not "bsg undertow invasion active"
+		not "bsg undertow defeated"
+	on offer
+		conversation
+			"La cooperativa recibio una solicitud de repuestos de un barco que salio hace cinco meses. El remolcador tiene la esclusa de servicio averiada. Acopla un cable de asistencia para abrir el mamparo y recuperar su cuaderno de mediciones."
+			choice
+				"Buscare el carguero en la zona de espera."
+					accept
+				"Dejad el aviso en el muelle."
+					defer
+	npc assist
+		government "BSG Survey Target"
+		system Coldwell
+		personality derelict staying uninterested
+		ship "Free Berths Courier" "Cartografo de Coldwell"
+		on assist
+			dialog "Las ultimas medidas se repiten en dos columnas. En la segunda, la estrella local emite un espectro ligeramente desplazado. El cuaderno esta sujeto con una correa de salvamento."
+	on complete
+		payment 62000
+		dialog "La cooperativa envia un remolcador a la ultima posicion que marcaste. El cuaderno queda bajo custodia. Por ahora nadie sabe si la tripulacion media dos estrellas o si una de ellas cambio mientras miraban."
+
+mission "BSG ZK Silent Receiver"
+	name "El precio del silencio"
+	description "Transporta una copia aislada del registro de la crisis a Mercy Cooperative Dock."
+	landing
+	non-blocking
+	repeat
+	source "Coldwell Exchange"
+	destination "Mercy Cooperative Dock"
+	cargo "Copia aislada del registro" 1
+	to offer
+		has "bsg undertow defeated"
+		not "BSG ZK Silent Receiver: active"
+		not "BSG ZK Silent Receiver: done"
+	on offer
+		conversation
+			"Yria presenta dos solicitudes de custodia. El archivo civil quiere conservar los partes de evacuacion enteros. La cooperativa propone sellar las coordenadas y dejar una copia completa en el refugio."
+			choice
+				"Entrega una copia publica sin coordenadas. Que puedan buscar a su gente."
+					goto public
+				"Sella las copias completas para que las consulte el refugio."
+					goto sealed
+				"Que el deposito conserve las dos solicitudes."
+					defer
+			label public
+			action
+				set "bsg zhakor public roll"
+				clear "bsg zhakor sealed roll"
+			"Separan las coordenadas del resto de la copia y cierran el paquete de entrega."
+				accept
+			label sealed
+			action
+				set "bsg zhakor sealed roll"
+				clear "bsg zhakor public roll"
+			"La conservadora precinta la copia y te entrega la llave del refugio."
+				accept
+	on complete
+		payment 52000
+		dialog "El registro queda en el refugio. Los partes de reparacion siguen llegando por los canales de servicio."
+
+mission "BSG ZK Observer Inspection"
+	name "Una firma sin nombre"
+	description "Inspecciona el equipamiento de la sonda inerte de Coldwell desde tu nave y entrega la lectura en el Intercambio de Coldwell."
+	landing
+	non-blocking
+	repeat
+	source "Coldwell Exchange"
+	destination "Coldwell Exchange"
+	to offer
+		has "bsg zhakor breach confirmed"
+		has "flagship attribute: outfit scan power"
+		not "BSG ZK Observer Inspection: active"
+		not "BSG ZK Observer Inspection: done"
+		not "bsg undertow invasion active"
+		not "bsg undertow defeated"
+	on offer
+		conversation
+			"La cooperativa ha arrastrado un casco intacto fuera de la ruta de atraque. No hay luz en su esclusa. Piden una lectura exterior antes de dejar que un mecanico se acerque."
+			choice
+				"Pasare cerca con el escaner de equipos."
+					accept
+				"Que dejen la zona despejada."
+					defer
+	npc "scan outfits"
+		government "BSG Survey Target"
+		system Coldwell
+		personality derelict staying uninterested
+		ship "Undertow Leech" "Sonda inerte"
+		on "scan outfits"
+			dialog "El lector distingue una guia de salto y dos emisores con los condensadores agotados. La sonda almaceno la firma del transmisor minero. Su campo de alimentacion permanece a cero."
+	on complete
+		payment 69000
+		dialog "La cooperativa deja apagado su viejo transmisor. Las radios de corto alcance siguen sirviendo para hablar con los remolcadores."

@@ -1,0 +1,5 @@
+# Partidas y ramas
+
+Se conservan los IDs de evento, misión, gobierno, nave y outfit. Las misiones ya aceptadas son instancias serializadas y pueden conservar los textos y objetivos anteriores hasta que terminen. Una partida con el aviso ya programado conserva la fecha y recibe la definición nueva. Una partida que ya activó la invasión puede continuar XXII o sus sucesoras sin volver al principio. Las partidas que ya derrotaron al Ancla pueden acceder al registro civil. El parche no requiere borrar estados.
+
+El PR #13 seguía abierto cuando se creó la rama. Una combinación local de las dos ramas, sobre su base común, conserva el puente de Jano sin conflictos. En esa combinación el aviso exige la caída de Jano y se limita a habilitar la ruptura. En main estable, el desbloqueo sigue al final de frente. El ZIP contiene únicamente diferencias desde 5d07740. Para acumularlo con Jano, combina las ramas en Git y conserva el puente de ambas versiones, en especial data/changing_front.txt. No se eliminó ningún archivo.

@@ -1,0 +1,181 @@
+news "BSG ZK Vigil Echo"
+	location
+		planet "Vigil Listening Post"
+	to show
+		has "BSG Colonial Ghost 08: done"
+		not "BSG ZK Echo Survey: done"
+		not "bsg zhakor breach confirmed"
+		not "bsg undertow invasion active"
+		not "bsg undertow defeated"
+	name
+		word
+			"Tecnica de Vigil"
+	message
+		word
+			"Tenemos dos relojes listos y un hueco en el manifiesto de Silent Meridian. Si conoces una nave con dos asientos, pasa por mi puesto."
+
+news "BSG ZK Yria Cylinders"
+	location
+		planet "Unlit Archive Anchorage"
+	to show
+		has "BSG ZK Echo Survey: done"
+		not "BSG ZK Mute Worlds: done"
+		not "bsg undertow defeated"
+	name
+		word
+			"Yria, conservadora"
+	message
+		word
+			"Mis cilindros sobrevivieron al invierno dentro de un hueco sellado. Port Mercy tiene el unico lector que no requiere perforarlos."
+
+news "BSG ZK Ferrum Clocks"
+	location
+		planet "Ferrum Relay Anchorage"
+	to show
+		has "BSG Cylon Ghost 08: done"
+		not "BSG ZK Ferrum Audit: done"
+		not "bsg undertow invasion active"
+		not "bsg zhakor breach confirmed"
+		not "bsg undertow defeated"
+	name
+		word
+			"Custodia de Ferrum"
+	message
+		word
+			"Un mismo turno figura con dos relojes incompatibles. Nexus recoge copias de aquellas estaciones que puedan entregarlas sin conectarse."
+
+news "BSG ZK Coldwell Sounder"
+	location
+		planet "Coldwell Exchange"
+	to show
+		or
+			has "BSG ZK Ferrum Audit: done"
+			has "BSG ZK Mute Worlds: done"
+		not "BSG ZK Missing Sounder: done"
+		not "bsg undertow invasion active"
+		not "bsg undertow defeated"
+	name
+		word
+			"Practicaje de Coldwell"
+	message
+		word
+			"Volvio un buque de muestreo y la esclusa no responde. La cooperativa ha dejado el aviso de abordaje junto a las tablas de marea."
+
+news "BSG ZK Survey Capacity"
+	location
+		planet "Coldwell Exchange"
+	to show
+		has "bsg zhakor breach confirmed"
+		not "BSG ZK Observer Inspection: done"
+		not "bsg undertow invasion active"
+		not "bsg undertow defeated"
+	name
+		word
+			"Jefa de rescate"
+	message
+		word
+			"Dejamos el casco inerte fuera del atraque. Si tienes un lector de equipos, pasa por la oficina antes de que salga la brigada de inspeccion."
+
+news "BSG ZK Miners Assembled"
+	location
+		planet "Coldwell Exchange" "Mercy Cooperative Dock"
+	to show
+		has "event: BSG ZK Corridor Attack"
+		not "bsg undertow defeated"
+	name
+		word
+			"Cooperativa minera"
+	message
+		word
+			"Se perdio el anillo de mineral. Las cuadrillas que llegaron en barcazas pueden inscribirse en el Intercambio. El muelle cooperativo ha separado otra sala para quienes necesiten pasar la noche."
+
+news "BSG ZK Needle Restrictions"
+	location
+		planet "Needle Anchorage" "Needle Fuel Exchange"
+	to show
+		has "event: BSG ZK Corridor Attack"
+		not "bsg zhakor relief corridor"
+		not "bsg undertow defeated"
+	name
+		word
+			"Control de Needle"
+	message
+		word
+			"El surtidor mantiene combustible para retornos. Quienes necesiten reparar motores pueden buscar asistencia en Mercy Reach antes de cruzar."
+
+news "BSG ZK Colonial Beds"
+	location
+		planet "Mercy Cooperative Dock" "Caprica (BSG)"
+	to show
+		has "BSG ZK Colonial Evacuation: done"
+		not "bsg undertow defeated"
+	name
+		word
+			"Red civil de traslados"
+	message
+		word
+			"El manifiesto de Coldwell consta de seis fichas de traslado. Los familiares pueden cotejarlas con la enfermeria de Mercy a partir del segundo turno."
+
+news "BSG ZK Cylon Records"
+	location
+		planet "Nexus Logistics Ring" "Cylon Bastion"
+	to show
+		has "BSG ZK Cylon Separation: done"
+		not "bsg undertow defeated"
+	name
+		word
+			"Hoja de custodia"
+	message
+		word
+			"Las dos copias de Nexus se conservan en lectores distintos. Los operadores pueden anotar discrepancias antes de volver a incorporarse al turno."
+
+news "BSG ZK Perch Status"
+	location
+		planet "Port Mercy"
+	to show
+		has "bsg zhakor aperture open"
+		not "bsg undertow defeated"
+	name
+		word
+			"Operadores del Palimpsesto"
+	message
+		word
+			"La Baliza de regreso confirma combustible y una esclusa operativa. Las tripulaciones con una orden de cruce pueden reservar su ventana con el practicaje."
+
+news "BSG ZK Coldwell Repairs"
+	location
+		planet "Coldwell Exchange" "Coldwell Ore Siding"
+	to show
+		has "bsg zhakor rebuilding"
+	name
+		word
+			"Cooperativa minera"
+	message
+		word
+			"Las cuadrillas han abierto las esclusas del puerto de mineral. De momento hay capacidad para atender averias, pero las maquinas del taller siguen en lista de reposicion."
+
+news "BSG ZK Public Roll"
+	location
+		planet "Mercy Cooperative Dock"
+	to show
+		has "BSG ZK Silent Receiver: done"
+		has "bsg zhakor public roll"
+	name
+		word
+			"Mesa de reunificacion"
+	message
+		word
+			"El muelle ha publicado los nombres de los evacuados, sin direcciones de refugio. Las familias pueden solicitar los partes de traslado completos en la oficina privada."
+
+news "BSG ZK Sealed Roll"
+	location
+		planet "Mercy Cooperative Dock"
+	to show
+		has "BSG ZK Silent Receiver: done"
+		has "bsg zhakor sealed roll"
+	name
+		word
+			"Custodia del refugio"
+	message
+		word
+			"Las listas completas quedaron selladas en el refugio. Las consultas de familiares se tramitan en persona. Se conserva un registro privado de cada acceso."
