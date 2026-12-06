@@ -1798,7 +1798,7 @@
 	"on" "offer"
 		"conversation"
 			"scene" "scene/living_ports/scene_b31_undertow"
-			"Oren ha recibido una imagen del centro de vigilancia: una forma negra corta las estrellas donde antes habia una ruta. Nadie en la enfermeria la confunde con un rumor. Las noticias confirmadas de Undertow han llenado Port Mercy. Oren separa medicamentos por dosis y no por bandera. Necesitamos que las rutas sigan abiertas. No una explicacion elegante para cuando cierren."
+			"Oren ha recibido una imagen del centro de vigilancia: una forma negra corta las estrellas donde antes habia una ruta. Nadie en la enfermeria la confunde con un rumor. Las noticias confirmadas de los Zha'kor han llenado Port Mercy. Oren separa medicamentos por dosis y no por bandera. Necesitamos que las rutas sigan abiertas. No una explicacion elegante para cuando cierren."
 			"choice"
 				"Escuchar y ofrecer una observacion."
 					"goto" "support"

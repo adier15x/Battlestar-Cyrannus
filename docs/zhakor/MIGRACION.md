@@ -1,5 +1,7 @@
 # Partidas y ramas
 
-Se conservan los IDs de evento, misión, gobierno, nave y outfit. Las misiones ya aceptadas son instancias serializadas y pueden conservar los textos y objetivos anteriores hasta que terminen. Una partida con el aviso ya programado conserva la fecha y recibe la definición nueva. Una partida que ya activó la invasión puede continuar XXII o sus sucesoras sin volver al principio. Las partidas que ya derrotaron al Ancla pueden acceder al registro civil. El parche no requiere borrar estados.
+Se conservan los identificadores de eventos, misiones, gobiernos, naves y outfits. Las operaciones que ya estaban aceptadas son instancias serializadas y pueden conservar sus textos, objetivos y acciones hasta que terminen. Si el aviso ya estaba programado, conserva su fecha. Si la invasión ya empezó, la campaña puede continuar desde XXII. Si el Ancla ya cayó, se puede acceder al registro civil.
 
-El PR #13 seguía abierto cuando se creó la rama. Una combinación local de las dos ramas, sobre su base común, conserva el puente de Jano sin conflictos. En esa combinación el aviso exige la caída de Jano y se limita a habilitar la ruptura. En main estable, el desbloqueo sigue al final de frente. El ZIP contiene únicamente diferencias desde 5d07740. Para acumularlo con Jano, combina las ramas en Git y conserva el puente de ambas versiones, en especial data/changing_front.txt. No se eliminó ningún archivo.
+La rama de revisión incorpora `main` en `f986024`, incluida la rebelión de Jano. Los observadores pueden investigarse antes del final del frente. El aviso de las Tres Luces espera tanto al cierre del frente como a la caída de Jano.
+
+El ZIP contiene solo archivos nuevos y modificados desde `f986024`, con sus rutas originales. Se aplica sobre una instalación derivada de esa revisión. No hay archivos que eliminar. [PR #14](https://github.com/adier15x/Battlestar-Cyrannus/pull/14)

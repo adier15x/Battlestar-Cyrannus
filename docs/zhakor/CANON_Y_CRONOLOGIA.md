@@ -6,7 +6,7 @@ Las Doce Colonias sobrevivieron. Los dos mandos conservan flotas e infraestructu
 | --- | --- |
 | I · Silencio | Tras Ghost 08, Vigil y Ferrum encuentran relojes y referencias incompatibles. |
 | II · Vestigios | Unlit Archive y un carguero de Coldwell conservan muestras. Palimpsesto aporta precedentes de evacuación. |
-| III · Observación | Tras el aviso tardío, ambos mandos confirman la silueta de un casco. Una inspección opcional admite lectores DRADIS. |
+| III · Observación | Antes del final del frente, ambos mandos encuentran un casco sin identificar. Una inspección opcional admite lectores DRADIS. |
 | IV · Ruptura | El parte de Coldwell permite sondeos escasos. La misión XXII comprueba las llamadas repetidas y recupera una transcripción del nombre. |
 | V · Invasión | El rescate de XXII activa la ocupación de Coldwell Ore Siding y el bloqueo de Needle Crossing. |
 | VI · Supervivencia | Traslados civiles o registros cylon, escolta de enviados, alivio de Needle y abordaje en Blackglass. |

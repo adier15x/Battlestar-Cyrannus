@@ -1,6 +1,6 @@
 # Auditoría inicial de Undertow
 
-La base estable es 5d077404fea78a15398f2f9cdf9a3e5fe9d404ee en main, verificada por GitHub. The Janus Uprising seguía como PR #13 abierto. La rama estable ya tenía al Pacto de Jano, los arcos de Sagittaron y Red Silo, Palimpsesto y el final de Undertow. [PR #13](https://github.com/adier15x/Battlestar-Cyrannus/pull/13)
+La auditoría comparó la revisión inicial 5d07740 con la base estable f986024. La segunda ya integra The Janus Uprising, más los arcos de Sagittaron y Red Silo, Palimpsesto y el final de Undertow. [PR #13](https://github.com/adier15x/Battlestar-Cyrannus/pull/13)
 
 Undertow tenía un gobierno, seis modelos navales, dos armas exclusivas y una flota de incursión de tres variantes. Había seis misiones de preludio y doce del tramo principal contando las expediciones a la Bóveda. Ambas campañas usaban un arco paralelo.
 

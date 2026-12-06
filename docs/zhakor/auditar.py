@@ -92,6 +92,24 @@ def validate(data, vanilla, fresh, issues):
     if flags:
         issues.append(f"Faltan transiciones {flags}")
 
+    missions = {root.tokens[1]: root for root in extract(data, "mission")}
+    for side in ("Colonial", "Cylon"):
+        front = missions[f"BSG {side} Front 1"]
+        if not any(node.tokens == ("has", f"BSG {side} Undertow Prelude 3: done") for node in front.walk()):
+            issues.append(f"{side} perdió su requisito de preludio para el frente.")
+        for number in (1, 2):
+            prelude = missions[f"BSG {side} Undertow Prelude {number}"]
+            for node in prelude.walk():
+                if node.tokens in {
+                    ("has", "bsg undertow finale released"),
+                    ("has", "bsg zhakor breach confirmed"),
+                    ("has", "bsg undertow invasion active"),
+                    ("has", "bsg janus collapsed"),
+                }:
+                    issues.append(f"{side} Preludio {number} depende de un hito tardío: {node.tokens[1]}")
+                if node.tokens == ("government", "BSG The Undertow"):
+                    issues.append(f"{side} Preludio {number} identifica el contacto antes de XXII.")
+
     graph, placement = shape(data)
     for origin, destination in (("Coldwell Exchange", "Port Mercy"), ("Vigil Listening Post", "Silent Meridian Anchorage"),
                                 ("Nexus Logistics Ring", "Port Mercy"), ("Needle Anchorage", "Coldwell Exchange")):
@@ -150,7 +168,7 @@ def main():
                ("Needle Crossing", "Bloqueo, retiro, precio sanitario y taller cerrado", "Needle Anchorage operativo"),
                ("Mercy Reach", "Trafico de socorro, traslado y registro", "Acceso por Coldwell, Needle o Blackglass"),
                ("Palimpsest Vault", "Entrada al umbral tras calibrar el entramado", "Palimpsest Approach conserva su enlace"),
-               ("BSG ZK Second Sky", "Sondeo y cierre del acceso", "Portal reciproco, baliza con combustible")])
+               ("BSG ZK Second Sky", "Sondeo y cierre del acceso", "Portal reciproco hasta el cierre; salida de emergencia y baliza con combustible")])
     write_csv(out / "eventos.csv", ("id", "estados", "cambios"),
               [(root.tokens[1], " | ".join(" ".join(node.tokens) for node in root.children if node.key in {"set", "clear"}),
                 " | ".join(" ".join(node.tokens) for node in root.children if node.key in {"system", "planet", "wormhole"}))

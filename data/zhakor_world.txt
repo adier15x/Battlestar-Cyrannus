@@ -1,5 +1,15 @@
+government "BSG Unknown Sleeper"
+	"display name" "Contacto sin identificar"
+	color .50 .48 .59
+	"player reputation" -100
+	bribe 0
+	"attitude toward"
+		"BSG Colonial" -.04
+		"BSG Cylon" -.04
+		"BSG Free Berths" -.04
+
 fleet "BSG ZK Probes"
-	government "BSG The Undertow"
+	government "BSG Unknown Sleeper"
 	personality heroic staying
 	cargo 0
 	variant 3
@@ -101,7 +111,11 @@ planet "Baliza de regreso"
 planet "BSG ZK Aperture"
 	government "BSG Free Berths"
 	to know
-		has "bsg zhakor aperture open"
+		or
+			has "bsg zhakor aperture open"
+			and
+				has "event: BSG ZK Seal Aperture"
+				has "flagship system: BSG ZK Second Sky"
 	spaceport ""
 	wormhole "BSG ZK Aperture"
 

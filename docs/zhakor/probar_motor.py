@@ -52,8 +52,8 @@ def pause(label, period):
     return step(f"label {label}") + step("apply", f'"{count}" += 1') + step("branch "+label, f'"{count}" < {period}')
 
 
-def accept(identifier):
-    active = f"BSG ZK {identifier}: active"
+def accept(identifier, prefix="BSG ZK"):
+    active = f"{prefix} {identifier}: active"
     return (step("label click_accept") + key("Return") + step("apply", '"zk accept presses" += 1')
             + step("branch click_accept", '"zk accept presses" < 5', f'not "{active}"')
             + wait(active, "accepted", 120))
@@ -125,7 +125,42 @@ def cases():
     cylon_route = (route_out + pause("board_approach", 90) + command("board") + pause("onboard", 1100)
                    + key("Return") + key("d") + pause("board_depart", 30) + route_home)
     attack = ('BSG ZK Local Breach', 'BSG ZK Corridor Attack')
+    evacuation = fixture(
+        "sealed_return", "Palimpsest Vault", "Palimpsest Archive",
+        redock("Palimpsest Archive") + key("d") + traverse("BSG ZK Second Sky", "crossing")
+        + land("Baliza de regreso", "beacon")
+        + wait("event: BSG ZK Seal Aperture", "seal", 160) + key("d")
+        + step("navigate", '"travel destination" "BSG ZK Aperture"') + command("land")
+        + wait("flagship system: Palimpsest Vault", "evacuated", 2400)
+        + check('not "landing access: BSG ZK Aperture"'),
+        events=(*route, "BSG ZK Controlled Aperture"),
+        flags=('"reputation: BSG Archive Wardens" = 30',),
+    ) + """
+mission "A ZK test seal"
+	landing
+	invisible
+	non-blocking
+	source "Baliza de regreso"
+	to offer
+		has "zk native fixture"
+		has "bsg zhakor aperture open"
+	on offer
+		event "BSG ZK Seal Aperture" 0
+		fail
+"""
     return {
+        "sealed_return": evacuation,
+        **{
+            f"{side.casefold()}_prelude": fixture(
+                f"{side.casefold()}_prelude", "Mercy Reach", "Port Mercy",
+                accept(f"{side} Undertow Prelude 2", prefix="BSG") + check(*shut),
+                flags=(f'set "bsg start {side.casefold()}"',
+                       f'"reputation: BSG {side}" = 40',
+                       f'"reputation: BSG {other}" = -40',
+                       f'set "BSG {side} Undertow Prelude 1: done"'),
+            )
+            for side, other in (("Colonial", "Cylon"), ("Cylon", "Colonial"))
+        },
         "quiet": fixture("quiet", "Caprica (BSG)", "Caprica (BSG)",
                          check(*shut, 'not "BSG ZK Colonial Rupture: active"'), flags=colonial),
         "late_notice": fixture("late_notice", "Coldwell", "Coldwell Exchange",

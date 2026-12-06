@@ -18,7 +18,8 @@
 		"BSG The Undertow" "-.04"
 
 "ship" "Undertow Echo"
-	"display name" "Eco Zha'kor"
+	"display name" "Eco"
+	"plural" "Ecos"
 	"sprite" "ship/pug enfolta"
 		"scale" "1.310044"
 	"thumbnail" "thumbnail/pug enfolta"
