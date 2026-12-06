@@ -1,0 +1,8 @@
+# Limitaciones
+
+- Las pruebas se ejecutaron en Endless Sky 0.11.4 en Linux. Falta medir tiempos de cuadro, memoria y consumo de batería en Android. El número de aeronaves y los proyectiles nominales son indicadores estáticos, no mediciones de rendimiento.
+- El laboratorio separa cálculos de daño, alcance, recursos y bahías de los resultados de combate del motor. La duración de una batalla depende de dispersión, geometría, decisiones de la IA, posiciones iniciales, defensa antimisiles, daños, refuerzos y repliegue. Las pruebas dirigidas de combate no equivalen a una campaña jugada ni a una prueba con usuarios.
+- El código fuente del motor se consultó como referencia. Los propósitos de mando se implementan con equipo pasivo y control nativo de armas, no con habilidades activas nuevas. Un aumento de reparación de casco o escudos usa la misma IA, límites de energía y prioridades de hangares de Endless Sky.
+- El número exacto de combatientes simultáneos cambia con entradas de flota, combinaciones de eventos, escuadrones y guardados. El alcance de la revisión de carga móvil es comparar variantes declaradas y no aumentar los límites de bahías.
+- Un casco adquirido anteriormente conserva los atributos con que se guardó. La actualización de outfits sí afecta a los equipados en una partida anterior. Las condiciones de campañas, licencias y modelos existentes conservan sus claves. El migrador previo de EW02 se mantiene disponible para sus casos documentados. Esta actualización no edita partidas.
+- El estudio histórico distingue analogía funcional y correspondencia nominal. Los niveles, cifras de daño y modos de postura de los juegos de referencia no se han importado a Endless Sky.

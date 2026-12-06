@@ -28,7 +28,7 @@ MATCHES = (
     ("mando de linea", "Colonial Vanir", "Cylon Hel"),
     ("capitales", "Colonial Battlestar", "Cylon Basestar"),
     ("cruceros de misiles", "Colonial Janus", "Cylon Phobos"),
-    ("defensa de convoy", "Colonial Adamant", "Cylon Talon"),
+    ("escolta de convoy", "Colonial Adamant", "Cylon Banshee"),
 )
 # Fracciones de impactos constantes. No representan la precisión que logra la IA.
 PROFILES = (("maniobra", .40, 300, .65), ("intercambio", .72, 165, .35),
@@ -408,7 +408,7 @@ def output(base, final, out):
         old, new = table
         if isinstance(new, dict):
             new = new.values()
-        rows = new if name.startswith("inventario") else (
+        rows = new if name in ("inventario_naves", "inventario_equipamientos", "inventario_computadoras") else (
             {"fase": side, **row} for side, phase_rows in (("base", old), ("final", new)) for row in phase_rows)
         csv_write(out, f"{name}.csv", rows)
     old = {r["id"]: r for r in base[0]}
