@@ -7,6 +7,15 @@ from pathlib import Path
 from auditar import parse
 
 
+CAMPAIGN_ADDITIONS = {
+    "BSG Campaign Colonial Vigil Evacuation",
+    "BSG Campaign Cylon Broken Halo Recorder",
+    "BSG Campaign Joint Relief Crossing",
+    "BSG Campaign Forgewater Market Recovery",
+    "BSG Campaign Obsidian Market Recovery",
+}
+
+
 def keymap(nodes, kind):
     return {n.tokens[1]: n for n in nodes if n.key == kind and len(n.tokens) > 1}
 
@@ -19,16 +28,23 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--base", required=True, type=Path)
     cli.add_argument("--repo", default=Path.cwd(), type=Path)
+    cli.add_argument("--historical", action="store_true",
+                     help="Exige el contenido exacto de la entrega original de Campaign Evolution")
     args = cli.parse_args()
     before = list(parse(args.base, []))
     after = list(parse(args.repo, []))
     base_missions = keymap(before, "mission")
     missions = keymap(after, "mission")
     assert base_missions.keys() <= missions.keys()
-    assert len(missions.keys() - base_missions.keys()) == 5
+    additions = missions.keys() - base_missions.keys()
+    assert CAMPAIGN_ADDITIONS <= additions, CAMPAIGN_ADDITIONS - additions
     for kind in ("event", "news", "start", "ship", "outfit"):
         assert keymap(before, kind).keys() <= keymap(after, kind).keys(), kind
-    assert Counter(x.tokens for x in before if x.key == "ship") == Counter(x.tokens for x in after if x.key == "ship")
+    if args.historical:
+        assert additions == CAMPAIGN_ADDITIONS, additions - CAMPAIGN_ADDITIONS
+        before_ships = Counter(x.tokens for x in before if x.key == "ship")
+        after_ships = Counter(x.tokens for x in after if x.key == "ship")
+        assert before_ships == after_ships
 
     tylium = missions["BSG Tylium Cylon Interception"]
     assert contained(tylium, "deadline", "12", "0")

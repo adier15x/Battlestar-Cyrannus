@@ -117,7 +117,7 @@ def main():
         for path in (root / "images").rglob("*"):
             if path.suffix.lower() in {".png", ".jpeg", ".jpg", ".webp"}:
                 name = path.relative_to(root / "images").with_suffix("").as_posix()
-                name = re.sub(r"(?:@[12]x|@sw|[+~=\-]\d*)+$", "", name)
+                name = re.sub(r"(?:@[12]x|@sw|[+~^=\-]\d*)+$", "", name)
                 sprites.add(name)
 
     def issue(level, code, node, owner, details):

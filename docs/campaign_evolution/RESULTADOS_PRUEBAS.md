@@ -1,5 +1,11 @@
 # Resultados de pruebas
 
+## Regresiones acumulativas
+
+En la versión 1.2.16, `probar_motor.sh` comprueba también que el jugador pueda adquirir su primera nave y aceptar el informe de incorporación en el astillero de cualquiera de las dos facciones. La comparación acumulativa de `verificar.py` conserva las cinco altas concretas de Campaign Evolution y permite adiciones posteriores. Use `--historical` con el árbol de la entrega original para exigir el recuento y el inventario naval de esa entrega.
+
+## Entrega original
+
 Motor: Endless Sky AppImage oficial 0.11.4.0 en Linux. Datos y gráficos originales de una copia completa del repositorio en la revisión base. Las pruebas nativas se ejecutaron con perfiles limpios y sin tocar guardados reales.
 
 | Prueba | Tipo | Resultado |

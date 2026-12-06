@@ -1,5 +1,5 @@
 name "Battlestar Cyrannus"
-version "1.2.15"
+version "1.2.16"
 about "Las Colonias y los cylon gobiernan sus propios mundos. Entra en Peregrine o Mnemosyne y sigue la vida de sus pilotos desde la escuela de vuelo hasta el mando de una flota."
 about "Los turnos de los astilleros y las rutas civiles sostienen a los dos bandos. Lo que firmes en el puente tambien se recuerda en los puertos."
 about "Dos bandos. Una guerra. El destino esta en tus manos."

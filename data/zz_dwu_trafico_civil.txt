@@ -61,8 +61,8 @@ ship "BC DWU paquetero"
 	"description" "Recoge sacas de correo y pequenos envios en los puertos donde un carguero grande tardaria dias en llenar su bodega."
 
 ship "BC DWU transbordador"
-	"display name" "Transbordador de línea"
-	plural "Transbordadores de línea"
+	"display name" "Transbordador de linea"
+	plural "Transbordadores de linea"
 	sprite "ship/bc_dwu_transbordador"
 	thumbnail "thumbnail/bc_dwu_transbordador"
 	swizzle 0
@@ -96,8 +96,8 @@ ship "BC DWU transbordador"
 	"description" "Al cambio de turno los asientos del transbordador se llenan de operarios que viajan entre los astilleros y las colonias."
 
 ship "BC DWU taller"
-	"display name" "Taller orbital móvil"
-	plural "Talleres orbitales móviles"
+	"display name" "Taller orbital movil"
+	plural "Talleres orbitales moviles"
 	sprite "ship/bc_dwu_taller"
 	thumbnail "thumbnail/bc_dwu_taller"
 	swizzle 0
