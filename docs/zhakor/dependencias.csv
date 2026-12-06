@@ -106,9 +106,6 @@ BSG Colonial Undertow Prelude 2,offer,has,BSG Colonial Undertow Prelude 1: done,
 BSG Colonial Undertow Prelude 2,offer,not,BSG Colonial Undertow Prelude 2: active,False
 BSG Colonial Undertow Prelude 2,offer,not,BSG Colonial Undertow Prelude 2: done,False
 BSG Colonial Undertow Prelude 2,offer,not,bsg undertow defeated,False
-BSG Colonial Undertow Prelude 2,offer,has,bsg undertow finale released,False
-BSG Colonial Undertow Prelude 2,offer,has,bsg zhakor breach confirmed,True
-BSG Colonial Undertow Prelude 2,offer,has,bsg undertow invasion active,True
 BSG Cylon Undertow Prelude 1,offer,reputation: BSG Cylon,>= 0,False
 BSG Cylon Undertow Prelude 1,offer,has,BSG Cylon Archive Recovery: done,False
 BSG Cylon Undertow Prelude 1,offer,not,BSG Cylon Undertow Prelude 1: active,False
@@ -120,9 +117,6 @@ BSG Cylon Undertow Prelude 2,offer,has,BSG Cylon Undertow Prelude 1: done,False
 BSG Cylon Undertow Prelude 2,offer,not,BSG Cylon Undertow Prelude 2: active,False
 BSG Cylon Undertow Prelude 2,offer,not,BSG Cylon Undertow Prelude 2: done,False
 BSG Cylon Undertow Prelude 2,offer,not,bsg undertow defeated,False
-BSG Cylon Undertow Prelude 2,offer,has,bsg undertow finale released,False
-BSG Cylon Undertow Prelude 2,offer,has,bsg zhakor breach confirmed,True
-BSG Cylon Undertow Prelude 2,offer,has,bsg undertow invasion active,True
 BSG Colonial Undertow Prelude 3,offer,reputation: BSG Colonial,>= 0,False
 BSG Colonial Undertow Prelude 3,offer,has,BSG Colonial Undertow Prelude 2: done,False
 BSG Colonial Undertow Prelude 3,offer,not,BSG Colonial Undertow Prelude 3: active,False

@@ -5,13 +5,13 @@ event,BSG Colonial Lines Shift 3,data/changing_front.txt,292,undertow,310 314 31
 event,BSG Colonial Lines Shift 4,data/changing_front.txt,407,undertow,456 460 464 468 472 476 480 484 488 492 496 500 504 508 512 516
 event,BSG Colonial Lines Shift 5,data/changing_front.txt,639,undertow,642
 mission,BSG Colonial Changing Front 1,data/changing_front.txt,670,undertow,685
-event,BSG Cylon Lines Shift 1,data/changing_front.txt,1690,undertow,1721 1723 1724 1725 1728 1729 1730 1736 1740 1744 1748 1752 1756 1760 1764 1768 1772 1776 1780 1784 1788 1792 1796 1886 1887 1893 1894 1900 1901 1907 1908
-event,BSG Cylon Lines Shift 5,data/changing_front.txt,2069,undertow,2072
-mission,BSG Cylon Changing Front 1,data/changing_front.txt,2100,undertow,2115
-event,BSG Colonial Three Lights Distress,data/changing_front.txt,3120,undertow,3122 3123
-event,BSG Cylon Three Lights Distress,data/changing_front.txt,3125,undertow,3127 3128
-mission,BSG Colonial Three Lights Save Bridge,data/changing_front.txt,3130,undertow,3140 3141
-mission,BSG Cylon Three Lights Save Bridge,data/changing_front.txt,3148,undertow,3158 3159
+event,BSG Cylon Lines Shift 1,data/changing_front.txt,1688,undertow,1719 1721 1722 1723 1726 1727 1728 1734 1738 1742 1746 1750 1754 1758 1762 1766 1770 1774 1778 1782 1786 1790 1794 1884 1885 1891 1892 1898 1899 1905 1906
+event,BSG Cylon Lines Shift 5,data/changing_front.txt,2067,undertow,2070
+mission,BSG Cylon Changing Front 1,data/changing_front.txt,2098,undertow,2113
+event,BSG Colonial Three Lights Distress,data/changing_front.txt,3116,undertow,3118 3119
+event,BSG Cylon Three Lights Distress,data/changing_front.txt,3121,undertow,3123 3124
+mission,BSG Colonial Three Lights Save Bridge,data/changing_front.txt,3126,janus | undertow,3133 3137 3138
+mission,BSG Cylon Three Lights Save Bridge,data/changing_front.txt,3145,janus | undertow,3152 3156 3157
 mission,BSG Cylon 01 Reconnaissance,data/cylon_operations.txt,1,oraculo-12,25
 news,BSG Dispatch bef096fb0ee8 neutral,data/cyrannus_dispatch.txt,1,palimpsest,3
 news,BSG Dispatch bef096fb0ee8 victory,data/cyrannus_dispatch.txt,18,palimpsest,20
@@ -343,16 +343,16 @@ event,BSG08 Cylon Custodia Archive,data/jano_aftermath08.txt,318,jano,321
 mission,BSG08 Cylon Concordancia 1,data/jano_aftermath08.txt,323,jano,337
 mission,BSG08 Cylon Concordancia 2,data/jano_aftermath08.txt,373,jano,389 390 391 392 406 407 408 409
 event,BSG08 Cylon Concordancia Archive,data/jano_aftermath08.txt,445,jano,448
-mission,BSG Jano Colonial 01,data/jano_campaign06.txt,1,jano,1 2 30 31 35 36 48 49 78
-mission,BSG Jano Colonial 02,data/jano_campaign06.txt,80,jano,80 81 97 98 99 124
-mission,BSG Jano Colonial 03,data/jano_campaign06.txt,126,jano,126 127 138 143 146 147 148 173 174
+mission,BSG Jano Colonial 01,data/jano_campaign06.txt,1,jano,1 30 31 35 36 48 49
+mission,BSG Jano Colonial 02,data/jano_campaign06.txt,80,jano,80 97 98 99
+mission,BSG Jano Colonial 03,data/jano_campaign06.txt,126,jano,126 138 143 146 147 148 173 174
 mission,BSG Jano Colonial 04,data/jano_campaign06.txt,176,jano,176 177 178 190 193 210 211 214 215 216 228 229 252 256 258 259
 mission,BSG Jano Colonial 05,data/jano_campaign06.txt,261,jano,261 262 278 279 280 297 302 309 312 319 321
 mission,BSG Jano Colonial 06A,data/jano_campaign06.txt,323,jano,323 324 343 344 345 348 349 371 372 373 374
 mission,BSG Jano Colonial 06B,data/jano_campaign06.txt,376,jano,376 377 388 410 411 414 415 416 419 420 430 431 458 459 460 461
-mission,BSG Jano Cylon 01,data/jano_campaign06.txt,463,jano | oraculo-12,463 464 472 477 493 494 495 499 500 511 512 513 517 540 541
-mission,BSG Jano Cylon 02,data/jano_campaign06.txt,543,jano | oraculo-12,543 544 545 557 560 563 564 565 570 589 595
-mission,BSG Jano Cylon 03,data/jano_campaign06.txt,597,jano | oraculo-12,597 598 614 615 616 626 645 646
+mission,BSG Jano Cylon 01,data/jano_campaign06.txt,463,jano | oraculo-12,463 472 477 493 494 495 499 500 511 512 513 517 540 541
+mission,BSG Jano Cylon 02,data/jano_campaign06.txt,543,jano | oraculo-12,543 545 557 560 563 564 565 570 589
+mission,BSG Jano Cylon 03,data/jano_campaign06.txt,597,jano | oraculo-12,597 614 615 616 626 645 646
 mission,BSG Jano Cylon 04,data/jano_campaign06.txt,648,jano | oraculo-12,648 649 657 662 664 671 689 690 691 694 695 696 707 708 709 714 725 730 740 743 749 751 752
 mission,BSG Jano Cylon 05,data/jano_campaign06.txt,754,jano | oraculo-12,754 755 756 763 766 773 782 783 784 787 788 789 800 801 802 807 808 811 814 824 829 839 842 844 849 850 851
 mission,BSG Jano Cylon 06A,data/jano_campaign06.txt,853,jano,853 854 870 878 879 880 883 884 911 912 914
@@ -365,7 +365,7 @@ fleet,BSG Jano Independent Traffic,data/jano_campaign06.txt,1054,jano,1054
 event,BSG Jano Cylon Independent,data/jano_campaign06.txt,1060,jano,1060 1061 1065 1068 1069
 fleet,BSG Jano Common Traffic,data/jano_campaign06.txt,1075,jano,1075
 event,BSG Jano Cylon Common,data/jano_campaign06.txt,1081,jano,1081 1082 1085 1087
-government,BSG Jano Cell,data/jano_campaign06.txt,1095,jano,1095 1096
+government,BSG Jano Cell,data/jano_campaign06.txt,1095,jano,1095
 government,BSG Sagittaron Assembly,data/jano_campaign06.txt,1105,jano,1112
 government,BSG Red Silo Custody,data/jano_campaign06.txt,1115,jano,1122
 fleet,BSG Jano Colonial Standstill,data/jano_campaign06.txt,1125,jano,1125
@@ -374,14 +374,61 @@ fleet,BSG Jano Cylon Standstill,data/jano_campaign06.txt,1138,jano,1138
 event,BSG Jano Cylon Dispute,data/jano_campaign06.txt,1143,jano,1143 1147
 fleet,BSG Jano Assembly Services,data/jano_campaign06.txt,1149,jano,1149
 fleet,BSG Jano Custody Services,data/jano_campaign06.txt,1161,jano,1161
+mission,BSG JU Colonial Archive,data/janus_uprising_colonial.txt,1,janus,18 19 31
+mission,BSG JU Colonial Exposure,data/janus_uprising_colonial.txt,35,jano | janus,50 51 52 74
+mission,BSG JU Colonial Evacuation,data/janus_uprising_colonial.txt,78,jano | janus,94 112 113
+mission,BSG JU Colonial Recovery,data/janus_uprising_colonial.txt,115,janus,131 133
+mission,BSG JU Colonial Settlement,data/janus_uprising_colonial.txt,155,janus,173 205 210
+mission,BSG JU Colonial Rebuild,data/janus_uprising_colonial.txt,215,janus,231 232
+mission,BSG JU Cylon Archive,data/janus_uprising_cylon.txt,1,janus,19 20 32
+mission,BSG JU Cylon Exposure,data/janus_uprising_cylon.txt,36,jano | janus | oraculo-12,51 52 53 64 74
+mission,BSG JU Cylon Custody,data/janus_uprising_cylon.txt,78,janus,97
+mission,BSG JU Cylon Recovery,data/janus_uprising_cylon.txt,113,janus,129
+mission,BSG JU Cylon Settlement,data/janus_uprising_cylon.txt,153,janus,172 174 204 209
+mission,BSG JU Cylon Rebuild,data/janus_uprising_cylon.txt,214,janus,230 231
+news,BSG JU Colonial Brief,data/janus_uprising_news.txt,1,janus,7
+news,BSG JU Cylon Brief,data/janus_uprising_news.txt,15,janus,21
+news,BSG JU Sable Wages,data/janus_uprising_news.txt,29,janus,34 35
+news,BSG JU Cold Inventory,data/janus_uprising_news.txt,43,janus,48 49
+news,BSG JU Colonial Lead,data/janus_uprising_news.txt,57,jano | janus,63 64 65
+news,BSG JU Cylon Lead,data/janus_uprising_news.txt,73,jano | janus,79 80 81
+news,BSG JU Rebel Authority,data/janus_uprising_news.txt,89,janus,94 95
+news,BSG JU Rebel Shelter,data/janus_uprising_news.txt,103,janus,108 109
+news,BSG JU Rebel Valve,data/janus_uprising_news.txt,117,janus,122 123
+news,BSG JU Rebel Three Fronts,data/janus_uprising_news.txt,131,janus,136
+news,BSG JU Sable Supply,data/janus_uprising_news.txt,144,janus,149 150
+news,BSG JU Cold Supply,data/janus_uprising_news.txt,158,janus,163 164
+news,BSG JU Sable Recovery,data/janus_uprising_news.txt,172,janus,177 178
+news,BSG JU Cold Recovery,data/janus_uprising_news.txt,186,janus,191 192
+news,BSG JU Public Findings,data/janus_uprising_news.txt,200,janus,205 206
+news,BSG JU Protected Findings,data/janus_uprising_news.txt,214,janus,219 220
+news,BSG JU Sable Rebuilt,data/janus_uprising_news.txt,228,janus,233
+news,BSG JU Cold Rebuilt,data/janus_uprising_news.txt,241,janus,246
+mission,BSG JU Colonial Contracts,data/janus_uprising_side_stories.txt,1,janus,17 18 22 39
+mission,BSG JU Cylon Counterfeit,data/janus_uprising_side_stories.txt,43,janus,59 60 64 81
+mission,BSG JU Colonial Silence,data/janus_uprising_side_stories.txt,85,janus,101 112
+mission,BSG JU Cylon Silence,data/janus_uprising_side_stories.txt,116,janus,132 143
+government,BSG Janus Directorate,data/janus_uprising_world.txt,4,jano | janus,4 5
+fleet,BSG JU Sable Patrol,data/janus_uprising_world.txt,32,janus,33
+fleet,BSG JU Cold Patrol,data/janus_uprising_world.txt,42,janus,43
+fleet,BSG JU Reserve Squadron,data/janus_uprising_world.txt,52,janus,53
+fleet,BSG JU Joint Command,data/janus_uprising_world.txt,62,janus,63
+fleet,BSG JU Requisition Trains,data/janus_uprising_world.txt,72,janus,73
+event,BSG JU Public Uprising,data/janus_uprising_world.txt,114,janus,115 117 129 135 147
+event,BSG JU Sable Supply Cut,data/janus_uprising_world.txt,157,janus,158
+event,BSG JU Cold Supply Cut,data/janus_uprising_world.txt,163,janus,164
+event,BSG JU Sable Recovery,data/janus_uprising_world.txt,169,janus,170
+event,BSG JU Cold Recovery,data/janus_uprising_world.txt,193,janus,194
+event,BSG JU Collapse,data/janus_uprising_world.txt,215,janus,216 217
+event,BSG JU Sable Reconstruction,data/janus_uprising_world.txt,225,janus,226
+event,BSG JU Cold Reconstruction,data/janus_uprising_world.txt,232,janus,233
 planet,Lantern Anchorage,data/lantern_reach.txt,21,undertow,42
-ship,Undertow Eclipse,data/legendary_battle_ships.txt,173,undertow,173 202 203 204 205 206 207 209 216
+ship,Undertow Eclipse,data/legendary_battle_ships.txt,173,undertow | zha'kor,173 174 203 204 205 206 207 208 210 217
 news,BSG Port State mercy_emergency,data/living_ports_states.txt,121,undertow,126 127
-mission,B31 Chain archive 3,data/living_spaceports31_chains.txt,914,undertow,947 950
 mission,B31 Meet vigil,data/living_spaceports31_events.txt,587,anomali,600
-mission,B31 Reaction 3,data/living_spaceports31_events.txt,1787,undertow,1796 1799 1800
-mission,B31 Reaction 4,data/living_spaceports31_events.txt,1823,undertow,1832
-mission,B31 Reaction 7,data/living_spaceports31_events.txt,1931,undertow,1940
+mission,B31 Reaction 3,data/living_spaceports31_events.txt,1788,undertow,1797 1800 1801
+mission,B31 Reaction 4,data/living_spaceports31_events.txt,1824,undertow,1833
+mission,B31 Reaction 7,data/living_spaceports31_events.txt,1932,undertow,1941
 news,B31 Chain report archive,data/living_spaceports31_news.txt,323,undertow,334
 news,B31 Reaction report 3,data/living_spaceports31_news.txt,463,undertow,468 474
 news,B31 Reaction report 4,data/living_spaceports31_news.txt,477,undertow,482
@@ -484,34 +531,34 @@ outfitter,BSG Test All Equipment,data/test_start.txt,181,undertow,280 281
 mission,BSG Test Exercise Janus,data/test_start.txt,843,janus,843 844 845 853 861 867 870 884
 mission,BSG Test Exercise Fleet Colonial,data/test_start.txt,1107,janus,1132
 mission,BSG Test Exercise Fleet Cylon,data/test_start.txt,1175,janus,1216 1227
-government,BSG The Undertow,data/the_undertow.txt,1,undertow,1 2
+government,BSG The Undertow,data/the_undertow.txt,1,undertow | zha'kor,1 2
 government,BSG Joint Defense,data/the_undertow.txt,12,undertow,17
-ship,Undertow Echo,data/the_undertow.txt,19,undertow,19
-ship,Undertow Anchor,data/the_undertow.txt,60,undertow,60 112
-fleet,BSG Undertow Incursion,data/the_undertow.txt,120,undertow,120 121 125 127 128 130 131
-mission,BSG Colonial Undertow 22,data/the_undertow.txt,145,undertow,145 156 159 160 161 162 165 175 176 182 185 186
-mission,BSG Colonial Undertow 23,data/the_undertow.txt,203,undertow,203 205 213 215 216 217 221 222 258 261 262 263 288
-mission,BSG Colonial Undertow 24,data/the_undertow.txt,491,palimpsest | undertow,491 501 503 504 505 508 509 517 524 527 533 534
-mission,BSG Colonial Undertow 25,data/the_undertow.txt,540,palimpsest | undertow,540 541 542 548 550 553 554 558 575 580 582 585 593 600 607 608 610 611 612 613 622 630 631 632 633 831
-mission,BSG Cylon Undertow 22,data/the_undertow.txt,833,undertow,833 844 847 848 849 850 853 863 864 870 873 874
-mission,BSG Cylon Undertow 23,data/the_undertow.txt,891,undertow,891 893 901 903 904 905 909 910 946 949 950 951 976
-mission,BSG Cylon Undertow 24,data/the_undertow.txt,1179,palimpsest | undertow,1179 1189 1191 1192 1193 1196 1197 1205 1212 1215 1221 1222
-mission,BSG Cylon Undertow 25,data/the_undertow.txt,1228,palimpsest | undertow,1228 1229 1230 1236 1238 1241 1242 1246 1263 1268 1270 1273 1281 1288 1295 1296 1298 1299 1300 1301 1310 1318 1319 1320 1321 1519
-mission,BSG Colonial Vault Sortie 1,data/the_undertow.txt,1521,palimpsest | undertow,1522 1523 1529 1531 1532 1534 1537 1538 1550 1551 1553 1554 1568
-mission,BSG Colonial Vault Sortie 2,data/the_undertow.txt,1570,palimpsest | undertow,1571 1572 1578 1580 1581 1586 1587 1600 1605 1606 1608 1609 1610 1619 1629
-mission,BSG Cylon Vault Sortie 1,data/the_undertow.txt,1631,palimpsest | undertow,1632 1633 1639 1641 1642 1644 1647 1648 1660 1661 1663 1664 1678
-mission,BSG Cylon Vault Sortie 2,data/the_undertow.txt,1680,palimpsest | undertow,1681 1682 1688 1690 1691 1696 1697 1710 1715 1716 1718 1719 1720 1729 1739
-outfit,Undertow Siphon,data/undertow_prelude.txt,1,undertow,1
-outfit,Undertow Extraction Turret,data/undertow_prelude.txt,22,undertow,22
-ship,Undertow Leech,data/undertow_prelude.txt,44,undertow,44 69 70 72
-ship,Undertow Husk,data/undertow_prelude.txt,84,undertow,84 110 111 112 114 115
-ship,Undertow Maw,data/undertow_prelude.txt,128,undertow,128 156 157 158 159 160 161 163 164
-mission,BSG Colonial Undertow Prelude 1,data/undertow_prelude.txt,178,palimpsest | undertow,178 190 191 192 195 196
-mission,BSG Colonial Undertow Prelude 2,data/undertow_prelude.txt,220,palimpsest | undertow,220 231 232 233 234 237 246 249 253 256 259
-mission,BSG Cylon Undertow Prelude 1,data/undertow_prelude.txt,266,palimpsest | undertow,266 278 279 280 283 284
-mission,BSG Cylon Undertow Prelude 2,data/undertow_prelude.txt,308,palimpsest | undertow,308 319 320 321 322 325 334 337 341 344 347
-mission,BSG Colonial Undertow Prelude 3,data/undertow_prelude.txt,354,undertow,354 365 366 367 368 371 387 388 393 394 401 403 407 410 412
-mission,BSG Cylon Undertow Prelude 3,data/undertow_prelude.txt,427,undertow,427 438 439 440 441 444 460 461 466 467 474 476 480 483 485
+ship,Undertow Echo,data/the_undertow.txt,19,undertow | zha'kor,19 20
+ship,Undertow Anchor,data/the_undertow.txt,61,undertow | zha'kor,61 62 114
+fleet,BSG Undertow Incursion,data/the_undertow.txt,122,undertow,122 123 127 129 130 132 133
+mission,BSG Colonial Undertow 22,data/the_undertow.txt,147,undertow,147 158 161 162 163 164 167 177 178 184 187 188
+mission,BSG Colonial Undertow 23,data/the_undertow.txt,205,undertow | zha'kor,205 207 215 217 218 219 223 224 260 263 264 265 290
+mission,BSG Colonial Undertow 24,data/the_undertow.txt,493,palimpsest | undertow | zha'kor,493 503 505 506 507 510 511 519 526 529 535 536
+mission,BSG Colonial Undertow 25,data/the_undertow.txt,542,palimpsest | undertow | zha'kor,542 543 544 550 552 555 556 560 577 582 584 587 595 602 609 610 612 613 614 615 624 632 633 634 635 833
+mission,BSG Cylon Undertow 22,data/the_undertow.txt,835,undertow,835 846 849 850 851 852 855 865 866 872 875 876
+mission,BSG Cylon Undertow 23,data/the_undertow.txt,893,undertow | zha'kor,893 895 903 905 906 907 911 912 948 951 952 953 978
+mission,BSG Cylon Undertow 24,data/the_undertow.txt,1181,palimpsest | undertow | zha'kor,1181 1191 1193 1194 1195 1198 1199 1207 1214 1217 1223 1224
+mission,BSG Cylon Undertow 25,data/the_undertow.txt,1230,palimpsest | undertow | zha'kor,1230 1231 1232 1238 1240 1243 1244 1248 1265 1270 1272 1275 1283 1290 1297 1298 1300 1301 1302 1303 1312 1320 1321 1322 1323 1521
+mission,BSG Colonial Vault Sortie 1,data/the_undertow.txt,1523,palimpsest | undertow | zha'kor,1524 1525 1531 1533 1534 1536 1539 1540 1552 1553 1555 1556 1570
+mission,BSG Colonial Vault Sortie 2,data/the_undertow.txt,1572,palimpsest | undertow,1573 1574 1580 1582 1583 1588 1589 1602 1607 1608 1610 1611 1612 1621 1631
+mission,BSG Cylon Vault Sortie 1,data/the_undertow.txt,1633,palimpsest | undertow | zha'kor,1634 1635 1641 1643 1644 1646 1649 1650 1662 1663 1665 1666 1680
+mission,BSG Cylon Vault Sortie 2,data/the_undertow.txt,1682,palimpsest | undertow,1683 1684 1690 1692 1693 1698 1699 1712 1717 1718 1720 1721 1722 1731 1741
+outfit,Undertow Siphon,data/undertow_prelude.txt,1,undertow | zha'kor,1 2
+outfit,Undertow Extraction Turret,data/undertow_prelude.txt,23,undertow | zha'kor,23 24
+ship,Undertow Leech,data/undertow_prelude.txt,46,undertow | zha'kor,46 47 72 73 75
+ship,Undertow Husk,data/undertow_prelude.txt,87,undertow | zha'kor,87 88 114 115 116 118 119
+ship,Undertow Maw,data/undertow_prelude.txt,132,undertow | zha'kor,132 133 161 162 163 164 165 166 168 169
+mission,BSG Colonial Undertow Prelude 1,data/undertow_prelude.txt,183,janus | palimpsest | undertow,183 196 197 198 199 200 203 204
+mission,BSG Colonial Undertow Prelude 2,data/undertow_prelude.txt,228,palimpsest | undertow,228 239 240 241 242 245 254 257 261 264 267
+mission,BSG Cylon Undertow Prelude 1,data/undertow_prelude.txt,274,janus | palimpsest | undertow,274 287 288 289 290 291 294 295
+mission,BSG Cylon Undertow Prelude 2,data/undertow_prelude.txt,319,palimpsest | undertow,319 330 331 332 333 336 345 348 352 355 358
+mission,BSG Colonial Undertow Prelude 3,data/undertow_prelude.txt,365,undertow,365 376 377 378 379 382 398 399 404 405 412 414 418 421 423
+mission,BSG Cylon Undertow Prelude 3,data/undertow_prelude.txt,438,undertow,438 449 450 451 452 455 471 472 477 478 485 487 491 494 496
 mission,BSG Colonial Vault Nine Plans,data/vault_nine.txt,94,palimpsest,119 123
 mission,BSG Cylon Vault Nine Plans,data/vault_nine.txt,209,palimpsest,234 238
 planet,Wayfarer Anchorage,data/wayfarer_world.txt,9,undertow,39
