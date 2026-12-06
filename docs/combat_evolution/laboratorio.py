@@ -13,7 +13,7 @@ import sys
 
 EW = Path(__file__).resolve().parents[1] / "electronic_warfare/01_auditoria/herramientas"
 sys.path.insert(0, str(EW))
-from auditar import csv_read, csv_write, dumped, files, index, native_exports, num
+from auditar import csv_read, csv_write, dumped, files, index, num
 
 CAPACITIES = ("outfit space", "weapon capacity", "engine capacity", "gun ports", "turret mounts")
 MATCHES = (
@@ -31,12 +31,30 @@ MATCHES = (
     ("defensa de convoy", "Colonial Adamant", "Cylon Talon"),
 )
 # Fracciones de impactos constantes. No representan la precisión que logra la IA.
-PROFILES = (("maniobra", .40, 300, .65), ("intercambio", .72, 165, .35), ("distancia", .56, 600, .2))
+PROFILES = (("maniobra", .40, 300, .65), ("intercambio", .72, 165, .35),
+            ("distancia", .56, 600, .2), ("demanda alta", 1., 165, 1.))
 STATS = ("cost", "shields", "hull", "speed", "accel", "turn", "energy generation",
          "max energy usage", "idle/max heat", "max heat generation", "max heat dissipation")
 MODULES = "data/electronic_warfare02.txt:"
 CHANNEL = "bsg ew "
 CAPACITY = "bsg computer capacity"
+ALTERNATIVES = (
+    ("proteccion colonial", "Colonial Glaive", "Cylon Liche",
+     ("BSG Colonial Defensa Hermes", "BSG Colonial Direccion de Tiro Artemis"), ()),
+    ("generacion colonial", "Colonial Glaive", "Cylon Liche",
+     ("BSG Colonial Auxiliary Power Module",), ()),
+    ("reserva cylon", "Cylon Spectre", "Colonial Halberd",
+     ("BSG Cylon Recuperacion de Red", "BSG Cylon Reserva de Nodo"), ()),
+    ("control termico cylon", "Cylon Spectre", "Colonial Halberd",
+     ("BSG Cylon Recuperacion de Red", "BSG Cylon Gestor Termico"), ()),
+    ("reactor compacto de mando", "Colonial Glaive", "Cylon Liche", ("S3 Thermionic",), ("Fission Reactor",)),
+    ("reactor compacto auxiliar", "Colonial Glaive", "Cylon Liche",
+     ("S3 Thermionic", "BSG Colonial Auxiliary Power Module"), ("Fission Reactor",)),
+    ("reactor compacto con reserva", "Cylon Spectre", "Colonial Halberd",
+     ("S3 Thermionic", "BSG Cylon Reserva de Nodo"), ("Fission Reactor",)),
+    ("pulso frontal", "Colonial Rhino", "Cylon Marauder", ("BSG Colonial Proyector de Impulsos",),
+     ("Tornado Light Autocannon",)),
+)
 
 
 def read(path, key):
@@ -62,8 +80,9 @@ def export(repo, engine, resources, out):
 
 def family_role(row, native):
     family = row["familia"]
+    words = set(re.findall(r"[a-z]+", family.lower()))
     name = row["id"].lower()
-    if any(s in family.lower() for s in ("raptor", "heavy raider", "glaive", "spectre", "vanir", "hel")):
+    if words & {"raptor", "glaive", "spectre", "vanir", "hel"} or {"heavy", "raider"} <= words:
         return "mando y reconocimiento"
     if any(s in family.lower() for s in ("rhino", "marauder", "maul", "wraith", "jotunn", "jormung")):
         return "asalto"
@@ -124,7 +143,7 @@ def items(repo, resources, raw, ships):
         for child in node.children:
             if len(child.t) == 1:
                 sold[child.t[0]].add(node.t[1])
-    equipped = set(stock)
+    equipped = set(stock) | {name for _, _, _, additions, removals in ALTERNATIVES for name in additions + removals}
     rows = {}
     for name, item in sorted(outfits.items()):
         if not item.local and name not in equipped:
@@ -154,7 +173,7 @@ def items(repo, resources, raw, ships):
             "dispersion_grados": (item.weapon.get("inaccuracy") or [""])[0],
             "antimisil": (item.weapon.get("anti-missile") or [""])[0],
             "municion": (item.weapon.get("ammo") or [""])[0],
-            "unidades_municion_disparo": (item.weapon.get("ammo") or ["", "1"])[1:2][0] if len(item.weapon.get("ammo", [])) > 1 else 1,
+            "unidades_municion_disparo": (item.weapon.get("ammo", []) + [1, 1])[1],
             "atributos": dumped(a), "arma": dumped(item.weapon),
             "exportado_por_motor": name in native_items or bool(w),
         }
@@ -240,7 +259,6 @@ class Profile:
     active_energy: float = 0
     active_heat: float = 0
     shots: float = 0
-    disabled_dps: float = 0
     ion: float = 0
     scramble: float = 0
     disrupt: float = 0
@@ -286,10 +304,10 @@ def estimate(attacker, target, equipment, contact, distance, throttle):
     )
     reserve_deficit = passive_energy + profile.active_energy * contact - attacker["energy generation"]
     reserve_seconds = attacker["energia_reserva"] / reserve_deficit if reserve_deficit > 0 else math.inf
-    idle_heat = attacker["idle/max heat"] * attacker["max heat dissipation"]
-    thermal_output = idle_heat + profile.active_heat * contact + 60 * throttle * (
+    resting_heat = 60 * (attrs.get("heat generation", 0) - attrs.get("cooling", 0))
+    thermal_output = max(0, resting_heat + profile.active_heat * contact + 60 * throttle * (
         attrs.get("thrusting heat", 0) + attrs.get("turning heat", 0)
-    )
+    ))
     shell = float(target["shields"])
     structure = float(target["hull"])
     shield_dps = profile.shield_dps * contact
@@ -307,8 +325,30 @@ def estimate(attacker, target, equipment, contact, distance, throttle):
                 ion_indice_s=profile.ion * contact, interferencia_indice_s=profile.scramble * contact,
                 disrupcion_indice_s=profile.disrupt * contact, ralentizacion_indice_s=profile.slow * contact,
                 descarga_indice_s=profile.discharge * contact,
-                resolucion="por debajo de la regeneracion" if not math.isfinite(full_time) else
+                resolucion="fuera de alcance o sin municion" if profile.shots == 0 else
+                "por debajo de la regeneracion" if not math.isfinite(full_time) else
                 "excede la primera reserva" if full_time > budget else "estimacion en ventana")
+
+
+def refit(ship, installed, removed, equipment):
+    stock = Counter(json.loads(ship["equipo_efectivo"]))
+    attrs = Counter(json.loads(ship["atributos_efectivos"]))
+    cost = ship["cost"]
+    mass = ship["masa_cargada"]
+    for name, delta in [(r, -1) for r in removed] + [(r, 1) for r in installed]:
+        item = equipment[name]
+        stock[name] += delta
+        cost += delta * item["precio"]
+        mass += delta * item["masa"]
+        for key, value in json.loads(item["atributos"]).items():
+            attrs[key] += delta * value
+    limits = (*CAPACITIES, CAPACITY, *(k for k in attrs if k.startswith(CHANNEL)))
+    if min(stock.values()) < 0 or any(attrs[k] < -1e-6 for k in limits):
+        return None
+    return {**ship, "equipo_efectivo": dumped({k: v for k, v in stock.items() if v}),
+            "atributos_efectivos": dumped(dict(attrs)), "cost": cost, "energia_reserva": attrs["energy capacity"],
+            "energy generation": 60 * (attrs["solar collection"] + attrs["energy generation"]),
+            "max heat dissipation": 6 * attrs["heat dissipation"] * (mass + attrs["heat capacity"])}
 
 
 def scenarios(ship_rows, equipment):
@@ -320,18 +360,51 @@ def scenarios(ship_rows, equipment):
             for a, b in ((left, right), (right, left)):
                 yield {"escenario": label, "perfil": name, "atacante": a, "objetivo": b, "distancia_px": distance,
                        "fraccion_de_impactos": contact, "demanda_motor": throttle,
-                       **estimate(ships[a], ships[b], equipment, contact, distance, throttle)}
+                       "coste_atacante": ships[a]["cost"], **estimate(ships[a], ships[b], equipment, contact, distance, throttle)}
+    for label, a, b, installed, removed in ALTERNATIVES:
+        build = refit(ships[a], installed, removed, equipment)
+        for profile, contact, distance, throttle in PROFILES:
+            yield {"escenario": label, "perfil": profile, "atacante": a, "objetivo": b,
+                   "distancia_px": distance, "fraccion_de_impactos": contact, "demanda_motor": throttle,
+                   "equipamiento_alternativo": dumped(installed), "retirado": dumped(removed),
+                   **({"coste_atacante": build["cost"], **estimate(build, ships[b], equipment, contact, distance, throttle)}
+                      if build else {"resolucion": "montura, canal, capacidad o espacio insuficiente"})}
+
+
+def fleets(repo, ships):
+    ship_index = {s["id"]: s for s in ships}
+    for root in files(repo, True):
+        if root.t[0] != "fleet" or len(root.t) < 2:
+            continue
+        for variant in (n for n in root.children if n.t[0] == "variant"):
+            formation = {s.t[0]: int(num(s.t[1])) if len(s.t) > 1 else 1 for s in variant.children}
+            small_craft, bays = Counter(), Counter()
+            for name, count in formation.items():
+                profile = ship_index.get(name)
+                if profile:
+                    kind = profile["categoria"]
+                    if kind in ("Fighter", "Drone"):
+                        small_craft[kind] += count
+                    for bay, slots in json.loads(profile["baias_efectivas"]).items():
+                        bays[bay] += count * slots
+            yield {"flota": root.t[1], "origen": variant.site, "variante_peso": variant.t[1],
+                   "naves": sum(formation.values()), "casco_por_tipo": dumped(formation),
+                   "aeronaves": dumped(dict(small_craft)), "baias": dumped(dict(bays)),
+                   "aeronaves_sin_bahia_en_grupo": sum((small_craft - bays).values()),
+                   "referencias_externas": dumped(sorted(formation.keys() - ship_index.keys()))}
 
 
 def phase(repo, resources, raw):
     ships = list(inventory(raw))
     gear = items(repo, resources, raw, ships)
-    return ships, gear, list(computers(gear, ships)), list(dominance(ships, gear)), list(scenarios(ships, gear))
+    return (ships, gear, list(computers(gear, ships)), list(dominance(ships, gear)),
+            list(scenarios(ships, gear)), list(fleets(repo, ships)))
 
 
 def output(base, final, out):
     for name, table in zip(("inventario_naves", "inventario_equipamientos", "inventario_computadoras",
-                            "configuraciones_dominantes", "resultados_simulaciones"), zip(base, final), strict=True):
+                            "configuraciones_dominantes", "resultados_simulaciones", "inventario_flotas"),
+                           zip(base, final, strict=True), strict=True):
         old, new = table
         if isinstance(new, dict):
             new = new.values()
@@ -356,13 +429,36 @@ def output(base, final, out):
 
 
 def findings(result):
-    ships, gear, computers_, dominance_, scenarios_ = result
+    ships, gear, computers_, dominance_, scenarios_, fleet_rows = result
     invalid = [s["id"] for s in ships if any(v < -1e-6 for v in json.loads(s["espacio_libre"]).values())
                or s["capacidad_informatica_libre"] < 0 or any(v < 0 for v in json.loads(s["canales_libres"]).values())]
     return {"naves": len(ships), "verificadas": sum(s["estado"] == "Verificada" for s in ships),
             "afiliaciones": dict(Counter(s["faccion"] for s in ships)), "equipamientos": len(gear),
             "armas": sum(bool(a["arma"] != "{}") for a in gear.values()), "computadoras": len(computers_),
-            "configuraciones_invalidas": invalid, "dominancias": len(dominance_), "escenarios": len(scenarios_)}
+            "configuraciones_invalidas": invalid, "dominancias": len(dominance_), "escenarios": len(scenarios_),
+            "variantes_flota": len(fleet_rows), "flotas_con_variantes": len({r["flota"] for r in fleet_rows})}
+
+
+def verify(base, final):
+    old = {s["id"]: s for s in base[0]}
+    ships = {s["id"]: s for s in final[0]}
+    assert old.keys() == ships.keys(), "El conjunto de identificadores navales cambió."
+    assert set(base[1]) == set(final[1]), "El conjunto de identificadores de equipamiento cambió."
+    assert len(base[2]) == len(final[2]) == 16, "Falta una unidad de EW02."
+    assert not findings(final)["configuraciones_invalidas"], findings(final)["configuraciones_invalidas"]
+    for name, ship in ships.items():
+        original = old[name]
+        for key in ("baias_efectivas", "monturas_declaradas", "licencias"):
+            assert ship[key] == original[key], f"{name}: cambió {key}"
+        assert ship["idle/max heat"] < .85 or ship["idle/max heat"] <= original["idle/max heat"], name
+        if original["estado"] == "Verificada":
+            assert ship["estado"] == "Verificada", (name, ship["divergencia_nativa"])
+    starters = ("Colonial Viper", "Cylon Raider", "Colonial Raptor (Artillery)", "Cylon Heavy Raider (Artillery)")
+    assert all(ships[name]["cost"] <= 3_100_000 for name in starters), "Presupuesto inicial insuficiente."
+    for label, ship, _, added, removed in ALTERNATIVES:
+        assert refit(ships[ship], added, removed, final[1]), f"Configuración ilegal: {label}"
+    fleet_base = {row["flota"] for row in base[5]}
+    assert fleet_base == {row["flota"] for row in final[5]}, "Se eliminó una flota."
 
 
 def main():
@@ -374,6 +470,7 @@ def main():
     cli.add_argument("--work", type=Path, required=True)
     cli.add_argument("--out", type=Path, required=True)
     cli.add_argument("--reuse-exports", action="store_true")
+    cli.add_argument("--strict", action="store_true")
     args = cli.parse_args()
     os.environ.setdefault("ALSOFT_DRIVERS", "null")
     args.out.mkdir(exist_ok=True, parents=True)
@@ -386,6 +483,8 @@ def main():
         print(name, dumped(findings(state)), flush=True)
         states.append(state)
     output(*states, args.out)
+    if args.strict:
+        verify(*states)
 
 
 if __name__ == "__main__":
