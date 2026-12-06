@@ -1,0 +1,205 @@
+mission "BF Convoy Trace"
+	name "El convoy que nunca llego"
+	description "Aborda Cuarto Farol, un registrador a la deriva en Alecto Fields. Lleva la lectura a Kestrel Basin Anchorage."
+	landing
+	minor
+	repeat
+	source "Harvest Road Anchorage"
+	destination "Kestrel Basin Anchorage"
+	clearance
+	to offer
+		not "bsg start test"
+		has "bsg start colonial"
+		not "BF Convoy Trace: active"
+		not "BF Convoy Trace: done"
+	npc board save
+		government "BSG Wayfarer Lockdown"
+		system "Alecto Fields"
+		personality derelict staying
+		ship "Wayfarer Sealed Recorder" "Cuarto Farol"
+		on board
+			message
+				text "El registrador conserva un desvio autorizado. Kestrel Basin recibio la llamada original."
+	on offer
+		conversation
+			"Amalia Korr coteja las llegadas de tres cargueros. Al cuarto lo sustituyeron en la lista por una nave vacia. Su baliza de remolque sigue emitiendo en Alecto Fields. Busca el registrador Cuarto Farol y llevalo a Kestrel Basin."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 42000
+		dialog "El desvio salio de la clinica de Kestrel. El convoy uso sus alojamientos para evacuar una explotacion cuyo permiso caducaba esa noche. La medica conserva a tres tripulantes que pueden declarar."
+		log "Cyrannus - Frontera" "El convoy que nunca llego" "El desvio salio de la clinica de Kestrel. El convoy uso sus alojamientos para evacuar una explotacion cuyo permiso caducaba esa noche. La medica conserva a tres tripulantes que pueden declarar."
+
+mission "BF Convoy Witness"
+	name "Una plaza sin manifiesto"
+	description "Lleva a tres tripulantes desde Kestrel Basin hasta Amalia en Harvest Road."
+	landing
+	minor
+	repeat
+	source "Kestrel Basin Anchorage"
+	destination "Harvest Road Anchorage"
+	clearance
+	passengers 3
+	blocked "Deja tres literas libres para los testigos antes de volver con Amalia."
+	to offer
+		not "bsg start test"
+		has "bsg start colonial"
+		has "BF Convoy Trace: done"
+		not "BF Convoy Witness: active"
+		not "BF Convoy Witness: done"
+	on offer
+		conversation
+			"Los tres tripulantes esperan junto a las camillas vacias. Quieren declarar juntos en Harvest Road. Deja sus plazas libres y Amalia se encargara del informe."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 51000
+		conversation
+			"El muelle puede recuperar el convoy en el registro. Sus tripulantes quieren decidir que nombres quedan en el acta."
+			choice
+				"Publicar el desvio y proteger los nombres."
+					goto future1
+				"Publicar la lista con el permiso de los tres."
+					goto future2
+			label future1
+			action
+				set "bf convoy sealed"
+			"Las nominas quedan selladas. Los familiares pueden solicitar el parte en persona."
+				accept
+			label future2
+			action
+				set "bf convoy named"
+			"Las familias pueden consultar la lista. Los tres comparecen con Amalia cuando el concesionario objeta."
+				accept
+		log "Cyrannus - Frontera" "Una plaza sin manifiesto" "El muelle puede recuperar el convoy en el registro. Sus tripulantes quieren decidir que nombres quedan en el acta."
+
+mission "BF Echoes Survey"
+	name "Ecos de la Primera Guerra"
+	description "Aterriza en la antigua pista BSG Vigil Stone, en Vigil Narrows. Daria viajara contigo para comprobar las marcas del refugio."
+	landing
+	minor
+	repeat
+	source "Sable Mill Anchorage"
+	destination "BSG Vigil Stone"
+	clearance
+	passengers 1
+	to offer
+		not "bsg start test"
+		has "bsg start colonial"
+		not "BF Echoes Survey: active"
+		not "BF Echoes Survey: done"
+	on offer
+		conversation
+			"Daria Ren quiere medir tres cortes en la pista de Vigil. Su abuela llamaba a cada uno por una fecha diferente. Llevala contigo y ella decidira cuales corresponden a aterrizajes de emergencia."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 29000
+		dialog "Daria compara la distancia entre las marcas con el tamano de los trenes de carga de la epoca. Encuentra un turno entero borrado del registro y toma una copia del libro de mantenimiento."
+		log "Cyrannus - Frontera" "Ecos de la Primera Guerra" "Daria compara la distancia entre las marcas con el tamano de los trenes de carga de la epoca. Encuentra un turno entero borrado del registro y toma una copia del libro de mantenimiento."
+
+mission "BF Echoes Deposit"
+	name "El turno borrado"
+	description "Lleva el libro de mantenimiento a Silent Meridian para que los remolcadores cotejen sus fechas."
+	landing
+	minor
+	repeat
+	source "BSG Vigil Stone"
+	destination "Silent Meridian Anchorage"
+	clearance
+	cargo "libro de mantenimiento de Vigil" 1
+	to offer
+		not "bsg start test"
+		has "bsg start colonial"
+		has "BF Echoes Survey: done"
+		not "BF Echoes Deposit: active"
+		not "BF Echoes Deposit: done"
+	on offer
+		conversation
+			"El libro de Vigil nombra un convoy civil que el archivo militar da por perdido. Daria quiere cotejarlo con el horario que conservaban los remolcadores de Silent Meridian."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 48000
+		set "bf vigil plaque"
+		dialog "Los remolcadores verifican las fechas. La placa del muelle de Silent Meridian admite una segunda inscripcion. Daria propone incluir los nombres de las cuadrillas que guiaron los aterrizajes."
+		log "Cyrannus - Frontera" "El turno borrado" "Los remolcadores verifican las fechas. La placa del muelle de Silent Meridian admite una segunda inscripcion. Daria propone incluir los nombres de las cuadrillas que guiaron los aterrizajes."
+
+mission "BF Dawn Pressure"
+	name "Dos turnos de aire"
+	description "Busca al remolcador Umbral de Sal en Pelagos y aborda para auxiliarlo. Lleva a la ingeniera de Demeter contigo."
+	landing
+	minor
+	repeat
+	source "Demeter Reach Anchorage"
+	destination "Pelagos Anchorage"
+	clearance
+	passengers 1
+	to offer
+		not "bsg start test"
+		has "bsg start colonial"
+		not "BF Dawn Pressure: active"
+		not "BF Dawn Pressure: done"
+	npc assist save
+		system "Pelagos"
+		government "BSG Colonial"
+		personality derelict staying
+		ship "Colonial Freighter" "Umbral de Sal"
+		on assist
+			message
+				text "Umbral de Sal: El relevo ya puede recibir aire de los dos bancos. Gracias por mandar a alguien que conoce esta bomba."
+	on offer
+		conversation
+			"El relevo de Demeter perdio la bomba que mezcla su aire. Su remolcador sigue en Pelagos, mas alla de la ultima baliza. La ingeniera Nela puede puentear el banco averiado cuando consigas acercarla."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 53000
+		set "bf demeter pump bridge"
+		dialog "La ingeniera comprueba que ambos bancos conservan presion. El taller de Pelagos presta una bomba hasta que termine la siguiente guardia."
+		log "Cyrannus - Frontera" "Dos turnos de aire" "La ingeniera comprueba que ambos bancos conservan presion. El taller de Pelagos presta una bomba hasta que termine la siguiente guardia."
+
+mission "BF Dawn Return"
+	name "Un taller en garantia"
+	description "Lleva dos bancos de presion a Demeter para que Nela termine la reparacion."
+	landing
+	minor
+	repeat
+	source "Pelagos Anchorage"
+	destination "Demeter Reach Anchorage"
+	clearance
+	cargo "bancos de presion en garantia" 2
+	to offer
+		not "bsg start test"
+		has "bsg start colonial"
+		has "BF Dawn Pressure: done"
+		not "BF Dawn Return: active"
+		not "BF Dawn Return: done"
+	on offer
+		conversation
+			"El taller de Pelagos entrega dos bancos sin retirar el que mantiene abierto el refugio. Nela pide que los lleves a Demeter antes de que la cooperativa vuelva a usar el remolcador."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 37000
+		set "bf demeter pump repaired"
+		dialog "Demeter abre un banco para el turno de superficie y reserva el otro para prestar servicio a las naves de la ruta. Nela deja un asiento libre en la mesa de guardia para quien entregue el siguiente repuesto."
+		log "Cyrannus - Frontera" "Un taller en garantia" "Demeter abre un banco para el turno de superficie y reserva el otro para prestar servicio a las naves de la ruta. Nela deja un asiento libre en la mesa de guardia para quien entregue el siguiente repuesto."

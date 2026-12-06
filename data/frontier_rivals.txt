@@ -1,0 +1,339 @@
+# Persecuciones opcionales. Los hitos persistentes se escriben al concluir cada etapa.
+
+government "BF Casa Varda"
+	"display name" "Casa Varda"
+	"player reputation" "-20"
+
+mission "BF Tauron Origin"
+	name "La deuda de Tauron"
+	description "Leda Quill trae el vale de un cargamento de filtros. La Casa Varda avalo el flete; ahora reclama tanto los filtros como las deudas de las familias que los iban a usar. Lleva una copia del vale a la cooperativa de Pelagos."
+	landing
+	minor
+	repeat
+	source "Tauron Ore Exchange"
+	destination "Pelagos Anchorage"
+	clearance
+	cargo "copia del vale de los filtros" 2
+	to offer
+		has "bsg start colonial"
+		has "BSG32 Colonial Flight 6: done"
+		not "bsg start test"
+		not "bsg32 sortie active"
+		not "BF Tauron Origin: active"
+		not "BF Tauron Origin: done"
+	on offer
+		conversation
+			"Leda Quill trae el vale de un cargamento de filtros. La Casa Varda avalo el flete; ahora reclama tanto los filtros como las deudas de las familias que los iban a usar. Lleva una copia del vale a la cooperativa de Pelagos."
+			choice
+				"Llevare los documentos."
+					accept
+				"Volvere despues."
+					defer
+	on complete
+		payment 34000
+		conversation
+			"El vale tiene dos firmas. Una de ellas se repite en facturas de colonos que nunca vieron un filtro. Leda propone una garantia privada o llevar los libros ante un arbitro. Ivo Varda ha anunciado que perseguira a quien lleve los libros."
+			choice
+				"Aceptar la garantia de Leda y entregar los filtros por la cooperativa."
+					goto pacto
+				"Entregar los libros al arbitro aun con la amenaza de Ivo."
+					goto disputa
+			label pacto
+			action
+				set "bf tauron closed"
+			"La cooperativa pone un fondo de garantia y los Varda conservan su ruta. Las familias reciben los filtros sin perder sus herramientas."
+				accept
+			label disputa
+			action
+				set "bf tauron pursued"
+				"bf tauron next" = "days since epoch" + 3
+			"Leda pone su firma junto a la tuya. La Casa Varda recibe aviso de la audiencia y el libro sale del muelle bajo custodia."
+				accept
+
+mission "BF Tauron Pursuit"
+	name "Una firma en la radio"
+	description "Rompe el contacto y aterriza en Tauron Ore Exchange. Puedes salir del sistema sin destruir al perseguidor."
+	entering
+	non-blocking
+	source
+		system "Harvest Road" "Pelagos"
+	destination "Tauron Ore Exchange"
+	clearance
+	to offer
+		has "bsg start colonial"
+		has "bf tauron pursued"
+		not "bf tauron closed"
+		not "bsg32 sortie active"
+		not "bsg wing colonial deployed"
+		"days since epoch" >= "bf tauron next"
+	on accept
+		message
+			text "Ivo Varda: Todavia puedes dejar esos libros. Yo no voy a cobrarle a Leda lo que firmaste tu."
+	npc evade
+		government "BF Casa Varda"
+		personality staying heroic nemesis
+		ship "Colonial Viper" "Ivo Varda"
+		on kill
+			set "bf tauron first lost"
+	on abort
+		set "bf tauron closed"
+		message
+			text "Has retirado tu participacion. La disputa pasa a manos de los mediadores."
+	on fail
+		set "bf tauron closed"
+	on complete
+		payment 22000
+		"bf tauron next" = "days since epoch" + 5
+		dialog "El testigo pone el parte de vuelo a buen recaudo. Tardara cinco dias en conseguir una nueva cita."
+
+mission "BF Tauron Renewal"
+	name "La cuenta de Salma"
+	description "Rompe el contacto y aterriza en Sable Mill Anchorage. Puedes salir del sistema sin destruir al perseguidor."
+	entering
+	non-blocking
+	source
+		system "Alecto Fields" "Tylium Steps"
+	destination "Sable Mill Anchorage"
+	clearance
+	to offer
+		has "bsg start colonial"
+		has "bf tauron pursued"
+		not "bf tauron closed"
+		not "bsg32 sortie active"
+		not "bsg wing colonial deployed"
+		"days since epoch" >= "bf tauron next"
+		has "BF Tauron Pursuit: done"
+	on accept
+		message
+			text "La Casa Varda transmite el acta de una segunda reclamacion. Leda ha reservado un atraque en Sable Mill mientras duren las amenazas."
+	npc evade
+		government "BF Casa Varda"
+		personality staying heroic nemesis
+		ship "Colonial Raptor" "Ivo Varda"
+		to spawn
+			not "bf tauron first lost"
+		on encounter
+			message
+				text "Ivo Varda: El libro era nuestra garantia. Salma tiene los papeles de los trabajadores. Ella no quiere que los perdamos tambien."
+	npc evade
+		government "BF Casa Varda"
+		personality staying heroic nemesis
+		ship "Colonial Raptor" "Salma Varda"
+		to spawn
+			has "bf tauron first lost"
+		on encounter
+			message
+				text "Salma Varda: Mi hermano perdio la nave por este libro. Estoy aqui para cumplir una deuda con quienes volaban con el."
+	on abort
+		set "bf tauron closed"
+		message
+			text "Has retirado tu participacion. La disputa pasa a manos de los mediadores."
+	on fail
+		set "bf tauron closed"
+	on complete
+		payment 22000
+		dialog "El testigo conserva la orden de persecucion. El mediador te espera en este mismo muelle."
+
+mission "BF Tauron Settlement"
+	name "El cierre de la cuenta"
+	landing
+	minor
+	repeat
+	source "Sable Mill Anchorage"
+	to offer
+		has "BF Tauron Renewal: done"
+		not "bf tauron closed"
+		not "BF Tauron Settlement: active"
+	on offer
+		conversation
+			"Salma trae los certificados de los estibadores. Si se presentan con los vales falsos, podra cobrarles a sus propios mayoristas. Leda puede negociar un cierre reservado o depositar las facturas bajo acta publica."
+			choice
+				"Cerrar el reclamo con una garantia cooperativa."
+					goto acuerdo
+				"Depositar las facturas con los nombres de los mayoristas."
+					goto acta
+				"Volvere para firmar."
+					defer
+			label acuerdo
+			action
+				set "bf tauron settlement"
+			"Salma firma que la cooperativa recibe el contrato de filtros. Las familias conservan el suministro con el que contaban."
+				decline
+			label acta
+			action
+				set "bf tauron public"
+			"El arbitro libera los manifiestos. Los muelles saben a quien reclamar; la Casa retira sus naves para defender las cuentas en tierra."
+				decline
+	on decline
+		set "bf tauron closed"
+		payment 62000
+		log "Cyrannus - Frontera" "La deuda de Tauron" "La orden de persecucion ha sido retirada tras la firma del acuerdo."
+
+government "BF Custodia de Eco"
+	"display name" "Custodia de Eco"
+	"player reputation" "-20"
+
+mission "BF Echo Origin"
+	name "El cazador de ecos"
+	description "Orison te confia tres depositos de memoria en soportes aislados. Tiene la conformidad de las tres unidades para llevarlos a Murmur Shelf. La Custodia sostiene que su firma colectiva basta para llevarse los originales."
+	landing
+	minor
+	repeat
+	source "Cold Crucible Anchorage"
+	destination "Murmur Shelf Anchorage"
+	clearance
+	cargo "depositos de memoria aislados" 2
+	to offer
+		has "bsg start cylon"
+		has "BSG32 Cylon Flight 6: done"
+		not "bsg start test"
+		not "bsg32 sortie active"
+		not "BF Echo Origin: active"
+		not "BF Echo Origin: done"
+	on offer
+		conversation
+			"Orison te confia tres depositos de memoria en soportes aislados. Tiene la conformidad de las tres unidades para llevarlos a Murmur Shelf. La Custodia sostiene que su firma colectiva basta para llevarse los originales."
+			choice
+				"Llevare los documentos."
+					accept
+				"Volvere despues."
+					defer
+	on complete
+		payment 34000
+		conversation
+			"Dos unidades quieren cotejo y una quiere guardar su copia fuera de la red. Cifra-9 acepta una restitucion solo si las tres memorias vuelven juntas. Orison puede cerrar la disputa con un sello comun o presentar las tres firmas por separado."
+			choice
+				"Usar un sello comun con la supervision de Orison."
+					goto pacto
+				"Registrar las tres firmas y sacar las memorias de la Custodia."
+					goto disputa
+			label pacto
+			action
+				set "bf eco closed"
+			"Las tres unidades eligen un custodio revocable. Orison deja abierta una copia de los recibos para comprobar cada traslado."
+				accept
+			label disputa
+			action
+				set "bf eco pursued"
+				"bf eco next" = "days since epoch" + 3
+			"Orison activa el registro separado. Cifra-9 clasifica la copia de vuelo como material sustraido y anuncia que intentara recuperarla."
+				accept
+
+mission "BF Echo Pursuit"
+	name "La orden de devolucion"
+	description "Rompe el contacto y aterriza en Murmur Shelf Anchorage. Puedes salir del sistema sin destruir al perseguidor."
+	entering
+	non-blocking
+	source
+		system "Cold Crucible" "Red Silo"
+	destination "Murmur Shelf Anchorage"
+	clearance
+	to offer
+		has "bsg start cylon"
+		has "bf eco pursued"
+		not "bf eco closed"
+		not "bsg32 sortie active"
+		not "bsg wing cylon deployed"
+		"days since epoch" >= "bf eco next"
+	on accept
+		message
+			text "Cifra-9: Orden de devolucion. La firma de una unidad no transfiere un registro que contiene a tres."
+	npc evade
+		government "BF Custodia de Eco"
+		personality staying heroic nemesis
+		ship "Cylon Raider" "Cifra-9"
+		on kill
+			set "bf eco first lost"
+	on abort
+		set "bf eco closed"
+		message
+			text "Has retirado tu participacion. La disputa pasa a manos de los mediadores."
+	on fail
+		set "bf eco closed"
+	on complete
+		payment 22000
+		"bf eco next" = "days since epoch" + 5
+		dialog "El testigo pone el parte de vuelo a buen recaudo. Tardara cinco dias en conseguir una nueva cita."
+
+mission "BF Echo Renewal"
+	name "La segunda firma"
+	description "Rompe el contacto y aterriza en Obsidian Works Anchorage. Puedes salir del sistema sin destruir al perseguidor."
+	entering
+	non-blocking
+	source
+		system "Ash Refinery" "Broken Halo"
+	destination "Obsidian Works Anchorage"
+	clearance
+	to offer
+		has "bsg start cylon"
+		has "bf eco pursued"
+		not "bf eco closed"
+		not "bsg32 sortie active"
+		not "bsg wing cylon deployed"
+		"days since epoch" >= "bf eco next"
+		has "BF Echo Pursuit: done"
+	on accept
+		message
+			text "Llega una segunda orden de restitucion. Orison pide que aterrices en Obsidian para que los depositarios puedan responder por si mismos."
+	npc evade
+		government "BF Custodia de Eco"
+		personality staying heroic nemesis
+		ship "Cylon Heavy Raider" "Cifra-9"
+		to spawn
+			not "bf eco first lost"
+		on encounter
+			message
+				text "Cifra-9: La tercera firma sigue discrepando. Abro un canal limitado a esa unidad. Quiero oir su respuesta antes de ejecutar la orden."
+	npc evade
+		government "BF Custodia de Eco"
+		personality staying heroic nemesis
+		ship "Cylon Heavy Raider" "Margen-3"
+		to spawn
+			has "bf eco first lost"
+		on encounter
+			message
+				text "Margen-3: Cifra-9 ya no dirige la recuperacion. He recibido sus atribuciones, pero falta la grabacion de su ultima orden."
+	on abort
+		set "bf eco closed"
+		message
+			text "Has retirado tu participacion. La disputa pasa a manos de los mediadores."
+	on fail
+		set "bf eco closed"
+	on complete
+		payment 22000
+		dialog "El testigo conserva la orden de persecucion. El mediador te espera en este mismo muelle."
+
+mission "BF Echo Settlement"
+	name "Derecho de custodia"
+	landing
+	minor
+	repeat
+	source "Obsidian Works Anchorage"
+	to offer
+		has "BF Echo Renewal: done"
+		not "bf eco closed"
+		not "BF Echo Settlement: active"
+	on offer
+		conversation
+			"Orison presenta el registro de consentimiento. Las tres firmas coinciden en revocar la recuperacion. Puedes permitir una auditoria de los cotejos o pedir que las copias queden bajo custodia local."
+			choice
+				"Abrir el indice de cotejos y preservar los depositos sellados."
+					goto acuerdo
+				"Devolver cada copia a su unidad y revocar el acceso del colectivo."
+					goto acta
+				"Volvere para firmar."
+					defer
+			label acuerdo
+			action
+				set "bf eco settlement"
+			"El foro puede verificar los cotejos por su indice. Margen-3 archiva la ultima orden y deja las memorias selladas."
+				decline
+			label acta
+			action
+				set "bf eco public"
+			"La custodia local recibe las tres copias. Los depositarios controlaran cada transferencia futura y la recuperacion se da por terminada."
+				decline
+	on decline
+		set "bf eco closed"
+		payment 62000
+		log "Cyrannus - Frontera" "El cazador de ecos" "La orden de persecucion ha sido retirada tras la firma del acuerdo."
