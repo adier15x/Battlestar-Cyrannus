@@ -1329,6 +1329,7 @@
 	"invisible"
 
 "mission" "B31 Secret 0"
+	"landing"
 	"name" "Una coordenada sin propietario"
 	"source" "Blackglass Relay"
 	"minor"

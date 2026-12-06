@@ -1,12 +1,14 @@
 NOTA DE ACTUALIZACION 36
 La seleccion actual combina AGFFA master y Mega Freight para las clases
 Deadlock. Los avisos siguientes conservan su procedencia historica.
-Consulta LICENCIAS_VISUALES_36 y LEEME_PRIMERO del ultimo parche.
+Los documentos originales LICENCIAS_VISUALES_36 y LEEME_PRIMERO no se
+conservan en este repositorio. Falta confirmar la procedencia por archivo.
 
 NOTA DE ACTUALIZACION VISUAL 35
 Las ocho clases Deadlock usan ahora sprites de Mega Freight y DAIS.
 Esta nota conserva la procedencia historica de las imagenes anteriores.
-Las atribuciones vigentes estan en LICENCIAS_VISUALES_35/PROCEDENCIA.txt.
+La relacion historica LICENCIAS_VISUALES_35/PROCEDENCIA.txt tampoco se
+conserva aqui.
 
 DEADLOCK VISUAL REFERENCES AND RECONSTRUCTIONS
 

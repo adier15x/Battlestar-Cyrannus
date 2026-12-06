@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Ejecuta el analizador y las dos pruebas de inicio en perfiles temporales.
+# Ejecuta el analizador y prueba ambas compras iniciales en perfiles temporales.
 set -euo pipefail
 
 if [ "$#" -ne 2 ]; then
@@ -27,6 +27,15 @@ for faction in colonial cylon; do
   mkdir -p -- "$config/plugins/CyrannusTests/data"
   ln -s -- "$repo" "$config/plugins/Battlestar-Cyrannus"
   cp -- "$docs/pruebas_inicio.txt" "$config/plugins/CyrannusTests/data/"
-  timeout 90 "$engine" --resources "$resources" --config "$config" --test "Cyrannus new $faction" | tee "$temp/$faction.log"
+  {
+    printf '"window size" 0 0\nfullscreen 1\nzoom 100\n'
+    sed -n 's/^help "\(.*\)"$/"help: \1" 1/p' "$resources/data/_ui/help.txt"
+  } > "$config/preferences.txt"
+  # El astillero necesita dibujar la lista para que la selección por teclado funcione.
+  if ! timeout 120 "$engine" --resources "$resources" --config "$config" --debug \
+      --test "Cyrannus new $faction" > "$temp/$faction.log" 2>&1; then
+    tail -n 30 "$temp/$faction.log" >&2
+    exit 1
+  fi
   grep -Fx "CYRANNUS_START_OK_$faction" "$temp/$faction.log"
 done

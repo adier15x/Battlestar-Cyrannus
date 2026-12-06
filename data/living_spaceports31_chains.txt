@@ -912,6 +912,7 @@
 	"repeat"
 
 "mission" "B31 Chain archive 3"
+	"landing"
 	"name" "El mapa que admite dudas 3/3"
 	"description" "Entrega a Ada el informe con sus dos hipotesis. El hallazgo permite interpretar los instrumentos antiguos y comparar las cartas de navegacion. La expedicion necesita un mapa honesto antes de decidir el siguiente salto. Destino de informe: Silent Meridian Anchorage. Recompensa: 100000 creditos."
 	"source" "Blackglass Relay"
@@ -944,8 +945,8 @@
 		"payment" "100000"
 		"conversation"
 			"scene" "scene/living_ports/scene_b31_derelict"
-			"Ada dibuja dos rutas con trazos distintos. Una corresponde a datos comprobados. La otra a una interpretacion pendiente. La nueva carta no regala una nave ni adelanta Undertow. Te deja una promesa mas pequena: la proxima expedicion sabra por que eligio su rumbo."
+			"Ada dibuja dos rutas con trazos distintos. Una corresponde a datos comprobados. La otra a una interpretacion pendiente. La proxima expedicion podra elegir su rumbo sabiendo que lecturas tiene por confirmar."
 		"message"
 			"text" "Contrato completado. Recompensa recibida: <payment> creditos."
-		"log" "Cyrannus - Vida civil" "El mapa que admite dudas" "Ada dibuja dos rutas con trazos distintos. Una corresponde a datos comprobados. La otra a una interpretacion pendiente. La nueva carta no regala una nave ni adelanta Undertow. Te deja una promesa mas pequena: la proxima expedicion sabra por que eligio su rumbo."
+		"log" "Cyrannus - Vida civil" "El mapa que admite dudas" "Ada dibuja dos rutas con trazos distintos. Una corresponde a datos comprobados. La otra a una interpretacion pendiente. La proxima expedicion podra elegir su rumbo sabiendo que lecturas tiene por confirmar."
 	"repeat"

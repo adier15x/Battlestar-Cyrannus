@@ -15,6 +15,33 @@ test "Cyrannus new colonial"
 			"bsg start colonial" == 1
 			credits == 3100000
 			"scheduled event: BSG Evolution Forgewater Shortage" > 0
+			"total ships (all)" == 0
+		input
+			key a
+		input
+			key Tab
+		input
+			key b
+		input
+			key Return
+		input
+			key Return
+		input
+			key Right
+		input
+			key b
+		input
+			key Return
+		assert
+			"total ships (all)" == 1
+			credits < 3100000
+		input
+			key Return
+		input
+			key Return
+		assert
+			"BSG33 Colonial Initial Report: offered" == 1
+			"BSG33 Colonial Initial Report: active" == 1
 		debug "CYRANNUS_START_OK_colonial"
 
 test "Cyrannus new cylon"
@@ -32,4 +59,31 @@ test "Cyrannus new cylon"
 			"bsg start cylon" == 1
 			credits == 3100000
 			"scheduled event: BSG Evolution Forgewater Shortage" > 0
+			"total ships (all)" == 0
+		input
+			key a
+		input
+			key Tab
+		input
+			key b
+		input
+			key Return
+		input
+			key Return
+		input
+			key Right
+		input
+			key b
+		input
+			key Return
+		assert
+			"total ships (all)" == 1
+			credits < 3100000
+		input
+			key Return
+		input
+			key Return
+		assert
+			"BSG33 Cylon Initial Report: offered" == 1
+			"BSG33 Cylon Initial Report: active" == 1
 		debug "CYRANNUS_START_OK_cylon"
