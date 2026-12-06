@@ -26,7 +26,7 @@
 	"description" "Torreta doble de escolta cylon."
 
 outfit "BC col Mining Laser Turret"
-	"display name" "Láser minero colonial"
+	"display name" "Laser minero colonial"
 	category "Turrets"
 	series "Turrets"
 	index 01060
@@ -58,7 +58,7 @@ outfit "BC col Mining Laser Turret"
 	"description" "Una torreta de extraccion disenada para cortar asteroides."
 
 outfit "BC cyl Mining Laser Turret"
-	"display name" "Láser minero cylon"
+	"display name" "Laser minero cylon"
 	category "Turrets"
 	series "Turrets"
 	index 01060

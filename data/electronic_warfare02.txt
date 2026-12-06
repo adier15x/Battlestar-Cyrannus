@@ -256,8 +256,8 @@
 		"BSG Cylon Certificacion de escolta especial"
 	"delayed hull repair rate" "0.3"
 	"repair delay" "90"
-	"hull energy" "0.44"
-	"description" "Las unidades de mantenimiento concentran sus reparaciones tras una pausa sin impactos. Pueden atender el casco o trabajar sobre las naves que han atracado."
+	"delayed hull energy" "0.44"
+	"description" "Las unidades Grav consumen energia durante la reparacion adicional. Si el casco recibe otro impacto, se repliegan hasta que puedan volver a trabajar."
 
 "outfit" "BSG Cylon Emisor de Fase"
 	"plural" "Emisores de fase"

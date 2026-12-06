@@ -1,0 +1,128 @@
+mission "BF Discovery Frost"
+	name "Las flechas de la helada"
+	landing
+	minor
+	repeat
+	source "BSG Cinder Frost"
+	to offer
+		not "bsg start test"
+		not "bf discovered frost"
+	on offer
+		conversation
+			"Bajo la helada hay flechas pintadas sobre tres tapas de servicio. Siguen los puntos donde una nave puede ver las dos luces de posicion del relevo."
+			"La ultima flecha se pierde al borde del hielo. Desde alli se ve la luz vieja de Cinder y la nueva de Asterion en el mismo rumbo. El parte de vuelo conserva la observacion."
+				decline
+	on decline
+		set "bf discovered frost"
+		log "Cyrannus - Frontera" "Las flechas de la helada" "La ultima flecha se pierde al borde del hielo. Desde alli se ve la luz vieja de Cinder y la nueva de Asterion en el mismo rumbo. El parte de vuelo conserva la observacion."
+
+mission "BF Discovery Chalk"
+	name "La marca de retorno"
+	landing
+	minor
+	repeat
+	source "BSG Needle Chalk"
+	to offer
+		not "bsg start test"
+		not "bf discovered chalk"
+	on offer
+		conversation
+			"Una piedra marcada sostiene una botella de baliza. El nombre que lleva grabado coincide con el de un antiguo patron de los remolcadores."
+			"La botella contiene una relacion de balizas retiradas. Needle puede dejar de esperar el retorno de tres remolcadores que se dieron de baja con otro nombre."
+				decline
+	on decline
+		set "bf discovered chalk"
+		log "Cyrannus - Frontera" "La marca de retorno" "La botella contiene una relacion de balizas retiradas. Needle puede dejar de esperar el retorno de tres remolcadores que se dieron de baja con otro nombre."
+
+mission "BF Discovery Silence"
+	name "Bajo la pista de Coldwell"
+	landing
+	minor
+	repeat
+	source "BSG Coldwell Silence"
+	to offer
+		not "bsg start test"
+		not "bf discovered silence"
+	on offer
+		conversation
+			"El silencio del deposito roto se interrumpe cada vez que pasa una nave cargada. El eco sale de una abertura al extremo de la plataforma."
+			"En la abertura quedan placas de atraque sobrantes. Sus seriales explican un hueco en el registro de Coldwell, donde un estibador habia contado una pasarela como un casco perdido."
+				decline
+	on decline
+		set "bf discovered silence"
+		log "Cyrannus - Frontera" "Bajo la pista de Coldwell" "En la abertura quedan placas de atraque sobrantes. Sus seriales explican un hueco en el registro de Coldwell, donde un estibador habia contado una pasarela como un casco perdido."
+
+mission "BF Discovery Shard"
+	name "Tres golpes de taller"
+	landing
+	minor
+	repeat
+	source "BSG Foundry Shard"
+	to offer
+		not "bsg start test"
+		not "bf discovered shard"
+	on offer
+		conversation
+			"Los soportes del fragmento llevan muescas desiguales. Una herramienta las hizo con el casco apoyado de lado, como hacian los equipos que probaban unidades sin linea de montaje."
+			"Las muescas revelan un protocolo de equilibrio que no requiere una grua propia. Guardas las medidas para los tecnicos que mantienen talleres pequenos."
+				decline
+	on decline
+		set "bf discovered shard"
+		log "Cyrannus - Frontera" "Tres golpes de taller" "Las muescas revelan un protocolo de equilibrio que no requiere una grua propia. Guardas las medidas para los tecnicos que mantienen talleres pequenos."
+
+mission "BF Discovery Lantern Relay"
+	name "Una luz entre dos turnos"
+	description "Entrega la secuencia de la baliza de Lantern a la oficina portuaria."
+	entering
+	minor
+	repeat
+	source
+		system "Lantern Reach"
+	destination "Lantern Anchorage"
+	clearance
+	to offer
+		not "bsg start test"
+		not "BF Discovery Lantern Relay: active"
+		not "BF Discovery Lantern Relay: done"
+		not "bsg32 sortie active"
+	on accept
+		message
+			text "Baliza de Lantern: Un pulso de atraque antiguo responde desde el corredor de mercancias. La oficina solicita una lectura desde esta posicion."
+	on complete
+		payment 9000
+		set "bf discovered lantern relay"
+		dialog "El reloj de la oficina estaba usando una orden de prioridad de guerra. Tras recuperar los pulsos originales, el controlador marca una ventana separada para los transportes lentos."
+		log "Cyrannus - Frontera" "Una luz entre dos turnos" "El reloj de la oficina estaba usando una orden de prioridad de guerra. Tras recuperar los pulsos originales, el controlador marca una ventana separada para los transportes lentos."
+
+mission "BF Discovery Dark"
+	name "El eco entre dos compases"
+	description "Aborda Caja de Compas en Nocturne Well y lleva la lectura al atraque de Last Lantern."
+	entering
+	minor
+	repeat
+	source
+		system "Nocturne Well"
+	destination "Last Lantern Anchorage"
+	clearance
+	to offer
+		not "bsg start test"
+		not "BF Discovery Dark: active"
+		not "BF Discovery Dark: done"
+		has "bsg start cylon"
+		not "bsg32 sortie active"
+	npc board save
+		government "BSG Wayfarer Lockdown"
+		system "Nocturne Well"
+		personality derelict staying
+		ship "Wayfarer Sealed Recorder" "Caja de Compas"
+		on board
+			message
+				text "El registrador conserva dos ecos separados. El segundo coincide con los pulsos de una baliza de calibracion."
+	on accept
+		message
+			text "La baliza de Nocturne registra dos retornos sobre el mismo pulso. Caja de Compas aparece en la segunda traza. Puedes recoger su lectura y llevarla a Last Lantern."
+	on complete
+		payment 19000
+		set "bf discovered dark"
+		dialog "Last Lantern corrige la hora de la senal con el ultimo eco. La caja preserva el rumbo que guiaba el relevo cuando se perdio su reloj."
+		log "Cyrannus - Frontera" "El eco entre dos compases" "Last Lantern corrige la hora de la senal con el ultimo eco. La caja preserva el rumbo que guiaba el relevo cuando se perdio su reloj."

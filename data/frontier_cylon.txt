@@ -1,0 +1,225 @@
+mission "BF Node Field"
+	name "El nodo silencioso"
+	description "Auxilia a Faro-12 en Foundry Road. Recupera el canal y lleva su declaracion al puerto del sistema."
+	landing
+	minor
+	repeat
+	source "Ferrum Relay Anchorage"
+	destination "Foundry Road Anchorage"
+	clearance
+	to offer
+		not "bsg start test"
+		has "bsg start cylon"
+		not "BF Node Field: active"
+		not "BF Node Field: done"
+	npc assist save
+		system "Foundry Road"
+		government "BSG Cylon"
+		personality derelict staying
+		ship "Cylon Heavy Raider" "Faro-12"
+		on assist
+			message
+				text "Faro-12: Recibo el circuito auxiliar. Mantendre la escucha local; puedes llevarte los comprobantes de apertura."
+	on offer
+		conversation
+			"Orison conserva recibos de un rele que responde sin clave. Faro-12 salio a desconectar el transmisor y no ha regresado. Busca su nave en Foundry Road y auxilia a su tripulante."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 41000
+		dialog "La declaracion de Faro-12 establece que la orden que abrio el canal procedia de una lista de votacion antigua. Una copia permanece en los relevos del Silo."
+		log "Cyrannus - Frontera" "El nodo silencioso" "La declaracion de Faro-12 establece que la orden que abrio el canal procedia de una lista de votacion antigua. Una copia permanece en los relevos del Silo."
+
+mission "BF Node Review"
+	name "La orden caducada"
+	description "Pasa por Red Silo para escuchar la baliza de la votacion y lleva el recibo fechado a Cold Crucible."
+	landing
+	minor
+	repeat
+	source "Foundry Road Anchorage"
+	destination "Cold Crucible Anchorage"
+	waypoint "Red Silo"
+	clearance
+	cargo "recibo fechado de Faro-12" 1
+	to offer
+		not "bsg start test"
+		has "bsg start cylon"
+		has "BF Node Field: done"
+		not "BF Node Review: active"
+		not "BF Node Review: done"
+	on offer
+		conversation
+			"La baliza del Silo conserva una hora que no aparece en el registro. Lleva el recibo desde Foundry Road y usa esa senal para cotejarlo antes de aterrizar en Cold Crucible."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 56000
+		conversation
+			"El recibo se firmo cuando el nodo estaba aislado. El foro puede invalidar solo esa orden o suspender temporalmente el sello que la hizo pasar."
+			choice
+				"Invalidar la orden y conservar el sello local."
+					goto future1
+				"Suspender el sello y abrir una revision publica."
+					goto future2
+			label future1
+			action
+				set "bf node narrow"
+			"El relevo vuelve a escuchar. La proxima orden individual debera tener dos confirmaciones."
+				accept
+			label future2
+			action
+				set "bf node review"
+			"El Silo presta un canal temporal mientras cada unidad vuelve a declarar su autoridad."
+				accept
+		log "Cyrannus - Frontera" "La orden caducada" "El recibo se firmo cuando el nodo estaba aislado. El foro puede invalidar solo esa orden o suspender temporalmente el sello que la hizo pasar."
+
+mission "BF Fragments Read"
+	name "Fragmentos de identidad"
+	description "Aborda Indice de Marea en Dark Sound para recuperar el registro de tres recuerdos y entregalo en el atraque."
+	landing
+	minor
+	repeat
+	source "Nocturne Well Anchorage"
+	destination "Dark Sound Anchorage"
+	clearance
+	to offer
+		not "bsg start test"
+		has "bsg start cylon"
+		not "BF Fragments Read: active"
+		not "BF Fragments Read: done"
+	npc board save
+		government "BSG Wayfarer Lockdown"
+		system "Dark Sound"
+		personality derelict staying
+		ship "Wayfarer Sealed Recorder" "Indice de Marea"
+		on board
+			message
+				text "El soporte registra tres cronometros que siguieron contando cuando se corto la transmision."
+	on offer
+		conversation
+			"Quilla-17 recuerda un apagado que la red atribuye a otra unidad. Dejo sus relojes en un registrador sellado en Dark Sound. Ha autorizado leerlos desde el exterior del nodo."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 36000
+		dialog "Los tres relojes sobrevivieron al mismo apagado. Cada uno conserva un testigo diferente. Quilla-17 puede identificar quien volvio a conectar la sala si recupera las tres etiquetas de evidencia."
+		log "Cyrannus - Frontera" "Fragmentos de identidad" "Los tres relojes sobrevivieron al mismo apagado. Cada uno conserva un testigo diferente. Quilla-17 puede identificar quien volvio a conectar la sala si recupera las tres etiquetas de evidencia."
+
+mission "BF Fragments Route"
+	name "Testigos del apagado"
+	description "Transporta a Quilla-17 y dos soportes al foro de Last Lantern. La unidad ha pedido que la dejen declarar en persona."
+	landing
+	minor
+	repeat
+	source "Dark Sound Anchorage"
+	destination "Last Lantern Anchorage"
+	clearance
+	cargo "soportes de evidencia" 2
+	passengers 1
+	to offer
+		not "bsg start test"
+		has "bsg start cylon"
+		has "BF Fragments Read: done"
+		not "BF Fragments Route: active"
+		not "BF Fragments Route: done"
+	on offer
+		conversation
+			"Quilla-17 pide una litera y espacio para dos registros. En Last Lantern solo se podra comparar lo que cada firmante haya autorizado."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 46500
+		conversation
+			"Dos firmantes validan el apagado y uno retira su conformidad. Quilla-17 pide que la copia retirada siga siendo recuperable por su propietario."
+			choice
+				"Guardar el indice sin identificar a los disidentes."
+					goto future1
+				"Entregar las dos declaraciones autorizadas al foro."
+					goto future2
+			label future1
+			action
+				set "bf fragments guarded"
+			"Quilla-17 crea tres recibos privados. Uno queda en custodia local hasta que su firmante vuelva."
+				accept
+			label future2
+			action
+				set "bf fragments filed"
+			"El foro admite dos declaraciones separadas. El tercer espacio queda expresamente sin cubrir."
+				accept
+		log "Cyrannus - Frontera" "Testigos del apagado" "Dos firmantes validan el apagado y uno retira su conformidad. Quilla-17 pide que la copia retirada siga siendo recuperable por su propietario."
+
+mission "BF Heat Observe"
+	name "La escoria que vuelve"
+	description "Cruza Murmur Shelf con el precinto de Ash Refinery. Entregalo en Obsidian para cotejar las cargas rechazadas."
+	landing
+	minor
+	repeat
+	source "Ash Refinery Anchorage"
+	destination "Obsidian Works Anchorage"
+	waypoint "Murmur Shelf"
+	clearance
+	cargo "precinto termico de Ash" 2
+	to offer
+		not "bsg start test"
+		has "bsg start cylon"
+		not "BF Heat Observe: active"
+		not "BF Heat Observe: done"
+	on offer
+		conversation
+			"Una refineria devuelve las mismas cargas de escoria que declara destruidas. Coteja el precinto en la baliza de Murmur y entregalo a la intendencia de Obsidian."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 44000
+		set "bf slag separated"
+		dialog "Obsidian descubre que los vagones frios esperan en Murmur porque un lote caliente ocupo por error sus cunas. La intendencia publica un uso separado de las mesas para que las cargas vuelvan a circular."
+		log "Cyrannus - Frontera" "La escoria que vuelve" "Obsidian descubre que los vagones frios esperan en Murmur porque un lote caliente ocupo por error sus cunas. La intendencia publica un uso separado de las mesas para que las cargas vuelvan a circular."
+
+mission "BF Heat Refit"
+	name "La cuna de reserva"
+	description "Escolta el transporte Termica Siete de Obsidian a Broken Halo. Conserva a la tripulacion y aterriza cuando el transporte llegue contigo."
+	landing
+	minor
+	repeat
+	source "Obsidian Works Anchorage"
+	destination "Broken Halo Anchorage"
+	clearance
+	to offer
+		not "bsg start test"
+		has "bsg start cylon"
+		has "BF Heat Observe: done"
+		not "BF Heat Refit: active"
+		not "BF Heat Refit: done"
+	npc save accompany
+		system "Obsidian Works"
+		government "BSG Cylon"
+		personality escort timid
+		ship "Cylon Freighter" "Termica Siete"
+	on offer
+		conversation
+			"Termica Siete lleva las fijaciones para el nuevo turno de Broken Halo. Solo tiene una radio de corto alcance y saldra cuando pueda seguir tu salto."
+			choice
+				"Tomare el encargo."
+					accept
+				"Volvere cuando pueda hacerlo."
+					defer
+	on complete
+		payment 58000
+		set "bf slag escorted"
+		dialog "Broken Halo acepta las fijaciones y retira una grua de la lista de espera. Un deposito queda reservado para los bancos de servicio local."
+		log "Cyrannus - Frontera" "La cuna de reserva" "Broken Halo acepta las fijaciones y retira una grua de la lista de espera. Un deposito queda reservado para los bancos de servicio local."
