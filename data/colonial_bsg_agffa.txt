@@ -212,6 +212,7 @@
 	"sprite" "ship/bsg_user_viper2"
 	"thumbnail" "thumbnail/bsg_user_viper2"
 	"attributes"
+		"turn multiplier" "0.065"
 		"bsg computer capacity" "1"
 		"bsg ew control channel" "1"
 		"category" "Fighter"
