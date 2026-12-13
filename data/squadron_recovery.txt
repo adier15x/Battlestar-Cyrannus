@@ -1,7 +1,8 @@
 "event" "BSG Colonial Wing kestrel Recovery"
-	"clear" "bsg wing colonial kestrel recovering"
-	"set" "bsg wing colonial kestrel returned"
-	"clear" "bsg wing colonial kestrel damaged"
+	"bsg wing colonial kestrel returned" "=" "(" "(" "bsg wing colonial kestrel dead" "==" "0" "and" "bsg wing colonial kestrel missing" "==" "0" ")" "and" "(" "bsg wing colonial kestrel returned" "or" "(" "bsg wing colonial kestrel recovering" "and" "days since epoch" ">=" "bsg wing colonial kestrel recovery due" ")" ")" ")"
+	"bsg wing colonial kestrel recovering" "=" "(" "bsg wing colonial kestrel recovering" "and" "(" "bsg wing colonial kestrel dead" "==" "0" "and" "bsg wing colonial kestrel missing" "==" "0" ")" "and" "days since epoch" "<" "bsg wing colonial kestrel recovery due" ")"
+	"bsg wing colonial kestrel damaged" "=" "(" "bsg wing colonial kestrel damaged" "and" "bsg wing colonial kestrel recovering" ")"
+	"bsg wing colonial kestrel recovery due" "*=" "bsg wing colonial kestrel recovering"
 
 "mission" "BSG Colonial Wing kestrel Return"
 	"name" "Estado del vuelo - Kestrel"
@@ -32,9 +33,10 @@
 				"decline"
 
 "event" "BSG Colonial Wing patch Recovery"
-	"clear" "bsg wing colonial patch recovering"
-	"set" "bsg wing colonial patch returned"
-	"clear" "bsg wing colonial patch damaged"
+	"bsg wing colonial patch returned" "=" "(" "(" "bsg wing colonial patch dead" "==" "0" "and" "bsg wing colonial patch missing" "==" "0" ")" "and" "(" "bsg wing colonial patch returned" "or" "(" "bsg wing colonial patch recovering" "and" "days since epoch" ">=" "bsg wing colonial patch recovery due" ")" ")" ")"
+	"bsg wing colonial patch recovering" "=" "(" "bsg wing colonial patch recovering" "and" "(" "bsg wing colonial patch dead" "==" "0" "and" "bsg wing colonial patch missing" "==" "0" ")" "and" "days since epoch" "<" "bsg wing colonial patch recovery due" ")"
+	"bsg wing colonial patch damaged" "=" "(" "bsg wing colonial patch damaged" "and" "bsg wing colonial patch recovering" ")"
+	"bsg wing colonial patch recovery due" "*=" "bsg wing colonial patch recovering"
 
 "mission" "BSG Colonial Wing patch Return"
 	"name" "Estado del vuelo - Patch"
@@ -65,9 +67,10 @@
 				"decline"
 
 "event" "BSG Colonial Wing glass Recovery"
-	"clear" "bsg wing colonial glass recovering"
-	"set" "bsg wing colonial glass returned"
-	"clear" "bsg wing colonial glass damaged"
+	"bsg wing colonial glass returned" "=" "(" "(" "bsg wing colonial glass dead" "==" "0" "and" "bsg wing colonial glass missing" "==" "0" ")" "and" "(" "bsg wing colonial glass returned" "or" "(" "bsg wing colonial glass recovering" "and" "days since epoch" ">=" "bsg wing colonial glass recovery due" ")" ")" ")"
+	"bsg wing colonial glass recovering" "=" "(" "bsg wing colonial glass recovering" "and" "(" "bsg wing colonial glass dead" "==" "0" "and" "bsg wing colonial glass missing" "==" "0" ")" "and" "days since epoch" "<" "bsg wing colonial glass recovery due" ")"
+	"bsg wing colonial glass damaged" "=" "(" "bsg wing colonial glass damaged" "and" "bsg wing colonial glass recovering" ")"
+	"bsg wing colonial glass recovery due" "*=" "bsg wing colonial glass recovering"
 
 "mission" "BSG Colonial Wing glass Return"
 	"name" "Estado del vuelo - Glass"
@@ -98,9 +101,10 @@
 				"decline"
 
 "event" "BSG Colonial Wing match Recovery"
-	"clear" "bsg wing colonial match recovering"
-	"set" "bsg wing colonial match returned"
-	"clear" "bsg wing colonial match damaged"
+	"bsg wing colonial match returned" "=" "(" "(" "bsg wing colonial match dead" "==" "0" "and" "bsg wing colonial match missing" "==" "0" ")" "and" "(" "bsg wing colonial match returned" "or" "(" "bsg wing colonial match recovering" "and" "days since epoch" ">=" "bsg wing colonial match recovery due" ")" ")" ")"
+	"bsg wing colonial match recovering" "=" "(" "bsg wing colonial match recovering" "and" "(" "bsg wing colonial match dead" "==" "0" "and" "bsg wing colonial match missing" "==" "0" ")" "and" "days since epoch" "<" "bsg wing colonial match recovery due" ")"
+	"bsg wing colonial match damaged" "=" "(" "bsg wing colonial match damaged" "and" "bsg wing colonial match recovering" ")"
+	"bsg wing colonial match recovery due" "*=" "bsg wing colonial match recovering"
 
 "mission" "BSG Colonial Wing match Return"
 	"name" "Estado del vuelo - Match"
@@ -131,9 +135,10 @@
 				"decline"
 
 "event" "BSG Cylon Wing vector Recovery"
-	"clear" "bsg wing cylon vector recovering"
-	"set" "bsg wing cylon vector returned"
-	"clear" "bsg wing cylon vector damaged"
+	"bsg wing cylon vector returned" "=" "(" "(" "bsg wing cylon vector dead" "==" "0" "and" "bsg wing cylon vector missing" "==" "0" ")" "and" "(" "bsg wing cylon vector returned" "or" "(" "bsg wing cylon vector recovering" "and" "days since epoch" ">=" "bsg wing cylon vector recovery due" ")" ")" ")"
+	"bsg wing cylon vector recovering" "=" "(" "bsg wing cylon vector recovering" "and" "(" "bsg wing cylon vector dead" "==" "0" "and" "bsg wing cylon vector missing" "==" "0" ")" "and" "days since epoch" "<" "bsg wing cylon vector recovery due" ")"
+	"bsg wing cylon vector damaged" "=" "(" "bsg wing cylon vector damaged" "and" "bsg wing cylon vector recovering" ")"
+	"bsg wing cylon vector recovery due" "*=" "bsg wing cylon vector recovering"
 
 "mission" "BSG Cylon Wing vector Return"
 	"name" "Estado del vuelo - Vector"
@@ -164,9 +169,10 @@
 				"decline"
 
 "event" "BSG Cylon Wing murmur Recovery"
-	"clear" "bsg wing cylon murmur recovering"
-	"set" "bsg wing cylon murmur returned"
-	"clear" "bsg wing cylon murmur damaged"
+	"bsg wing cylon murmur returned" "=" "(" "(" "bsg wing cylon murmur dead" "==" "0" "and" "bsg wing cylon murmur missing" "==" "0" ")" "and" "(" "bsg wing cylon murmur returned" "or" "(" "bsg wing cylon murmur recovering" "and" "days since epoch" ">=" "bsg wing cylon murmur recovery due" ")" ")" ")"
+	"bsg wing cylon murmur recovering" "=" "(" "bsg wing cylon murmur recovering" "and" "(" "bsg wing cylon murmur dead" "==" "0" "and" "bsg wing cylon murmur missing" "==" "0" ")" "and" "days since epoch" "<" "bsg wing cylon murmur recovery due" ")"
+	"bsg wing cylon murmur damaged" "=" "(" "bsg wing cylon murmur damaged" "and" "bsg wing cylon murmur recovering" ")"
+	"bsg wing cylon murmur recovery due" "*=" "bsg wing cylon murmur recovering"
 
 "mission" "BSG Cylon Wing murmur Return"
 	"name" "Estado del vuelo - Murmur"
@@ -197,9 +203,10 @@
 				"decline"
 
 "event" "BSG Cylon Wing facet Recovery"
-	"clear" "bsg wing cylon facet recovering"
-	"set" "bsg wing cylon facet returned"
-	"clear" "bsg wing cylon facet damaged"
+	"bsg wing cylon facet returned" "=" "(" "(" "bsg wing cylon facet dead" "==" "0" "and" "bsg wing cylon facet missing" "==" "0" ")" "and" "(" "bsg wing cylon facet returned" "or" "(" "bsg wing cylon facet recovering" "and" "days since epoch" ">=" "bsg wing cylon facet recovery due" ")" ")" ")"
+	"bsg wing cylon facet recovering" "=" "(" "bsg wing cylon facet recovering" "and" "(" "bsg wing cylon facet dead" "==" "0" "and" "bsg wing cylon facet missing" "==" "0" ")" "and" "days since epoch" "<" "bsg wing cylon facet recovery due" ")"
+	"bsg wing cylon facet damaged" "=" "(" "bsg wing cylon facet damaged" "and" "bsg wing cylon facet recovering" ")"
+	"bsg wing cylon facet recovery due" "*=" "bsg wing cylon facet recovering"
 
 "mission" "BSG Cylon Wing facet Return"
 	"name" "Estado del vuelo - Facet"
@@ -230,9 +237,10 @@
 				"decline"
 
 "event" "BSG Cylon Wing ember Recovery"
-	"clear" "bsg wing cylon ember recovering"
-	"set" "bsg wing cylon ember returned"
-	"clear" "bsg wing cylon ember damaged"
+	"bsg wing cylon ember returned" "=" "(" "(" "bsg wing cylon ember dead" "==" "0" "and" "bsg wing cylon ember missing" "==" "0" ")" "and" "(" "bsg wing cylon ember returned" "or" "(" "bsg wing cylon ember recovering" "and" "days since epoch" ">=" "bsg wing cylon ember recovery due" ")" ")" ")"
+	"bsg wing cylon ember recovering" "=" "(" "bsg wing cylon ember recovering" "and" "(" "bsg wing cylon ember dead" "==" "0" "and" "bsg wing cylon ember missing" "==" "0" ")" "and" "days since epoch" "<" "bsg wing cylon ember recovery due" ")"
+	"bsg wing cylon ember damaged" "=" "(" "bsg wing cylon ember damaged" "and" "bsg wing cylon ember recovering" ")"
+	"bsg wing cylon ember recovery due" "*=" "bsg wing cylon ember recovering"
 
 "mission" "BSG Cylon Wing ember Return"
 	"name" "Estado del vuelo - Ember"
