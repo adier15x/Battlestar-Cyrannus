@@ -300,8 +300,6 @@ def execute(case, faction, args):
                "XDG_CACHE_HOME": str(config / "cache")}
         command = [args.engine, "-r", args.resources, "-c", config, "--tq-threads", "2", "--rng-seed", "42",
                    "--test", "Wayfarer Expansion"]
-        if case in {"deposit", "withdraw", "fund-supplies", "doctrine"}:
-            command.append("--debug")
         text = root / "motor.log"
         try:
             with text.open("w", encoding="utf-8") as f:
