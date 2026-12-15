@@ -70,19 +70,21 @@ outfit "BSG Colonial Arranque de contingencia Fenix"
 	"category" "Systems"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 204
-	"cost" 326000
+	"cost" 228000
 	"thumbnail" "outfit/small repair module"
 	"mass" 15
 	"outfit space" -16
-	"disabled recovery time" 1500
-	"disabled recovery energy" 360
-	"disabled recovery fuel" 90
-	"disabled recovery heat" 140
+	"delayed hull repair rate" 0.56
+	"delayed hull energy" 1.32
+	"delayed hull fuel" 0.16
+	"delayed hull heat" 0.55
+	"repair delay" 110
+	"disabled repair delay" 165
 	"bsg computer capacity" -1
 	"bsg ew defense channel" -1
 	licenses
 		"BSG Colonial Certificacion de escolta especial"
-	description "Una nave incapacitada puede recuperar el control automáticamente tras 25 segundos de incapacitación si aún dispone de 360 de energía y 90 de combustible. El arranque libera calor y requiere un casco recuperable."
+	description "Reparación de contingencia para una nave operativa tras apartarse del fuego o recibir auxilio. Las bombas esperan a que pase el retardo y consumen energía y tylium mientras recomponen el casco."
 
 outfit "BSG Cylon Radiador hibrido Trama"
 	"display name" "Radiador híbrido Trama"
