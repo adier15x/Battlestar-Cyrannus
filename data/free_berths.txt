@@ -16,7 +16,7 @@
 
 "planet" "Needle Anchorage"
 	"government" "BSG Free Berths"
-	"landscape" "land/colossus"
+	"landscape" "land/cyrannus/needle_amarres"
 	"description" "Remolcadores y buques de combustible esperan entre viejas boyas de navegacion. El capitan del puerto cobra tarifas por las piezas de repuesto y lleva un libro de llegadas separado para los barcos que se supone que estan muertos."
 	"port"
 		"recharges" "all"

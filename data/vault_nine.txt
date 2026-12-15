@@ -1,6 +1,6 @@
 "planet" "Vault Nine"
 	"government" "BSG Free Berths"
-	"landscape" "land/lok"
+	"landscape" "land/cyrannus/vault_nine"
 	"description" "Una estacion abandonada construida alrededor de un archivo mucho mas antiguo. Su bus de emergencia todavia pulsa en un patron que tanto el equipo Colonial como el Cylon pueden leer."
 	"to" "know"
 		"or"

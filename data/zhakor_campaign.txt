@@ -157,7 +157,7 @@ mission "BSG ZK Colonial Other Shore"
 		not "bsg undertow defeated"
 	on offer
 		conversation
-			"scene" "scene/living_ports/scene_b31_observatory"
+			"scene" "scene/cyrannus/zhakor_cielo"
 			"Los ingenieros recuperaron una baliza de pruebas colocada al otro lado. Yria quiere dos lecturas del mismo cielo antes de aceptar que el Ancla puede cerrar el camino."
 			"La capsula tiene combustible. Desembarca a sus dos especialistas para que calibren la baliza y traelos de vuelta con las lecturas."
 			choice
@@ -189,7 +189,7 @@ mission "BSG ZK Cylon Other Shore"
 		not "bsg undertow defeated"
 	on offer
 		conversation
-			"scene" "scene/cyrannus/cylon_enlace"
+			"scene" "scene/cyrannus/zhakor_cielo"
 			"Una capsula de prueba ha cruzado con la fuente desconectada. Sus transmisiones repiten la hora que llevabamos al salir. A bordo queda una unidad de memoria con un reloj independiente."
 			"Dale energia a la capsula para liberar su lector. La Baliza de regreso tiene combustible si necesitas esperar fuera del alcance del relevo."
 			choice

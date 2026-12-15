@@ -45,6 +45,7 @@ mission "BSG ZK Mute Worlds"
 		not "bsg undertow defeated"
 	on offer
 		conversation
+			"scene" "scene/cyrannus/palimpsesto_memorias"
 			"La conservadora Yria sacude tres cilindros de una excavacion. Uno sigue marcando una agenda de obtencion de muestras. Sus autores usaban el mismo formato de evacuacion que el Palimpsesto. Las fechas son ilegibles."
 			choice
 				"Llevare los cilindros al laboratorio."
@@ -135,6 +136,7 @@ mission "BSG ZK Silent Receiver"
 		not "BSG ZK Silent Receiver: done"
 	on offer
 		conversation
+			"scene" "scene/cyrannus/mercy_centro_operaciones"
 			"Yria presenta dos solicitudes de custodia. El archivo civil quiere conservar los partes de evacuacion enteros. La cooperativa propone sellar las coordenadas y dejar una copia completa en el refugio."
 			choice
 				"Entrega una copia publica sin coordenadas. Que puedan buscar a su gente."
