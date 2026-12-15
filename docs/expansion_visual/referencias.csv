@@ -1,0 +1,189 @@
+archivo,contenido,superficie,sprite,anterior,entorno,procedencia
+data/custody_salvage.txt,BSG Colonial Custody Intake,escena / offer,scene/cyrannus/colonial_cic,scene/living_ports/scene_lv_colonial_command,Colonial,ImageGen para esta PR
+data/custody_salvage.txt,BSG Cylon Custody Intake,escena / offer,scene/cyrannus/cylon_enlace,scene/living_ports/scene_lv_cylon_foundry,Cylon,ImageGen para esta PR
+data/flight_campaign33.txt,BSG Colonial Flight Academy,paisaje / puerto,scene/cyrannus/cubierta_colonial,portart/land/scene_b31_picon,Colonial,ImageGen para esta PR
+data/flight_campaign33.txt,BSG Cylon Flight Academy,paisaje / puerto,scene/cyrannus/cubierta_cylon,portart/land/scene_b31_foundry,Cylon,ImageGen para esta PR
+data/flight_progression32.txt,BSG32 Colonial Flight 1,escena / offer,scene/cyrannus/cubierta_colonial,scene/living_ports/scene_b31_picon,Colonial,ImageGen para esta PR
+data/flight_progression32.txt,BSG32 Colonial Flight 6,escena / offer,scene/cyrannus/cubierta_colonial,scene/living_ports/scene_b31_picon,Colonial,ImageGen para esta PR
+data/flight_progression32.txt,BSG32 Cylon Flight 1,escena / offer,scene/cyrannus/cubierta_cylon,scene/living_ports/scene_b31_foundry,Cylon,ImageGen para esta PR
+data/flight_progression32.txt,BSG32 Cylon Flight 6,escena / offer,scene/cyrannus/cubierta_cylon,scene/living_ports/scene_b31_foundry,Cylon,ImageGen para esta PR
+data/free_berths.txt,Port Mercy,paisaje / puerto,land/cyrannus/port_mercy,land/colossus,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF chalk chart,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF chalk chart,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF convoy names,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF convoy names,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF convoy private,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF convoy private,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF demeter repaired,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF demeter repaired,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF eco archive,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/frontier_news.txt,BF eco archive,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/frontier_news.txt,BF eco custody,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/frontier_news.txt,BF eco custody,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/frontier_news.txt,BF eco lead,retrato / noticia,portart/portrait/thumbnail_b31_orison,,Cylon,Recurso preexistente del repositorio
+data/frontier_news.txt,BF lantern civil,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF lantern civil,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF lantern joint,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF lantern joint,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF lantern local,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF lantern local,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF lantern window,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF lantern window,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF node lead,retrato / noticia,portart/portrait/thumbnail_b31_orison,,Cylon,Recurso preexistente del repositorio
+data/frontier_news.txt,BF node temporary,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/frontier_news.txt,BF node temporary,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/frontier_news.txt,BF node two replies,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/frontier_news.txt,BF node two replies,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/frontier_news.txt,BF slag blockade,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF slag blockade,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF slag opened,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF slag opened,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF tauron lead,retrato / noticia,portart/portrait/thumbnail_b31_leda,,Civil,Recurso preexistente del repositorio
+data/frontier_news.txt,BF tauron settlement,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF tauron settlement,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF vigil record,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_news.txt,BF vigil record,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/frontier_shared.txt,BF Lantern Colonial Rescue,escena / offer,scene/cyrannus/sala_civil,,Colonial,ImageGen para esta PR
+data/frontier_shared.txt,BF Lantern Colonial Witnesses,escena / offer,scene/cyrannus/sala_civil,,Colonial,ImageGen para esta PR
+data/frontier_shared.txt,BF Lantern Cylon Key,escena / complete,scene/cyrannus/sala_civil,,Cylon,ImageGen para esta PR
+data/frontier_shared.txt,BF Lantern Cylon Key,escena / offer,scene/cyrannus/sala_civil,,Cylon,ImageGen para esta PR
+data/frontier_shared.txt,BF Lantern Cylon Verify,escena / offer,scene/cyrannus/sala_civil,,Cylon,ImageGen para esta PR
+data/jano_campaign06.txt,BSG Jano Colonial 01,escena / offer,scene/cyrannus/colonial_cic,,Colonial,ImageGen para esta PR
+data/jano_campaign06.txt,BSG Jano Colonial 02,escena / offer,scene/cyrannus/sala_civil,,Colonial,ImageGen para esta PR
+data/jano_campaign06.txt,BSG Jano Colonial 03,escena / offer,scene/living_ports/scene_b31_forgewater,,Colonial,Recurso preexistente del repositorio
+data/jano_campaign06.txt,BSG Jano Colonial 04,escena / offer,scene/living_ports/scene_b31_forgewater,,Colonial,Recurso preexistente del repositorio
+data/jano_campaign06.txt,BSG Jano Colonial 05,escena / offer,scene/cyrannus/sala_civil,,Colonial,ImageGen para esta PR
+data/jano_campaign06.txt,BSG Jano Colonial 06A,escena / offer,scene/cyrannus/sala_civil,,Colonial,ImageGen para esta PR
+data/jano_campaign06.txt,BSG Jano Colonial 06B,escena / offer,scene/living_ports/scene_b31_memory,,Colonial,Recurso preexistente del repositorio
+data/jano_campaign06.txt,BSG Jano Cylon 01,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/jano_campaign06.txt,BSG Jano Cylon 02,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/jano_campaign06.txt,BSG Jano Cylon 03,escena / offer,scene/cyrannus/archivo_sellado,,Cylon,ImageGen para esta PR
+data/jano_campaign06.txt,BSG Jano Cylon 04,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/jano_campaign06.txt,BSG Jano Cylon 05,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/jano_campaign06.txt,BSG Jano Cylon 06A,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/jano_campaign06.txt,BSG Jano Cylon 06B,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/janus_uprising_colonial.txt,BSG JU Colonial Archive,escena / offer,scene/living_ports/scene_b31_memory,,Colonial,Recurso preexistente del repositorio
+data/janus_uprising_colonial.txt,BSG JU Colonial Evacuation,escena / offer,scene/cyrannus/sala_civil,,Colonial,ImageGen para esta PR
+data/janus_uprising_colonial.txt,BSG JU Colonial Exposure,escena / offer,scene/living_ports/scene_b31_forgewater,,Colonial,Recurso preexistente del repositorio
+data/janus_uprising_colonial.txt,BSG JU Colonial Rebuild,escena / offer,scene/living_ports/scene_b31_reconstruction,,Colonial,Recurso preexistente del repositorio
+data/janus_uprising_colonial.txt,BSG JU Colonial Recovery,escena / offer,scene/living_ports/scene_b31_forgewater,,Colonial,Recurso preexistente del repositorio
+data/janus_uprising_colonial.txt,BSG JU Colonial Settlement,escena / complete,scene/cyrannus/sala_civil,,Colonial,ImageGen para esta PR
+data/janus_uprising_colonial.txt,BSG JU Colonial Settlement,escena / offer,scene/cyrannus/sala_civil,,Colonial,ImageGen para esta PR
+data/janus_uprising_cylon.txt,BSG JU Cylon Archive,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/janus_uprising_cylon.txt,BSG JU Cylon Custody,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/janus_uprising_cylon.txt,BSG JU Cylon Exposure,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/janus_uprising_cylon.txt,BSG JU Cylon Rebuild,escena / offer,scene/living_ports/scene_b31_reconstruction,,Cylon,Recurso preexistente del repositorio
+data/janus_uprising_cylon.txt,BSG JU Cylon Recovery,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/janus_uprising_cylon.txt,BSG JU Cylon Settlement,escena / complete,scene/cyrannus/sala_civil,,Cylon,ImageGen para esta PR
+data/janus_uprising_cylon.txt,BSG JU Cylon Settlement,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Cold Inventory,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Cold Rebuilt,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Cold Recovery,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Colonial Brief,retrato / noticia,portrait/cyrannus/instructora_colonial,,Colonial,ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Colonial Brief,retrato / noticia,portrait/cyrannus/oficial_colonial,,Colonial,ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Cylon Brief,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Cylon Brief,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Protected Findings,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Public Findings,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Rebel Three Fronts,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Rebel Three Fronts,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Rebel Valve,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Sable Rebuilt,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Sable Rebuilt,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Sable Recovery,retrato / noticia,portrait/cyrannus/mecanico_carga,,Estado territorial,ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Sable Recovery,retrato / noticia,portrait/cyrannus/mecanico_turno,,Estado territorial,ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Sable Supply,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Sable Supply,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Sable Wages,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/janus_uprising_news.txt,BSG JU Sable Wages,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/janus_uprising_side_stories.txt,BSG JU Colonial Contracts,escena / offer,scene/living_ports/scene_b31_forgewater,,Colonial,Recurso preexistente del repositorio
+data/janus_uprising_side_stories.txt,BSG JU Colonial Silence,escena / offer,scene/living_ports/scene_b31_reconstruction,,Colonial,Recurso preexistente del repositorio
+data/janus_uprising_side_stories.txt,BSG JU Cylon Counterfeit,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/janus_uprising_side_stories.txt,BSG JU Cylon Silence,escena / offer,scene/living_ports/scene_b31_reconstruction,,Cylon,Recurso preexistente del repositorio
+data/janus_uprising_world.txt,BSG JU Public Uprising / Sable Mill Anchorage,paisaje / evento,land/cyrannus/sable_mill_ocupado,,Estado territorial,ImageGen para esta PR
+data/janus_uprising_world.txt,BSG JU Sable Reconstruction / Sable Mill Anchorage,paisaje / evento,land/cyrannus/sable_mill_reconstruido,,Estado territorial,ImageGen para esta PR
+data/janus_uprising_world.txt,BSG JU Sable Recovery / Sable Mill Anchorage,paisaje / evento,land/cyrannus/sable_mill_recuperado,,Estado territorial,ImageGen para esta PR
+data/lantern_reach.txt,Lantern Anchorage,paisaje / puerto,land/cyrannus/lantern,land/kessel,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report academy_colonial_ceremony,retrato / noticia,portrait/cyrannus/coordinadora_civil,,Colonial,ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report academy_colonial_ceremony,retrato / noticia,portrait/cyrannus/rescatista_civil,,Colonial,ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report academy_colonial_patterns,retrato / noticia,portrait/cyrannus/instructora_colonial,,Colonial,ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report academy_colonial_patterns,retrato / noticia,portrait/cyrannus/oficial_colonial,,Colonial,ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report academy_cylon_delay,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report academy_cylon_delay,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report academy_cylon_logs,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report academy_cylon_logs,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report caprica_radio,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report caprica_radio,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report caprica_transit,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_news.txt,BSG Port Report caprica_transit,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State bastion_bench,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State bastion_bench,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State cinder_colonial,retrato / noticia,portrait/cyrannus/instructora_colonial,,Colonial,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State cinder_colonial,retrato / noticia,portrait/cyrannus/oficial_colonial,,Colonial,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State cinder_cylon,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State cinder_cylon,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State colonial_wings,retrato / noticia,portrait/cyrannus/instructora_colonial,,Colonial,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State colonial_wings,retrato / noticia,portrait/cyrannus/oficial_colonial,,Colonial,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State cylon_wings,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State cylon_wings,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State forgewater_scarcity,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State forgewater_scarcity,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State mercy_emergency,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State mercy_emergency,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State needle_oxygen,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State needle_oxygen,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State obsidian_recovery,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State obsidian_recovery,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State picon_open_day,retrato / noticia,portrait/cyrannus/instructora_colonial,,Colonial,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State picon_open_day,retrato / noticia,portrait/cyrannus/oficial_colonial,,Colonial,ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State tylium_gauges,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State tylium_gauges,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State wayfarer_claimed,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State wayfarer_claimed,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State wayfarer_damage,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/living_ports_states.txt,BSG Port State wayfarer_damage,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/living_universe.txt,Cold Crucible Anchorage,paisaje / puerto,land/cyrannus/cold_crucible,scene/lv_cylon_foundry,Cylon,ImageGen para esta PR
+data/living_universe.txt,Forgewater Anchorage,paisaje / puerto,land/cyrannus/forgewater,scene/lv_refinery,Colonial,ImageGen para esta PR
+data/living_universe.txt,Sable Mill Anchorage,paisaje / puerto,land/cyrannus/sable_mill,scene/lv_refinery,Colonial,ImageGen para esta PR
+data/nemesis.txt,BSG Colonial Lost Routes 18,escena / offer,scene/cyrannus/colonial_cic,scene/living_ports/scene_lv_colonial_command,Colonial,ImageGen para esta PR
+data/nemesis.txt,BSG Colonial Lost Routes 19,escena / offer,scene/cyrannus/colonial_cic,scene/living_ports/scene_lv_colonial_command,Colonial,ImageGen para esta PR
+data/nemesis.txt,BSG Colonial Lost Routes 20,escena / offer,scene/cyrannus/colonial_cic,scene/living_ports/scene_lv_colonial_command,Colonial,ImageGen para esta PR
+data/nemesis.txt,BSG Cylon Lost Routes 18,escena / offer,scene/cyrannus/cylon_enlace,scene/living_ports/scene_lv_cylon_foundry,Cylon,ImageGen para esta PR
+data/nemesis.txt,BSG Cylon Lost Routes 19,escena / offer,scene/cyrannus/cylon_enlace,scene/living_ports/scene_lv_cylon_foundry,Cylon,ImageGen para esta PR
+data/nemesis.txt,BSG Cylon Lost Routes 20,escena / offer,scene/cyrannus/cylon_enlace,scene/living_ports/scene_lv_cylon_foundry,Cylon,ImageGen para esta PR
+data/operation_lantern.txt,BSG Colonial Lantern 01 Briefing,escena / offer,scene/cyrannus/colonial_cic,scene/living_ports/scene_lv_colonial_command,Colonial,ImageGen para esta PR
+data/operation_lantern.txt,BSG Cylon Lantern 01 Briefing,escena / offer,scene/cyrannus/cylon_enlace,scene/living_ports/scene_lv_cylon_foundry,Cylon,ImageGen para esta PR
+data/operation_meridian.txt,BSG Colonial Meridian 01 Commission,escena / offer,scene/cyrannus/colonial_cic,scene/living_ports/scene_lv_colonial_command,Colonial,ImageGen para esta PR
+data/operation_meridian.txt,BSG Colonial Meridian 06 Dead Letters,escena / offer,scene/cyrannus/archivo_sellado,scene/living_ports/scene_lv_colonial_command,Colonial,ImageGen para esta PR
+data/operation_meridian.txt,BSG Colonial Meridian 12 Afterword,escena / offer,scene/cyrannus/sala_civil,scene/living_ports/scene_lv_colonial_command,Colonial,ImageGen para esta PR
+data/operation_meridian.txt,BSG Cylon Meridian 01 Commission,escena / offer,scene/cyrannus/cylon_enlace,scene/living_ports/scene_lv_cylon_foundry,Cylon,ImageGen para esta PR
+data/operation_meridian.txt,BSG Cylon Meridian 06 Dead Letters,escena / offer,scene/cyrannus/archivo_sellado,scene/living_ports/scene_lv_cylon_foundry,Cylon,ImageGen para esta PR
+data/operation_meridian.txt,BSG Cylon Meridian 12 Afterword,escena / offer,scene/cyrannus/sala_civil,scene/living_ports/scene_lv_cylon_foundry,Cylon,ImageGen para esta PR
+data/pilot_starts.txt,bsg_colonial_pilot,escena / inicio,scene/cyrannus/cubierta_colonial,scene/living_ports/scene_b31_picon,Colonial,ImageGen para esta PR
+data/pilot_starts.txt,bsg_cylon_pilot,escena / inicio,scene/cyrannus/cubierta_cylon,scene/living_ports/scene_b31_foundry,Cylon,ImageGen para esta PR
+data/puertos_de_cyrannus.txt,BC Forgewater Repair Dock,paisaje / puerto,land/cyrannus/forgewater_dique,land/space5,Colonial,ImageGen para esta PR
+data/puertos_de_cyrannus.txt,BC Obsidian Separation Plant,paisaje / puerto,land/cyrannus/obsidian_separacion,land/space2,Cylon,ImageGen para esta PR
+data/zhakor_campaign.txt,BSG ZK Colonial Evacuation,escena / offer,scene/living_ports/scene_lv_hospital,,Colonial,Recurso preexistente del repositorio
+data/zhakor_campaign.txt,BSG ZK Colonial Other Shore,escena / offer,scene/living_ports/scene_b31_observatory,,Colonial,Recurso preexistente del repositorio
+data/zhakor_campaign.txt,BSG ZK Colonial Rupture,escena / offer,scene/living_ports/scene_lv_hospital,,Colonial,Recurso preexistente del repositorio
+data/zhakor_campaign.txt,BSG ZK Cylon Other Shore,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/zhakor_campaign.txt,BSG ZK Cylon Rupture,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/zhakor_campaign.txt,BSG ZK Cylon Separation,escena / offer,scene/cyrannus/cylon_enlace,,Cylon,ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Coldwell Repairs,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Coldwell Repairs,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Colonial Beds,retrato / noticia,portrait/cyrannus/coordinadora_civil,,Colonial,ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Colonial Beds,retrato / noticia,portrait/cyrannus/rescatista_civil,,Colonial,ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Cylon Records,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Cylon Records,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Ferrum Clocks,retrato / noticia,portrait/cyrannus/enlace_cylon,,Cylon,ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Ferrum Clocks,retrato / noticia,portrait/cyrannus/tecnico_cylon,,Cylon,ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Miners Assembled,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Miners Assembled,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Needle Restrictions,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Needle Restrictions,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Perch Status,retrato / noticia,portrait/cyrannus/mecanico_carga,,"Civil, industrial o común",ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Perch Status,retrato / noticia,portrait/cyrannus/mecanico_turno,,"Civil, industrial o común",ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Public Roll,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Public Roll,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Sealed Roll,retrato / noticia,portrait/cyrannus/coordinadora_civil,,"Civil, industrial o común",ImageGen para esta PR
+data/zhakor_news.txt,BSG ZK Sealed Roll,retrato / noticia,portrait/cyrannus/rescatista_civil,,"Civil, industrial o común",ImageGen para esta PR
