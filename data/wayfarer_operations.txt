@@ -1230,6 +1230,33 @@
 			"Los servicios de producción y entrega se reanudan tras reparar la estación."
 				to display
 					has "bsg wayfarer damaged"
+			"Intendencia: reservas agotadas. La tesorería puede financiar repuestos en cuanto haya fondos."
+				to display
+					has "bsg logistics initialized"
+					not "bsg logistics wayfarer stores"
+			"Intendencia: queda un nivel de reservas."
+				to display
+					"bsg logistics wayfarer stores" == 1
+			"Intendencia: quedan dos niveles de reservas."
+				to display
+					"bsg logistics wayfarer stores" == 2
+			"Intendencia: depósitos llenos, con tres niveles de reservas."
+				to display
+					"bsg logistics wayfarer stores" >= 3
+			"El taller tiene un lote industrial pendiente de entrega."
+				to display
+					has "bsg wayfarer ops industry busy"
+			"El taller está reacondicionando el banco de producción."
+				to display
+					has "bsg wayfarer ops industry cooldown"
+			"Inteligencia espera el informe de la prueba de campo DRADIS."
+				to display
+					has "bsg wayfarer ops recon busy"
+			"La red DRADIS ha detectado una fuerza de asalto. Revisa las órdenes de defensa antes de despegar."
+				to display
+					has "bsg wayfarer colonial threat"
+					not "bsg wayfarer colonial defense resolved"
+					not "bsg wayfarer damaged"
 			choice
 				"Consulta el libro de tesorería."
 					goto "ops treasury"
@@ -3902,6 +3929,33 @@
 			"Los servicios de producción y entrega se reanudan tras reparar la estación."
 				to display
 					has "bsg wayfarer damaged"
+			"Intendencia: reservas agotadas. La tesorería puede financiar repuestos en cuanto haya fondos."
+				to display
+					has "bsg logistics initialized"
+					not "bsg logistics wayfarer stores"
+			"Intendencia: queda un nivel de reservas."
+				to display
+					"bsg logistics wayfarer stores" == 1
+			"Intendencia: quedan dos niveles de reservas."
+				to display
+					"bsg logistics wayfarer stores" == 2
+			"Intendencia: depósitos llenos, con tres niveles de reservas."
+				to display
+					"bsg logistics wayfarer stores" >= 3
+			"El taller tiene un lote industrial pendiente de entrega."
+				to display
+					has "bsg wayfarer ops industry busy"
+			"El taller está reacondicionando el banco de producción."
+				to display
+					has "bsg wayfarer ops industry cooldown"
+			"Inteligencia espera el informe de la prueba de campo DRADIS."
+				to display
+					has "bsg wayfarer ops recon busy"
+			"La red DRADIS ha detectado una fuerza de asalto. Revisa las órdenes de defensa antes de despegar."
+				to display
+					has "bsg wayfarer cylon threat"
+					not "bsg wayfarer cylon defense resolved"
+					not "bsg wayfarer damaged"
 			choice
 				"Consulta el libro de tesorería."
 					goto "ops treasury"
