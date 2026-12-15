@@ -1211,8 +1211,168 @@
 					"goto" "engineer"
 				"Visita la sala de vuelo."
 					"goto" "flight"
+				"Consulta tesorería, producción y patrullas."
+					"goto" "ops"
 				"Regreso al barco."
 					"decline"
+			label "ops"
+			"Los encargos del dique, el laboratorio y la enfermería se publican en el tablón. El registro mantiene el progreso de cada departamento."
+			"Hay una orden naval en curso. El dique tiene una sola bancada para encargos particulares."
+				to display
+					has "bsg wayfarer ops naval project"
+			"El casco está preparado. La entrega espera un atraque con el dique operativo y las licencias del contrato vigentes."
+				to display
+					"bsg wayfarer ops naval release" > 0
+					"days since epoch" >= "bsg wayfarer ops naval release"
+			"El banco Aduana está calibrado. Los encargos de instrumentación se publican cuando el taller cuenta con repuestos."
+				to display
+					has "bsg wayfarer ops dradis calibrated"
+			"Los servicios de producción y entrega se reanudan tras reparar la estación."
+				to display
+					has "bsg wayfarer damaged"
+			choice
+				"Consulta el libro de tesorería."
+					goto "ops treasury"
+				"Revisa las órdenes de patrulla."
+					goto "ops defense"
+				"Cancela la construcción en el dique. Se devuelve el 60 % del precio."
+					to display
+						"bsg wayfarer ops naval release" > 0
+					goto "ops cancel confirm"
+				"Vuelve al despacho."
+					goto "office"
+			label "ops cancel confirm"
+			choice
+				"Confirma la cancelación. El dique reciclará el lote entregado."
+					goto "ops cancel check"
+				"Conserva el encargo."
+					goto "ops"
+			label "ops cancel check"
+			branch "ops"
+				"bsg wayfarer ops naval release" <= 0
+			branch "ops cancel basic"
+				or
+					"bsg wayfarer ops naval project" == 1
+					"bsg wayfarer ops naval project" == 3
+			branch "ops cancel advanced"
+				or
+					"bsg wayfarer ops naval project" == 2
+					"bsg wayfarer ops naval project" == 4
+			goto "ops"
+			label "ops cancel basic"
+			action
+				clear "bsg wayfarer ops naval project"
+				clear "bsg wayfarer ops naval release"
+				payment 1536000
+			goto "ops cancel done"
+			label "ops cancel advanced"
+			action
+				clear "bsg wayfarer ops naval project"
+				clear "bsg wayfarer ops naval release"
+				payment 7110000
+			label "ops cancel done"
+			"El dique anula el encargo y registra el reembolso."
+			goto "ops"
+			label "ops treasury"
+			"Tesorería vacía."
+				to display
+					not "bsg wayfarer ops treasury"
+			"Tesorería: entre 1 y 49.999 créditos."
+				to display
+					has "bsg wayfarer ops treasury"
+					"bsg wayfarer ops treasury" < 50000
+			"Tesorería: entre 50.000 y 149.999 créditos."
+				to display
+					"bsg wayfarer ops treasury" >= 50000
+					"bsg wayfarer ops treasury" < 150000
+			"Tesorería: entre 150.000 y 240.000 créditos."
+				to display
+					"bsg wayfarer ops treasury" >= 150000
+			"Cada revisión semanal puede ingresar 30.000 créditos si el taller está operativo, el desarrollo civil alcanza el nivel 2 y quedan al menos dos niveles de reserva. La tesorería se limita a 240.000 créditos y la revisión se liquida al atracar."
+			choice
+				"Ingresa 50.000 créditos en la tesorería."
+					goto "ops deposit check"
+				"Retira 50.000 créditos."
+					goto "ops withdraw check"
+				"Usa 50.000 de la tesorería para reponer un nivel de reserva."
+					goto "ops stock check"
+				"Vuelve al estado de operaciones."
+					goto "ops"
+			label "ops deposit check"
+			branch "ops deposit"
+				credits >= 50000
+				"bsg wayfarer ops treasury" <= 190000
+			"No hay saldo o margen suficiente para efectuar el depósito."
+			goto "ops treasury"
+			label "ops deposit"
+			action
+				payment -50000
+				"bsg wayfarer ops treasury" += 50000
+			"Depósito registrado."
+			goto "ops treasury"
+			label "ops withdraw check"
+			branch "ops withdraw"
+				"bsg wayfarer ops treasury" >= 50000
+			"No hay fondos suficientes en la tesorería."
+			goto "ops treasury"
+			label "ops withdraw"
+			action
+				payment 50000
+				"bsg wayfarer ops treasury" -= 50000
+			"Retiro registrado."
+			goto "ops treasury"
+			label "ops stock check"
+			branch "ops stock"
+				has "bsg logistics initialized"
+				"bsg wayfarer ops treasury" >= 50000
+				"bsg logistics wayfarer stores" < 2
+			"La intendencia solo autoriza esta compra con la logística activa, fondos suficientes y reservas por debajo de dos niveles."
+			goto "ops treasury"
+			label "ops stock"
+			action
+				"bsg wayfarer ops treasury" -= 50000
+				"bsg logistics wayfarer stores" += 1
+			"La intendencia registra un nivel adicional de reservas."
+			goto "ops treasury"
+			label "ops defense"
+			branch "ops doctrine ready"
+				has "bsg wayfarer colonial security ready"
+				has "bsg logistics initialized"
+			"Primero deben estar operativas la Red de Defensa y la intendencia de guerra."
+			goto "ops"
+			label "ops doctrine ready"
+			"Orden vigente: vigilancia general."
+				to display
+					not "bsg wayfarer ops doctrine"
+			"Orden vigente: intercepción."
+				to display
+					"bsg wayfarer ops doctrine" == 1
+			"Orden vigente: escolta comercial."
+				to display
+					"bsg wayfarer ops doctrine" == 2
+			"Los daños suspenden los despliegues. Sin reservas, el piquete de emergencia sigue sus reglas de intendencia."
+			"Las patrullas operativas aparecen con el nivel de actividad 3. La escolta comercial requiere dos niveles de reserva. Con un solo nivel se aplica vigilancia general."
+			choice
+				"Vigilancia general con escoltas de la flota."
+					goto "ops patrol"
+				"Intercepción rápida con cazas."
+					goto "ops intercept"
+				"Escolta comercial con un carguero y protección de flota."
+					goto "ops convoy"
+				"Vuelve al estado de operaciones."
+					goto "ops"
+			label "ops patrol"
+			action
+				clear "bsg wayfarer ops doctrine"
+			goto "ops defense"
+			label "ops intercept"
+			action
+				"bsg wayfarer ops doctrine" = 1
+			goto "ops defense"
+			label "ops convoy"
+			action
+				"bsg wayfarer ops doctrine" = 2
+			goto "ops defense"
 			"label" "ledger"
 			"Los modulos de construccion parten de Caprica. Desde esta estacion parten las investigaciones de campo. Un contrato de construccion y un programa de investigacion pueden estar en marcha de forma independiente. Los departamentos completados permanecen registrados durante una interrupcion."
 			"Taller: no construido. Contrato: 250.000 creditos 20 toneladas 3 dias despues de la entrega."
@@ -3723,8 +3883,168 @@
 					"goto" "engineer"
 				"Visita la sala de vuelo."
 					"goto" "flight"
+				"Consulta tesorería, producción y patrullas."
+					"goto" "ops"
 				"Regreso al barco."
 					"decline"
+			label "ops"
+			"Los encargos del dique, el laboratorio y la enfermería se publican en el tablón. El registro mantiene el progreso de cada departamento."
+			"Hay una orden naval en curso. El dique tiene una sola bancada para encargos particulares."
+				to display
+					has "bsg wayfarer ops naval project"
+			"El casco está preparado. La entrega espera un atraque con el dique operativo y las licencias del contrato vigentes."
+				to display
+					"bsg wayfarer ops naval release" > 0
+					"days since epoch" >= "bsg wayfarer ops naval release"
+			"El banco Aduana está calibrado. Los encargos de instrumentación se publican cuando el taller cuenta con repuestos."
+				to display
+					has "bsg wayfarer ops dradis calibrated"
+			"Los servicios de producción y entrega se reanudan tras reparar la estación."
+				to display
+					has "bsg wayfarer damaged"
+			choice
+				"Consulta el libro de tesorería."
+					goto "ops treasury"
+				"Revisa las órdenes de patrulla."
+					goto "ops defense"
+				"Cancela la construcción en el dique. Se devuelve el 60 % del precio."
+					to display
+						"bsg wayfarer ops naval release" > 0
+					goto "ops cancel confirm"
+				"Vuelve al despacho."
+					goto "office"
+			label "ops cancel confirm"
+			choice
+				"Confirma la cancelación. El dique reciclará el lote entregado."
+					goto "ops cancel check"
+				"Conserva el encargo."
+					goto "ops"
+			label "ops cancel check"
+			branch "ops"
+				"bsg wayfarer ops naval release" <= 0
+			branch "ops cancel basic"
+				or
+					"bsg wayfarer ops naval project" == 1
+					"bsg wayfarer ops naval project" == 3
+			branch "ops cancel advanced"
+				or
+					"bsg wayfarer ops naval project" == 2
+					"bsg wayfarer ops naval project" == 4
+			goto "ops"
+			label "ops cancel basic"
+			action
+				clear "bsg wayfarer ops naval project"
+				clear "bsg wayfarer ops naval release"
+				payment 1536000
+			goto "ops cancel done"
+			label "ops cancel advanced"
+			action
+				clear "bsg wayfarer ops naval project"
+				clear "bsg wayfarer ops naval release"
+				payment 7110000
+			label "ops cancel done"
+			"El dique anula el encargo y registra el reembolso."
+			goto "ops"
+			label "ops treasury"
+			"Tesorería vacía."
+				to display
+					not "bsg wayfarer ops treasury"
+			"Tesorería: entre 1 y 49.999 créditos."
+				to display
+					has "bsg wayfarer ops treasury"
+					"bsg wayfarer ops treasury" < 50000
+			"Tesorería: entre 50.000 y 149.999 créditos."
+				to display
+					"bsg wayfarer ops treasury" >= 50000
+					"bsg wayfarer ops treasury" < 150000
+			"Tesorería: entre 150.000 y 240.000 créditos."
+				to display
+					"bsg wayfarer ops treasury" >= 150000
+			"Cada revisión semanal puede ingresar 30.000 créditos si el taller está operativo, el desarrollo civil alcanza el nivel 2 y quedan al menos dos niveles de reserva. La tesorería se limita a 240.000 créditos y la revisión se liquida al atracar."
+			choice
+				"Ingresa 50.000 créditos en la tesorería."
+					goto "ops deposit check"
+				"Retira 50.000 créditos."
+					goto "ops withdraw check"
+				"Usa 50.000 de la tesorería para reponer un nivel de reserva."
+					goto "ops stock check"
+				"Vuelve al estado de operaciones."
+					goto "ops"
+			label "ops deposit check"
+			branch "ops deposit"
+				credits >= 50000
+				"bsg wayfarer ops treasury" <= 190000
+			"No hay saldo o margen suficiente para efectuar el depósito."
+			goto "ops treasury"
+			label "ops deposit"
+			action
+				payment -50000
+				"bsg wayfarer ops treasury" += 50000
+			"Depósito registrado."
+			goto "ops treasury"
+			label "ops withdraw check"
+			branch "ops withdraw"
+				"bsg wayfarer ops treasury" >= 50000
+			"No hay fondos suficientes en la tesorería."
+			goto "ops treasury"
+			label "ops withdraw"
+			action
+				payment 50000
+				"bsg wayfarer ops treasury" -= 50000
+			"Retiro registrado."
+			goto "ops treasury"
+			label "ops stock check"
+			branch "ops stock"
+				has "bsg logistics initialized"
+				"bsg wayfarer ops treasury" >= 50000
+				"bsg logistics wayfarer stores" < 2
+			"La intendencia solo autoriza esta compra con la logística activa, fondos suficientes y reservas por debajo de dos niveles."
+			goto "ops treasury"
+			label "ops stock"
+			action
+				"bsg wayfarer ops treasury" -= 50000
+				"bsg logistics wayfarer stores" += 1
+			"La intendencia registra un nivel adicional de reservas."
+			goto "ops treasury"
+			label "ops defense"
+			branch "ops doctrine ready"
+				has "bsg wayfarer cylon security ready"
+				has "bsg logistics initialized"
+			"Primero deben estar operativas la Red de Defensa y la intendencia de guerra."
+			goto "ops"
+			label "ops doctrine ready"
+			"Orden vigente: vigilancia general."
+				to display
+					not "bsg wayfarer ops doctrine"
+			"Orden vigente: intercepción."
+				to display
+					"bsg wayfarer ops doctrine" == 1
+			"Orden vigente: escolta comercial."
+				to display
+					"bsg wayfarer ops doctrine" == 2
+			"Los daños suspenden los despliegues. Sin reservas, el piquete de emergencia sigue sus reglas de intendencia."
+			"Las patrullas operativas aparecen con el nivel de actividad 3. La escolta comercial requiere dos niveles de reserva. Con un solo nivel se aplica vigilancia general."
+			choice
+				"Vigilancia general con escoltas de la flota."
+					goto "ops patrol"
+				"Intercepción rápida con cazas."
+					goto "ops intercept"
+				"Escolta comercial con un carguero y protección de flota."
+					goto "ops convoy"
+				"Vuelve al estado de operaciones."
+					goto "ops"
+			label "ops patrol"
+			action
+				clear "bsg wayfarer ops doctrine"
+			goto "ops defense"
+			label "ops intercept"
+			action
+				"bsg wayfarer ops doctrine" = 1
+			goto "ops defense"
+			label "ops convoy"
+			action
+				"bsg wayfarer ops doctrine" = 2
+			goto "ops defense"
 			"label" "ledger"
 			"Los modulos de construccion parten de Cylon Bastion. Desde esta estacion parten las investigaciones de campo. Un contrato de construccion y un programa de investigacion pueden estar en marcha de forma independiente. Los departamentos completados permanecen registrados durante una interrupcion."
 			"Taller: no construido. Contrato: 250.000 creditos 20 toneladas 3 dias despues de la entrega."

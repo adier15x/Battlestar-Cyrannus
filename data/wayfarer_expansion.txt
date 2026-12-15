@@ -1,0 +1,975 @@
+# Extension de operaciones de Wayfarer. Conserva condiciones de propiedad y servicios originales.
+# Las finanzas y encargos son acciones nativas; no requieren scripts en el juego.
+
+event "BSG Wayfarer Ops Industry Reset"
+	clear "bsg wayfarer ops industry cooldown"
+
+event "BSG Wayfarer Ops Recon Reset"
+	clear "bsg wayfarer ops recon cooldown"
+
+event "BSG Wayfarer Ops Rescue Reset"
+	clear "bsg wayfarer ops rescue cooldown"
+
+event "BSG Wayfarer Ops Refinery Reset"
+	clear "bsg wayfarer ops refinery cooldown"
+
+outfitter "BSG Wayfarer Banco DRADIS Colonial"
+	location
+		planet "Wayfarer Anchorage"
+	to sell
+		has "bsg wayfarer owner colonial"
+		has "bsg wayfarer colonial lab ready"
+		has "bsg wayfarer ops dradis calibrated"
+		not "bsg wayfarer damaged"
+	stock
+		"BSG Colonial DRADIS Pasivo"
+		"BSG Colonial Navegacion Inercial"
+		"BSG Colonial Banco de condensadores Atlas"
+
+outfitter "BSG Wayfarer Banco DRADIS Cylon"
+	location
+		planet "Wayfarer Anchorage"
+	to sell
+		has "bsg wayfarer owner cylon"
+		has "bsg wayfarer cylon lab ready"
+		has "bsg wayfarer ops dradis calibrated"
+		not "bsg wayfarer damaged"
+	stock
+		"BSG Cylon DRADIS Integrado"
+		"BSG Cylon Reserva de Nodo"
+		"BSG Cylon Bus superconductor Nexo"
+
+fleet "BSG Wayfarer Colonial Intercepcion"
+	government "BSG Colonial"
+	personality staying heroic
+	cargo 0
+	variant 1
+		"Colonial Rhino"
+		"Colonial Viper (Advanced)" 2
+
+fleet "BSG Wayfarer Cylon Intercepcion"
+	government "BSG Cylon"
+	personality staying heroic
+	cargo 0
+	variant 1
+		"Cylon Marauder"
+		"Cylon Raider (Advanced)" 2
+
+fleet "BSG Wayfarer Colonial Escolta"
+	government "BSG Colonial"
+	personality staying
+	cargo 0
+	variant 1
+		"BSG Colonial Bulk Freighter"
+		"Colonial Glaive"
+		"Colonial Raptor"
+
+fleet "BSG Wayfarer Cylon Escolta"
+	government "BSG Cylon"
+	personality staying
+	cargo 0
+	variant 1
+		"BSG Cylon Logistics Carrier"
+		"Cylon Spectre"
+		"Cylon Heavy Raider"
+
+mission "BSG Wayfarer Ops Initialise"
+	landing
+	invisible
+	repeat
+	source "Wayfarer Anchorage"
+	to offer
+		has "bsg wayfarer claimed"
+		or
+			has "bsg wayfarer owner colonial"
+			has "bsg wayfarer owner cylon"
+		not "bsg wayfarer ops next settlement"
+	on accept
+		"bsg wayfarer ops next settlement" = "days since epoch" + 7
+
+mission "BSG Wayfarer Ops Settlement"
+	landing
+	invisible
+	repeat
+	source "Wayfarer Anchorage"
+	to offer
+		"bsg wayfarer ops next settlement" > 0
+		"days since epoch" >= "bsg wayfarer ops next settlement"
+		has "bsg wayfarer claimed"
+		or
+			has "bsg wayfarer owner colonial"
+			has "bsg wayfarer owner cylon"
+		not "bsg wayfarer damaged"
+		or
+			and
+				has "bsg wayfarer owner colonial"
+				has "bsg wayfarer colonial workshop ready"
+			and
+				has "bsg wayfarer owner cylon"
+				has "bsg wayfarer cylon workshop ready"
+		has "bsg logistics initialized"
+		"bsg logistics wayfarer development" >= 2
+		"bsg logistics wayfarer stores" >= 2
+		"bsg wayfarer ops treasury" <= 210000
+	on accept
+		"bsg wayfarer ops treasury" += 30000
+		"bsg wayfarer ops next settlement" = "days since epoch" + 7
+
+mission "BSG Wayfarer Ops Closed Settlement"
+	landing
+	invisible
+	repeat
+	source "Wayfarer Anchorage"
+	to offer
+		has "bsg wayfarer claimed"
+		or
+			has "bsg wayfarer owner colonial"
+			has "bsg wayfarer owner cylon"
+		"bsg wayfarer ops next settlement" > 0
+		"days since epoch" >= "bsg wayfarer ops next settlement"
+		or
+			has "bsg wayfarer damaged"
+			and
+				has "bsg wayfarer owner colonial"
+				not "bsg wayfarer colonial workshop ready"
+			and
+				has "bsg wayfarer owner cylon"
+				not "bsg wayfarer cylon workshop ready"
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer development" < 2
+			"bsg logistics wayfarer stores" < 2
+			"bsg wayfarer ops treasury" > 210000
+	on accept
+		"bsg wayfarer ops next settlement" = "days since epoch" + 7
+
+mission "BSG Wayfarer Ops Order 1"
+	name "Dique de Wayfarer · Raptor de servicio"
+	description "Escala en Asterion Rim Anchorage para validar el lote de 12 t y regresa a Wayfarer. Cuesta 2.560.000 créditos. Tras la entrega, el dique trabaja 4 días. Si abortas antes de entregar, recuperas el 80 %. Una pérdida del lote devuelve el 50 %. Si cancelas el montaje en la sala de operaciones, recuperas el 60 %."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	destination "Wayfarer Anchorage"
+	stopover "Asterion Rim Anchorage"
+	cargo "Módulos navales precintados" 12
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner colonial"
+		has "bsg wayfarer colonial dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		not "bsg wayfarer ops naval project"
+		credits >= 2560000
+	to accept
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner colonial"
+		has "bsg wayfarer colonial dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		not "bsg wayfarer ops naval project"
+		credits >= 2560000
+	on accept
+		payment -2560000
+		"bsg wayfarer ops naval project" = 1
+		clear "bsg wayfarer ops naval release"
+		dialog "El dique reserva una bancada. Autoriza el lote en el puerto indicado y devuélvelo con los precintos intactos."
+	on stopover
+		dialog "El proveedor contrasta los números de serie y autoriza el lote. Lleva los módulos precintados al dique de Wayfarer."
+	to complete
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner colonial"
+		has "bsg wayfarer colonial dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		"bsg wayfarer ops naval project" == 1
+	on complete
+		"bsg wayfarer ops naval release" = "days since epoch" + 4
+		dialog "El lote ha entrado al dique. Regresa cuando se cumpla el plazo de montaje. La estación entregará el casco en un atraque operativo."
+	on abort
+		payment 2048000
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+	on fail
+		payment 1280000
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+
+mission "BSG Wayfarer Ops Pickup 1"
+	landing
+	invisible
+	repeat
+	source "Wayfarer Anchorage"
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner colonial"
+		has "bsg wayfarer colonial dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		"bsg wayfarer ops naval project" == 1
+		"bsg wayfarer ops naval release" > 0
+		"days since epoch" >= "bsg wayfarer ops naval release"
+	on accept
+		give ship "Colonial Raptor" "Brújula del Anillo"
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+		message
+			text "Dique de Wayfarer: banco liberado. Brújula del Anillo se ha incorporado a tu flota."
+		log "Wayfarer" "Dique naval" "El dique completó la entrega de Colonial Raptor."
+
+mission "BSG Wayfarer Ops Order 2"
+	name "Dique de Wayfarer · Glaive modernizada"
+	description "Escala en Asterion Rim Anchorage para validar el lote de 28 t y regresa a Wayfarer. Cuesta 11.850.000 créditos. Tras la entrega, el dique trabaja 8 días. Si abortas antes de entregar, recuperas el 80 %. Una pérdida del lote devuelve el 50 %. Si cancelas el montaje en la sala de operaciones, recuperas el 60 %."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	destination "Wayfarer Anchorage"
+	stopover "Asterion Rim Anchorage"
+	cargo "Módulos navales precintados" 28
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner colonial"
+		has "bsg wayfarer colonial dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer colonial lab ready"
+		has "bsg logistics initialized"
+		"bsg logistics wayfarer development" >= 2
+		"bsg logistics wayfarer stores" >= 2
+		has "license: BSG Colonial Modernizacion de escolta"
+		has "license: BSG Colonial Certificacion de escolta especial"
+		not "bsg wayfarer ops naval project"
+		credits >= 11850000
+	to accept
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner colonial"
+		has "bsg wayfarer colonial dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer colonial lab ready"
+		has "bsg logistics initialized"
+		"bsg logistics wayfarer development" >= 2
+		"bsg logistics wayfarer stores" >= 2
+		has "license: BSG Colonial Modernizacion de escolta"
+		has "license: BSG Colonial Certificacion de escolta especial"
+		not "bsg wayfarer ops naval project"
+		credits >= 11850000
+	on accept
+		payment -11850000
+		"bsg wayfarer ops naval project" = 2
+		clear "bsg wayfarer ops naval release"
+		dialog "El dique reserva una bancada. Autoriza el lote en el puerto indicado y devuélvelo con los precintos intactos."
+	on stopover
+		dialog "El proveedor contrasta los números de serie y autoriza el lote. Lleva los módulos precintados al dique de Wayfarer."
+	to complete
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner colonial"
+		has "bsg wayfarer colonial dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer colonial lab ready"
+		has "bsg logistics initialized"
+		"bsg logistics wayfarer development" >= 2
+		"bsg logistics wayfarer stores" >= 2
+		has "license: BSG Colonial Modernizacion de escolta"
+		has "license: BSG Colonial Certificacion de escolta especial"
+		"bsg wayfarer ops naval project" == 2
+	on complete
+		"bsg wayfarer ops naval release" = "days since epoch" + 8
+		dialog "El lote ha entrado al dique. Regresa cuando se cumpla el plazo de montaje. La estación entregará el casco en un atraque operativo."
+	on abort
+		payment 9480000
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+	on fail
+		payment 5925000
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+
+mission "BSG Wayfarer Ops Pickup 2"
+	landing
+	invisible
+	repeat
+	source "Wayfarer Anchorage"
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner colonial"
+		has "bsg wayfarer colonial dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer colonial lab ready"
+		has "bsg logistics initialized"
+		"bsg logistics wayfarer development" >= 2
+		"bsg logistics wayfarer stores" >= 2
+		has "license: BSG Colonial Modernizacion de escolta"
+		has "license: BSG Colonial Certificacion de escolta especial"
+		"bsg wayfarer ops naval project" == 2
+		"bsg wayfarer ops naval release" > 0
+		"days since epoch" >= "bsg wayfarer ops naval release"
+	on accept
+		give ship "Colonial Glaive (Advanced)" "Turno de Asterion"
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+		message
+			text "Dique de Wayfarer: banco liberado. Turno de Asterion se ha incorporado a tu flota."
+		log "Wayfarer" "Dique naval" "El dique completó la entrega de Colonial Glaive (Advanced)."
+
+mission "BSG Wayfarer Ops Order 3"
+	name "Dique de Wayfarer · Heavy Raider de servicio"
+	description "Escala en Cinder Repair Platform para validar el lote de 12 t y regresa a Wayfarer. Cuesta 2.560.000 créditos. Tras la entrega, el dique trabaja 4 días. Si abortas antes de entregar, recuperas el 80 %. Una pérdida del lote devuelve el 50 %. Si cancelas el montaje en la sala de operaciones, recuperas el 60 %."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	destination "Wayfarer Anchorage"
+	stopover "Cinder Repair Platform"
+	cargo "Módulos navales precintados" 12
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner cylon"
+		has "bsg wayfarer cylon dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		not "bsg wayfarer ops naval project"
+		credits >= 2560000
+	to accept
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner cylon"
+		has "bsg wayfarer cylon dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		not "bsg wayfarer ops naval project"
+		credits >= 2560000
+	on accept
+		payment -2560000
+		"bsg wayfarer ops naval project" = 3
+		clear "bsg wayfarer ops naval release"
+		dialog "El dique reserva una bancada. Autoriza el lote en el puerto indicado y devuélvelo con los precintos intactos."
+	on stopover
+		dialog "El proveedor contrasta los números de serie y autoriza el lote. Lleva los módulos precintados al dique de Wayfarer."
+	to complete
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner cylon"
+		has "bsg wayfarer cylon dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		"bsg wayfarer ops naval project" == 3
+	on complete
+		"bsg wayfarer ops naval release" = "days since epoch" + 4
+		dialog "El lote ha entrado al dique. Regresa cuando se cumpla el plazo de montaje. La estación entregará el casco en un atraque operativo."
+	on abort
+		payment 2048000
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+	on fail
+		payment 1280000
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+
+mission "BSG Wayfarer Ops Pickup 3"
+	landing
+	invisible
+	repeat
+	source "Wayfarer Anchorage"
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner cylon"
+		has "bsg wayfarer cylon dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		"bsg wayfarer ops naval project" == 3
+		"bsg wayfarer ops naval release" > 0
+		"days since epoch" >= "bsg wayfarer ops naval release"
+	on accept
+		give ship "Cylon Heavy Raider" "Vector de Cinder"
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+		message
+			text "Dique de Wayfarer: banco liberado. Vector de Cinder se ha incorporado a tu flota."
+		log "Wayfarer" "Dique naval" "El dique completó la entrega de Cylon Heavy Raider."
+
+mission "BSG Wayfarer Ops Order 4"
+	name "Dique de Wayfarer · Spectre modernizada"
+	description "Escala en Cinder Repair Platform para validar el lote de 28 t y regresa a Wayfarer. Cuesta 11.850.000 créditos. Tras la entrega, el dique trabaja 8 días. Si abortas antes de entregar, recuperas el 80 %. Una pérdida del lote devuelve el 50 %. Si cancelas el montaje en la sala de operaciones, recuperas el 60 %."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	destination "Wayfarer Anchorage"
+	stopover "Cinder Repair Platform"
+	cargo "Módulos navales precintados" 28
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner cylon"
+		has "bsg wayfarer cylon dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer cylon lab ready"
+		has "bsg logistics initialized"
+		"bsg logistics wayfarer development" >= 2
+		"bsg logistics wayfarer stores" >= 2
+		has "license: BSG Cylon Modernizacion de escolta"
+		has "license: BSG Cylon Certificacion de escolta especial"
+		not "bsg wayfarer ops naval project"
+		credits >= 11850000
+	to accept
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner cylon"
+		has "bsg wayfarer cylon dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer cylon lab ready"
+		has "bsg logistics initialized"
+		"bsg logistics wayfarer development" >= 2
+		"bsg logistics wayfarer stores" >= 2
+		has "license: BSG Cylon Modernizacion de escolta"
+		has "license: BSG Cylon Certificacion de escolta especial"
+		not "bsg wayfarer ops naval project"
+		credits >= 11850000
+	on accept
+		payment -11850000
+		"bsg wayfarer ops naval project" = 4
+		clear "bsg wayfarer ops naval release"
+		dialog "El dique reserva una bancada. Autoriza el lote en el puerto indicado y devuélvelo con los precintos intactos."
+	on stopover
+		dialog "El proveedor contrasta los números de serie y autoriza el lote. Lleva los módulos precintados al dique de Wayfarer."
+	to complete
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner cylon"
+		has "bsg wayfarer cylon dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer cylon lab ready"
+		has "bsg logistics initialized"
+		"bsg logistics wayfarer development" >= 2
+		"bsg logistics wayfarer stores" >= 2
+		has "license: BSG Cylon Modernizacion de escolta"
+		has "license: BSG Cylon Certificacion de escolta especial"
+		"bsg wayfarer ops naval project" == 4
+	on complete
+		"bsg wayfarer ops naval release" = "days since epoch" + 8
+		dialog "El lote ha entrado al dique. Regresa cuando se cumpla el plazo de montaje. La estación entregará el casco en un atraque operativo."
+	on abort
+		payment 9480000
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+	on fail
+		payment 5925000
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+
+mission "BSG Wayfarer Ops Pickup 4"
+	landing
+	invisible
+	repeat
+	source "Wayfarer Anchorage"
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer owner cylon"
+		has "bsg wayfarer cylon dock ready"
+		or
+			not "bsg logistics initialized"
+			"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer cylon lab ready"
+		has "bsg logistics initialized"
+		"bsg logistics wayfarer development" >= 2
+		"bsg logistics wayfarer stores" >= 2
+		has "license: BSG Cylon Modernizacion de escolta"
+		has "license: BSG Cylon Certificacion de escolta especial"
+		"bsg wayfarer ops naval project" == 4
+		"bsg wayfarer ops naval release" > 0
+		"days since epoch" >= "bsg wayfarer ops naval release"
+	on accept
+		give ship "Cylon Spectre (Advanced)" "Vigilia de Cinder"
+		clear "bsg wayfarer ops naval project"
+		clear "bsg wayfarer ops naval release"
+		message
+			text "Dique de Wayfarer: banco liberado. Vigilia de Cinder se ha incorporado a tu flota."
+		log "Wayfarer" "Dique naval" "El dique completó la entrega de Cylon Spectre (Advanced)."
+
+mission "BSG Wayfarer Ops Industry Shield colonial"
+	name "Industria · Lote de munición ligera"
+	description "Homologa 6 t en Asterion Rim Anchorage y vuelve a Wayfarer. Precio: 21.600 créditos. Se necesita un nivel de reservas y 3 t libres al entregar."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	destination "Wayfarer Anchorage"
+	stopover "Asterion Rim Anchorage"
+	cargo "Lote industrial de Wayfarer" 6
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer colonial workshop ready"
+		not "bsg wayfarer ops industry busy"
+		not "bsg wayfarer ops industry cooldown"
+		credits >= 21600
+		"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer owner colonial"
+	to accept
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer colonial workshop ready"
+		not "bsg wayfarer ops industry busy"
+		not "bsg wayfarer ops industry cooldown"
+		credits >= 21600
+		"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer owner colonial"
+	on accept
+		payment -21600
+		set "bsg wayfarer ops industry busy"
+		dialog "El proveedor debe homologar el lote en Asterion Rim Anchorage. Tras el retorno, el taller hará la entrega si quedan repuestos y espacio de carga."
+	to complete
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer colonial workshop ready"
+		has "bsg wayfarer owner colonial"
+		"bsg logistics wayfarer stores" >= 1
+		"cargo space free" >= 3
+	on complete
+		outfit "BSG Light Shield Warhead" 24
+		"bsg logistics wayfarer stores" -= 1
+		clear "bsg wayfarer ops industry busy"
+		set "bsg wayfarer ops industry cooldown"
+		event "BSG Wayfarer Ops Industry Reset" 4
+		dialog "El taller ha entregado el lote. Se gastó un nivel de reserva en consumibles y el banco necesita cuatro días de servicio."
+	on abort
+		payment 17280
+		clear "bsg wayfarer ops industry busy"
+	on fail
+		payment 10800
+		clear "bsg wayfarer ops industry busy"
+
+mission "BSG Wayfarer Ops Industry Shield cylon"
+	name "Industria · Lote de munición ligera"
+	description "Homologa 6 t en Cinder Repair Platform y vuelve a Wayfarer. Precio: 21.600 créditos. Se necesita un nivel de reservas y 3 t libres al entregar."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	destination "Wayfarer Anchorage"
+	stopover "Cinder Repair Platform"
+	cargo "Lote industrial de Wayfarer" 6
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer cylon workshop ready"
+		not "bsg wayfarer ops industry busy"
+		not "bsg wayfarer ops industry cooldown"
+		credits >= 21600
+		"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer owner cylon"
+	to accept
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer cylon workshop ready"
+		not "bsg wayfarer ops industry busy"
+		not "bsg wayfarer ops industry cooldown"
+		credits >= 21600
+		"bsg logistics wayfarer stores" >= 1
+		has "bsg wayfarer owner cylon"
+	on accept
+		payment -21600
+		set "bsg wayfarer ops industry busy"
+		dialog "El proveedor debe homologar el lote en Cinder Repair Platform. Tras el retorno, el taller hará la entrega si quedan repuestos y espacio de carga."
+	to complete
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer cylon workshop ready"
+		has "bsg wayfarer owner cylon"
+		"bsg logistics wayfarer stores" >= 1
+		"cargo space free" >= 3
+	on complete
+		outfit "BSG Light Shield Warhead" 24
+		"bsg logistics wayfarer stores" -= 1
+		clear "bsg wayfarer ops industry busy"
+		set "bsg wayfarer ops industry cooldown"
+		event "BSG Wayfarer Ops Industry Reset" 4
+		dialog "El taller ha entregado el lote. Se gastó un nivel de reserva en consumibles y el banco necesita cuatro días de servicio."
+	on abort
+		payment 17280
+		clear "bsg wayfarer ops industry busy"
+	on fail
+		payment 10800
+		clear "bsg wayfarer ops industry busy"
+
+mission "BSG Wayfarer Ops Industry Scanner colonial"
+	name "Industria · Banco de calibración Aduana"
+	description "Homologa 8 t en Asterion Rim Anchorage y vuelve a Wayfarer. Precio: 78.000 créditos. Se necesita un nivel de reservas y 5 t libres al entregar."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	destination "Wayfarer Anchorage"
+	stopover "Asterion Rim Anchorage"
+	cargo "Lote industrial de Wayfarer" 8
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer colonial workshop ready"
+		not "bsg wayfarer ops industry busy"
+		not "bsg wayfarer ops industry cooldown"
+		credits >= 78000
+		"bsg logistics wayfarer stores" >= 1
+		or
+			and
+				has "bsg wayfarer owner colonial"
+				has "bsg wayfarer colonial lab ready"
+			and
+				has "bsg wayfarer owner cylon"
+				has "bsg wayfarer cylon lab ready"
+		has "bsg wayfarer ops dradis calibrated"
+		has "bsg wayfarer owner colonial"
+	to accept
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer colonial workshop ready"
+		not "bsg wayfarer ops industry busy"
+		not "bsg wayfarer ops industry cooldown"
+		credits >= 78000
+		"bsg logistics wayfarer stores" >= 1
+		or
+			and
+				has "bsg wayfarer owner colonial"
+				has "bsg wayfarer colonial lab ready"
+			and
+				has "bsg wayfarer owner cylon"
+				has "bsg wayfarer cylon lab ready"
+		has "bsg wayfarer ops dradis calibrated"
+		has "bsg wayfarer owner colonial"
+	on accept
+		payment -78000
+		set "bsg wayfarer ops industry busy"
+		dialog "El proveedor debe homologar el lote en Asterion Rim Anchorage. Tras el retorno, el taller hará la entrega si quedan repuestos y espacio de carga."
+	to complete
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer colonial workshop ready"
+		has "bsg wayfarer owner colonial"
+		"bsg logistics wayfarer stores" >= 1
+		"cargo space free" >= 5
+	on complete
+		outfit "BSG Industrial Espectrometro de manifiestos Aduana" 1
+		"bsg logistics wayfarer stores" -= 1
+		clear "bsg wayfarer ops industry busy"
+		set "bsg wayfarer ops industry cooldown"
+		event "BSG Wayfarer Ops Industry Reset" 4
+		dialog "El taller ha entregado el lote. Se gastó un nivel de reserva en consumibles y el banco necesita cuatro días de servicio."
+	on abort
+		payment 62400
+		clear "bsg wayfarer ops industry busy"
+	on fail
+		payment 39000
+		clear "bsg wayfarer ops industry busy"
+
+mission "BSG Wayfarer Ops Industry Scanner cylon"
+	name "Industria · Banco de calibración Aduana"
+	description "Homologa 8 t en Cinder Repair Platform y vuelve a Wayfarer. Precio: 78.000 créditos. Se necesita un nivel de reservas y 5 t libres al entregar."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	destination "Wayfarer Anchorage"
+	stopover "Cinder Repair Platform"
+	cargo "Lote industrial de Wayfarer" 8
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer cylon workshop ready"
+		not "bsg wayfarer ops industry busy"
+		not "bsg wayfarer ops industry cooldown"
+		credits >= 78000
+		"bsg logistics wayfarer stores" >= 1
+		or
+			and
+				has "bsg wayfarer owner colonial"
+				has "bsg wayfarer colonial lab ready"
+			and
+				has "bsg wayfarer owner cylon"
+				has "bsg wayfarer cylon lab ready"
+		has "bsg wayfarer ops dradis calibrated"
+		has "bsg wayfarer owner cylon"
+	to accept
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer cylon workshop ready"
+		not "bsg wayfarer ops industry busy"
+		not "bsg wayfarer ops industry cooldown"
+		credits >= 78000
+		"bsg logistics wayfarer stores" >= 1
+		or
+			and
+				has "bsg wayfarer owner colonial"
+				has "bsg wayfarer colonial lab ready"
+			and
+				has "bsg wayfarer owner cylon"
+				has "bsg wayfarer cylon lab ready"
+		has "bsg wayfarer ops dradis calibrated"
+		has "bsg wayfarer owner cylon"
+	on accept
+		payment -78000
+		set "bsg wayfarer ops industry busy"
+		dialog "El proveedor debe homologar el lote en Cinder Repair Platform. Tras el retorno, el taller hará la entrega si quedan repuestos y espacio de carga."
+	to complete
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer cylon workshop ready"
+		has "bsg wayfarer owner cylon"
+		"bsg logistics wayfarer stores" >= 1
+		"cargo space free" >= 5
+	on complete
+		outfit "BSG Industrial Espectrometro de manifiestos Aduana" 1
+		"bsg logistics wayfarer stores" -= 1
+		clear "bsg wayfarer ops industry busy"
+		set "bsg wayfarer ops industry cooldown"
+		event "BSG Wayfarer Ops Industry Reset" 4
+		dialog "El taller ha entregado el lote. Se gastó un nivel de reserva en consumibles y el banco necesita cuatro días de servicio."
+	on abort
+		payment 62400
+		clear "bsg wayfarer ops industry busy"
+	on fail
+		payment 39000
+		clear "bsg wayfarer ops industry busy"
+
+mission "BSG Wayfarer Ops Recon colonial"
+	name "DRADIS · Ensayo de manifiestos"
+	description "Escanea la carga del remolcador Baliza de calibración en Asterion Rim y vuelve a Wayfarer. Lleva un escáner de carga operativo."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	destination "Wayfarer Anchorage"
+	waypoint "Asterion Rim"
+	npc "scan cargo" save
+		government "BSG Free Berths"
+		system "Asterion Rim"
+		personality waiting staying timid
+		ship "BSG Harbor Tug" "Baliza de calibración"
+		on "scan cargo"
+			message
+				text "Inteligencia: muestra recibida. Vuelve al laboratorio de Wayfarer."
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer colonial lab ready"
+		has "bsg wayfarer owner colonial"
+		not "bsg wayfarer ops recon busy"
+		not "bsg wayfarer ops recon cooldown"
+		"flagship attribute: cargo scan power" > 0
+	to accept
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer colonial lab ready"
+		has "bsg wayfarer owner colonial"
+		not "bsg wayfarer ops recon busy"
+		not "bsg wayfarer ops recon cooldown"
+		"flagship attribute: cargo scan power" > 0
+	on accept
+		set "bsg wayfarer ops recon busy"
+	to complete
+		has "bsg wayfarer owner colonial"
+		not "bsg wayfarer damaged"
+	on complete
+		set "bsg wayfarer ops dradis calibrated"
+		clear "bsg wayfarer ops recon busy"
+		set "bsg wayfarer ops recon cooldown"
+		event "BSG Wayfarer Ops Recon Reset" 7
+		payment 42000
+		dialog "La lectura del transpondedor coincide con el manifiesto. El laboratorio podrá calibrar equipos Aduana con este patrón."
+	on abort
+		clear "bsg wayfarer ops recon busy"
+	on fail
+		clear "bsg wayfarer ops recon busy"
+		set "bsg wayfarer ops recon cooldown"
+		event "BSG Wayfarer Ops Recon Reset" 3
+
+mission "BSG Wayfarer Ops Recon cylon"
+	name "DRADIS · Ensayo de manifiestos"
+	description "Escanea la carga del remolcador Baliza de calibración en Cinder Gate y vuelve a Wayfarer. Lleva un escáner de carga operativo."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	destination "Wayfarer Anchorage"
+	waypoint "Cinder Gate"
+	npc "scan cargo" save
+		government "BSG Free Berths"
+		system "Cinder Gate"
+		personality waiting staying timid
+		ship "BSG Harbor Tug" "Baliza de calibración"
+		on "scan cargo"
+			message
+				text "Inteligencia: muestra recibida. Vuelve al laboratorio de Wayfarer."
+	to offer
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer cylon lab ready"
+		has "bsg wayfarer owner cylon"
+		not "bsg wayfarer ops recon busy"
+		not "bsg wayfarer ops recon cooldown"
+		"flagship attribute: cargo scan power" > 0
+	to accept
+		has "bsg wayfarer claimed"
+		not "bsg wayfarer damaged"
+		has "bsg wayfarer cylon lab ready"
+		has "bsg wayfarer owner cylon"
+		not "bsg wayfarer ops recon busy"
+		not "bsg wayfarer ops recon cooldown"
+		"flagship attribute: cargo scan power" > 0
+	on accept
+		set "bsg wayfarer ops recon busy"
+	to complete
+		has "bsg wayfarer owner cylon"
+		not "bsg wayfarer damaged"
+	on complete
+		set "bsg wayfarer ops dradis calibrated"
+		clear "bsg wayfarer ops recon busy"
+		set "bsg wayfarer ops recon cooldown"
+		event "BSG Wayfarer Ops Recon Reset" 7
+		payment 42000
+		dialog "La lectura del transpondedor coincide con el manifiesto. El laboratorio podrá calibrar equipos Aduana con este patrón."
+	on abort
+		clear "bsg wayfarer ops recon busy"
+	on fail
+		clear "bsg wayfarer ops recon busy"
+		set "bsg wayfarer ops recon cooldown"
+		event "BSG Wayfarer Ops Recon Reset" 3
+
+mission "BSG Wayfarer Ops Evacuation"
+	name "Enfermería · Turno de evacuación"
+	description "Traslada a seis pacientes de Wayfarer a Port Mercy. Reserva seis literas libres para el trayecto."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	destination "Port Mercy"
+	passengers 6
+	to offer
+		has "bsg wayfarer claimed"
+		or
+			has "bsg wayfarer owner colonial"
+			has "bsg wayfarer owner cylon"
+		not "bsg wayfarer damaged"
+		"bsg logistics wayfarer development" >= 1
+		has "visited planet: Port Mercy"
+		not "bsg wayfarer ops rescue busy"
+		not "bsg wayfarer ops rescue cooldown"
+	to accept
+		has "bsg wayfarer claimed"
+		or
+			has "bsg wayfarer owner colonial"
+			has "bsg wayfarer owner cylon"
+		not "bsg wayfarer damaged"
+		"bsg logistics wayfarer development" >= 1
+		has "visited planet: Port Mercy"
+		not "bsg wayfarer ops rescue busy"
+		not "bsg wayfarer ops rescue cooldown"
+	on accept
+		set "bsg wayfarer ops rescue busy"
+	on complete
+		payment 65000
+		clear "bsg wayfarer ops rescue busy"
+		set "bsg wayfarer ops rescue cooldown"
+		event "BSG Wayfarer Ops Rescue Reset" 6
+		dialog "El equipo civil de Port Mercy recibe a los seis pacientes. El personal de Wayfarer confirmará el siguiente turno de evacuación."
+	on fail
+		clear "bsg wayfarer ops rescue busy"
+		set "bsg wayfarer ops rescue cooldown"
+		event "BSG Wayfarer Ops Rescue Reset" 3
+	on abort
+		clear "bsg wayfarer ops rescue busy"
+
+mission "BSG Wayfarer Ops Refinery"
+	name "Refinería · Reponer tylium de servicio"
+	description "Valida el manifiesto en la refinería de Ash y devuelve 18 toneladas precintadas a Wayfarer. La descarga repone un nivel de las reservas de la estación."
+	job
+	non-blocking
+	repeat
+	source "Wayfarer Anchorage"
+	stopover "Ash Refinery Anchorage"
+	destination "Wayfarer Anchorage"
+	cargo "Tylium de servicio precintado" 18
+	to offer
+		has "bsg wayfarer claimed"
+		or
+			has "bsg wayfarer owner colonial"
+			has "bsg wayfarer owner cylon"
+		has "visited planet: Ash Refinery Anchorage"
+		has "bsg logistics initialized"
+		"bsg logistics wayfarer development" >= 1
+		"bsg logistics wayfarer stores" < 2
+		not "bsg wayfarer ops refinery busy"
+		not "bsg wayfarer ops refinery cooldown"
+	to accept
+		has "bsg wayfarer claimed"
+		"bsg logistics wayfarer stores" < 2
+		not "bsg wayfarer ops refinery busy"
+		not "bsg wayfarer ops refinery cooldown"
+	on accept
+		set "bsg wayfarer ops refinery busy"
+	on complete
+		clear "bsg wayfarer ops refinery busy"
+		set "bsg wayfarer ops refinery cooldown"
+		event "BSG Wayfarer Ops Refinery Reset" 6
+		payment 60000
+		conversation
+			branch "capped"
+				"bsg logistics wayfarer stores" >= 3
+			action
+				"bsg logistics wayfarer stores" += 1
+			"Los tanques de la estación aceptan el lote. Intendencia anota un nivel más de reservas."
+				decline
+			label "capped"
+			"Las reservas están llenas. El personal devuelve el excedente al proveedor y abona el transporte."
+				decline
+	on fail
+		clear "bsg wayfarer ops refinery busy"
+	on abort
+		clear "bsg wayfarer ops refinery busy"
+
+news "BSG Wayfarer Ops Dique listo"
+	location
+		planet "Wayfarer Anchorage"
+	to show
+		has "bsg wayfarer claimed"
+		has "bsg wayfarer ops naval project"
+		"bsg wayfarer ops naval release" > 0
+		"days since epoch" >= "bsg wayfarer ops naval release"
+		not "bsg wayfarer damaged"
+	name
+		word
+			"Aviso del dique"
+	message
+		word
+			"El último turno completó las pruebas del casco contratado. El dique entregará la nave en el siguiente atraque con los servicios abiertos."
