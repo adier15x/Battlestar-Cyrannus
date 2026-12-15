@@ -1,0 +1,35 @@
+archivo,contenido,localizacion,superficie,sprite,anterior
+data/free_berths.txt,Needle Anchorage,Needle Anchorage,paisaje,land/cyrannus/needle_amarres,land/colossus
+data/frente_colonial_cylon.txt,Caprica (BSG),Caprica (BSG),paisaje,land/cyrannus/caprica_puerto_alto,land/naboo
+data/frente_colonial_cylon.txt,Cylon Bastion,Cylon Bastion,paisaje,land/cyrannus/bastion_diques,land/imperialnavyacademy
+data/frente_colonial_cylon.txt,Picon (BSG),Picon (BSG),paisaje,land/cyrannus/picon_talleres,land/corellia
+data/living_systems.txt,Mercy Cooperative Dock,Mercy Cooperative Dock,paisaje,land/cyrannus/mercy_cooperativo,land/colossus
+data/living_systems.txt,Needle Fuel Exchange,Needle Fuel Exchange,paisaje,land/cyrannus/needle_surtidor,land/colossus
+data/operation_meridian.txt,BSG Colonial Meridian 12 Afterword,Wayfarer Anchorage,escena / offer,scene/cyrannus/wayfarer_sala,scene/cyrannus/sala_civil
+data/operation_meridian.txt,BSG Cylon Meridian 12 Afterword,Wayfarer Anchorage,escena / offer,scene/cyrannus/wayfarer_sala,scene/cyrannus/sala_civil
+data/palimpsest.txt,BSG Colonial Archive Approach,Caprica (BSG),escena / offer,scene/cyrannus/palimpsesto_memorias,scene/living_ports/scene_lv_research
+data/palimpsest.txt,BSG Colonial Archive Recovery,Caprica (BSG),escena / offer,scene/cyrannus/palimpsesto_memorias,scene/living_ports/scene_lv_research
+data/palimpsest.txt,BSG Cylon Archive Approach,Cylon Bastion,escena / offer,scene/cyrannus/palimpsesto_memorias,scene/living_ports/scene_lv_research
+data/palimpsest.txt,BSG Cylon Archive Recovery,Cylon Bastion,escena / offer,scene/cyrannus/palimpsesto_memorias,scene/living_ports/scene_lv_research
+data/palimpsest.txt,Palimpsest Archive,Palimpsest Archive,paisaje,land/cyrannus/palimpsesto_archivo,land/starforge
+data/the_undertow.txt,BSG Colonial Undertow 24,Port Mercy,escena / offer,scene/cyrannus/mercy_centro_operaciones,scene/living_ports/scene_lv_undertow
+data/the_undertow.txt,BSG Colonial Undertow 25,Port Mercy,escena / offer,scene/cyrannus/mercy_centro_operaciones,scene/living_ports/scene_lv_undertow
+data/the_undertow.txt,BSG Cylon Undertow 24,Port Mercy,escena / offer,scene/cyrannus/mercy_centro_operaciones,scene/living_ports/scene_lv_undertow
+data/the_undertow.txt,BSG Cylon Undertow 25,Port Mercy,escena / offer,scene/cyrannus/mercy_centro_operaciones,scene/living_ports/scene_lv_undertow
+data/vault_nine.txt,Vault Nine,Vault Nine,paisaje,land/cyrannus/vault_nine,land/lok
+data/wayfarer_operations.txt,BSG Colonial Wayfarer 01 Recovery,Caprica (BSG),escena / complete,scene/cyrannus/wayfarer_sala,scene/living_ports/scene_lv_hospital
+data/wayfarer_operations.txt,BSG Colonial Wayfarer Aftermath,Wayfarer Anchorage,escena / offer,scene/cyrannus/wayfarer_sala,scene/living_ports/scene_lv_colonial_command
+data/wayfarer_operations.txt,BSG Colonial Wayfarer Operations,Wayfarer Anchorage,escena / offer,scene/cyrannus/wayfarer_sala,scene/living_ports/scene_lv_colonial_command
+data/wayfarer_operations.txt,BSG Colonial Wayfarer Repair,Caprica (BSG),escena / offer,scene/cyrannus/wayfarer_sala,scene/living_ports/scene_lv_colonial_command
+data/wayfarer_operations.txt,BSG Cylon Wayfarer 01 Recovery,Cylon Bastion,escena / complete,scene/cyrannus/wayfarer_sala,scene/living_ports/scene_lv_hospital
+data/wayfarer_operations.txt,BSG Cylon Wayfarer Aftermath,Wayfarer Anchorage,escena / offer,scene/cyrannus/wayfarer_sala,scene/living_ports/scene_lv_cylon_foundry
+data/wayfarer_operations.txt,BSG Cylon Wayfarer Operations,Wayfarer Anchorage,escena / offer,scene/cyrannus/wayfarer_sala,scene/living_ports/scene_lv_cylon_foundry
+data/wayfarer_operations.txt,BSG Cylon Wayfarer Repair,Cylon Bastion,escena / offer,scene/cyrannus/wayfarer_sala,scene/living_ports/scene_lv_cylon_foundry
+data/wayfarer_world.txt,Wayfarer Anchorage,Wayfarer Anchorage,paisaje,land/cyrannus/wayfarer_anillo,land/starforge
+data/zhakor_campaign.txt,BSG ZK Colonial Other Shore,Port Mercy,escena / offer,scene/cyrannus/zhakor_cielo,scene/living_ports/scene_b31_observatory
+data/zhakor_campaign.txt,BSG ZK Cylon Other Shore,Port Mercy,escena / offer,scene/cyrannus/zhakor_cielo,scene/cyrannus/cylon_enlace
+data/zhakor_exploration.txt,BSG ZK Mute Worlds,Unlit Archive Anchorage,escena / offer,scene/cyrannus/palimpsesto_memorias,
+data/zhakor_exploration.txt,BSG ZK Silent Receiver,Coldwell Exchange,escena / offer,scene/cyrannus/mercy_centro_operaciones,
+data/zhakor_world.txt,BSG ZK Corridor Attack,Needle Fuel Exchange,paisaje / evento,land/cyrannus/needle_surtidor_emergencia,
+data/zhakor_world.txt,BSG ZK Corridor Relief,Needle Fuel Exchange,paisaje / evento,land/cyrannus/needle_surtidor_reabierto,
+data/zhakor_world.txt,Baliza de regreso,Baliza de regreso,paisaje,land/cyrannus/zhakor_baliza,land/colossus
