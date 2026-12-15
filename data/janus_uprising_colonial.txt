@@ -36,7 +36,7 @@ mission "BSG JU Colonial Exposure"
 	name "Las dos facturas"
 	description "Aborda Libro de Garantias en Sable Mill. Entrega las facturas a la junta civil de Alecto."
 	landing
-	minor
+	non-blocking
 	repeat
 	source "Forgewater Anchorage"
 	destination "Alecto Fields Anchorage"
