@@ -1,0 +1,140 @@
+ensayo,configuracion,metrica,valor
+ionizacion,fabrica,estado_inicial,40
+ionizacion,fabrica,fotogramas_hasta_menos_de_1,368
+ionizacion,BSG Cylon Malla de contencion Itaca,estado_inicial,25.3164557
+ionizacion,BSG Cylon Malla de contencion Itaca,fotogramas_hasta_menos_de_1,322
+quemadura-proteccion,fabrica,estado_inicial,30
+quemadura-proteccion,fabrica,fotogramas_hasta_menos_de_1,339
+quemadura-proteccion,BSG Colonial Supresor termico Brasa,estado_inicial,19.7368421
+quemadura-proteccion,BSG Colonial Supresor termico Brasa,fotogramas_hasta_menos_de_1,297
+quemadura-resistencia,fabrica,estado_inicial,30
+quemadura-resistencia,fabrica,fotogramas_hasta_menos_de_1,339
+quemadura-resistencia,BSG Cylon Aislador termico Crisalida,estado_inicial,30
+quemadura-resistencia,BSG Cylon Aislador termico Crisalida,fotogramas_hasta_menos_de_1,169
+fuga,fabrica,estado_inicial,30
+fuga,fabrica,fotogramas_hasta_menos_de_1,339
+fuga,BSG Cylon Membranas de estanqueidad Sutura,estado_inicial,20
+fuga,BSG Cylon Membranas de estanqueidad Sutura,fotogramas_hasta_menos_de_1,299
+corrosion,fabrica,estado_inicial,30
+corrosion,fabrica,fotogramas_hasta_menos_de_1,339
+corrosion,BSG Cylon Membranas de estanqueidad Sutura,estado_inicial,22.0588235
+corrosion,BSG Cylon Membranas de estanqueidad Sutura,fotogramas_hasta_menos_de_1,308
+interferencia-armas,fabrica,estado_inicial,30
+interferencia-armas,fabrica,fotogramas_hasta_menos_de_1,339
+interferencia-armas,BSG Cylon Blindaje de buses Malla Fria,estado_inicial,21.4285714
+interferencia-armas,BSG Cylon Blindaje de buses Malla Fria,fotogramas_hasta_menos_de_1,305
+abordaje,sin_equipo,probabilidad_captura_pct,17.3809524
+abordaje,sin_equipo,potencia_ataque,3
+abordaje,sin_equipo,potencia_defensa,6
+abordaje,tres_equipos_ofensivos,probabilidad_captura_pct,41.2257803
+abordaje,tres_equipos_ofensivos,potencia_ataque,6.06
+abordaje,tres_equipos_ofensivos,potencia_defensa,6
+abordaje,seis_equipos_para_tres_tripulantes,probabilidad_captura_pct,41.2257803
+abordaje,seis_equipos_para_tres_tripulantes,potencia_ataque,6.06
+abordaje,seis_equipos_para_tres_tripulantes,potencia_defensa,6
+abordaje,tres_equipos_defensivos,probabilidad_captura_pct,8.7573315
+abordaje,tres_equipos_defensivos,potencia_ataque,3
+abordaje,tres_equipos_defensivos,potencia_defensa,9.06
+escaneo-150,Cargo Scanner,fotogramas_o_menos1,130
+escaneo-150,BSG Industrial Espectrometro de manifiestos Aduana,fotogramas_o_menos1,110
+escaneo-280,Cargo Scanner,fotogramas_o_menos1,177
+escaneo-280,BSG Industrial Espectrometro de manifiestos Aduana,fotogramas_o_menos1,-1
+contrabando-0,sin_revestimiento,multa_si_o_no,0
+contrabando-4,sin_revestimiento,multa_si_o_no,1
+contrabando-0,Darsena,multa_si_o_no,0
+contrabando-1,Darsena,multa_si_o_no,0
+contrabando-4,Darsena,multa_si_o_no,0
+contrabando-5,Darsena,multa_si_o_no,1
+salvamento-170,sin_tractor,traccion_si_o_no,0
+salvamento-170,sin_tractor,toneladas_recogidas,0
+salvamento-170,sin_tractor,fotogramas_o_menos1,-1
+salvamento-170,sin_tractor,energia_gastada_en_traccion,0
+salvamento-170,BSG Industrial Torreta tractora de estiba Remos,traccion_si_o_no,1
+salvamento-170,BSG Industrial Torreta tractora de estiba Remos,toneladas_recogidas,4
+salvamento-170,BSG Industrial Torreta tractora de estiba Remos,fotogramas_o_menos1,96
+salvamento-170,BSG Industrial Torreta tractora de estiba Remos,energia_gastada_en_traccion,79.2
+salvamento-170,Tractor Beam,traccion_si_o_no,1
+salvamento-170,Tractor Beam,toneladas_recogidas,4
+salvamento-170,Tractor Beam,fotogramas_o_menos1,106
+salvamento-170,Tractor Beam,energia_gastada_en_traccion,220.5
+salvamento-280,BSG Industrial Torreta tractora de estiba Remos,traccion_si_o_no,0
+salvamento-280,BSG Industrial Torreta tractora de estiba Remos,toneladas_recogidas,0
+salvamento-280,BSG Industrial Torreta tractora de estiba Remos,fotogramas_o_menos1,-1
+salvamento-280,BSG Industrial Torreta tractora de estiba Remos,energia_gastada_en_traccion,0
+salvamento-280,Tractor Beam,traccion_si_o_no,1
+salvamento-280,Tractor Beam,toneladas_recogidas,4
+salvamento-280,Tractor Beam,fotogramas_o_menos1,185
+salvamento-280,Tractor Beam,energia_gastada_en_traccion,386.4
+salvamento-170,BSG Industrial Torreta tractora de estiba Remos_bodega_llena,traccion_si_o_no,0
+salvamento-170,BSG Industrial Torreta tractora de estiba Remos_bodega_llena,toneladas_recogidas,0
+salvamento-170,BSG Industrial Torreta tractora de estiba Remos_bodega_llena,fotogramas_o_menos1,-1
+salvamento-170,BSG Industrial Torreta tractora de estiba Remos_bodega_llena,energia_gastada_en_traccion,0
+cubierta-Colonial Battlestar,fabrica,casco_faltante_inicial,50
+cubierta-Colonial Battlestar,fabrica,casco_acoplado_delta_30f,26.082
+cubierta-Colonial Battlestar,fabrica,casco_acoplado_delta_600f,50
+cubierta-Colonial Battlestar,fabrica,casco_desplegado_delta_600f,11.64
+cubierta-Colonial Battlestar,fabrica,acoplado_completo_fotogramas_o_menos1,58
+cubierta-Colonial Battlestar,fabrica,desplegado_completo_fotogramas_o_menos1,-1
+cubierta-Colonial Battlestar,Argos,casco_faltante_inicial,50
+cubierta-Colonial Battlestar,Argos,casco_acoplado_delta_30f,32.682
+cubierta-Colonial Battlestar,Argos,casco_acoplado_delta_600f,50
+cubierta-Colonial Battlestar,Argos,casco_desplegado_delta_600f,11.64
+cubierta-Colonial Battlestar,Argos,acoplado_completo_fotogramas_o_menos1,46
+cubierta-Colonial Battlestar,Argos,desplegado_completo_fotogramas_o_menos1,-1
+cubierta-Colonial Battlestar,Argos_portanaves_danado,casco_faltante_inicial,50
+cubierta-Colonial Battlestar,Argos_portanaves_danado,casco_acoplado_delta_30f,0.582
+cubierta-Colonial Battlestar,Argos_portanaves_danado,casco_acoplado_delta_600f,50
+cubierta-Colonial Battlestar,Argos_portanaves_danado,casco_desplegado_delta_600f,11.64
+cubierta-Colonial Battlestar,Argos_portanaves_danado,acoplado_completo_fotogramas_o_menos1,79
+cubierta-Colonial Battlestar,Argos_portanaves_danado,desplegado_completo_fotogramas_o_menos1,-1
+cubierta-Cylon Basestar,fabrica,casco_faltante_inicial,50
+cubierta-Cylon Basestar,fabrica,casco_acoplado_delta_30f,29.082
+cubierta-Cylon Basestar,fabrica,casco_acoplado_delta_600f,50
+cubierta-Cylon Basestar,fabrica,casco_desplegado_delta_600f,11.64
+cubierta-Cylon Basestar,fabrica,acoplado_completo_fotogramas_o_menos1,52
+cubierta-Cylon Basestar,fabrica,desplegado_completo_fotogramas_o_menos1,-1
+cubierta-Cylon Basestar,Argos,casco_faltante_inicial,50
+cubierta-Cylon Basestar,Argos,casco_acoplado_delta_30f,32.682
+cubierta-Cylon Basestar,Argos,casco_acoplado_delta_600f,50
+cubierta-Cylon Basestar,Argos,casco_desplegado_delta_600f,11.64
+cubierta-Cylon Basestar,Argos,acoplado_completo_fotogramas_o_menos1,46
+cubierta-Cylon Basestar,Argos,desplegado_completo_fotogramas_o_menos1,-1
+termica-Spectre,fabrica,capacidad_termica,65300
+termica-Spectre,fabrica,calor_inicial_pct,0
+termica-Spectre,fabrica,calor_tras_primer_impacto_pct,1.83767228
+termica-Spectre,fabrica,pico_calor_pct,78.5205476
+termica-Spectre,fabrica,calor_tras_5s_de_reposo_pct,57.1380145
+termica-Spectre,BSG Industrial Acumulador termico de sales Caldera,capacidad_termica,68900
+termica-Spectre,BSG Industrial Acumulador termico de sales Caldera,calor_inicial_pct,0
+termica-Spectre,BSG Industrial Acumulador termico de sales Caldera,calor_tras_primer_impacto_pct,1.74165457
+termica-Spectre,BSG Industrial Acumulador termico de sales Caldera,pico_calor_pct,74.6233289
+termica-Spectre,BSG Industrial Acumulador termico de sales Caldera,calor_tras_5s_de_reposo_pct,54.5177795
+termica-Spectre,BSG Cylon Radiador hibrido Trama,capacidad_termica,66200
+termica-Spectre,BSG Cylon Radiador hibrido Trama,calor_inicial_pct,0
+termica-Spectre,BSG Cylon Radiador hibrido Trama,calor_tras_primer_impacto_pct,1.81268882
+termica-Spectre,BSG Cylon Radiador hibrido Trama,pico_calor_pct,76.2465604
+termica-Spectre,BSG Cylon Radiador hibrido Trama,calor_tras_5s_de_reposo_pct,54.0034159
+presion-Colonial Glaive,fabrica,fotogramas_hasta_incapacitacion,1741
+presion-Colonial Glaive,fabrica,impactos,30
+presion-Colonial Glaive,BSG Colonial Blindaje compuesto Cerbero,fotogramas_hasta_incapacitacion,1861
+presion-Colonial Glaive,BSG Colonial Blindaje compuesto Cerbero,impactos,32
+presion-Cylon Hel,fabrica,fotogramas_hasta_incapacitacion,5881
+presion-Cylon Hel,fabrica,impactos,99
+presion-Cylon Hel,BSG Cylon Modulador de fase Umbral,fotogramas_hasta_incapacitacion,6541
+presion-Cylon Hel,BSG Cylon Modulador de fase Umbral,impactos,110
+presion-Cylon Hel,Umbral,variacion_pct,11.2225812
+travesia-Rhino-30s,fabrica,combustible_inicial,580
+travesia-Rhino-30s,fabrica,combustible_final,580.000074
+travesia-Rhino-30s,fabrica,energia_final,1106.5
+travesia-Rhino-30s,fabrica,saltos_disponibles,5
+travesia-Rhino-30s,fabrica,calor_final_pct,0.0135954009
+travesia-Rhino-30s,BSG Colonial Auxiliary Power Module,combustible_inicial,580
+travesia-Rhino-30s,BSG Colonial Auxiliary Power Module,combustible_final,580.000074
+travesia-Rhino-30s,BSG Colonial Auxiliary Power Module,energia_final,1107.45
+travesia-Rhino-30s,BSG Colonial Auxiliary Power Module,saltos_disponibles,5
+travesia-Rhino-30s,BSG Colonial Auxiliary Power Module,calor_final_pct,0.0133363816
+travesia-Rhino-30s,BSG Colonial Convertidor auxiliar Ascua,combustible_inicial,580
+travesia-Rhino-30s,BSG Colonial Convertidor auxiliar Ascua,combustible_final,364.790894
+travesia-Rhino-30s,BSG Colonial Convertidor auxiliar Ascua,energia_final,1109.5
+travesia-Rhino-30s,BSG Colonial Convertidor auxiliar Ascua,saltos_disponibles,3
+travesia-Rhino-30s,BSG Colonial Convertidor auxiliar Ascua,calor_final_pct,0.0128468654
