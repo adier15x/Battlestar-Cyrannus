@@ -126,6 +126,7 @@ event "BSG JU Public Uprising"
 		add fleet "BSG JU Colonial Screen" 10200
 		add fleet "BSG JU Cylon Screen" 15700
 	planet "Sable Mill Anchorage"
+		landscape "land/cyrannus/sable_mill_ocupado"
 		government "BSG Janus Directorate"
 		"required reputation" -100
 		bribe 0
@@ -184,6 +185,7 @@ event "BSG JU Sable Recovery"
 		add fleet "LV Colonial Industry" 8900
 		add fleet "BSG JU Vigil Relief" 13000
 	planet "Sable Mill Anchorage"
+		landscape "land/cyrannus/sable_mill_recuperado"
 		government "BSG Colonial"
 		"required reputation" 0
 		bribe .05
@@ -227,6 +229,7 @@ event "BSG JU Sable Reconstruction"
 	system "Sable Mill"
 		trade "Equipment" 325
 	planet "Sable Mill Anchorage"
+		landscape "land/cyrannus/sable_mill_reconstruido"
 		description "Dos hornos nuevos abastecen a los remolcadores. La esclusa norte conserva las literas de emergencia y la junta publica que lineas siguen sin recuperar capacidad."
 
 event "BSG JU Cold Reconstruction"

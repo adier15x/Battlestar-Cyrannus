@@ -5,6 +5,7 @@ news "BSG JU Colonial Brief"
 		not "bsg start test"
 		has "bsg start colonial"
 		not "bsg janus colonial proof"
+	portrait "portrait/cyrannus/oficial_colonial" "portrait/cyrannus/instructora_colonial"
 	name
 		word
 			"Boletin de la Flota"
@@ -19,6 +20,7 @@ news "BSG JU Cylon Brief"
 		not "bsg start test"
 		has "bsg start cylon"
 		not "bsg janus cylon proof"
+	portrait "portrait/cyrannus/enlace_cylon" "portrait/cyrannus/tecnico_cylon"
 	name
 		word
 			"Mesa de Senales"
@@ -33,6 +35,7 @@ news "BSG JU Sable Wages"
 		not "bsg start test"
 		not "bsg janus public"
 		not "bsg janus collapsed"
+	portrait "portrait/cyrannus/mecanico_turno" "portrait/cyrannus/mecanico_carga"
 	name
 		word
 			"Libro de turnos"
@@ -47,6 +50,7 @@ news "BSG JU Cold Inventory"
 		not "bsg start test"
 		not "bsg janus public"
 		not "bsg janus collapsed"
+	portrait "portrait/cyrannus/tecnico_cylon"
 	name
 		word
 			"Hoja de custodia"
@@ -121,6 +125,7 @@ news "BSG JU Rebel Valve"
 		not "bsg start test"
 		has "bsg janus public"
 		not "bsg janus cold recovered"
+	portrait "portrait/cyrannus/tecnico_cylon"
 	name
 		word
 			"Mesa de operadores"
@@ -134,6 +139,7 @@ news "BSG JU Rebel Three Fronts"
 	to show
 		not "bsg start test"
 		has "bsg janus public"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Despacho portuario"
@@ -148,6 +154,7 @@ news "BSG JU Sable Supply"
 		not "bsg start test"
 		has "bsg janus sable supply cut"
 		not "bsg janus sable recovered"
+	portrait "portrait/cyrannus/mecanico_turno" "portrait/cyrannus/mecanico_carga"
 	name
 		word
 			"Registro de cuadrillas"
@@ -176,6 +183,7 @@ news "BSG JU Sable Recovery"
 		not "bsg start test"
 		has "bsg janus sable recovered"
 		not "bsg janus sable rebuilt"
+	portrait "portrait/cyrannus/mecanico_turno" "portrait/cyrannus/mecanico_carga"
 	name
 		word
 			"Junta de cuadrillas"
@@ -190,6 +198,7 @@ news "BSG JU Cold Recovery"
 		not "bsg start test"
 		has "bsg janus cold recovered"
 		not "bsg janus cold rebuilt"
+	portrait "portrait/cyrannus/tecnico_cylon"
 	name
 		word
 			"Mesa de turnos"
@@ -204,6 +213,7 @@ news "BSG JU Public Findings"
 		not "bsg start test"
 		has "bsg janus collapsed"
 		has "bsg janus public findings"
+	portrait "portrait/cyrannus/coordinadora_civil"
 	name
 		word
 			"Secretaria del tribunal"
@@ -218,6 +228,7 @@ news "BSG JU Protected Findings"
 		not "bsg start test"
 		has "bsg janus collapsed"
 		has "bsg janus protected findings"
+	portrait "portrait/cyrannus/coordinadora_civil"
 	name
 		word
 			"Secretaria del tribunal"
@@ -231,6 +242,7 @@ news "BSG JU Sable Rebuilt"
 	to show
 		not "bsg start test"
 		has "bsg janus sable rebuilt"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Mesa civil"
@@ -244,6 +256,7 @@ news "BSG JU Cold Rebuilt"
 	to show
 		not "bsg start test"
 		has "bsg janus cold rebuilt"
+	portrait "portrait/cyrannus/tecnico_cylon"
 	name
 		word
 			"Sala de valvulas"

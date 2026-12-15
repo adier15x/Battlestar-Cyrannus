@@ -37,6 +37,7 @@ news "BSG ZK Ferrum Clocks"
 		not "bsg undertow invasion active"
 		not "bsg zhakor breach confirmed"
 		not "bsg undertow defeated"
+	portrait "portrait/cyrannus/enlace_cylon" "portrait/cyrannus/tecnico_cylon"
 	name
 		word
 			"Custodia de Ferrum"
@@ -82,6 +83,7 @@ news "BSG ZK Miners Assembled"
 	to show
 		has "event: BSG ZK Corridor Attack"
 		not "bsg undertow defeated"
+	portrait "portrait/cyrannus/mecanico_turno" "portrait/cyrannus/mecanico_carga"
 	name
 		word
 			"Cooperativa minera"
@@ -96,6 +98,7 @@ news "BSG ZK Needle Restrictions"
 		has "event: BSG ZK Corridor Attack"
 		not "bsg zhakor relief corridor"
 		not "bsg undertow defeated"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Control de Needle"
@@ -109,6 +112,7 @@ news "BSG ZK Colonial Beds"
 	to show
 		has "BSG ZK Colonial Evacuation: done"
 		not "bsg undertow defeated"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Red civil de traslados"
@@ -122,6 +126,7 @@ news "BSG ZK Cylon Records"
 	to show
 		has "BSG ZK Cylon Separation: done"
 		not "bsg undertow defeated"
+	portrait "portrait/cyrannus/enlace_cylon" "portrait/cyrannus/tecnico_cylon"
 	name
 		word
 			"Hoja de custodia"
@@ -135,6 +140,7 @@ news "BSG ZK Perch Status"
 	to show
 		has "bsg zhakor aperture open"
 		not "bsg undertow defeated"
+	portrait "portrait/cyrannus/mecanico_turno" "portrait/cyrannus/mecanico_carga"
 	name
 		word
 			"Operadores del Palimpsesto"
@@ -147,6 +153,7 @@ news "BSG ZK Coldwell Repairs"
 		planet "Coldwell Exchange" "Coldwell Ore Siding"
 	to show
 		has "bsg zhakor rebuilding"
+	portrait "portrait/cyrannus/mecanico_turno" "portrait/cyrannus/mecanico_carga"
 	name
 		word
 			"Cooperativa minera"
@@ -160,6 +167,7 @@ news "BSG ZK Public Roll"
 	to show
 		has "BSG ZK Silent Receiver: done"
 		has "bsg zhakor public roll"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Mesa de reunificacion"
@@ -173,6 +181,7 @@ news "BSG ZK Sealed Roll"
 	to show
 		has "BSG ZK Silent Receiver: done"
 		has "bsg zhakor sealed roll"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Custodia del refugio"

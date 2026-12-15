@@ -31,7 +31,7 @@
 
 "planet" "Port Mercy"
 	"government" "BSG Free Berths"
-	"landscape" "land/colossus"
+	"landscape" "land/cyrannus/port_mercy"
 	"description" "Un puerto neutral regentado por antiguas tripulaciones mercantes. Los supervivientes humanos y Cylon comparten plazas bajo la misma regla: deja tu guerra fuera del carril de aproximacion."
 	"port"
 		"recharges" "all"

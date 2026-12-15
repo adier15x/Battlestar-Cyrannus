@@ -1,0 +1,40 @@
+{
+  "antes": {
+    "misiones": 1079,
+    "misiones_con_escena": 473,
+    "conversaciones_de_mision": 732,
+    "conversaciones_de_mision_con_escena": 557,
+    "noticias": 429,
+    "noticias_con_retrato": 52,
+    "archivos_de_imagen": 1245,
+    "bytes_de_imagen": 102953142,
+    "grupos_hash_duplicado": 94,
+    "sprites_sin_referencia_textual_directa": 303
+  },
+  "despues": {
+    "misiones": 1079,
+    "misiones_con_escena": 513,
+    "conversaciones_de_mision": 732,
+    "conversaciones_de_mision_con_escena": 600,
+    "noticias": 429,
+    "noticias_con_retrato": 112,
+    "archivos_de_imagen": 1277,
+    "bytes_de_imagen": 104686607
+  },
+  "nuevos": {
+    "archivos": 32,
+    "sprites": 24,
+    "bytes": 1733465,
+    "sprites_reutilizados": [
+      "portart/portrait/thumbnail_b31_leda",
+      "portart/portrait/thumbnail_b31_orison",
+      "scene/living_ports/scene_b31_forgewater",
+      "scene/living_ports/scene_b31_memory",
+      "scene/living_ports/scene_b31_observatory",
+      "scene/living_ports/scene_b31_reconstruction",
+      "scene/living_ports/scene_lv_hospital"
+    ],
+    "referencias": 188
+  },
+  "cambios_no_visuales": 0
+}

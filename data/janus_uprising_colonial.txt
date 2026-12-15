@@ -19,6 +19,7 @@ mission "BSG JU Colonial Archive"
 		not "bsg janus collapsed"
 	on offer
 		conversation
+			"scene" "scene/living_ports/scene_b31_memory"
 			"Amara Dain: Una buzonera de la epoca del armisticio conserva los relevos que pagaron las cooperativas. El parte de flota culpa al primer caza cylon que cruzo el corredor."
 			"Neris: Ese caza existio. Lo que no cuadra es que alguien cambiara nuestro turno de escolta antes de detectarlo. Que Alecto conserve una copia."
 			choice
@@ -60,6 +61,7 @@ mission "BSG JU Colonial Exposure"
 				text "Libro de Garantias: Se ha recuperado la copia de solo lectura."
 	on offer
 		conversation
+			"scene" "scene/living_ports/scene_b31_forgewater"
 			"Neris: Rell espera juicio por el grano y las reservas medicas. Su declaracion senala un deposito de garantias que su oficina nunca pudo tocar."
 			"Amara: La contraalmirante Livia Sarn emitio esos certificados durante el armisticio. Mantuvo los hornos de Sable ocupados y se aseguro de que el consejo pagara cada turno adicional."
 			"Neris: El registro flotante aun usa el precinto de su consorcio. Recupera el libro antes de que la guardia aduanera lo retire."
@@ -99,6 +101,7 @@ mission "BSG JU Colonial Evacuation"
 		ship "BSG Relief Transport" "Relevo del Horno"
 	on offer
 		conversation
+			"scene" "scene/cyrannus/sala_civil"
 			"Amara: La autoridad de Sable ha cerrado las oficinas del consejo. Las cuadrillas siguen en su muelle y han cargado a los medicos con los tecnicos que se negaron a firmar."
 			"Neris: Yo vole junto a Sarn. Todavia conozco sus frecuencias de servicio. Usa la esclusa norte y lleva al Relevo a Vigil. La pista de carga quedara libre cuando se marche."
 			choice
@@ -139,6 +142,7 @@ mission "BSG JU Colonial Recovery"
 				text "Correa de Acero: El enlace de mando ha dejado de responder."
 	on offer
 		conversation
+			"scene" "scene/living_ports/scene_b31_forgewater"
 			"Neris: Correa de Acero lleva las ultimas ordenes de la contraalmirante. La guardia del horno ha rechazado una de ellas. Si apartas la nave, la oficina civil podra mantener abierta la esclusa."
 			"Amara: Los residentes han elegido sus propios enlaces. La Flota recuperara el control exterior y la junta se hara cargo de los suministros."
 			choice
@@ -181,6 +185,7 @@ mission "BSG JU Colonial Settlement"
 				text "Acta de Retiro: Se ha recuperado la copia de solo lectura."
 	on offer
 		conversation
+			"scene" "scene/cyrannus/sala_civil"
 			"Neris: Los antiguos socios de Sarn no obtendran combustible sin la orden de Prisma-7. Las cuadrillas de Cold Crucible ofrecen una corta ventana para retirar el acta."
 			"Amara: La oficina civil de Lantern accede a sellar el primer tramo y a reabastecerte. Las patrullas mantienen sus ordenes fuera del muelle."
 			"Amara: Un remolcador civil dejo el registro bajo sello de abordaje. Necesitamos que la orden de cese sobreviva a quienes pretenden negarla."
@@ -194,6 +199,7 @@ mission "BSG JU Colonial Settlement"
 		event "BSG JU Cold Recovery" 0
 		event "BSG JU Collapse" 0
 		conversation
+			"scene" "scene/cyrannus/sala_civil"
 			"Los operadores de Cold Crucible revocan la llave de Prisma. Sarn queda bajo custodia de su propia guardia. Para entregarla a un tribunal necesitan un acta autenticada. Las flotas colonial y cylon vuelven a disputar sus propios corredores."
 			choice
 				"Publicar los contratos y custodiar los nombres de los testigos."
@@ -232,6 +238,7 @@ mission "BSG JU Colonial Rebuild"
 		has "bsg janus sable recovered"
 	on offer
 		conversation
+			"scene" "scene/living_ports/scene_b31_reconstruction"
 			"Amara: La primera hornada ira a los remolcadores. La segunda depende de estas juntas. El consejo y la Flota ya han pedido que desviemos la primera a sus patrullas."
 			choice
 				"Acepto la operacion."
