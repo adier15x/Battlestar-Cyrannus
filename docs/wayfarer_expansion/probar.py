@@ -197,16 +197,17 @@ def fixture(case, faction):
         branch += instruction("input", "key Return") + assert_conditions(f'has "{ident}: done"',
                     '"outfit (all): BSG Light Shield Warhead" == 24', f'not "{PRE}industry busy"',
                     '"bsg logistics wayfarer stores" == 1')
-    elif case in {"order", "abort", "no-money", "occupied"}:
+    elif case in {"offer", "order", "abort", "no-money", "occupied"}:
         if case == "no-money":
             budget = 1000
         elif case == "occupied":
             conditions[PRE+"naval project"] = order
-        branch += (reland() + instruction("input", "key j")
-                   + instruction("input", "key a"))
-        if case in {"no-money", "occupied"}:
+        branch += reland()
+        if case in OFFER_CASES:
+            branch += instruction('call "Save To Default Snapshot"')
             branch += assert_conditions(f'not "BSG Wayfarer Ops Order {order}: active"', f'credits == {budget - 100}')
         else:
+            branch += instruction("input", "key j") + instruction("input", "key a")
             branch += instruction("input", "key Return") + assert_conditions(f'has "BSG Wayfarer Ops Order {order}: active"',
                        f'"{PRE}naval project" == {order}', f'credits == {budget - 2560100}')
             if case == "abort":
@@ -252,8 +253,9 @@ test "Wayfarer Expansion"
 
 CASES = {"unclaimed", "profit", "halt", "ceiling", "long-absence", "new-ledger", "deposit", "withdraw",
          "fund-supplies", "doctrine", "pickup", "advance-pickup", "locked", "damaged-pickup", "not-due",
-         "order", "abort", "no-money", "occupied", "industry"}
-BOARD_CASES = {"order", "abort", "no-money", "occupied", "industry"}
+         "offer", "order", "abort", "no-money", "occupied", "industry"}
+OFFER_CASES = {"offer", "no-money", "occupied"}
+BOARD_CASES = {"order", "abort", "industry"}
 
 
 def isolate_board(destination, case, faction):
@@ -305,6 +307,15 @@ def execute(case, faction, args):
             with text.open("w", encoding="utf-8") as f:
                 result = subprocess.run(command, env=env, stdout=f, stderr=subprocess.STDOUT, timeout=180)
             passed = result.returncode == 0 and f"WF_PASS_{case}_{faction}" in text.read_text(encoding="utf-8").splitlines()
+            if passed and case in OFFER_CASES:
+                expected = f'"available job" "BSG Wayfarer Ops Order {SERIES[faction][5]}"'
+                snapshots = [path for path in (config / "saves").glob("*.txt")
+                             if re.search(r"~\d{4}-\d{2}-\d{2}\.txt$", path.name)]
+                offers = sorted(line for path in snapshots for line in path.read_text(encoding="utf-8").splitlines()
+                                if line.startswith('"available job"'))
+                passed = len(snapshots) == 1 and ((expected in offers) == (case == "offer"))
+                with text.open("a", encoding="utf-8") as f:
+                    print(f"Instantáneas: {len(snapshots)}. {expected}: {'presente' if expected in offers else 'ausente'}", file=f)
         except subprocess.TimeoutExpired:
             print(f"BLOCKED {case}/{faction} (tiempo límite)", flush=True)
             return False
@@ -320,7 +331,8 @@ def main():
     parser.add_argument("cases", nargs="+", choices=sorted(CASES))
     args = parser.parse_args()
     sides = [args.faction] if args.faction else SERIES
-    return 0 if all([execute(case, faction, args) for case in args.cases for faction in sides]) else 1
+    results = [execute(case, faction, args) for case in args.cases for faction in sides]
+    return 0 if all(results) else 1
 
 
 if __name__ == "__main__":

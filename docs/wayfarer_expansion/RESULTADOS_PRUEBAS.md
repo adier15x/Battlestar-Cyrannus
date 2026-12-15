@@ -19,11 +19,11 @@ python3 docs/wayfarer_expansion/probar.py --engine "$ES_APP/AppRun" \
   damaged-pickup not-due unclaimed
 python3 docs/wayfarer_expansion/probar.py --engine "$ES_APP/AppRun" \
   --resources "$ES_APP" --source "$ES_SRC" --out "$ES_LOG/wayfarer" \
-  order abort no-money occupied industry deposit withdraw fund-supplies doctrine
+  offer no-money occupied order abort industry deposit withdraw fund-supplies doctrine
 bash docs/campaign_evolution/probar_motor.sh "$ES_APP/AppRun" "$ES_APP"
 ```
 
-El ejecutor registra un `motor.log` por caso y facción. Se considera aprobado solo si la AppImage termina correctamente y escribe la marca `WF_PASS` correspondiente.
+El ejecutor registra un `motor.log` por caso y facción. Se considera aprobado si la AppImage termina correctamente y escribe la marca `WF_PASS` correspondiente. Los casos de oferta comprueban además la presencia o ausencia del encargo en las ofertas que el motor guardó en una instantánea temporal.
 
 ## Evidencia
 
@@ -34,11 +34,14 @@ El ejecutor registra un `motor.log` por caso y facción. Se considera aprobado s
 | Cascos, variantes y equipamiento instalado | La exportación nativa `--ships --loaded --variants` coincide byte a byte con la obtenida en `484c2a1`. |
 | Economía Colonial | Aprobados liquidación de 30.000, pausa por avería, inicialización del libro, techo de 240.000 y una sola liquidación tras una ausencia larga. Un segundo aterrizaje en cada caso conserva el saldo. Los ensayos contabilizan los 100 créditos de sueldo del piloto de prueba por el día de salida. |
 | Economía Cylon | Aprobada la liquidación de 30.000 y el segundo aterrizaje sin duplicación. |
-| Entrega naval Colonial | El Raptor se incorpora una sola vez, se borran el encargo y la fecha, y guardar, cargar y volver a atracar conserva un solo ejemplar. |
-| Partida anterior a adquirir la estación | Se conservaron las definiciones y requisitos originales de adquisición. Queda pendiente recorrer la adquisición, el aborto y la recuperación para ambas facciones. |
+| Entrega naval Colonial y Cylon | Aprobada la recogida de Raptor, Heavy Raider, Glaive (Advanced) y Spectre (Advanced) a partir de obras con fecha cumplida. Cada entrega borra el encargo y la fecha. Tras guardar, cargar y volver a atracar, la flota conserva un solo ejemplar. Ambas facciones conservan el encargo antes del vencimiento. La Glaive queda retenida si faltan licencias y el Raptor queda retenido con la estación dañada. |
+| Partida anterior a adquirir la estación | En el perfil Colonial sin reclamar, el primer atraque mantiene cerrados el libro y el dique. Se conservaron las definiciones y requisitos de adquisición. Queda pendiente recorrer la adquisición, el aborto y la recuperación para ambas facciones. |
 | Misiones anteriores, compañeros y Némesis | Los cambios se limitan a Wayfarer y respetan por inspección las condiciones originales de personajes y campañas. Queda pendiente el recorrido de campaña que cubre bajas definitivas, convalecencia, Meridian y Némesis con ambas facciones. |
-| Tablón y saldo personal | Las primeras pruebas de navegación por teclado seleccionaron otro trabajo o agotaron el tiempo antes de alcanzar la aserción. Los ensayos aislados permiten verificar aceptación, recorrido, aborto, dinero insuficiente y ocupación del dique con menos ruido. |
+| Tablón y saldo personal | Una instantánea nativa de Wayfarer registró la oferta del contrato del Raptor con sus 12 t, coste y escala. Los ensayos de teclado fallaron al afirmar la aceptación de los contratos iniciales de ambas facciones. Quedan pendientes el recorrido con materiales, el aborto desde el mapa y la cancelación en el despacho. |
+| Depósitos y retiros | El ensayo gráfico de retiro Colonial agotó el tiempo. Queda pendiente ejercitar desde el despacho los depósitos, retiros y la compra de repuestos con ambas facciones. |
 | Producción y operaciones regionales | Los contratos, destinos, precios, resultados, capacidades y equipos pasaron el analizador y la auditoría. La secuencia de munición, la recogida de Aduana, el escaneo en vuelo y los resultados de evacuación y refinería requieren pruebas de juego. |
 | Doctrinas, daños y paisaje | Validación de las condiciones de propietario, daño y reservas, de las formaciones y del paisaje personalizado en las cuatro etapas civiles. Quedan pendientes la aparición observada de formaciones, la reparación en campaña y la sincronización de las noticias en partidas antiguas. |
 
 Los primeros perfiles Cylon no completaron el atraque. En los perfiles actualizados se aísla el tráfico y se restaura la reputación de las facciones para poder medir las transacciones. La prueba de rendimiento y composición de tráfico requiere un perfil independiente con las flotas ambientales activas.
+
+El ensayo gráfico de inicio de campaña del repositorio alcanzó su límite de 120 segundos en la partida Colonial durante la ejecución en paralelo. La compra inicial Cylon no se ejecutó en esa tanda.
