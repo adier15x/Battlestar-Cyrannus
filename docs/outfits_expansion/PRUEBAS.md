@@ -5,6 +5,7 @@ La base fue el `main` español en `98f9e7a79ac792e37971dc1d9b940e122b3e700b`. La
 | Verificación | Tipo | Resultado y evidencia |
 |---|---|---|
 | Integridad de los datos y recursos en base y expansión | Motor | PASS. `--parse-assets` informó `Parse completed with no error(s).` en ambas revisiones. |
+| Miniaturas de la expansión ES | Motor y comparación de archivos | PASS. El motor cargó las 30 referencias. Los 60 PNG coinciden con el lote aprobado y cubren las dos resoluciones de cada equipo. El inventario previo y el CSV de balance coincidieron con los resultados anteriores. [Hoja de contacto](miniaturas-es.jpg) |
 | Auditor estructural de campañas en base y expansión | Estático | PASS. 1.079 misiones y cero errores. Se mantienen 4 avisos de licencia sin origen, 22 patrones repetidos y 12 recompensas atípicas de la base. El checker añade 28 avisos por tildes y caracteres UTF-8 del texto nuevo. Los IDs nuevos son ASCII y el motor carga esos textos. |
 | Inventario, IDs, clasificación funcional, recursos, tiendas, licencias y configuración | Estático y exportación nativa | PASS. 236 IDs de base, 30 nuevos, 8 conceptos propios y 30 configuraciones representativas. [Inventario](inventario-previo.csv) · [Balance](balance.csv) |
 | Licencia, compra, intento de segunda unidad y venta de Fénix | Motor | PASS. Sin licencia se rechazó la compra. Con licencia se instaló una unidad. El canal de defensa impidió una segunda y se liberó al vender. `licencia-y-acumulacion.log`. |

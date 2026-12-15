@@ -7,7 +7,7 @@ outfit "BSG Colonial Blindaje compuesto Cerbero"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 200
 	"cost" 156000
-	"thumbnail" "outfit/successor armor heavy"
+	"thumbnail" "outfit/cyrannus_expansion/colonial_cerbero"
 	"mass" 21
 	"outfit space" -18
 	"hull" 160
@@ -23,7 +23,7 @@ outfit "BSG Cylon Tejido estructural Silex"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 201
 	"cost" 147000
-	"thumbnail" "outfit/successor armor light"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_silex"
 	"mass" 13
 	"outfit space" -15
 	"hull" 85
@@ -40,7 +40,7 @@ outfit "BSG Cylon Malla de contencion Itaca"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 202
 	"cost" 98000
-	"thumbnail" "outfit/shield cortex interface"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_itaca"
 	"mass" 7
 	"outfit space" -8
 	"ion protection" 0.58
@@ -55,7 +55,7 @@ outfit "BSG Colonial Mamparos redundantes Atlas"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 203
 	"cost" 116000
-	"thumbnail" "outfit/successor armor keystone"
+	"thumbnail" "outfit/cyrannus_expansion/colonial_mamparos_atlas"
 	"mass" 14
 	"outfit space" -12
 	"hull threshold" -24
@@ -71,7 +71,7 @@ outfit "BSG Colonial Arranque de contingencia Fenix"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 204
 	"cost" 228000
-	"thumbnail" "outfit/small repair module"
+	"thumbnail" "outfit/cyrannus_expansion/colonial_fenix"
 	"mass" 15
 	"outfit space" -16
 	"delayed hull repair rate" 0.56
@@ -93,7 +93,7 @@ outfit "BSG Cylon Radiador hibrido Trama"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 205
 	"cost" 104000
-	"thumbnail" "outfit/water cooling"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_trama"
 	"mass" 9
 	"outfit space" -8
 	"cooling" 2.1
@@ -110,7 +110,7 @@ outfit "BSG Colonial Banco de condensadores Atlas"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 206
 	"cost" 139000
-	"thumbnail" "outfit/supercapacitor"
+	"thumbnail" "outfit/cyrannus_expansion/colonial_condensadores_atlas"
 	"mass" 6
 	"outfit space" -5
 	"energy capacity" 1250
@@ -127,7 +127,7 @@ outfit "BSG Cylon Bus superconductor Nexo"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 207
 	"cost" 161000
-	"thumbnail" "outfit/large shield relay"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_nexo"
 	"mass" 8
 	"outfit space" -9
 	"hull energy multiplier" -0.18
@@ -144,7 +144,7 @@ outfit "BSG Colonial Compensador de inercia Boreas"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 208
 	"cost" 124000
-	"thumbnail" "outfit/small atomic steering"
+	"thumbnail" "outfit/cyrannus_expansion/colonial_boreas"
 	"mass" 10
 	"outfit space" -9
 	"inertia reduction" 0.14
@@ -160,7 +160,7 @@ outfit "BSG Cylon Asistente de puente Centurion"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 209
 	"cost" 148000
-	"thumbnail" "outfit/surveillance pod"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_puente_centurion"
 	"mass" 5
 	"outfit space" -8
 	"required crew" -1
@@ -178,7 +178,7 @@ outfit "BSG Industrial Bodega de doble fondo Darsena"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 210
 	"cost" 68000
-	"thumbnail" "outfit/interference plating"
+	"thumbnail" "outfit/cyrannus_expansion/industrial_darsena"
 	"mass" 6
 	"outfit space" -7
 	"scan concealment" 4
@@ -192,7 +192,7 @@ outfit "BSG Cylon Blindaje de buses Malla Fria"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 211
 	"cost" 131000
-	"thumbnail" "outfit/small shield relay"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_malla_fria"
 	"mass" 8
 	"outfit space" -9
 	"energy protection" 0.35
@@ -209,7 +209,7 @@ outfit "BSG Cylon Membranas de estanqueidad Sutura"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 212
 	"cost" 126000
-	"thumbnail" "outfit/successor armor regen"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_sutura"
 	"mass" 9
 	"outfit space" -10
 	"leak protection" 0.5
@@ -225,7 +225,7 @@ outfit "BSG Colonial Supresor termico Brasa"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 213
 	"cost" 113000
-	"thumbnail" "outfit/liquid nitrogen"
+	"thumbnail" "outfit/cyrannus_expansion/colonial_brasa"
 	"mass" 8
 	"outfit space" -8
 	"burn protection" 0.52
@@ -242,7 +242,7 @@ outfit "BSG Cylon Modulador de fase Umbral"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 214
 	"cost" 169000
-	"thumbnail" "outfit/shield refactor module"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_umbral"
 	"mass" 10
 	"outfit space" -12
 	"shield protection" 0.18
@@ -262,7 +262,7 @@ outfit "BSG Industrial Deposito intermodal de tylium"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 215
 	"cost" 37000
-	"thumbnail" "outfit/fuel pod"
+	"thumbnail" "outfit/cyrannus_expansion/industrial_deposito_tylium"
 	"mass" 12
 	"outfit space" -9
 	"fuel capacity" 155
@@ -276,7 +276,7 @@ outfit "BSG Colonial Equipo de seguridad de la Infanteria Colonial"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 216
 	"cost" 11800
-	"thumbnail" "outfit/security station"
+	"thumbnail" "outfit/cyrannus_expansion/colonial_seguridad_infanteria"
 	"capture attack" 0.36
 	"capture defense" 1.02
 	"unplunderable" 1
@@ -290,7 +290,7 @@ outfit "BSG Cylon Equipo de brecha Centurion"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 217
 	"cost" 13400
-	"thumbnail" "outfit/laser rifle"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_brecha_centurion"
 	"capture attack" 1.02
 	"capture defense" 0.45
 	"unplunderable" 1
@@ -304,7 +304,7 @@ outfit "BSG Colonial Convertidor auxiliar Ascua"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 218
 	"cost" 104000
-	"thumbnail" "outfit/small fuel cell"
+	"thumbnail" "outfit/cyrannus_expansion/colonial_ascua"
 	"mass" 15
 	"outfit space" -13
 	"fuel consumption" 0.12
@@ -321,7 +321,7 @@ outfit "BSG Industrial Torreta tractora de estiba Remos"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 219
 	"cost" 105000
-	"thumbnail" "outfit/tractor beam"
+	"thumbnail" "outfit/cyrannus_expansion/industrial_remos"
 	"mass" 20
 	"outfit space" -20
 	"weapon capacity" -20
@@ -346,7 +346,7 @@ outfit "BSG Industrial Acumulador termico de sales Caldera"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 220
 	"cost" 49000
-	"thumbnail" "outfit/small heat shunt"
+	"thumbnail" "outfit/cyrannus_expansion/industrial_caldera"
 	"mass" 8
 	"outfit space" -10
 	"heat capacity" 28
@@ -360,7 +360,7 @@ outfit "BSG Colonial Bancada de servicio de cubierta Argos"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 221
 	"cost" 315000
-	"thumbnail" "outfit/large repair module"
+	"thumbnail" "outfit/cyrannus_expansion/colonial_argos"
 	"mass" 23
 	"outfit space" -26
 	"bsg hangar service capacity" -1
@@ -380,7 +380,7 @@ outfit "BSG Industrial Espectrometro de manifiestos Aduana"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 222
 	"cost" 78000
-	"thumbnail" "outfit/cargo scanner"
+	"thumbnail" "outfit/cyrannus_expansion/industrial_aduana"
 	"mass" 5
 	"outfit space" -6
 	"cargo scan power" 5
@@ -395,7 +395,7 @@ outfit "BSG Cylon Interferidor optico Caligo"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 223
 	"cost" 139000
-	"thumbnail" "outfit/small radar jammer"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_caligo"
 	"mass" 8
 	"outfit space" -10
 	"optical jamming" 0.55
@@ -411,7 +411,7 @@ outfit "BSG Colonial Amortiguador de impacto Yunque"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 224
 	"cost" 111000
-	"thumbnail" "outfit/shield limiter"
+	"thumbnail" "outfit/cyrannus_expansion/colonial_yunque"
 	"mass" 15
 	"outfit space" -12
 	"force protection" 0.65
@@ -427,7 +427,7 @@ outfit "BSG Cylon Aislador termico Crisalida"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 225
 	"cost" 133000
-	"thumbnail" "outfit/large heat shunt"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_crisalida"
 	"mass" 8
 	"outfit space" -10
 	"heat capacity" 12
@@ -444,7 +444,7 @@ outfit "BSG Industrial Panel de transito Heliostato"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 226
 	"cost" 87000
-	"thumbnail" "outfit/concentrating solar cell"
+	"thumbnail" "outfit/cyrannus_expansion/industrial_heliostato"
 	"mass" 14
 	"outfit space" -15
 	"solar collection" 2.25
@@ -459,7 +459,7 @@ outfit "BSG Colonial Carenado de crucero Nereo"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 227
 	"cost" 118000
-	"thumbnail" "outfit/hyperdrive"
+	"thumbnail" "outfit/cyrannus_expansion/colonial_nereo"
 	"mass" 10
 	"outfit space" -11
 	"drag reduction" 0.16
@@ -475,7 +475,7 @@ outfit "BSG Industrial Modulo de literas Evacuacion"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 228
 	"cost" 65000
-	"thumbnail" "outfit/bunk room"
+	"thumbnail" "outfit/cyrannus_expansion/industrial_evacuacion"
 	"mass" 11
 	"outfit space" -10
 	"bunks" 12
@@ -490,7 +490,7 @@ outfit "BSG Cylon Desviador de alimentacion Vesta"
 	"series" "Equipamiento especializado de Cyrannus"
 	"index" 229
 	"cost" 119000
-	"thumbnail" "outfit/catalytic ramscoop"
+	"thumbnail" "outfit/cyrannus_expansion/cylon_vesta"
 	"mass" 7
 	"outfit space" -9
 	"fuel protection" 0.55

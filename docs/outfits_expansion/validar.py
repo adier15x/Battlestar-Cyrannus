@@ -5,6 +5,7 @@ from collections import defaultdict
 import csv
 from pathlib import Path
 import re
+import struct
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
@@ -14,6 +15,8 @@ sys.path.insert(0, str(HERE.parent / "electronic_warfare/01_auditoria/herramient
 from auditar import files, index, validate_bases, stats
 
 DATA = Path("data/zzzz_equipamiento_especializado.txt")
+THUMBNAILS = "outfit/cyrannus_expansion"
+THUMBNAIL_REF = re.compile(rf"{THUMBNAILS}/[a-z][a-z0-9_]*")
 FORBIDDEN = re.compile(r"\b(?:com[uú]n|comunes|rar[oa]s?|rare|uncommon|legendari[oa]s?|legendary|"
                        r"[ée]pic[oa]s?|epic|m[ií]tic[oa]s?|mythic|ex[oó]tic[oa]s?|exotic|tier)\b", re.I)
 CATEGORIES = {"Systems", "Power", "Shields", "Turrets", "Hand to Hand"}
@@ -44,6 +47,24 @@ def writer(path, columns, rows):
         result = csv.writer(out, lineterminator="\n")
         result.writerow(columns)
         result.writerows(rows)
+
+
+def thumbnail_paths(catalog, repo):
+    references = {row["miniatura"] for row in catalog}
+    require(len(references) == len(catalog), "Hay rutas de miniaturas compartidas")
+    paths = set()
+    for reference in sorted(references):
+        require(THUMBNAIL_REF.fullmatch(reference), f"Ruta de miniatura inválida: {reference}")
+        for suffix, size in ((".png", 180), ("@2x.png", 360)):
+            path = Path("images", reference + suffix)
+            require((repo / path).is_file(), f"Miniatura inexistente: {path}")
+            with (repo / path).open("rb") as image:
+                header = image.read(29)
+            require(len(header) == 29 and header[:16] == b"\x89PNG\r\n\x1a\n\0\0\0\rIHDR"
+                    and struct.unpack(">IIBB", header[16:26]) == (size, size, 8, 6),
+                    f"Se esperaba un PNG RGBA de {size} × {size}: {path}")
+            paths.add(path)
+    return paths
 
 
 def installed_attributes(before, outfit, count):
@@ -188,11 +209,14 @@ def main():
     data = args.repo / DATA
     for path in (data, *HERE.glob("*.md"), HERE / "catalogo.csv"):
         require(not FORBIDDEN.search(path.read_text(encoding="utf-8")), f"Terminología de clasificación prohibida: {path.name}")
+    with (HERE / "catalogo.csv").open(encoding="utf-8", newline="") as handle:
+        catalog = list(csv.DictReader(handle))
+    expected = {"data": {DATA}, "images": thumbnail_paths(catalog, args.repo), "sounds": set()}
     require(not (args.base / DATA).exists(), "La revisión base ya contiene la expansión")
-    for directory in ("data", "images", "sounds"):
+    for directory, added in expected.items():
         before = {path.relative_to(args.base) for path in (args.base / directory).rglob("*") if path.is_file()}
         after = {path.relative_to(args.repo) for path in (args.repo / directory).rglob("*") if path.is_file()}
-        require(after - before == ({DATA} if directory == "data" else set()), f"Archivos no previstos en {directory}")
+        require(after - before == added, f"Archivos no previstos en {directory}")
         require(not (before - after), f"Se han eliminado fuentes de {directory}")
         for path in before:
             require((args.base / path).read_bytes() == (args.repo / path).read_bytes(), f"Cambio ajeno: {path}")
@@ -202,8 +226,6 @@ def main():
     _, local_hulls, _, _ = index(before)
     equipment, ships, _, groups = index(vanilla + after)
     validate_bases(ships, equipment)
-    with (HERE / "catalogo.csv").open(encoding="utf-8", newline="") as handle:
-        catalog = list(csv.DictReader(handle))
     names = {row["id"] for row in catalog}
     require(len(names) == len(catalog) == 30 and set(equipment) - set(old_equipment) == names,
             "Definiciones nuevas distintas del catálogo")
@@ -235,8 +257,7 @@ def main():
     for row in catalog:
         item = equipment[row["id"]]
         require(item.meta["category"] in CATEGORIES and item.meta["category"] == row["categoria"], row["id"])
-        require(item.meta["cost"] == float(row["precio"]) and item.meta["thumbnail"] == row["miniatura_vanilla"], row["id"])
-        require((args.resources / "images" / (row["miniatura_vanilla"] + ".png")).is_file(), "Miniatura inexistente")
+        require(item.meta["cost"] == float(row["precio"]) and item.meta["thumbnail"] == row["miniatura"], row["id"])
         markets = sales.get(row["id"], [])
         require(len(markets) == 1 and shop_db[markets[0]] == set(row["puertos"].split(" | ")), "Stock/puerto inesperado")
         require(item.licenses == ({row["licencia"]} if row["licencia"] else set()), "Licencia distinta del catálogo")

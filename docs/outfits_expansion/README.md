@@ -18,4 +18,4 @@ Consulta [el catálogo completo](catalogo.csv) para buscar los nombres, el preci
 
 La tienda y la licencia regulan la compra. La instalación, incluso después de transferir o recuperar un equipo, está sujeta al espacio, las monturas y la capacidad del casco. La toma de hangar se declara en el modelo de la nave. Endless Sky conserva los atributos de los cascos serializados en partidas anteriores, por lo que esos modelos antiguos mantienen su configuración.
 
-[Compatibilidad y balance](DISEÑO.md) · [Pruebas y reproducción](PRUEBAS.md) · [Inventario previo](inventario-previo.csv) · [Configuraciones comparadas](balance.csv)
+[Hoja de contacto de las 30 miniaturas](miniaturas-es.jpg) · [Créditos gráficos](CREDITOS_GRAFICOS.md) · [Compatibilidad y balance](DISEÑO.md) · [Pruebas y reproducción](PRUEBAS.md) · [Inventario previo](inventario-previo.csv) · [Configuraciones comparadas](balance.csv)
