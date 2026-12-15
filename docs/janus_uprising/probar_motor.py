@@ -39,6 +39,15 @@ def land(planet, label):
             + wait('flagship landed', label) + check(f'has "flagship planet: {planet}"'))
 
 
+def depart(label):
+    # Landing can leave port notices above the departure controls.
+    attempts = f'ju departure attempts {label}'
+    return (step(f'label "{label}"') + key('Return') + key('d')
+            + step('apply', f'"{attempts}" += 1')
+            + step(f'branch "{label}"', f'"{attempts}" < 12', 'has "flagship landed"')
+            + check('not "flagship landed"'))
+
+
 def board():
     return (step('label approach') + step('apply', '"ju approach wait" += 1')
             + step('branch approach', '"ju approach wait" < 90')
@@ -47,7 +56,11 @@ def board():
 
 
 def accept(mission):
-    return key('Return') + key('Return') + check(f'has "BSG JU {mission}: active"') + key('d')
+    condition = f'"BSG JU {mission}: active"'
+    return (step('label accepting') + key('Return')
+            + step('apply', '"ju offer confirmations" += 1')
+            + step('branch accepting', '"ju offer confirmations" < 12', f'not {condition}')
+            + check(f'has {condition}'))
 
 
 def done(mission, *conditions):
@@ -97,17 +110,17 @@ test "Janus {case}"
 
 
 def cases():
-    a = (accept('Colonial Exposure') + jump('Vigil Narrows','vigil') + jump('Sable Mill','sable')
+    a = (jump('Vigil Narrows','vigil') + jump('Sable Mill','sable')
          + board() + jump('Alecto Fields','alecto') + land('Alecto Fields Anchorage','landed'))
-    b = (accept('Cylon Exposure') + jump('Cold Crucible','cold') + board()
+    b = (accept('Cylon Exposure') + depart('murmur_departure') + jump('Cold Crucible','cold') + board()
          + jump('Foundry Road','foundry') + land('Foundry Road Anchorage','landed'))
-    custody = (accept('Cylon Custody') + jump('Cold Crucible','cold') + land('Cold Crucible Anchorage','stopover')
+    custody = (accept('Cylon Custody') + key('d') + jump('Cold Crucible','cold') + land('Cold Crucible Anchorage','stopover')
                + key('d') + jump('Murmur Shelf','murmur') + land('Murmur Shelf Anchorage','landed')
                + done('Cylon Custody','has "bsg janus cold supply cut"','not "bsg janus cold recovered"'))
-    recovery = (accept('Cylon Recovery') + jump('Cold Crucible','cold') + board()
+    recovery = (accept('Cylon Recovery') + key('d') + jump('Cold Crucible','cold') + board()
                 + land('Cold Crucible Anchorage','landed')
                 + done('Cylon Recovery','has "bsg janus cold recovered"','not "bsg janus collapsed"'))
-    rebuild = (accept('Colonial Rebuild') + jump('Sable Mill','sable') + land('Sable Mill Anchorage','landed')
+    rebuild = (accept('Colonial Rebuild') + key('d') + jump('Sable Mill','sable') + land('Sable Mill Anchorage','landed')
                + done('Colonial Rebuild','has "bsg janus sable rebuilt"','not "bsg undertow invasion active"'))
     rebel_gov = ('has "flagship planet government: BSG Janus Directorate"',
                  'has "flagship system government: BSG Janus Directorate"')
@@ -119,10 +132,10 @@ def cases():
                + check('has "bsg janus sable recovered"','has "bsg janus cold recovered"',
                        'not "bsg janus public"','not "bsg undertow invasion active"',*home_gov) + key('d'))
     revolt = ('has "bsg janus public"', 'has "event: BSG JU Public Uprising"', 'not "bsg undertow invasion active"')
-    settlement = accept('Colonial Settlement')
+    settlement = accept('Colonial Settlement') + key('d')
     for idx, place in enumerate(('Vigil Narrows', 'Ragnar Belt', 'Unlit Archive', 'Lantern Reach')):
         settlement += jump(place, f'outbound{idx}')
-    settlement += land('Lantern Anchorage','lantern') + key('d')
+    settlement += land('Lantern Anchorage','lantern') + depart('lantern_departure')
     for idx, place in enumerate(('Ferrum Relay', 'Foundry Road', 'Cold Crucible')):
         settlement += jump(place, f'crossing{idx}')
     settlement += board() + jump('Foundry Road','return_foundry') + land('Foundry Road Anchorage','return_landed')
@@ -132,6 +145,10 @@ def cases():
                    + check('has "bsg janus public findings"'))
     bridge_flags = ('set "BSG Colonial Changing Front 5: done"','set "event: BSG Colonial Lines Shift 5"',
                     '"bsg cylon systems held" = 3')
+    forgewater_flags = ('set "bsg jano colonial resolved"', 'set "bsg31 met iria"',
+                        'set "bsg port heard forgewater_iria"')
+    exposure = a + done('Colonial Exposure','has "bsg janus colonial proof"',*revolt)
+    supply = (key('Return') + key('Return') + check('has "LV Colonial Supply Arc 3: active"'))
     return {
         'bridge_before': fixture('bridge_before','colonial','Caprica (BSG)','Caprica (BSG)',
                                  check('not "bsg colonial distress pending"','not "bsg undertow invasion active"'),
@@ -145,8 +162,13 @@ def cases():
                                        flags=('set "BSG JU Colonial Recovery: done"','set "bsg janus public"'),
                                        events=('Public Uprising','Sable Recovery'),ship='Colonial Glaive'),
         'colonial_exposure': fixture('colonial_exposure','colonial','Forgewater','Forgewater Anchorage',
-                                     a+done('Colonial Exposure','has "bsg janus colonial proof"',*revolt),
-                                     flags=('set "bsg jano colonial resolved"',),ship='Colonial Raptor (Artillery)'),
+                                     accept('Colonial Exposure') + depart('forgewater_departure') + exposure,
+                                     flags=forgewater_flags,ship='Colonial Raptor (Artillery)'),
+        'colonial_exposure_with_supply': fixture('colonial_exposure_with_supply','colonial','Forgewater',
+                                     'Forgewater Anchorage',accept('Colonial Exposure') + supply
+                                     + depart('forgewater_departure') + exposure,
+                                     flags=(*forgewater_flags,'set "LV Colonial Supply Arc 2: done"'),
+                                     ship='Colonial Raptor (Artillery)'),
         'cylon_exposure': fixture('cylon_exposure','cylon','Murmur Shelf','Murmur Shelf Anchorage',
                                   b+done('Cylon Exposure','has "bsg janus cylon proof"',*revolt),
                                   flags=('set "bsg jano cylon resolved"',),ship='Cylon Heavy Raider (Artillery)'),
@@ -169,7 +191,7 @@ def cases():
 def native(args, config, name, log):
     env = {**os.environ, 'SDL_VIDEODRIVER': 'offscreen', 'ALSOFT_DRIVERS': 'null', 'LIBGL_ALWAYS_SOFTWARE': '1'}
     with log.open('w') as stream:
-        rc = subprocess.run([args.engine, '-r', args.resources, '-c', config, '--test', name],
+        rc = subprocess.run([args.engine, '-r', args.resources, '-c', config, '--rng-seed', '360', '--test', name],
                             env=env, stdout=stream, stderr=subprocess.STDOUT, timeout=150, check=False).returncode
     return rc == 0 and f'JANUS_OK_{name.removeprefix("Janus ")}' in log.read_text()
 
