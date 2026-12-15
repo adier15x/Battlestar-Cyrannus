@@ -409,7 +409,7 @@
 
 "planet" "Needle Fuel Exchange"
 	"government" "BSG Free Berths"
-	"landscape" "land/colossus"
+	"landscape" "land/cyrannus/needle_surtidor"
 	"description" "Los remolcadores abastecen a las naves civiles entre cruces. Las tripulaciones de ambas flotas pueden pagar el combustible en el muelle; la aproximacion queda libre para cascos averiados."
 	"port"
 		"recharges" "all"
@@ -428,7 +428,7 @@
 
 "planet" "Mercy Cooperative Dock"
 	"government" "BSG Free Berths"
-	"landscape" "land/colossus"
+	"landscape" "land/cyrannus/mercy_cooperativo"
 	"description" "Una sala de pasajeros rodea los talleres cooperativos. Las familias de refugiados los compradores de mineral y los equipos de escolta que regresan esperan juntos los atraques en Port Mercy."
 	"port"
 		"recharges" "all"

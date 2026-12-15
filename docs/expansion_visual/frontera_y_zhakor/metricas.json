@@ -1,0 +1,32 @@
+{
+  "antes": {
+    "misiones": 1079,
+    "misiones_con_escena": 513,
+    "conversaciones_de_mision": 732,
+    "conversaciones_de_mision_con_escena": 600,
+    "noticias": 429,
+    "noticias_con_retrato": 112,
+    "archivos_de_imagen": 1337,
+    "bytes_de_imagen": 109430100,
+    "grupos_hash_duplicado": 94,
+    "sprites_sin_referencia_textual_directa": 305
+  },
+  "despues": {
+    "misiones": 1079,
+    "misiones_con_escena": 515,
+    "conversaciones_de_mision": 732,
+    "conversaciones_de_mision_con_escena": 602,
+    "noticias": 429,
+    "noticias_con_retrato": 112,
+    "archivos_de_imagen": 1353,
+    "bytes_de_imagen": 110416465
+  },
+  "nuevos": {
+    "archivos": 16,
+    "sprites": 16,
+    "bytes": 986365,
+    "sprites_reutilizados": [],
+    "referencias": 34
+  },
+  "cambios_no_visuales": 0
+}

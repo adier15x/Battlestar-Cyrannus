@@ -68,6 +68,8 @@ def main():
     cli.add_argument('--base', type=Path, required=True)
     cli.add_argument('--repo', type=Path, default=DOCS.parent)
     cli.add_argument('--vanilla', type=Path, required=True)
+    cli.add_argument('--inventario', type=Path,
+                     help='Carpeta con los inventarios de la entrega que se compara')
     args = cli.parse_args()
 
     old_nodes, new_nodes = [list(parse(tree, [])) for tree in (args.base, args.repo)]
@@ -80,7 +82,7 @@ def main():
     assert all(new_hashes.get(name) == expected for name, expected in old_hashes.items()), 'Cambio en archivos preexistentes'
     added = new_files.keys() - old_files.keys()
 
-    report = args.repo / 'docs/expansion_visual'
+    report = args.inventario or args.repo / 'docs/expansion_visual'
     catalog = variants((args.repo,))
     old_catalog = variants((args.base,))
     vanilla_catalog = variants((args.vanilla,))

@@ -9,7 +9,7 @@
 "planet" "Wayfarer Anchorage"
 	"attributes" "station"
 	"government" "BSG Wayfarer Custodian"
-	"landscape" "land/starforge"
+	"landscape" "land/cyrannus/wayfarer_anillo"
 	"required reputation" "0"
 	"security" "0.3"
 	"description" "Una silenciosa estacion de fabricacion permanece suspendida sobre la hondonada. Su baliza de emergencia todavia responde y una bomba automatica puede repostar las naves visitantes. Hace anos que nadie contesta las llamadas dirigidas al anillo residencial sellado."

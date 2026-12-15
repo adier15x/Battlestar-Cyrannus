@@ -70,6 +70,7 @@ event "BSG ZK Corridor Attack"
 		add fleet "BSG ZK Blockade" 7800
 		trade "Medical" 970
 	planet "Needle Fuel Exchange"
+		landscape "land/cyrannus/needle_surtidor_emergencia"
 		remove outfitter "BSG Industrial Equipment"
 		description "El deposito auxiliar se vacio para sacar a las familias del cinturon. Queda combustible de emergencia. Los talleres suspendieron la venta de equipos."
 	system "Mercy Reach"
@@ -82,6 +83,7 @@ event "BSG ZK Corridor Relief"
 		add fleet "BSG ZK Repair Convoy" 8800
 		trade "Medical" 870
 	planet "Needle Fuel Exchange"
+		landscape "land/cyrannus/needle_surtidor_reabierto"
 		description "Los remolcadores reabrieron el surtidor principal. Faltan herramientas para el taller y las escoltas aun comprueban los codigos antes de autorizar una salida."
 
 system "BSG ZK Second Sky"
@@ -102,7 +104,7 @@ system "BSG ZK Second Sky"
 
 planet "Baliza de regreso"
 	government "BSG Free Berths"
-	landscape "land/colossus"
+	landscape "land/cyrannus/zhakor_baliza"
 	description "La capsula de atraque mira a una estrella que el reloj identifica como la del Palimpsesto. La carta muestra su espectro al lado de una medicion obtenida en casa. Entre ambas hay una diferencia que los tecnicos no saben fechar."
 	spaceport "La capsula esta vacia. Un deposito de emergencia alimenta la baliza y permite repostar antes de volver."
 	port
