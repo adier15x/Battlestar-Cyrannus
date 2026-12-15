@@ -1,0 +1,44 @@
+# Pruebas de Wayfarer
+
+Se utilizó la AppImage oficial de Endless Sky 0.11.4 para Linux, que informa `0.11.4.0`. El código de referencia del motor es el tag `v0.11.4`. Cada caso dirigido utiliza un perfil desechable y un piloto controlado. Los ensayos de atraque parten de condiciones de propiedad, instalación, reserva y fecha concretas. Los del tablón usan una copia aislada de los datos que mantiene el contrato ensayado y desactiva los trabajos competidores del complemento. Las condiciones que protegen el contrato de producción permanecen activas.
+
+## Reproducción
+
+Ejecutar desde la raíz del repositorio. `ES_APP` es la carpeta extraída de la AppImage, `ES_SRC` es el checkout del motor en `v0.11.4` y `ES_CONFIG` es un perfil aislado con este complemento como único plugin de juego.
+
+```sh
+SDL_VIDEODRIVER=offscreen ALSOFT_DRIVERS=null \
+  "$ES_APP/AppRun" -r "$ES_APP" -c "$ES_CONFIG" --parse-assets
+SDL_VIDEODRIVER=offscreen ALSOFT_DRIVERS=null \
+  "$ES_APP/AppRun" -r "$ES_APP" -c "$ES_CONFIG" --ships --loaded --variants
+python3 docs/campaign_evolution/auditar.py --repo . --vanilla "$ES_SRC" \
+  --strict --out "$ES_LOG/auditoria"
+python3 docs/wayfarer_expansion/probar.py --engine "$ES_APP/AppRun" \
+  --resources "$ES_APP" --source "$ES_SRC" --out "$ES_LOG/wayfarer" \
+  profit halt ceiling long-absence new-ledger pickup advance-pickup locked \
+  damaged-pickup not-due unclaimed
+python3 docs/wayfarer_expansion/probar.py --engine "$ES_APP/AppRun" \
+  --resources "$ES_APP" --source "$ES_SRC" --out "$ES_LOG/wayfarer" \
+  order abort no-money occupied industry deposit withdraw fund-supplies doctrine
+bash docs/campaign_evolution/probar_motor.sh "$ES_APP/AppRun" "$ES_APP"
+```
+
+El ejecutor registra un `motor.log` por caso y facción. Se considera aprobado solo si la AppImage termina correctamente y escribe la marca `WF_PASS` correspondiente.
+
+## Evidencia
+
+| Escenario | Resultado |
+|---|---|
+| Carga del complemento | `--parse-assets` terminó con `Parse completed with no error(s).` |
+| Referencias y dependencias | Auditoría estricta con 1.098 misiones y 2.808 dependencias, 0 errores. Conserva observaciones informativas sobre licencias históricas, patrones, recompensas y caracteres. |
+| Cascos, variantes y equipamiento instalado | La exportación nativa `--ships --loaded --variants` coincide byte a byte con la obtenida en `484c2a1`. |
+| Economía Colonial | Aprobados liquidación de 30.000, pausa por avería, inicialización del libro, techo de 240.000 y una sola liquidación tras una ausencia larga. Un segundo aterrizaje en cada caso conserva el saldo. Los ensayos contabilizan los 100 créditos de sueldo del piloto de prueba por el día de salida. |
+| Economía Cylon | Aprobada la liquidación de 30.000 y el segundo aterrizaje sin duplicación. |
+| Entrega naval Colonial | El Raptor se incorpora una sola vez, se borran el encargo y la fecha, y guardar, cargar y volver a atracar conserva un solo ejemplar. |
+| Partida anterior a adquirir la estación | Se conservaron las definiciones y requisitos originales de adquisición. Queda pendiente recorrer la adquisición, el aborto y la recuperación para ambas facciones. |
+| Misiones anteriores, compañeros y Némesis | Los cambios se limitan a Wayfarer y respetan por inspección las condiciones originales de personajes y campañas. Queda pendiente el recorrido de campaña que cubre bajas definitivas, convalecencia, Meridian y Némesis con ambas facciones. |
+| Tablón y saldo personal | Las primeras pruebas de navegación por teclado seleccionaron otro trabajo o agotaron el tiempo antes de alcanzar la aserción. Los ensayos aislados permiten verificar aceptación, recorrido, aborto, dinero insuficiente y ocupación del dique con menos ruido. |
+| Producción y operaciones regionales | Los contratos, destinos, precios, resultados, capacidades y equipos pasaron el analizador y la auditoría. La secuencia de munición, la recogida de Aduana, el escaneo en vuelo y los resultados de evacuación y refinería requieren pruebas de juego. |
+| Doctrinas, daños y paisaje | Validación de las condiciones de propietario, daño y reservas, de las formaciones y del paisaje personalizado en las cuatro etapas civiles. Quedan pendientes la aparición observada de formaciones, la reparación en campaña y la sincronización de las noticias en partidas antiguas. |
+
+Los primeros perfiles Cylon no completaron el atraque. En los perfiles actualizados se aísla el tráfico y se restaura la reputación de las facciones para poder medir las transacciones. La prueba de rendimiento y composición de tráfico requiere un perfil independiente con las flotas ambientales activas.
