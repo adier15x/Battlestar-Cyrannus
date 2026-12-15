@@ -126,7 +126,7 @@
 
 "event" "BSG wayfarer Development 0"
 	"planet" "Wayfarer Anchorage"
-		"landscape" "land/kessel"
+		"landscape" "land/cyrannus/wayfarer_anillo"
 	"system" "Wayfarer Hollow"
 		"trade" "Food" "650"
 		"trade" "Equipment" "900"
@@ -147,7 +147,7 @@
 
 "event" "BSG wayfarer Development 1"
 	"planet" "Wayfarer Anchorage"
-		"landscape" "land/starforge"
+		"landscape" "land/cyrannus/wayfarer_anillo"
 	"system" "Wayfarer Hollow"
 		"trade" "Food" "590"
 		"trade" "Equipment" "840"
@@ -168,7 +168,7 @@
 
 "event" "BSG wayfarer Development 2"
 	"planet" "Wayfarer Anchorage"
-		"landscape" "land/kuat"
+		"landscape" "land/cyrannus/wayfarer_anillo"
 	"system" "Wayfarer Hollow"
 		"trade" "Food" "520"
 		"trade" "Equipment" "780"
@@ -189,7 +189,7 @@
 
 "event" "BSG wayfarer Development 3"
 	"planet" "Wayfarer Anchorage"
-		"landscape" "land/coruscant"
+		"landscape" "land/cyrannus/wayfarer_anillo"
 	"system" "Wayfarer Hollow"
 		"trade" "Food" "470"
 		"trade" "Equipment" "730"
