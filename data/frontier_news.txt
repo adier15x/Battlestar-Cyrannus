@@ -5,6 +5,7 @@ news "BF tauron lead"
 		not "bsg start test"
 		has "BSG32 Colonial Flight 6: done"
 		not "BF Tauron Origin: done"
+	portrait "portart/portrait/thumbnail_b31_leda"
 	name
 		word
 			"Leda Quill"
@@ -18,6 +19,7 @@ news "BF tauron settlement"
 	to show
 		not "bsg start test"
 		has "bf tauron settlement"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Boletin de la cooperativa"
@@ -58,6 +60,7 @@ news "BF convoy private"
 	to show
 		not "bsg start test"
 		has "bf convoy sealed"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Oficina de arribos"
@@ -71,6 +74,7 @@ news "BF convoy names"
 	to show
 		not "bsg start test"
 		has "bf convoy named"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Oficina de arribos"
@@ -98,6 +102,7 @@ news "BF vigil record"
 	to show
 		not "bsg start test"
 		has "bf vigil plaque"
+	portrait "portrait/cyrannus/mecanico_turno" "portrait/cyrannus/mecanico_carga"
 	name
 		word
 			"Registro del muelle"
@@ -125,6 +130,7 @@ news "BF demeter repaired"
 	to show
 		not "bsg start test"
 		has "bf demeter pump repaired"
+	portrait "portrait/cyrannus/mecanico_turno" "portrait/cyrannus/mecanico_carga"
 	name
 		word
 			"Cooperativa de Demeter"
@@ -139,6 +145,7 @@ news "BF eco lead"
 		not "bsg start test"
 		has "BSG32 Cylon Flight 6: done"
 		not "BF Echo Origin: done"
+	portrait "portart/portrait/thumbnail_b31_orison"
 	name
 		word
 			"Orison"
@@ -152,6 +159,7 @@ news "BF eco archive"
 	to show
 		not "bsg start test"
 		has "bf eco settlement"
+	portrait "portrait/cyrannus/enlace_cylon" "portrait/cyrannus/tecnico_cylon"
 	name
 		word
 			"Mesa de revision"
@@ -165,6 +173,7 @@ news "BF eco custody"
 	to show
 		not "bsg start test"
 		has "bf eco public"
+	portrait "portrait/cyrannus/enlace_cylon" "portrait/cyrannus/tecnico_cylon"
 	name
 		word
 			"Mesa de revision"
@@ -179,6 +188,7 @@ news "BF node lead"
 		not "bsg start test"
 		has "bsg start cylon"
 		not "BF Node Field: done"
+	portrait "portart/portrait/thumbnail_b31_orison"
 	name
 		word
 			"Orison"
@@ -192,6 +202,7 @@ news "BF node temporary"
 	to show
 		not "bsg start test"
 		has "bf node review"
+	portrait "portrait/cyrannus/enlace_cylon" "portrait/cyrannus/tecnico_cylon"
 	name
 		word
 			"Foro de Cold Crucible"
@@ -205,6 +216,7 @@ news "BF node two replies"
 	to show
 		not "bsg start test"
 		has "bf node narrow"
+	portrait "portrait/cyrannus/enlace_cylon" "portrait/cyrannus/tecnico_cylon"
 	name
 		word
 			"Foro de Cold Crucible"
@@ -246,6 +258,7 @@ news "BF slag blockade"
 		not "bsg start test"
 		has "bf slag separated"
 		has "bsg evolution obsidian shortage"
+	portrait "portrait/cyrannus/mecanico_turno" "portrait/cyrannus/mecanico_carga"
 	name
 		word
 			"Control de carga"
@@ -260,6 +273,7 @@ news "BF slag opened"
 		not "bsg start test"
 		has "bf slag escorted"
 		not "bsg evolution obsidian shortage"
+	portrait "portrait/cyrannus/mecanico_turno" "portrait/cyrannus/mecanico_carga"
 	name
 		word
 			"Control de carga"
@@ -301,6 +315,7 @@ news "BF lantern civil"
 	to show
 		not "bsg start test"
 		has "bf lantern civil berths"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Mesa de traslado"
@@ -314,6 +329,7 @@ news "BF lantern joint"
 	to show
 		not "bsg start test"
 		has "bf lantern joint custody"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Mesa de cotejo"
@@ -327,6 +343,7 @@ news "BF lantern local"
 	to show
 		not "bsg start test"
 		has "bf lantern local custody"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Mesa de cotejo"
@@ -340,6 +357,7 @@ news "BF chalk chart"
 	to show
 		not "bsg start test"
 		has "bf discovered chalk"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Capitania de Needle"
@@ -353,6 +371,7 @@ news "BF lantern window"
 	to show
 		not "bsg start test"
 		has "bf discovered lantern relay"
+	portrait "portrait/cyrannus/coordinadora_civil" "portrait/cyrannus/rescatista_civil"
 	name
 		word
 			"Oficina de atraques"

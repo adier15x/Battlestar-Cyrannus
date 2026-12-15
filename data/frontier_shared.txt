@@ -23,6 +23,7 @@ mission "BF Lantern Colonial Rescue"
 				text "Siete Campanas: Podemos volver a mover las camillas. El proximo turno tiene plaza en Lantern."
 	on offer
 		conversation
+			"scene" "scene/cyrannus/sala_civil"
 			"Iria Solan ha despejado el corredor medico de Lantern. El carguero que llevaba las sillas de evacuacion se quedo sin bombas en Asterion Rim. Su matricula sigue declarada en custodia militar."
 			choice
 				"Tomare el encargo."
@@ -54,6 +55,7 @@ mission "BF Lantern Colonial Witnesses"
 		not "BF Lantern Colonial Witnesses: done"
 	on offer
 		conversation
+			"scene" "scene/cyrannus/sala_civil"
 			"La intendencia militar reclama los asientos vacios. Iria tiene cuatro vecinos con el alta firmada y una autorizacion civil para regresar a Asterion."
 			choice
 				"Tomare el encargo."
@@ -94,6 +96,7 @@ mission "BF Lantern Cylon Verify"
 				text "Vigia de Muelle: Lectura recibida. Compara el emisor con el recibo que tiene Iria."
 	on offer
 		conversation
+			"scene" "scene/cyrannus/sala_civil"
 			"Iria Solan tiene dos autorizaciones para el mismo corredor medico. Escanea el equipamiento de Vigia de Muelle en Ferrum Relay. El modelo real del emisor consta en su inventario, y una de las dos firmas usa otro equipo."
 			choice
 				"Tomare el encargo."
@@ -124,6 +127,7 @@ mission "BF Lantern Cylon Key"
 		not "BF Lantern Cylon Key: done"
 	on offer
 		conversation
+			"scene" "scene/cyrannus/sala_civil"
 			"Iria entrega la llave sin el numero de serie. Ferrum puede registrar una pareja de custodios o reservar la emision a la mesa local."
 			choice
 				"Tomare el encargo."
@@ -133,6 +137,7 @@ mission "BF Lantern Cylon Key"
 	on complete
 		payment 42000
 		conversation
+			"scene" "scene/cyrannus/sala_civil"
 			"La mesa pide una orden que puedan verificar sus tecnicos sobre quien custodiara el corredor."
 			choice
 				"Registrar una custodia civil y una cylon."

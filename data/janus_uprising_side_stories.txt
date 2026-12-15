@@ -28,6 +28,7 @@ mission "BSG JU Colonial Contracts"
 				text "Cartulario de Sable: La caja de facturas figura en un lote de recambios. La lectura es suficiente."
 	on offer
 		conversation
+			"scene" "scene/living_ports/scene_b31_forgewater"
 			"Amara: El Cartulario transporta el inventario de los lotes comprometidos. Lee su bodega sin abordarlo. Si sus inspectores entregan el recibo, las familias podran reclamar las cajas que se desviaron."
 			choice
 				"Acepto la operacion."
@@ -70,6 +71,7 @@ mission "BSG JU Cylon Counterfeit"
 				text "Murmur: Identificamos dos registros de fabricacion. Conserva ese resultado."
 	on offer
 		conversation
+			"scene" "scene/cyrannus/cylon_enlace"
 			"Eir-3: El astillero colonial declara haber reciclado un emisor de flota. La custodia lo ha visto transmitiendo desde un casco cylon. Escanea el equipo e identifica su firma de fabricacion."
 			choice
 				"Acepto la operacion."
@@ -101,6 +103,7 @@ mission "BSG JU Colonial Silence"
 		has "bsg janus collapsed"
 	on offer
 		conversation
+			"scene" "scene/living_ports/scene_b31_reconstruction"
 			"Neris: Durante la reconstruccion un controlador de Tethys anoto una senal que no regreso en el mismo orden. Ve hasta la baliza y trae la secuencia. No tenemos un lugar al que dirigir la respuesta."
 			choice
 				"Acepto la operacion."
@@ -132,6 +135,7 @@ mission "BSG JU Cylon Silence"
 		has "bsg janus collapsed"
 	on offer
 		conversation
+			"scene" "scene/living_ports/scene_b31_reconstruction"
 			"Vigil-6: Una consignacion antigua de Red Silo aparece con dos tiempos incompatibles. Busca la baliza sin tomar su codificacion por una autorizacion."
 			choice
 				"Acepto la operacion."

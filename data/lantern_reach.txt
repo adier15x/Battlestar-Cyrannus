@@ -21,7 +21,7 @@
 "planet" "Lantern Anchorage"
 	"attributes" "station"
 	"government" "BSG Lantern Freeport"
-	"landscape" "land/kessel"
+	"landscape" "land/cyrannus/lantern"
 	"description" "Una antigua estacion de transferencia construida alrededor de un estrecho corredor de mercancias. Su consejo civil ha sobrevivido vendiendo tiempo de atraque a quienquiera que mantenga despejado el acceso. Ahora ambas flotas han descubierto que sus muelles de reparacion pueden sostener una ofensiva."
 	"required reputation" "0"
 	"bribe" "0.04"

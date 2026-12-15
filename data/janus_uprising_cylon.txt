@@ -20,6 +20,7 @@ mission "BSG JU Cylon Archive"
 		not "bsg janus collapsed"
 	on offer
 		conversation
+			"scene" "scene/cyrannus/cylon_enlace"
 			"Vigil-6: El parte original identifica una patrulla colonial real. Luego dice que cada nodo autorizo la respuesta. Una operadora recuerda que su terminal no recibio la votacion."
 			"Eir-3: Lleva su declaracion al relevo de Foundry. Conserva una copia que pueda reclamar si decide retirarla."
 			choice
@@ -61,6 +62,7 @@ mission "BSG JU Cylon Exposure"
 				text "Cuarto Testigo: Mi reloj no pertenece a su red. Puedes llevar su lectura al relevo."
 	on offer
 		conversation
+			"scene" "scene/cyrannus/cylon_enlace"
 			"Eir-3: Oraculo-12 admitio que mantuvo los sellos de Jano. Su declaracion ante el consejo guarda la hora en que retiro su propia firma."
 			"Vigil-6: El custodio Prisma-7 sustituyo esa firma y mantuvo enlazadas las reservas de Cold Crucible. Cuarto Testigo conserva una copia local de la primera orden de combate. Auxilialo antes de que borren su reloj."
 			choice
@@ -97,6 +99,7 @@ mission "BSG JU Cylon Custody"
 		has "bsg janus public"
 	on offer
 		conversation
+			"scene" "scene/cyrannus/cylon_enlace"
 			"Eir-3: Prisma controla la valvula por una orden de emergencia. La rampa civil sigue disponible. Lleva un lector aislado para que cada operador pueda retirar su firma."
 			"Vigil-6: Deposita las revocaciones en Murmur. Una firma emitida en presencia de su propietario vale mas que la orden de un nodo ausente."
 			choice
@@ -137,6 +140,7 @@ mission "BSG JU Cylon Recovery"
 				text "Registro Umbral: Se ha recuperado la copia de solo lectura."
 	on offer
 		conversation
+			"scene" "scene/cyrannus/cylon_enlace"
 			"Eir-3: El modulo de control conserva una segunda llave fuera de la valvula. Prisma la ha dejado en un registrador desconectado."
 			"Vigil-6: La custodia exigira las tres revocaciones y esa llave. Solo entonces podra publicar la lista de unidades que conservan acceso."
 			choice
@@ -180,6 +184,7 @@ mission "BSG JU Cylon Settlement"
 				text "Libro Mayor: El enlace de mando ha dejado de responder."
 	on offer
 		conversation
+			"scene" "scene/cyrannus/cylon_enlace"
 			"Vigil-6: Sarn todavia puede pagar los hornos y exigir una fragata por cada turno. Prisma se aferra al contrato aunque se haya quedado sin valvula."
 			"Eir-3: La mesa de Lantern prestara sus llaves de paso. Te espera en el atraque civil. El acuerdo se limita a esa escala."
 			"Eir-3: El enlace Libro Mayor retransmite los pagos. Las cuadrillas de Sable cortaran el relevo si deja de recibir ordenes. Entrega su revocacion a los inspectores de Vigil. La ruta sigue en disputa."
@@ -193,6 +198,7 @@ mission "BSG JU Cylon Settlement"
 		event "BSG JU Sable Recovery" 0
 		event "BSG JU Collapse" 0
 		conversation
+			"scene" "scene/cyrannus/sala_civil"
 			"Los inspectores desautorizan el ultimo contrato y las cuadrillas recuperan la esclusa. Las unidades de Prisma lo separan de la custodia. La guardia colonial reconoce la detencion de Sarn. Las dos redes preparan patrullas propias para el siguiente cruce."
 			choice
 				"Abrir el indice de autorizaciones al consejo y a los operadores."
@@ -231,6 +237,7 @@ mission "BSG JU Cylon Rebuild"
 		has "bsg janus cold recovered"
 	on offer
 		conversation
+			"scene" "scene/living_ports/scene_b31_reconstruction"
 			"Eir-3: Hay combustible en los depositos. Quedan tres conexiones cortadas. Si reconstruimos la red secundaria los turnos podran responder aunque se vuelva a perder la principal."
 			choice
 				"Acepto la operacion."
