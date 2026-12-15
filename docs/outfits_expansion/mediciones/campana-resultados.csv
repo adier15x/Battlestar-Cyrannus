@@ -1,0 +1,5 @@
+faccion,configuracion,capacidad_combustible,bodega_t,creditos_perfil,mision,ofertas,activa,completada,combustible_antes_de_aterrizar
+colonial,base,300,50,100000,LV Colonial Supply Arc 1,2,0,1,100
+colonial,deposito,455,43,63000,LV Colonial Supply Arc 1,2,0,1,255
+cylon,base,300,50,100000,LV Cylon Supply Arc 1,2,0,1,200
+cylon,deposito,455,43,63000,LV Cylon Supply Arc 1,2,0,1,355

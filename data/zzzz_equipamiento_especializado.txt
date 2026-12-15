@@ -1,0 +1,559 @@
+# Equipamiento especializado. Los canales EW limitan las instalaciones militares.
+
+outfit "BSG Colonial Blindaje compuesto Cerbero"
+	"display name" "Blindaje compuesto Cerbero"
+	"plural" "Blindajes compuestos Cerbero"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 200
+	"cost" 156000
+	"thumbnail" "outfit/cyrannus_expansion/colonial_cerbero"
+	"mass" 21
+	"outfit space" -18
+	"hull" 160
+	"hull protection" 0.13
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	description "Placas superpuestas refuerzan el casco y reducen el daño que recibe. El bastidor añade masa y ocupa el canal defensivo."
+
+outfit "BSG Cylon Tejido estructural Silex"
+	"display name" "Tejido estructural Sílex"
+	"plural" "Tejidos estructurales Sílex"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 201
+	"cost" 147000
+	"thumbnail" "outfit/cyrannus_expansion/cylon_silex"
+	"mass" 13
+	"outfit space" -15
+	"hull" 85
+	"hull protection" 0.06
+	"piercing protection" 0.18
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	description "La malla añade casco y atenúa la porción de penetración que procede del arma cuando hay escudos. Su refuerzo estructural es menor que el de una placa de carga pesada."
+
+outfit "BSG Cylon Malla de contencion Itaca"
+	"display name" "Malla de contención Ítaca"
+	"plural" "Mallas de contención Ítaca"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 202
+	"cost" 98000
+	"thumbnail" "outfit/cyrannus_expansion/cylon_itaca"
+	"mass" 7
+	"outfit space" -8
+	"ion protection" 0.58
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	description "La malla atenúa la ionización aplicada por impactos. Se instala en el canal defensivo y se especializa en ionización."
+
+outfit "BSG Colonial Mamparos redundantes Atlas"
+	"display name" "Mamparos redundantes Atlas"
+	"plural" "Juegos de mamparos redundantes Atlas"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 203
+	"cost" 116000
+	"thumbnail" "outfit/cyrannus_expansion/colonial_mamparos_atlas"
+	"mass" 14
+	"outfit space" -12
+	"hull threshold" -24
+	"cargo space" -6
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	description "Los pasos redundantes permiten mantener el control con menos casco intacto. Los tabiques ocupan seis toneladas de bodega además del espacio de equipamiento."
+
+outfit "BSG Colonial Arranque de contingencia Fenix"
+	"display name" "Arranque de contingencia Fénix"
+	"plural" "Arranques de contingencia Fénix"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 204
+	"cost" 228000
+	"thumbnail" "outfit/cyrannus_expansion/colonial_fenix"
+	"mass" 15
+	"outfit space" -16
+	"delayed hull repair rate" 0.56
+	"delayed hull energy" 1.32
+	"delayed hull fuel" 0.16
+	"delayed hull heat" 0.55
+	"repair delay" 110
+	"disabled repair delay" 165
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	licenses
+		"BSG Colonial Certificacion de escolta especial"
+	description "Reparación de contingencia para una nave operativa tras apartarse del fuego o recibir auxilio. Las bombas esperan a que pase el retardo y consumen energía y tylium mientras recomponen el casco."
+
+outfit "BSG Cylon Radiador hibrido Trama"
+	"display name" "Radiador híbrido Trama"
+	"plural" "Radiadores híbridos Trama"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 205
+	"cost" 104000
+	"thumbnail" "outfit/cyrannus_expansion/cylon_trama"
+	"mass" 9
+	"outfit space" -8
+	"cooling" 2.1
+	"active cooling" 2.4
+	"cooling energy" 0.5
+	"bsg computer capacity" -1
+	"bsg ew power channel" -1
+	description "Un circuito pasivo sigue disipando calor a baja temperatura. Conforme sube la temperatura aumenta el enfriamiento activo, que consume energía."
+
+outfit "BSG Colonial Banco de condensadores Atlas"
+	"display name" "Banco de condensadores Atlas"
+	"plural" "Bancos de condensadores Atlas"
+	"category" "Power"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 206
+	"cost" 139000
+	"thumbnail" "outfit/cyrannus_expansion/colonial_condensadores_atlas"
+	"mass" 6
+	"outfit space" -5
+	"energy capacity" 1250
+	"energy consumption" 0.28
+	"energy protection" 0.1
+	"bsg computer capacity" -1
+	"bsg ew power channel" -1
+	description "El banco sostiene picos de consumo con 1250 unidades adicionales de reserva y atenúa el daño eléctrico directo. Su acondicionador toma energía incluso durante el vuelo tranquilo."
+
+outfit "BSG Cylon Bus superconductor Nexo"
+	"display name" "Bus superconductor Nexo"
+	"plural" "Buses superconductores Nexo"
+	"category" "Power"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 207
+	"cost" 161000
+	"thumbnail" "outfit/cyrannus_expansion/cylon_nexo"
+	"mass" 8
+	"outfit space" -9
+	"hull energy multiplier" -0.18
+	"shield energy multiplier" -0.22
+	"heat generation" 0.8
+	"bsg computer capacity" -1
+	"bsg ew power channel" -1
+	description "Reduce la energía utilizada por reparación y regeneración de escudos ya instaladas. El sistema disipa calor de forma continua."
+
+outfit "BSG Colonial Compensador de inercia Boreas"
+	"display name" "Compensador de inercia Bóreas"
+	"plural" "Compensadores de inercia Bóreas"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 208
+	"cost" 124000
+	"thumbnail" "outfit/cyrannus_expansion/colonial_boreas"
+	"mass" 10
+	"outfit space" -9
+	"inertia reduction" 0.14
+	"turn multiplier" -0.1
+	"bsg computer capacity" -1
+	"bsg ew control channel" -1
+	description "Reduce la masa efectiva para el movimiento. El estabilizador cede parte de esa ventaja en giro al amortiguar las maniobras bruscas."
+
+outfit "BSG Cylon Asistente de puente Centurion"
+	"display name" "Asistente de puente Centurión"
+	"plural" "Asistentes de puente Centurión"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 209
+	"cost" 148000
+	"thumbnail" "outfit/cyrannus_expansion/cylon_puente_centurion"
+	"mass" 5
+	"outfit space" -8
+	"required crew" -1
+	"energy consumption" 0.4
+	"bsg computer capacity" -1
+	"bsg ew control channel" -1
+	licenses
+		"BSG Cylon Certificacion de escolta especial"
+	description "Releva una plaza de tripulación ordinaria en un casco compatible. Se mantienen la dotación obligatoria y el mínimo de una plaza ordinaria en naves tripuladas."
+
+outfit "BSG Industrial Bodega de doble fondo Darsena"
+	"display name" "Bodega de doble fondo Dársena"
+	"plural" "Bodegas de doble fondo Dársena"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 210
+	"cost" 68000
+	"thumbnail" "outfit/cyrannus_expansion/industrial_darsena"
+	"mass" 6
+	"outfit space" -7
+	"scan concealment" 4
+	"cargo space" -10
+	description "El doble fondo oculta hasta cuatro toneladas de carga ilegal ante una inspección de carga. La estructura resta diez toneladas de bodega."
+
+outfit "BSG Cylon Blindaje de buses Malla Fria"
+	"display name" "Blindaje de buses Malla Fría"
+	"plural" "Blindajes de buses Malla Fría"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 211
+	"cost" 131000
+	"thumbnail" "outfit/cyrannus_expansion/cylon_malla_fria"
+	"mass" 8
+	"outfit space" -9
+	"energy protection" 0.35
+	"scramble protection" 0.4
+	"energy consumption" 0.16
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	description "Atenúa el daño directo a la reserva eléctrica y la interferencia de armas. Los acondicionadores de los buses consumen energía continuamente."
+
+outfit "BSG Cylon Membranas de estanqueidad Sutura"
+	"display name" "Membranas de estanqueidad Sutura"
+	"plural" "Juegos de membranas de estanqueidad Sutura"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 212
+	"cost" 126000
+	"thumbnail" "outfit/cyrannus_expansion/cylon_sutura"
+	"mass" 9
+	"outfit space" -10
+	"leak protection" 0.5
+	"corrosion protection" 0.36
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	description "Las membranas reducen la fuga y la corrosión que aplican los impactos. Ocupan volumen y sustituyen otros equipos del canal defensivo."
+
+outfit "BSG Colonial Supresor termico Brasa"
+	"display name" "Supresor térmico Brasa"
+	"plural" "Supresores térmicos Brasa"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 213
+	"cost" 113000
+	"thumbnail" "outfit/cyrannus_expansion/colonial_brasa"
+	"mass" 8
+	"outfit space" -8
+	"burn protection" 0.52
+	"heat protection" 0.22
+	"energy consumption" 0.22
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	description "Minimiza el estado de quemadura y el calor directo que infligen las armas. La bomba eléctrica permanece conectada durante el vuelo."
+
+outfit "BSG Cylon Modulador de fase Umbral"
+	"display name" "Modulador de fase Umbral"
+	"plural" "Moduladores de fase Umbral"
+	"category" "Shields"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 214
+	"cost" 169000
+	"thumbnail" "outfit/cyrannus_expansion/cylon_umbral"
+	"mass" 10
+	"outfit space" -12
+	"shield protection" 0.18
+	"shield generation multiplier" 0.16
+	"shield energy multiplier" 0.16
+	"hull protection" -0.08
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	licenses
+		"BSG Cylon Certificacion de escolta especial"
+	description "Refuerza y acelera la recarga de escudos existentes con mayor demanda energética. El acoplamiento deja el casco más expuesto cuando recibe daño directo."
+
+outfit "BSG Industrial Deposito intermodal de tylium"
+	"display name" "Depósito intermodal de tylium"
+	"plural" "Depósitos intermodales de tylium"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 215
+	"cost" 37000
+	"thumbnail" "outfit/cyrannus_expansion/industrial_deposito_tylium"
+	"mass" 12
+	"outfit space" -9
+	"fuel capacity" 155
+	"cargo space" -7
+	description "El depósito añade 155 unidades de combustible. Se instala en parte de la bodega, sacrificando siete toneladas de carga a cambio de autonomía."
+
+outfit "BSG Colonial Equipo de seguridad de la Infanteria Colonial"
+	"display name" "Equipo de seguridad de la Infantería Colonial"
+	"plural" "Equipos de seguridad de la Infantería Colonial"
+	"category" "Hand to Hand"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 216
+	"cost" 11800
+	"thumbnail" "outfit/cyrannus_expansion/colonial_seguridad_infanteria"
+	"capture attack" 0.36
+	"capture defense" 1.02
+	"unplunderable" 1
+	"can jettison" 1
+	description "El equipo se entrega a un tripulante durante el abordaje y favorece la defensa de la nave propia."
+
+outfit "BSG Cylon Equipo de brecha Centurion"
+	"display name" "Equipo de brecha Centurión"
+	"plural" "Equipos de brecha Centurión"
+	"category" "Hand to Hand"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 217
+	"cost" 13400
+	"thumbnail" "outfit/cyrannus_expansion/cylon_brecha_centurion"
+	"capture attack" 1.02
+	"capture defense" 0.45
+	"unplunderable" 1
+	"can jettison" 1
+	description "Una dotación de abordaje puede asignar este equipo a un tripulante. Se especializa en la toma de compartimentos y cede potencia defensiva."
+
+outfit "BSG Colonial Convertidor auxiliar Ascua"
+	"display name" "Convertidor auxiliar Ascua"
+	"plural" "Convertidores auxiliares Ascua"
+	"category" "Power"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 218
+	"cost" 104000
+	"thumbnail" "outfit/cyrannus_expansion/colonial_ascua"
+	"mass" 15
+	"outfit space" -13
+	"fuel consumption" 0.12
+	"fuel energy" 3.0
+	"fuel heat" 4.2
+	"bsg computer capacity" -1
+	"bsg ew power channel" -1
+	description "Convierte tylium en energía y calor automáticamente mientras la nave está operativa y queda suficiente combustible. Reduce la autonomía incluso con las baterías llenas."
+
+outfit "BSG Industrial Torreta tractora de estiba Remos"
+	"display name" "Torreta tractora de estiba Remos"
+	"plural" "Torretas tractoras de estiba Remos"
+	"category" "Turrets"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 219
+	"cost" 105000
+	"thumbnail" "outfit/cyrannus_expansion/industrial_remos"
+	"mass" 20
+	"outfit space" -20
+	"weapon capacity" -20
+	"turret mounts" -1
+	weapon
+		"hardpoint sprite" "hardpoint/tractor beam"
+		"hardpoint offset" 4
+		"sound" "tractor beam"
+		"hit effect" "tractor beam"
+		"tractor beam" 1.55
+		"velocity" 260
+		"lifetime" 1
+		"reload" 2
+		"firing energy" 1.65
+		"firing heat" 0.7
+	description "Tira automáticamente de carga flotante en su radio de trabajo. Cambia alcance y frecuencia de enganche por un menor consumo eléctrico sostenido."
+
+outfit "BSG Industrial Acumulador termico de sales Caldera"
+	"display name" "Acumulador térmico de sales Caldera"
+	"plural" "Acumuladores térmicos de sales Caldera"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 220
+	"cost" 49000
+	"thumbnail" "outfit/cyrannus_expansion/industrial_caldera"
+	"mass" 8
+	"outfit space" -10
+	"heat capacity" 28
+	"heat generation" 0.55
+	description "La reserva térmica permite absorber un pico de calor más largo. El sistema añade calor de mantenimiento y conserva la refrigeración existente."
+
+outfit "BSG Colonial Bancada de servicio de cubierta Argos"
+	"display name" "Bancada de servicio de cubierta Argos"
+	"plural" "Bancadas de servicio de cubierta Argos"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 221
+	"cost" 315000
+	"thumbnail" "outfit/cyrannus_expansion/colonial_argos"
+	"mass" 23
+	"outfit space" -26
+	"bsg hangar service capacity" -1
+	"hull repair rate" 0.42
+	"hull energy" 1.0
+	"hull heat" 0.2
+	"bsg computer capacity" -1
+	"bsg ew control channel" -1
+	licenses
+		"BSG Colonial Certificacion de escolta especial"
+	description "Aumenta la capacidad de reparación del portanaves. Cuando sobra después de reparar el casco propio, el motor la reparte entre aeronaves acopladas. Requiere una toma de servicio de cubierta."
+
+outfit "BSG Industrial Espectrometro de manifiestos Aduana"
+	"display name" "Espectrómetro de manifiestos Aduana"
+	"plural" "Espectrómetros de manifiestos Aduana"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 222
+	"cost" 78000
+	"thumbnail" "outfit/cyrannus_expansion/industrial_aduana"
+	"mass" 5
+	"outfit space" -6
+	"cargo scan power" 5
+	"cargo scan efficiency" 16
+	"energy consumption" 0.12
+	description "Un cabezal de corto alcance acelera la inspección de carga una vez dentro del radio. Requiere energía durante el vuelo."
+
+outfit "BSG Cylon Interferidor optico Caligo"
+	"display name" "Interferidor óptico Caligo"
+	"plural" "Interferidores ópticos Caligo"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 223
+	"cost" 139000
+	"thumbnail" "outfit/cyrannus_expansion/cylon_caligo"
+	"mass" 8
+	"outfit space" -10
+	"optical jamming" 0.55
+	"heat generation" 0.75
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	description "Emite patrones que dificultan la guía óptica de proyectiles compatibles. Los emisores generan calor."
+
+outfit "BSG Colonial Amortiguador de impacto Yunque"
+	"display name" "Amortiguador de impacto Yunque"
+	"plural" "Amortiguadores de impacto Yunque"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 224
+	"cost" 111000
+	"thumbnail" "outfit/cyrannus_expansion/colonial_yunque"
+	"mass" 15
+	"outfit space" -12
+	"force protection" 0.65
+	"turn multiplier" -0.08
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	description "Las guías amortiguan el desplazamiento causado por impactos. El mecanismo añade masa y reduce el margen de giro."
+
+outfit "BSG Cylon Aislador termico Crisalida"
+	"display name" "Aislador térmico Crisálida"
+	"plural" "Aisladores térmicos Crisálida"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 225
+	"cost" 133000
+	"thumbnail" "outfit/cyrannus_expansion/cylon_crisalida"
+	"mass" 8
+	"outfit space" -10
+	"heat capacity" 12
+	"burn resistance" 0.055
+	"burn resistance energy" 0.24
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	description "Añade margen térmico para absorber picos de calor y consume energía para eliminar quemadura acumulada. La incapacitación por exceso de temperatura sigue siendo posible."
+
+outfit "BSG Industrial Panel de transito Heliostato"
+	"display name" "Panel de tránsito Helióstato"
+	"plural" "Paneles de tránsito Helióstato"
+	"category" "Power"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 226
+	"cost" 87000
+	"thumbnail" "outfit/cyrannus_expansion/industrial_heliostato"
+	"mass" 14
+	"outfit space" -15
+	"solar collection" 2.25
+	"solar heat" 3.2
+	"energy consumption" 0.18
+	description "Aprovecha la luz estelar para generar electricidad y calor según el sistema y la posición. El acondicionador mantiene su consumo cuando falta luz."
+
+outfit "BSG Colonial Carenado de crucero Nereo"
+	"display name" "Carenado de crucero Nereo"
+	"plural" "Carenados de crucero Nereo"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 227
+	"cost" 118000
+	"thumbnail" "outfit/cyrannus_expansion/colonial_nereo"
+	"mass" 10
+	"outfit space" -11
+	"drag reduction" 0.16
+	"acceleration multiplier" -0.1
+	"bsg computer capacity" -1
+	"bsg ew control channel" -1
+	description "Reduce el arrastre para sostener una mayor velocidad de crucero a cambio de una respuesta más lenta al acelerar."
+
+outfit "BSG Industrial Modulo de literas Evacuacion"
+	"display name" "Módulo de literas Evacuación"
+	"plural" "Módulos de literas Evacuación"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 228
+	"cost" 65000
+	"thumbnail" "outfit/cyrannus_expansion/industrial_evacuacion"
+	"mass" 11
+	"outfit space" -10
+	"bunks" 12
+	"cargo space" -9
+	"required crew" 1
+	description "Doce literas de evacuación permiten llevar a más personas. Nueve toneladas de bodega pasan a uso de pasajeros y una plaza se reserva al personal necesario."
+
+outfit "BSG Cylon Desviador de alimentacion Vesta"
+	"display name" "Desviador de alimentación Vesta"
+	"plural" "Desviadores de alimentación Vesta"
+	"category" "Systems"
+	"series" "Equipamiento especializado de Cyrannus"
+	"index" 229
+	"cost" 119000
+	"thumbnail" "outfit/cyrannus_expansion/cylon_vesta"
+	"mass" 7
+	"outfit space" -9
+	"fuel protection" 0.55
+	"fuel capacity" -35
+	"bsg computer capacity" -1
+	"bsg ew defense channel" -1
+	description "Aísla las líneas de alimentación del daño directo al combustible. Las válvulas de separación inutilizan 35 unidades de la capacidad del tanque."
+
+outfitter "BSG Talleres de Picon"
+	"BSG Colonial Blindaje compuesto Cerbero"
+	"BSG Colonial Mamparos redundantes Atlas"
+	"BSG Colonial Arranque de contingencia Fenix"
+	"BSG Colonial Banco de condensadores Atlas"
+	"BSG Colonial Compensador de inercia Boreas"
+	"BSG Colonial Supresor termico Brasa"
+	"BSG Colonial Equipo de seguridad de la Infanteria Colonial"
+	"BSG Colonial Convertidor auxiliar Ascua"
+	"BSG Colonial Bancada de servicio de cubierta Argos"
+	"BSG Colonial Amortiguador de impacto Yunque"
+	"BSG Colonial Carenado de crucero Nereo"
+
+planet "Picon Orbital Yards"
+	add outfitter "BSG Talleres de Picon"
+
+outfitter "BSG Talleres de Bastion"
+	"BSG Cylon Tejido estructural Silex"
+	"BSG Cylon Malla de contencion Itaca"
+	"BSG Cylon Radiador hibrido Trama"
+	"BSG Cylon Bus superconductor Nexo"
+	"BSG Cylon Asistente de puente Centurion"
+	"BSG Cylon Blindaje de buses Malla Fria"
+	"BSG Cylon Membranas de estanqueidad Sutura"
+	"BSG Cylon Modulador de fase Umbral"
+	"BSG Cylon Equipo de brecha Centurion"
+	"BSG Cylon Interferidor optico Caligo"
+	"BSG Cylon Aislador termico Crisalida"
+	"BSG Cylon Desviador de alimentacion Vesta"
+
+planet "Bastion Service Array"
+	add outfitter "BSG Talleres de Bastion"
+
+planet "Cylon Bastion"
+	add outfitter "BSG Talleres de Bastion"
+
+outfitter "BSG Suministros de Ruta"
+	"BSG Industrial Bodega de doble fondo Darsena"
+	"BSG Industrial Deposito intermodal de tylium"
+	"BSG Industrial Torreta tractora de estiba Remos"
+	"BSG Industrial Acumulador termico de sales Caldera"
+	"BSG Industrial Espectrometro de manifiestos Aduana"
+	"BSG Industrial Panel de transito Heliostato"
+	"BSG Industrial Modulo de literas Evacuacion"
+
+planet "Forgewater Anchorage"
+	add outfitter "BSG Suministros de Ruta"
+
+planet "Ash Refinery Anchorage"
+	add outfitter "BSG Suministros de Ruta"
+
+ship "Colonial Battlestar"
+	add attributes
+		"bsg hangar service capacity" 1
+
+ship "Cylon Basestar"
+	add attributes
+		"bsg hangar service capacity" 1
