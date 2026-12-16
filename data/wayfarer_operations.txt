@@ -1211,26 +1211,26 @@
 					"goto" "engineer"
 				"Visita la sala de vuelo."
 					"goto" "flight"
-				"Consulta tesorería, producción y patrullas."
+				"Consulta tesoreria, produccion y patrullas."
 					"goto" "ops"
 				"Regreso al barco."
 					"decline"
 			label "ops"
-			"Los encargos del dique, el laboratorio y la enfermería se publican en el tablón. El registro mantiene el progreso de cada departamento."
+			"Los encargos del dique, el laboratorio y la enfermeria se publican en el tablon. El registro mantiene el progreso de cada departamento."
 			"Hay una orden naval en curso. El dique tiene una sola bancada para encargos particulares."
 				to display
 					has "bsg wayfarer ops naval project"
-			"El casco está preparado. La entrega espera un atraque con el dique operativo y las licencias del contrato vigentes."
+			"El casco esta preparado. La entrega espera un atraque con el dique operativo y las licencias del contrato vigentes."
 				to display
 					"bsg wayfarer ops naval release" > 0
 					"days since epoch" >= "bsg wayfarer ops naval release"
-			"El banco Aduana está calibrado. Los encargos de instrumentación se publican cuando el taller cuenta con repuestos."
+			"El banco Aduana esta calibrado. Los encargos de instrumentacion se publican cuando el taller cuenta con repuestos."
 				to display
 					has "bsg wayfarer ops dradis calibrated"
-			"Los servicios de producción y entrega se reanudan tras reparar la estación."
+			"Los servicios de produccion y entrega se reanudan tras reparar la estacion."
 				to display
 					has "bsg wayfarer damaged"
-			"Intendencia: reservas agotadas. La tesorería puede financiar repuestos en cuanto haya fondos."
+			"Intendencia: reservas agotadas. La tesoreria puede financiar repuestos en cuanto haya fondos."
 				to display
 					has "bsg logistics initialized"
 					not "bsg logistics wayfarer stores"
@@ -1240,29 +1240,29 @@
 			"Intendencia: quedan dos niveles de reservas."
 				to display
 					"bsg logistics wayfarer stores" == 2
-			"Intendencia: depósitos llenos, con tres niveles de reservas."
+			"Intendencia: depositos llenos, con tres niveles de reservas."
 				to display
 					"bsg logistics wayfarer stores" >= 3
 			"El taller tiene un lote industrial pendiente de entrega."
 				to display
 					has "bsg wayfarer ops industry busy"
-			"El taller está reacondicionando el banco de producción."
+			"El taller esta reacondicionando el banco de produccion."
 				to display
 					has "bsg wayfarer ops industry cooldown"
 			"Inteligencia espera el informe de la prueba de campo DRADIS."
 				to display
 					has "bsg wayfarer ops recon busy"
-			"La red DRADIS ha detectado una fuerza de asalto. Revisa las órdenes de defensa antes de despegar."
+			"La red DRADIS ha detectado una fuerza de asalto. Revisa las ordenes de defensa antes de despegar."
 				to display
 					has "bsg wayfarer colonial threat"
 					not "bsg wayfarer colonial defense resolved"
 					not "bsg wayfarer damaged"
 			choice
-				"Consulta el libro de tesorería."
+				"Consulta el libro de tesoreria."
 					goto "ops treasury"
-				"Revisa las órdenes de patrulla."
+				"Revisa las ordenes de patrulla."
 					goto "ops defense"
-				"Cancela la construcción en el dique. Se devuelve el 60 % del precio."
+				"Cancela la construccion en el dique. Se devuelve el 60 % del precio."
 					to display
 						"bsg wayfarer ops naval release" > 0
 					goto "ops cancel confirm"
@@ -1270,7 +1270,7 @@
 					goto "office"
 			label "ops cancel confirm"
 			choice
-				"Confirma la cancelación. El dique reciclará el lote entregado."
+				"Confirma la cancelacion. El dique reciclara el lote entregado."
 					goto "ops cancel check"
 				"Conserva el encargo."
 					goto "ops"
@@ -1301,27 +1301,27 @@
 			"El dique anula el encargo y registra el reembolso."
 			goto "ops"
 			label "ops treasury"
-			"Tesorería vacía."
+			"Tesoreria vacia."
 				to display
 					not "bsg wayfarer ops treasury"
-			"Tesorería: entre 1 y 49.999 créditos."
+			"Tesoreria: entre 1 y 49.999 creditos."
 				to display
 					has "bsg wayfarer ops treasury"
 					"bsg wayfarer ops treasury" < 50000
-			"Tesorería: entre 50.000 y 149.999 créditos."
+			"Tesoreria: entre 50.000 y 149.999 creditos."
 				to display
 					"bsg wayfarer ops treasury" >= 50000
 					"bsg wayfarer ops treasury" < 150000
-			"Tesorería: entre 150.000 y 240.000 créditos."
+			"Tesoreria: entre 150.000 y 240.000 creditos."
 				to display
 					"bsg wayfarer ops treasury" >= 150000
-			"Cada revisión semanal puede ingresar 30.000 créditos si el taller está operativo, el desarrollo civil alcanza el nivel 2 y quedan al menos dos niveles de reserva. La tesorería se limita a 240.000 créditos y la revisión se liquida al atracar."
+			"Cada revision semanal puede ingresar 30.000 creditos si el taller esta operativo, el desarrollo civil alcanza el nivel 2 y quedan al menos dos niveles de reserva. La tesoreria se limita a 240.000 creditos y la revision se liquida al atracar."
 			choice
-				"Ingresa 50.000 créditos en la tesorería."
+				"Ingresa 50.000 creditos en la tesoreria."
 					goto "ops deposit check"
-				"Retira 50.000 créditos."
+				"Retira 50.000 creditos."
 					goto "ops withdraw check"
-				"Usa 50.000 de la tesorería para reponer un nivel de reserva."
+				"Usa 50.000 de la tesoreria para reponer un nivel de reserva."
 					goto "ops stock check"
 				"Vuelve al estado de operaciones."
 					goto "ops"
@@ -1329,18 +1329,18 @@
 			branch "ops deposit"
 				credits >= 50000
 				"bsg wayfarer ops treasury" <= 190000
-			"No hay saldo o margen suficiente para efectuar el depósito."
+			"No hay saldo o margen suficiente para efectuar el deposito."
 			goto "ops treasury"
 			label "ops deposit"
 			action
 				payment -50000
 				"bsg wayfarer ops treasury" += 50000
-			"Depósito registrado."
+			"Deposito registrado."
 			goto "ops treasury"
 			label "ops withdraw check"
 			branch "ops withdraw"
 				"bsg wayfarer ops treasury" >= 50000
-			"No hay fondos suficientes en la tesorería."
+			"No hay fondos suficientes en la tesoreria."
 			goto "ops treasury"
 			label "ops withdraw"
 			action
@@ -1353,7 +1353,7 @@
 				has "bsg logistics initialized"
 				"bsg wayfarer ops treasury" >= 50000
 				"bsg logistics wayfarer stores" < 2
-			"La intendencia solo autoriza esta compra con la logística activa, fondos suficientes y reservas por debajo de dos niveles."
+			"La intendencia solo autoriza esta compra con la logistica activa, fondos suficientes y reservas por debajo de dos niveles."
 			goto "ops treasury"
 			label "ops stock"
 			action
@@ -1371,20 +1371,20 @@
 			"Orden vigente: vigilancia general."
 				to display
 					not "bsg wayfarer ops doctrine"
-			"Orden vigente: intercepción."
+			"Orden vigente: intercepcion."
 				to display
 					"bsg wayfarer ops doctrine" == 1
 			"Orden vigente: escolta comercial."
 				to display
 					"bsg wayfarer ops doctrine" == 2
-			"Los daños suspenden los despliegues. Sin reservas, el piquete de emergencia sigue sus reglas de intendencia."
+			"Los danos suspenden los despliegues. Sin reservas, el piquete de emergencia sigue sus reglas de intendencia."
 			"Las patrullas operativas aparecen con el nivel de actividad 3. La escolta comercial requiere dos niveles de reserva. Con un solo nivel se aplica vigilancia general."
 			choice
 				"Vigilancia general con escoltas de la flota."
 					goto "ops patrol"
-				"Intercepción rápida con cazas."
+				"Intercepcion rapida con cazas."
 					goto "ops intercept"
-				"Escolta comercial con un carguero y protección de flota."
+				"Escolta comercial con un carguero y proteccion de flota."
 					goto "ops convoy"
 				"Vuelve al estado de operaciones."
 					goto "ops"
@@ -3910,26 +3910,26 @@
 					"goto" "engineer"
 				"Visita la sala de vuelo."
 					"goto" "flight"
-				"Consulta tesorería, producción y patrullas."
+				"Consulta tesoreria, produccion y patrullas."
 					"goto" "ops"
 				"Regreso al barco."
 					"decline"
 			label "ops"
-			"Los encargos del dique, el laboratorio y la enfermería se publican en el tablón. El registro mantiene el progreso de cada departamento."
+			"Los encargos del dique, el laboratorio y la enfermeria se publican en el tablon. El registro mantiene el progreso de cada departamento."
 			"Hay una orden naval en curso. El dique tiene una sola bancada para encargos particulares."
 				to display
 					has "bsg wayfarer ops naval project"
-			"El casco está preparado. La entrega espera un atraque con el dique operativo y las licencias del contrato vigentes."
+			"El casco esta preparado. La entrega espera un atraque con el dique operativo y las licencias del contrato vigentes."
 				to display
 					"bsg wayfarer ops naval release" > 0
 					"days since epoch" >= "bsg wayfarer ops naval release"
-			"El banco Aduana está calibrado. Los encargos de instrumentación se publican cuando el taller cuenta con repuestos."
+			"El banco Aduana esta calibrado. Los encargos de instrumentacion se publican cuando el taller cuenta con repuestos."
 				to display
 					has "bsg wayfarer ops dradis calibrated"
-			"Los servicios de producción y entrega se reanudan tras reparar la estación."
+			"Los servicios de produccion y entrega se reanudan tras reparar la estacion."
 				to display
 					has "bsg wayfarer damaged"
-			"Intendencia: reservas agotadas. La tesorería puede financiar repuestos en cuanto haya fondos."
+			"Intendencia: reservas agotadas. La tesoreria puede financiar repuestos en cuanto haya fondos."
 				to display
 					has "bsg logistics initialized"
 					not "bsg logistics wayfarer stores"
@@ -3939,29 +3939,29 @@
 			"Intendencia: quedan dos niveles de reservas."
 				to display
 					"bsg logistics wayfarer stores" == 2
-			"Intendencia: depósitos llenos, con tres niveles de reservas."
+			"Intendencia: depositos llenos, con tres niveles de reservas."
 				to display
 					"bsg logistics wayfarer stores" >= 3
 			"El taller tiene un lote industrial pendiente de entrega."
 				to display
 					has "bsg wayfarer ops industry busy"
-			"El taller está reacondicionando el banco de producción."
+			"El taller esta reacondicionando el banco de produccion."
 				to display
 					has "bsg wayfarer ops industry cooldown"
 			"Inteligencia espera el informe de la prueba de campo DRADIS."
 				to display
 					has "bsg wayfarer ops recon busy"
-			"La red DRADIS ha detectado una fuerza de asalto. Revisa las órdenes de defensa antes de despegar."
+			"La red DRADIS ha detectado una fuerza de asalto. Revisa las ordenes de defensa antes de despegar."
 				to display
 					has "bsg wayfarer cylon threat"
 					not "bsg wayfarer cylon defense resolved"
 					not "bsg wayfarer damaged"
 			choice
-				"Consulta el libro de tesorería."
+				"Consulta el libro de tesoreria."
 					goto "ops treasury"
-				"Revisa las órdenes de patrulla."
+				"Revisa las ordenes de patrulla."
 					goto "ops defense"
-				"Cancela la construcción en el dique. Se devuelve el 60 % del precio."
+				"Cancela la construccion en el dique. Se devuelve el 60 % del precio."
 					to display
 						"bsg wayfarer ops naval release" > 0
 					goto "ops cancel confirm"
@@ -3969,7 +3969,7 @@
 					goto "office"
 			label "ops cancel confirm"
 			choice
-				"Confirma la cancelación. El dique reciclará el lote entregado."
+				"Confirma la cancelacion. El dique reciclara el lote entregado."
 					goto "ops cancel check"
 				"Conserva el encargo."
 					goto "ops"
@@ -4000,27 +4000,27 @@
 			"El dique anula el encargo y registra el reembolso."
 			goto "ops"
 			label "ops treasury"
-			"Tesorería vacía."
+			"Tesoreria vacia."
 				to display
 					not "bsg wayfarer ops treasury"
-			"Tesorería: entre 1 y 49.999 créditos."
+			"Tesoreria: entre 1 y 49.999 creditos."
 				to display
 					has "bsg wayfarer ops treasury"
 					"bsg wayfarer ops treasury" < 50000
-			"Tesorería: entre 50.000 y 149.999 créditos."
+			"Tesoreria: entre 50.000 y 149.999 creditos."
 				to display
 					"bsg wayfarer ops treasury" >= 50000
 					"bsg wayfarer ops treasury" < 150000
-			"Tesorería: entre 150.000 y 240.000 créditos."
+			"Tesoreria: entre 150.000 y 240.000 creditos."
 				to display
 					"bsg wayfarer ops treasury" >= 150000
-			"Cada revisión semanal puede ingresar 30.000 créditos si el taller está operativo, el desarrollo civil alcanza el nivel 2 y quedan al menos dos niveles de reserva. La tesorería se limita a 240.000 créditos y la revisión se liquida al atracar."
+			"Cada revision semanal puede ingresar 30.000 creditos si el taller esta operativo, el desarrollo civil alcanza el nivel 2 y quedan al menos dos niveles de reserva. La tesoreria se limita a 240.000 creditos y la revision se liquida al atracar."
 			choice
-				"Ingresa 50.000 créditos en la tesorería."
+				"Ingresa 50.000 creditos en la tesoreria."
 					goto "ops deposit check"
-				"Retira 50.000 créditos."
+				"Retira 50.000 creditos."
 					goto "ops withdraw check"
-				"Usa 50.000 de la tesorería para reponer un nivel de reserva."
+				"Usa 50.000 de la tesoreria para reponer un nivel de reserva."
 					goto "ops stock check"
 				"Vuelve al estado de operaciones."
 					goto "ops"
@@ -4028,18 +4028,18 @@
 			branch "ops deposit"
 				credits >= 50000
 				"bsg wayfarer ops treasury" <= 190000
-			"No hay saldo o margen suficiente para efectuar el depósito."
+			"No hay saldo o margen suficiente para efectuar el deposito."
 			goto "ops treasury"
 			label "ops deposit"
 			action
 				payment -50000
 				"bsg wayfarer ops treasury" += 50000
-			"Depósito registrado."
+			"Deposito registrado."
 			goto "ops treasury"
 			label "ops withdraw check"
 			branch "ops withdraw"
 				"bsg wayfarer ops treasury" >= 50000
-			"No hay fondos suficientes en la tesorería."
+			"No hay fondos suficientes en la tesoreria."
 			goto "ops treasury"
 			label "ops withdraw"
 			action
@@ -4052,7 +4052,7 @@
 				has "bsg logistics initialized"
 				"bsg wayfarer ops treasury" >= 50000
 				"bsg logistics wayfarer stores" < 2
-			"La intendencia solo autoriza esta compra con la logística activa, fondos suficientes y reservas por debajo de dos niveles."
+			"La intendencia solo autoriza esta compra con la logistica activa, fondos suficientes y reservas por debajo de dos niveles."
 			goto "ops treasury"
 			label "ops stock"
 			action
@@ -4070,20 +4070,20 @@
 			"Orden vigente: vigilancia general."
 				to display
 					not "bsg wayfarer ops doctrine"
-			"Orden vigente: intercepción."
+			"Orden vigente: intercepcion."
 				to display
 					"bsg wayfarer ops doctrine" == 1
 			"Orden vigente: escolta comercial."
 				to display
 					"bsg wayfarer ops doctrine" == 2
-			"Los daños suspenden los despliegues. Sin reservas, el piquete de emergencia sigue sus reglas de intendencia."
+			"Los danos suspenden los despliegues. Sin reservas, el piquete de emergencia sigue sus reglas de intendencia."
 			"Las patrullas operativas aparecen con el nivel de actividad 3. La escolta comercial requiere dos niveles de reserva. Con un solo nivel se aplica vigilancia general."
 			choice
 				"Vigilancia general con escoltas de la flota."
 					goto "ops patrol"
-				"Intercepción rápida con cazas."
+				"Intercepcion rapida con cazas."
 					goto "ops intercept"
-				"Escolta comercial con un carguero y protección de flota."
+				"Escolta comercial con un carguero y proteccion de flota."
 					goto "ops convoy"
 				"Vuelve al estado de operaciones."
 					goto "ops"

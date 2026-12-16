@@ -13,7 +13,7 @@ La sala de operaciones conserva el libro de construcción, el registro de person
 | Construcción naval | Pagar y reservar el dique → homologar el lote en un proveedor existente → entregar la carga en Wayfarer → esperar la fecha → recibir el casco al atracar con el servicio habilitado. |
 | Producción | Pagar y homologar el lote → volver con la carga y espacio libre → gastar una unidad de reservas → recibir munición o equipo real → dejar cuatro días de servicio al taller. |
 | Tesorería | Iniciar el calendario en el primer atraque como propietario → liquidar como máximo un periodo cada siete días → usar saldo para reponer reservas o efectuar transferencias de 50.000 créditos. |
-| Refinería | Validar el manifiesto en Ash → devolver 18 t de tylium precintado → recibir el pago y sumar una reserva hasta el máximo existente de tres. |
+| Refinería | Usar el permiso de atraque del contrato para validar el manifiesto en Ash → devolver 18 t de tylium precintado → recibir el pago y sumar una reserva hasta el máximo existente de tres. |
 | Reconocimiento | Escanear un remolcador que permanece en el sistema indicado → volver al laboratorio → desbloquear el banco de la facción y la calibración industrial de Aduana. |
 | Enfermería | Reservar seis literas → llevar pacientes a Port Mercy → dejar un intervalo de seis días antes de otro turno. |
 
