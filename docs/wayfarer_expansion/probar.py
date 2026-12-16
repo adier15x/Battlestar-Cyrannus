@@ -109,6 +109,13 @@ def reland(port=PORT):
     return instruction('call "Depart"') + land(port)
 
 
+def accept_job():
+    # El boletín de Cirano se abre sobre el tablón y hay que cerrarlo antes de aceptar.
+    return (instruction("input", "key j") + instruction("input", "key 6")
+            + instruction("input", "key Return") + instruction("input", "key a")
+            + instruction("input", "key Return"))
+
+
 def jump(system, token):
     return (instruction("navigate", f'travel "{system}"') + instruction("input", "command jump")
             + instruction("apply", '"wf test steps" = 0') + instruction(f'label "{token}"')
@@ -187,8 +194,7 @@ def fixture(case, faction):
         conditions.update({f"bsg wayfarer {faction} dock ready": 0,
                            f"bsg wayfarer {faction} workshop ready": 1})
         ident = f"BSG Wayfarer Ops Industry Shield {faction}"
-        branch += (reland() + instruction("input", "key j")
-                   + instruction("input", "key a") + instruction("input", "key Return"))
+        branch += reland() + accept_job()
         branch += assert_conditions(f'has "{ident}: active"', f'has "{PRE}industry busy"',
                                     f'credits == {budget - 21700}')
         branch += instruction("input", "key d") + instruction('call "Depart"')
@@ -207,8 +213,7 @@ def fixture(case, faction):
             branch += instruction('call "Save To Default Snapshot"')
             branch += assert_conditions(f'not "BSG Wayfarer Ops Order {order}: active"', f'credits == {budget - 100}')
         else:
-            branch += instruction("input", "key j") + instruction("input", "key a")
-            branch += instruction("input", "key Return") + assert_conditions(f'has "BSG Wayfarer Ops Order {order}: active"',
+            branch += accept_job() + assert_conditions(f'has "BSG Wayfarer Ops Order {order}: active"',
                        f'"{PRE}naval project" == {order}', f'credits == {budget - 2560100}')
             if case == "abort":
                 branch += (instruction("input", "key Right") + instruction("input", "key a\n\t\t\t\tshift")
