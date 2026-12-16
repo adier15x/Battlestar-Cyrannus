@@ -97,6 +97,8 @@
 		"system" "Picon (BSG)"
 		"personality" "staying" "uninterested"
 		"ship" "Colonial Battlestar" "Vigilant"
+		"ship" "Colonial Scythe" "Baluarte de la Vigilant"
+		"ship" "Colonial Maul" "Guardia de la Vigilant"
 
 "mission" "BSG12 Colonial Flagship Forward"
 	"name" "Vigilant"
@@ -197,6 +199,8 @@
 		"system" "Forgewater"
 		"personality" "staying" "uninterested"
 		"ship" "Colonial Battlestar" "Vigilant"
+		"ship" "Colonial Scythe" "Baluarte de la Vigilant"
+		"ship" "Colonial Maul" "Guardia de la Vigilant"
 
 "mission" "BSG12 Colonial Flagship Service"
 	"name" "Vigilant"
@@ -288,6 +292,8 @@
 		"system" "Picon (BSG)"
 		"personality" "staying" "uninterested"
 		"ship" "Colonial Battlestar" "Vigilant"
+		"ship" "Colonial Scythe" "Baluarte de la Vigilant"
+		"ship" "Colonial Maul" "Guardia de la Vigilant"
 
 "mission" "BSG12 Colonial Flagship Evacuation"
 	"name" "Vigilant"
@@ -373,6 +379,8 @@
 		"system" "Caprica (BSG)"
 		"personality" "staying" "uninterested"
 		"ship" "Colonial Battlestar" "Vigilant"
+		"ship" "Colonial Scythe" "Baluarte de la Vigilant"
+		"ship" "Colonial Maul" "Guardia de la Vigilant"
 
 "mission" "BSG12 Cylon Flagship Home"
 	"name" "Axiom"
@@ -468,6 +476,8 @@
 		"system" "Sector Cylon"
 		"personality" "staying" "uninterested"
 		"ship" "Cylon Basestar" "Axiom"
+		"ship" "Cylon Banshee" "Vigilia de Axiom"
+		"ship" "Cylon Wraith" "Custodia de Axiom"
 
 "mission" "BSG12 Cylon Flagship Forward"
 	"name" "Axiom"
@@ -563,6 +573,8 @@
 		"system" "Ash Refinery"
 		"personality" "staying" "uninterested"
 		"ship" "Cylon Basestar" "Axiom"
+		"ship" "Cylon Banshee" "Vigilia de Axiom"
+		"ship" "Cylon Wraith" "Custodia de Axiom"
 
 "mission" "BSG12 Cylon Flagship Service"
 	"name" "Axiom"
@@ -646,6 +658,8 @@
 		"system" "Sector Cylon"
 		"personality" "staying" "uninterested"
 		"ship" "Cylon Basestar" "Axiom"
+		"ship" "Cylon Banshee" "Vigilia de Axiom"
+		"ship" "Cylon Wraith" "Custodia de Axiom"
 
 "news" "BSG12 Colonial Dispatch Caprica (BSG)"
 	"location"
