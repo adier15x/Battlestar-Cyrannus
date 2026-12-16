@@ -82,12 +82,15 @@ def run(case, args):
     exercise = (janus.step('label aceptar') + janus.key('Return') + janus.step('apply', '"grupos aceptar" += 1')
                 + janus.step('branch aceptar', '"grupos aceptar" < 12', f'not "{mission}: active"')
                 + janus.check(f'has "{mission}: active"') + janus.depart('primera_salida'))
-    for i, system in enumerate(route):
-        exercise += janus.jump(system, f'salto{i}')
-    exercise += (janus.step('label espera') + janus.step('apply', '"grupos espera" += 1')
-                 + janus.step('branch espera', '"grupos espera" < 720')
-                 + janus.land(port, 'escala_prueba') + janus.check(f'has "{mission}: active"')
-                 + janus.depart('guardar_escala'))
+    # La prueba de adscripcion lee la orden guardada al despegar. El piloto
+    # de ese caso se queda en la base para comprobar el filtro sin entrar en combate.
+    if assigned:
+        for i, system in enumerate(route):
+            exercise += janus.jump(system, f'salto{i}')
+        exercise += (janus.step('label espera') + janus.step('apply', '"grupos espera" += 1')
+                     + janus.step('branch espera', '"grupos espera" < 720')
+                     + janus.land(port, 'escala_prueba') + janus.check(f'has "{mission}: active"')
+                     + janus.depart('guardar_escala'))
 
     config = args.out / case
     fixture = config / 'plugins/z_GruposPrueba/data'
