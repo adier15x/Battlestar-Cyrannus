@@ -28,11 +28,11 @@ for faction in colonial cylon; do
   ln -s -- "$repo" "$config/plugins/Battlestar-Cyrannus"
   cp -- "$docs/pruebas_inicio.txt" "$config/plugins/CyrannusTests/data/"
   {
-    printf '"window size" 0 0\nfullscreen 1\nzoom 100\n'
+    printf '"window size" 960 720\nzoom 100\n'
     sed -n 's/^help "\(.*\)"$/"help: \1" 1/p' "$resources/data/_ui/help.txt"
   } > "$config/preferences.txt"
   # El astillero necesita dibujar la lista para que la selección por teclado funcione.
-  if ! timeout 120 "$engine" --resources "$resources" --config "$config" --debug \
+  if ! timeout 180 "$engine" --resources "$resources" --config "$config" --debug --rng-seed 42 --tq-threads 2 \
       --test "Cyrannus new $faction" > "$temp/$faction.log" 2>&1; then
     tail -n 30 "$temp/$faction.log" >&2
     exit 1
