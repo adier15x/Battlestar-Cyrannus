@@ -1,0 +1,47 @@
+sistema,cuerpo_padre,luna,escala_antes,escala_despues,orbita_antes,orbita_despues,relacion_antes,relacion_despues,hueco_antes,hueco_despues
+Palimpsest Approach,planet/geonosis,BSG Ledger Moon,0.42,0.42,165.0,200,0.188,0.188,-17.98,17.02
+Palimpsest Approach,planet/geonosis,planet/ilum,0.25,0.25,245.0,275,0.179,0.179,63.5,93.5
+Cinder Gate,planet/geonosis,BSG Cinder Frost,0.42,0.42,165.0,205,0.218,0.218,-22.6,17.4
+Cinder Gate,planet/geonosis,planet/folor,0.25,0.25,245.0,275,0.112,0.112,73.75,103.75
+Picon (BSG),planet/geonosis,BSG Drydock Moon,0.42,0.42,165.0,200,0.188,0.188,-17.98,17.02
+Picon (BSG),planet/geonosis,planet/ilum,0.25,0.25,245.0,275,0.179,0.179,63.5,93.5
+Sagittaron (BSG),planet/pollillus,BSG Harvest Moon,0.42,0.42,165.0,205,0.218,0.218,-22.6,17.4
+Sagittaron (BSG),planet/pollillus,planet/folor,0.25,0.25,245.0,275,0.112,0.112,73.75,103.75
+Sector Cylon,planet/geonosis,BSG Bastion Rime,0.42,0.42,165.0,205,0.218,0.218,-22.6,17.4
+Sector Cylon,planet/geonosis,planet/folor,0.25,0.25,245.0,275,0.112,0.112,73.75,103.75
+Estrecho de Virgon,planet/geonosis,BSG Virgon Cinder,0.42,0.42,165.0,200,0.188,0.188,-17.98,17.02
+Estrecho de Virgon,planet/geonosis,planet/ilum,0.25,0.25,245.0,275,0.179,0.179,63.5,93.5
+Armisticio,planet/geonosis,BSG Armistice White,0.42,0.42,165.0,205,0.218,0.218,-22.6,17.4
+Armisticio,planet/geonosis,planet/folor,0.25,0.25,245.0,275,0.112,0.112,73.75,103.75
+Cylon Foundry,planet/geonosis,BSG Foundry Shard,0.42,0.42,165.0,200,0.188,0.188,-17.98,17.02
+Cylon Foundry,planet/geonosis,planet/ilum,0.25,0.25,245.0,275,0.179,0.179,63.5,93.5
+Wayfarer Hollow,planet/lok,planet/folor,0.35,0.35,150.0,170,0.193,0.193,0.85,20.85
+Needle Crossing,planet/geonosis,BSG Needle Chalk,0.42,0.42,165.0,200,0.188,0.188,-17.98,17.02
+Needle Crossing,planet/geonosis,planet/ilum,0.25,0.25,245.0,275,0.179,0.179,63.5,93.5
+Coldwell,planet/geonosis,BSG Coldwell Silence,0.42,0.42,165.0,205,0.218,0.218,-22.6,17.4
+Coldwell,planet/geonosis,planet/folor,0.25,0.25,245.0,275,0.112,0.112,73.75,103.75
+Lantern Reach,planet/lok,planet/folor,0.3,0.3,160.0,165,0.166,0.166,14.3,19.3
+Demeter Reach,Demeter Reach Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Pelagos,Pelagos Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Alecto Fields,Alecto Fields Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Sable Mill,Sable Mill Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Tethys Ice,Tethys Ice Anchorage,planet/hoth,1.0,0.25,95.0,165,0.625,0.156,-113.0,17.0
+Silent Meridian,Silent Meridian Anchorage,planet/hoth,1.0,0.25,95.0,165,0.625,0.156,-113.0,17.0
+Harvest Road,Harvest Road Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Kestrel Basin,Kestrel Basin Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Tylium Steps,Tylium Steps Anchorage,planet/hoth,1.0,0.25,95.0,280,0.936,0.234,-70.5,174.5
+Forgewater,Forgewater Anchorage,planet/hoth,1.0,0.25,95.0,165,0.625,0.156,-113.0,17.0
+Asterion Rim,Asterion Rim Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Unlit Archive,Unlit Archive Anchorage,planet/hoth,1.0,0.25,95.0,165,0.625,0.156,-113.0,17.0
+Ferrum Relay,Ferrum Relay Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Red Silo,Red Silo Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Vector Quarry,Vector Quarry Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Ash Refinery,Ash Refinery Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Broken Halo,Broken Halo Anchorage,planet/hoth,1.0,0.25,95.0,165,0.625,0.156,-113.0,17.0
+Nocturne Well,Nocturne Well Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Foundry Road,Foundry Road Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Cold Crucible,Cold Crucible Anchorage,planet/hoth,1.0,0.25,95.0,165,0.625,0.156,-113.0,17.0
+Murmur Shelf,Murmur Shelf Anchorage,planet/hoth,1.0,0.25,95.0,125,0.936,0.234,-70.5,19.5
+Obsidian Works,Obsidian Works Anchorage,planet/hoth,1.0,0.25,95.0,165,0.64,0.16,-110.0,20.0
+Last Lantern,Last Lantern Anchorage,planet/hoth,1.0,0.25,95.0,165,0.625,0.156,-113.0,17.0
+Dark Sound,Dark Sound Anchorage,planet/hoth,1.0,0.25,95.0,165,0.625,0.156,-113.0,17.0
