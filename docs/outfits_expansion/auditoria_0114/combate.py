@@ -7,7 +7,7 @@ import importlib.util
 from pathlib import Path
 from types import SimpleNamespace
 
-from ejecutar import HERE, MOTOR_SHA, native, refit_outfits
+from ejecutar import HERE, native, refit_outfits, verify_motor
 
 SEEDS = (42, 61, 83, 109, 127, 149, 173, 197, 223, 251)
 CERBERO = "BSG Colonial Blindaje compuesto Cerbero"
@@ -58,9 +58,7 @@ def main():
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--timeout", type=int, default=125)
     args = parser.parse_args()
-    from subprocess import check_output
-    if check_output(["git", "-C", args.source, "rev-parse", "HEAD"], text=True).strip() != MOTOR_SHA:
-        parser.error("Se requieren las fuentes del tag 0.11.4")
+    verify_motor(args, parser)
     args.out.mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
         pending = [pool.submit(run_one, args, seed, fitted)

@@ -1,8 +1,8 @@
 """Escenarios integrados de persistencia y autonomía usados por ejecutar.py."""
 from types import SimpleNamespace
 
-from ejecutar import (ARGOS, ASCUA, CONTROL, GRAV, HARNESS, SYSTEM, amount, assign, attribute,
-                     condition, key, launch, native, pilot, purchase_fixture, scenario, select_item, step)
+from ejecutar import (ARGOS, ASCUA, CONTROL, GRAV, HARNESS, PORT, SYSTEM, amount, assign, attribute,
+                     condition, key, launch, native, pilot, purchase_fixture, refit_outfits, scenario, select_item, step)
 
 CARRIERS = {
     "colonial": ("Colonial Battlestar", CONTROL, "Viper Mk II", 16),
@@ -113,45 +113,159 @@ def legacy_carrier(args, side, record):
     return results
 
 
-def ftl(args, config, record, build):
+def ftl(args, config, record=None, build=None):
     case = f"ftl-{config}"
     model = "Colonial Rhino"
     profile = args.out / case
+    item = {"fabrica": "", "auxiliar": AUX, "ascua": ASCUA, "ascua-comprado": ASCUA}[config]
     results = []
-    if config == "fabrica":
-        fixture, load = pilot(case, model, fuel=115)
-        prefix = HARNESS.format(outfit=ASCUA).replace("recharges all", "recharges shields hull energy") + LINK + fixture
-        seq = load + launch()
-    else:
-        item = record if config == "ascua" else {
-            "id": AUX, "nombre": AUX, "licencia": "", "precio": "84000", "atributos": "energy generation 0.95",
-        }
-        if config == "auxiliar":
-            # El precio de la fuente se fija a partir de la definición de producción.
-            from ejecutar import price
-            item["precio"] = str(price(args.repo, AUX))
+    if record:
         purchase = f"{case}-instalacion"
-        fixture = purchase_fixture(args.repo, purchase, item, build, model=model, removed="",
-                                   extra=key("Escape") + launch(), fuel=115)
-        fixture = fixture.replace("recharges all", "recharges shields hull energy")
+        fixture = purchase_fixture(args.repo, purchase, record, build, model=model, removed="",
+                                   extra=key("Escape") + launch())
         status, log = native(args, purchase, fixture + LINK, config=profile)
-        results.append(report(args, purchase, item["id"], model, status, log))
+        results.append(report(args, purchase, item, model, status, log))
         if status != "PASS":
             return results
         prefix = ""
-        seq = key("l") * 2 + condition(amount(item["id"], 1)) + launch()
+        seq = key("l") * 2 + condition(amount(item, 1), '"flagship fuel" == 580')
+    else:
+        # El outfitter recarga recursos al instalar. Preparar la configuración
+        # inicial permite comparar las tres rutas con la misma reserva exacta.
+        outfits = refit_outfits(args.repo, model, "") + f'\t\t"{item}"\n' if item else ""
+        fixture, load = pilot(case, model, outfits, fuel=115)
+        prefix = HARNESS.format(outfit=ASCUA).replace("recharges all", "recharges shields hull energy") + LINK + fixture
+        seq = load + condition('"flagship fuel" == 115')
+    seq += step('debug "Perfil FTL cargado"')
+    seq += launch() + step('debug "Perfil FTL en vuelo"')
+    if item:
+        seq += condition(amount(item, 1), f'{attribute("bsg ew power channel")} >= 0')
     seq += assign("balance combustible salida", '"flagship fuel"')
     seq += step("label consumo") + step("apply", '"balance espera FTL" += 1')
-    seq += step("branch consumo", '"balance espera FTL" < 360')
+    limit = 4200 if record else 360
+    seq += step("branch consumo", f'"balance espera FTL" < {limit}')
     seq += assign("balance combustible orden", '"flagship fuel"')
-    seq += condition('"flagship fuel" < 100' if config == "ascua" else '"flagship fuel" == 115')
+    seq += condition('"flagship fuel" < 100' if item == ASCUA else '"flagship fuel" == 115')
+    seq += step('debug "Reserva verificada antes de ordenar el salto"')
     seq += step("navigate", f'travel "{ARRIVAL}"') + step("input", "command jump")
     seq += step("label llegada") + step("apply", '"balance reloj salto" += 1')
     seq += step("branch llegada", '"balance reloj salto" < 720', f'not "flagship system: {ARRIVAL}"')
-    target = SYSTEM if config == "ascua" else ARRIVAL
+    target = SYSTEM if item == ASCUA else ARRIVAL
     seq += condition(f'has "flagship system: {target}"')
-    seq += condition('"flagship fuel" >= 0' if config == "ascua" else
+    seq += condition('"flagship fuel" >= 0' if item == ASCUA else
                      '"flagship fuel" == "balance combustible orden" - 100')
     status, log = native(args, case, prefix + scenario(case, seq), config=profile, timeout=150)
-    return results + [report(args, case, ASCUA if config == "ascua" else AUX if config == "auxiliar" else "",
-                             model, status, log)]
+    return results + [report(args, case, item, model, status, log)]
+
+
+def capture(args):
+    """Aborda, se retira y captura un casco legal en la interfaz nativa."""
+    case = "argos-captura"
+    prize = "Cylon Basestar"
+    player = "Colonial Battlestar"
+    assault = "BSG Cylon Equipo de brecha Centurion"
+    port = PORT
+    setup = f'''
+government "Balance Prize Government"
+	"player reputation" -100
+
+ship "{player}" "zz Balance Boarding Capital"
+	crew 180
+{refit_outfits(args.repo, player, "")}		"{assault}" 6
+
+ship "{prize}" "zz Balance Argos Prize"
+{refit_outfits(args.repo, prize, GRAV)}		"{ARGOS}"
+
+start "balance_capture"
+	name "Balance Capture"
+	description "Isolated native boarding trial."
+	thumbnail "land/desert0"
+	date 16 11 3013
+	system "Balance Test System"
+	planet "{port}"
+	account
+		credits 10000000
+	set "balance capture pilot"
+	set "bsg start test"
+	conversation
+		"Boarding trial."
+		name
+		"Ready."
+			accept
+	ship "zz Balance Boarding Capital"
+
+mission "Balance Prize Capture Job"
+	name "Balance Prize Capture"
+	landing
+	source "{port}"
+	destination "{port}"
+	to complete
+		never
+	on offer
+		conversation
+			"Board the prize."
+				accept
+	npc
+		government "Balance Prize Government"
+		personality derelict marked staying
+		ship "zz Balance Argos Prize" "Argos Prize"
+		on board
+			set "balance boarded prize"
+		on capture
+			set "balance captured prize"
+'''
+    def wait(flag, name, frames):
+        return step(f'label {name}') + step('apply', f'"balance {name}" += 1') + step(f'branch {name}', f'not "{flag}"', f'"balance {name}" < {frames}') + condition(f'has "{flag}"')
+    data = ''.join(map(key,('n','Up','s','a','Tab','b','Return','Return','Return')))
+    data += condition('has "Balance Prize Capture Job: active"', f'"outfit (flagship installed): {assault}" == 6',
+                      '"flagship crew" >= 100', f'not "license: BSG Colonial Certificacion de escolta especial"')
+    data += launch() + step('input','command board')
+    data += wait('balance boarded prize','abordaje', 4800)
+    data += key('c') + key('d') + condition('not "balance captured prize"')
+    data += key('c') + key('a') * 15 + condition('has "balance captured prize"', f'"ship model (all): {prize}" == 1',
+                                              f'"outfit (all installed): {ARGOS}" == 1')
+    data += key('d') + step('navigate', f'"travel destination" "{port}"') + step('input','command land')
+    data += wait('flagship landed','puerto', 5000)
+    capacity = ('"ship base attribute (all): bsg hangar service capacity" == 2000',
+                '"ship attribute (all): bsg hangar service capacity" == 1000')
+    data += condition(f'"ship model (all): {prize}" == 1', f'"outfit (all installed): {ARGOS}" == 1', *capacity)
+    config = args.out / case
+    status, log = native(args, case, HARNESS.format(outfit=ARGOS) + setup + scenario(case, data), config=config)
+    results = [report(args, case, ARGOS, prize, status, log)]
+    if status == "PASS":
+        resumed = case + "-reinicio"
+        verify = (key("l") * 2 + condition('has "flagship landed"', 'has "balance captured prize"',
+                  f'"ship model (all): {prize}" == 1', f'"outfit (all installed): {ARGOS}" == 1',
+              'not "license: BSG Colonial Certificacion de escolta especial"', *capacity))
+        status, log = native(args, resumed, scenario(resumed, verify), config=config)
+        results.append(report(args, resumed, ARGOS, prize, status, log))
+    return results
+
+
+def transfer(args, record, build):
+    """Traspasa por el stock nativo del taller y verifica el resultado al recargar."""
+    case = "argos-traspaso"
+    model = "Colonial Battlestar"
+    recipient = "Cylon Basestar"
+    incompatible_model = "Colonial Glaive"
+    fleet_quantity = f'"outfit (all installed): {ARGOS}"'
+    recipients = ((recipient, refit_outfits(args.repo, recipient, GRAV)), incompatible_model)
+    exercise = (condition(f"{fleet_quantity} == 1") + key("s") + condition(f"{fleet_quantity} == 0")
+                + key("Tab") + key("Right") + key("b")
+                + condition(f"{fleet_quantity} == 1", amount(ARGOS, 0))
+                + key("s") + condition(f"{fleet_quantity} == 0")
+                + key("Right") + key("b") + condition(f"{fleet_quantity} == 0")
+                + key("Return") + key("Left") + key("b")
+                + condition(f"{fleet_quantity} == 1", amount(ARGOS, 0)) + key("Escape") + launch())
+    config = args.out / case
+    fixture = purchase_fixture(args.repo, case, record, build, model=model, removed=CONTROL,
+                               escorts=recipients, extra=exercise)
+    status, log = native(args, case, fixture, config=config)
+    result = [report(args, case, ARGOS, f"{model} / {recipient} / {incompatible_model}", status, log)]
+    if status == "PASS":
+        resumed = case + "-reinicio"
+        seq = (key("l") * 2 + condition(f"{fleet_quantity} == 1", amount(ARGOS, 0),
+               f'"ship model (all): {recipient}" == 1', f'"ship model (all): {incompatible_model}" == 1'))
+        status, log = native(args, resumed, scenario(resumed, seq), config=config)
+        result.append(report(args, resumed, ARGOS, recipient, status, log))
+    return result

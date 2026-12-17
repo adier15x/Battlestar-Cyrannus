@@ -34,7 +34,7 @@ python3 "$AUDIT/ejecutar.py" --repo "$CHECK/base" --historical "$CHECK/historica
   --case argos-colonial --case argos-antiguo-colonial --case tienda-08
 python3 "$AUDIT/ejecutar.py" --historical "$CHECK/historica" \
   --engine "$APP/AppRun" --source "$ES_SOURCE" --resources "$APP" --out "$CHECK/candidata-integrada" \
-  --case argos-cylon --case argos-antiguo-cylon --case ftl-ascua
+  --case argos-cylon --case argos-antiguo-cylon --case argos-captura --case ftl-ascua
 python3 "$AUDIT/combate.py" --repo "$CHECK/base" --engine "$APP/AppRun" \
   --resources "$APP" --source "$ES_SOURCE" --out "$CHECK/duelos"
 
@@ -52,9 +52,9 @@ for branch in banco banco-base banco-historico; do
 done
 ```
 
-El chequeo de Nexo devuelve 1 en la base y 0 en el candidato. Los ejecutores de 0.11.4 emiten un marcador después de las aserciones. Un timeout queda registrado como `BLOCKED`. `ejecutar.py --help` muestra el filtro de casos. `tienda-01` a `tienda-30` verifican compras individuales en talleres de producción, con la reputación y los permisos declarados en el fixture. Los lotes `lote-01`, `lote-06`, etc., reutilizan el proceso con pilotos separados. Los argumentos `--case` se pueden repetir.
+El chequeo de Nexo devuelve 1 en la base y 0 en el candidato. Los ejecutores de 0.11.4 emiten un marcador después de las aserciones. Un timeout queda registrado como `BLOCKED`. `ejecutar.py --help` muestra el filtro de casos. `tienda-01` a `tienda-30` verifican compras individuales en talleres de producción, con la reputación y los permisos declarados en el fixture. Los lotes `lote-01`, `lote-06`, etc., reutilizan el proceso con pilotos separados. Los argumentos `--case` se pueden repetir. Se usa un proceso por defecto para evitar repetir las terminaciones de memoria observadas al abrir varios talleres.
 
-Los casos Argos preparan el casco de producción y los outfits de fábrica, salvo el módulo retirado cuando se indica. El banco de dos cazas se instala y se guarda mediante el juego. Cada recarga abre un proceso nuevo. Las tiendas aisladas de Argos tienen un solo artículo y las mismas licencias de producción. El FTL usa dos sistemas sintéticos enlazados y el motor de salto montado de fábrica. [Fixtures generados por el ejecutor](ejecutar.py) · [Flujos](flujos.py)
+Los casos Argos preparan el casco de producción y los outfits de fábrica, salvo el módulo retirado cuando se indica. El banco de dos cazas se instala y se guarda mediante el juego. Cada recarga abre un proceso nuevo. Para la captura se prepara una Basestar de producción y se usan las teclas del diálogo de abordaje. Las tiendas aisladas de Argos tienen un solo artículo y las mismas licencias de producción. El FTL usa dos sistemas sintéticos enlazados y el motor de salto montado de fábrica. [Fixtures generados por el ejecutor](ejecutar.py) · [Flujos](flujos.py)
 
 El banco enlazado puede fijar daño y acceso a recursos para medir diferencias. El duelo usa IA, disparos y colisiones en el ejecutable oficial. Sus resultados solo cubren la primera incapacitación, no el daño por capa ni la duración. La prueba anterior `CE carrier` cubre lanzamiento y recuperación con equipo de fábrica. Los perfiles y logs extensos se regeneran con los comandos y permanecen fuera de `data/`.
 

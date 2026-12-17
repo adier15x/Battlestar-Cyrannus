@@ -1,0 +1,17 @@
+ensayo,configuracion,metrica,valor
+AS-02-0.000000,fabrica,combustible_inicial,0
+AS-02-0.000000,fabrica,combustible_final,0.0045
+AS-02-0.000000,fabrica,energia_final,8.3
+AS-02-0.000000,fabrica,calor_final,0
+AS-02-0.000000,Ascua,combustible_inicial,0
+AS-02-0.000000,Ascua,combustible_final,0.0045
+AS-02-0.000000,Ascua,energia_final,8.3
+AS-02-0.000000,Ascua,calor_final,0
+AS-02-0.119000,fabrica,combustible_inicial,0.119
+AS-02-0.119000,fabrica,combustible_final,0.1235
+AS-02-0.119000,fabrica,energia_final,8.3
+AS-02-0.119000,fabrica,calor_final,0
+AS-02-0.119000,Ascua,combustible_inicial,0.119
+AS-02-0.119000,Ascua,combustible_final,0.0035
+AS-02-0.119000,Ascua,energia_final,11.3
+AS-02-0.119000,Ascua,calor_final,0

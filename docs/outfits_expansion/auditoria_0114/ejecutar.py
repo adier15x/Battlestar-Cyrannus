@@ -118,7 +118,8 @@ def pilot(name, model, outfits="", escorts=(), port=PORT, fuel=1000000, crew=1):
 			score 400
 		visited "{system}"
 '''
-    for index, ship in enumerate((model, *escorts), 1):
+    for index, ship in enumerate(((model, outfits), *escorts), 1):
+        ship, fitted = ship if isinstance(ship, tuple) else (ship, "")
         fixture += f'''\t\tship "{ship}" "{ship}"
 			name "Balance {index}"
 			system "{system}"
@@ -128,8 +129,8 @@ def pilot(name, model, outfits="", escorts=(), port=PORT, fuel=1000000, crew=1):
 			fuel {fuel}
 			crew {crew if index == 1 else 1}
 '''
-        if index == 1 and outfits:
-            fixture += "".join(f"\t\t{line}\n" for line in outfits.splitlines())
+        if fitted:
+            fixture += "".join(f"\t\t{line}\n" for line in fitted.splitlines())
     return fixture, step(f'inject "{name} Pilot"') + key("l") * 2
 
 
@@ -146,19 +147,6 @@ def tabulate(repo):
     with (repo / "docs/outfits_expansion/balance.csv").open(encoding="utf-8", newline="") as handle:
         builds = {line["outfit"]: line for line in csv.DictReader(handle)}
     return [(record, builds[record["id"]]) for record in catalog]
-
-
-def price(repo, outfit):
-    for data in sorted((repo / "data").glob("*.txt")):
-        found = False
-        for line in data.read_text(encoding="utf-8").splitlines():
-            if line and not line[0].isspace():
-                found = shlex.split(line, comments=True) == ["outfit", outfit]
-            elif found and line.startswith("\t") and not line.startswith("\t\t"):
-                tokens = shlex.split(line.strip(), comments=True)
-                if len(tokens) == 2 and tokens[0] == "cost":
-                    return int(tokens[1])
-    raise ValueError(f"No se encontró el precio de {outfit}")
 
 
 def refit_outfits(repo, model, removed):
@@ -259,6 +247,12 @@ def native(args, case, fixture, *, config=None, filename=None, timeout=None):
             outcome = subprocess.run(command, env=env, stdout=stream, stderr=subprocess.STDOUT,
                                      timeout=timeout or args.timeout, check=False)
     except subprocess.TimeoutExpired:
+        with log.open("a", encoding="utf-8") as stream:
+            stream.write(f"\nAUDIT_BLOCKED_{case}: tiempo límite del proceso\n")
+        return "BLOCKED", log
+    if outcome.returncode < 0:
+        with log.open("a", encoding="utf-8") as stream:
+            stream.write(f"\nAUDIT_BLOCKED_{case}: señal {-outcome.returncode}\n")
         return "BLOCKED", log
     output = log.read_text(encoding="utf-8", errors="replace")
     if outcome.returncode or f"AUDIT_OK_{case}" not in output.splitlines():
@@ -271,6 +265,28 @@ def catalog_case(args, index, record, build):
     status, log = native(args, case, purchase_fixture(args.repo, case, record, build, market=True))
     print(f"{status} {case} {record['id']}", flush=True)
     return case, record["id"], build["casco"], status, str(log.relative_to(args.out))
+
+
+def industrial_case(args, index, record, build):
+    case = f"industrial-{index:02d}"
+    item = record["id"]
+    maximum = int(build["maximo"])
+    middle = maximum // 2
+    space = attribute("outfit space")
+    cargo = attribute("cargo space")
+    seq = assign("balance espacio con uno", space) + assign("balance bodega con uno", cargo)
+    for count in range(2, maximum + 2):
+        seq += key("b") + key("Return")
+        if count in {2, middle, maximum, maximum + 1}:
+            expected = min(count, maximum)
+            seq += condition(amount(item, expected), f"{space} >= 0", f"{cargo} >= 0")
+            if count <= maximum:
+                seq += assign(f"balance espacio {count}", space) + assign(f"balance bodega {count}", cargo)
+                seq += step(f'debug "Cantidad instalada: {count}"')
+    seq += key("Escape") + launch() + condition(amount(item, maximum))
+    status, log = native(args, case, purchase_fixture(args.repo, case, record, build, market=True, extra=seq))
+    print(f"{status} {case} {item}", flush=True)
+    return case, item, build["casco"], status, str(log.relative_to(args.out))
 
 
 def shop_batch(args, group, entries):
@@ -287,7 +303,7 @@ def shop_batch(args, group, entries):
         seq = seq.removeprefix(step(f'inject "{case} Pilot"') + key("l") * 2)
         seq = seq.replace("label salida\n", f"label salida-{case}\n").replace(
             "branch salida\n", f"branch salida-{case}\n")
-        enter = key("Escape") + key("l") + key("Down") + key("l") if serial else key("l") * 2
+        enter = key("Escape") + key("l") + key("Left") + key("Down") + key("l") if serial else key("l") * 2
         checks.append(enter + seq)
     fixture = "".join(fixtures) + scenario(group, prepare + "".join(checks))
     status, log = native(args, group, fixture, timeout=args.timeout + 15 * len(entries))
@@ -295,12 +311,22 @@ def shop_batch(args, group, entries):
     results = []
     for index, (record, build) in entries:
         case = f"tienda-{index:02d}"
-        outcome = "PASS" if f"AUDIT_OK_{case}" in markers else "BLOCKED"
+        outcome = "PASS" if status == "PASS" and f"AUDIT_OK_{case}" in markers else "BLOCKED"
         print(f"{outcome} {case} {record['id']}", flush=True)
         results.append((case, record["id"], build["casco"], outcome, str(log.relative_to(args.out))))
     if status != "PASS":
         print(f"{status} {group}: {log.relative_to(args.out)}", flush=True)
     return results
+
+
+def verify_motor(args, parser):
+    sha = subprocess.check_output(["git", "-C", args.source, "rev-parse", "HEAD"], text=True).strip()
+    if sha != MOTOR_SHA:
+        parser.error(f"Se requiere el SHA oficial de Endless Sky {APP_VERSION}, se obtuvo {sha}")
+    version = subprocess.check_output([args.engine, "--version"], text=True, stderr=subprocess.STDOUT)
+    # La AppImage concatena el identificador de compilación y la versión.
+    if not re.search(r"0\.11\.4(?:\.0)?$", version.strip().splitlines()[0]):
+        parser.error(f"Se requiere Endless Sky {APP_VERSION}, se obtuvo {version.strip()}")
 
 
 def main():
@@ -309,16 +335,14 @@ def main():
         default = REPO if name == "repo" else None
         parser.add_argument(f"--{name}", type=lambda p: Path(p).absolute(), required=default is None, default=default)
     parser.add_argument("--seed", type=int, default=SEED)
-    parser.add_argument("--workers", type=int, default=2)
+    parser.add_argument("--workers", type=int, default=1)
     parser.add_argument("--timeout", type=float, default=95)
     parser.add_argument("--historical", type=lambda p: Path(p).absolute(), help="Checkout preexpansión para guardados antiguos")
     parser.add_argument("--case", action="append", metavar="ID")
     args = parser.parse_args()
-    sha = subprocess.check_output(["git", "-C", args.source, "rev-parse", "HEAD"], text=True).strip()
-    if sha != MOTOR_SHA:
-        parser.error(f"Se requiere el SHA oficial de Endless Sky {APP_VERSION}, se obtuvo {sha}")
+    verify_motor(args, parser)
     args.out.mkdir(parents=True, exist_ok=True)
-    from flujos import argos, ftl, incompatible, legacy_carrier
+    from flujos import argos, capture, ftl, incompatible, legacy_carrier, transfer
 
     entries = tabulate(args.repo)
     jobs = {f"tienda-{index:02d}": (catalog_case, index, *row) for index, row in enumerate(entries, 1)}
@@ -328,11 +352,17 @@ def main():
         jobs[f"argos-sin-toma-{side}"] = (incompatible, model, side, records[ARGOS][0])
         if args.historical:
             jobs[f"argos-antiguo-{side}"] = (legacy_carrier, side, records[ARGOS][0])
+    jobs["argos-captura"] = (capture,)
+    jobs["argos-traspaso"] = (transfer, *records[ARGOS])
     for config in ("fabrica", "auxiliar", "ascua"):
-        jobs[f"ftl-{config}"] = (ftl, config, *records[ASCUA])
+        jobs[f"ftl-{config}"] = (ftl, config)
+    jobs["ftl-ascua-comprado"] = (ftl, "ascua-comprado", *records[ASCUA])
     for begin in range(1, len(entries) + 1, 5):
         label = f"lote-{begin:02d}"
         jobs[label] = (shop_batch, label, list(enumerate(entries[begin - 1:begin + 4], begin)))
+    for index, (record, build) in enumerate(entries, 1):
+        if record["faccion"] == "Industrial" and build["maximo"].isdigit() and int(build["maximo"]) > 1:
+            jobs[f"industrial-{index:02d}"] = (industrial_case, index, record, build)
     requested = args.case or [name for name in jobs if not name.startswith("lote-")]
     if missing := set(requested) - set(jobs):
         parser.error(f"Casos desconocidos o que requieren --historical: {', '.join(sorted(missing))}")

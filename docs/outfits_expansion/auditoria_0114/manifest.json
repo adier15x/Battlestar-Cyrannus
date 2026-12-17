@@ -10,7 +10,7 @@
     "historica": "98f9e7a79ac792e37971dc1d9b940e122b3e700b",
     "pr_20": "02a13d5619b0d6b4d3d56b9ac43c66dc0c4bdc43",
     "baseline": "14d7de2f073c90f395b2dd64798c5a63f246c03c",
-    "cambio_datos": "a11af17"
+    "cambio_datos": "a11af1735f2368b684a4ba2672a5d228eb70bcf7"
   },
   "plataforma": "Linux x86-64, SDL offscreen, OpenAL null",
   "reloj_simulacion_hz": 60,

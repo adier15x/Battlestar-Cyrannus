@@ -262,7 +262,7 @@ def main():
             require(any(old.t == node.t for old in before), f"Puerto de venta inexistente: {node.t[1]}")
             shop_db.setdefault(node.children[0].t[2], set()).add(node.t[1])
     conditional = {node.t[1]: node for node in after if node.t[0] == "outfitter"
-                   and any(child.t[0] == "to sell" for child in node.children)}
+                   and any(child.t == ["to", "sell"] or child.t == ["to sell"] for child in node.children)}
     supplemental = []
     for row in catalog:
         item = equipment[row["id"]]

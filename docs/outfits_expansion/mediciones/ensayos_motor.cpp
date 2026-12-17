@@ -591,14 +591,16 @@ void converterThreshold()
         require(ship->FuelLevel() >= 0., "Converter produced negative fuel");
         return std::pair(initial - ship->FuelLevel(), ship->EnergyLevel());
     };
-    for(double fuel : {0., .119, .12, .121, 1.})
+    for(double fuel : {0., .115, .116, .119, .12, .121, 1.})
     {
         const auto base = sample(fuel, false);
         const auto converter = sample(fuel, true);
         const bool usedFuel = converter.first - base.first > .1;
-        if(fuel != .12)
-            require(usedFuel == (fuel > .12), "Converter spent fuel on the wrong side of its threshold");
-        // Subtracting 580 - 0.12 can move the tie by a representable double.
+        // El motor añade la captación del sistema antes de convertir. El
+        // control de fábrica mide esa aportación con la misma carga inicial.
+        const double fuelAfterGeneration = fuel - base.first;
+        if(std::abs(fuelAfterGeneration - .12) > 1e-8)
+            require(usedFuel == (fuelAfterGeneration > .12), "Converter spent fuel on the wrong side of its threshold");
         if(usedFuel)
             require(converter.second > base.second + 2.9, "Converter did not return energy");
         else
