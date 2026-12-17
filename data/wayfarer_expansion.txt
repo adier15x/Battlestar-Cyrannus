@@ -973,4 +973,4 @@ news "BSG Wayfarer Ops Dique listo"
 			"Aviso del dique"
 	message
 		word
-			"El ultimo turno completo las pruebas del casco contratado. El dique entregara la nave en el siguiente atraque con los servicios abiertos."
+			"El ultimo turno completo las pruebas del casco contratado. Puedes recoger la nave al atracar con el dique operativo y los requisitos del encargo cumplidos."

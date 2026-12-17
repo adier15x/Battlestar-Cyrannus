@@ -3,6 +3,7 @@
 | Archivo | Cambio |
 |---|---|
 | `data/wayfarer_world.txt` | La propiedad y el estado de daños determinan cuándo aparecen las descripciones civiles. |
+| `data/cyrannus_dispatch.txt` | El parte civil de Wayfarer sigue su nivel de desarrollo mientras el anillo está en servicio. El aviso de escasez se publica desde que se reclama la estación. |
 | `data/war_logistics.txt` | Los cuatro eventos de desarrollo mantienen el arte de la PR #21. Los precios y sus condiciones de avance se conservan. |
 | `data/living_universe.txt` | Se corrige la propiedad del tráfico y se enlazan las cuatro formaciones doctrinales. |
 | `data/wayfarer_operations.txt` | Se amplían los dos despachos originales con tesorería, estado de proyectos, cancelación y defensa. |

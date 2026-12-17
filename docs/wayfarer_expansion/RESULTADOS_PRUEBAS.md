@@ -54,4 +54,27 @@ Las pruebas de esta revisión se realizaron con la actualización orbital de `ma
 | Defensa y reconstrucción | En ambos bandos, el aborto de la defensa registró los daños conservando el dique, el encargo y la liberación del escuadrón. Después se probó la ruta de reparación desde el mando con la barcaza escoltada hasta Wayfarer. La prueba de despacho Colonial activó la doctrina de intercepción. |
 | Regresiones de campaña | Ambos inicios compraron la primera nave y recibieron el informe del mando en el astillero. Pasaron los ocho casos seleccionados de Némesis para bajas, convalecencia repetida, partidas heredadas, abortos de tregua y rivales sustitutos. Pasaron ambos guardados de retorno del Registro naval. La ampliación de hangares de Meridian mantuvo el encargo activo de Wayfarer en ambas facciones. |
 | Adquisición de Wayfarer | Ambos bandos aceptaron la recuperación original, abordaron el registrador y entregaron el informe de vuelta en su mando. Los casos de aborto liberaron el escuadrón y volvieron a aceptar la misión al regresar al mando. El perfil Colonial sin reclamar mantuvo cerrados el libro y el dique. |
-| Tráfico y paisaje | Auditoría de las condiciones de propietario, daños y reservas en las patrullas. Se comprobó el paisaje del anillo en el juego durante el desarrollo civil. Por observar en un recorrido con tráfico activo la composición de cada patrulla y la sincronización de noticias en un guardado antiguo. |
+| Tráfico, noticias y paisaje | Se observaron las formaciones con tráfico activo y se verificó el estado de las noticias al cargar guardados anteriores a la expansión. También se comprobó el paisaje del anillo en el juego durante el desarrollo civil. |
+
+## Patrullas con tráfico activo
+
+La AppImage oficial 0.11.4 generó 261 flotas durante el muestreo en Wayfarer Hollow. Se observaron 24.000 fotogramas de simulación por escenario y facción, con la semilla 42, las tasas de tráfico originales y las demás flotas activas. GDB registró las variantes que el propio motor instanció. Las cifras cuentan formaciones nuevas, no naves que ya estaban en el sistema al cambiar de doctrina.
+
+| Doctrina o estado | Colonial | Cylon |
+|---|---|---|
+| Vigilancia general | Halberd y 2 Viper avanzados (3 grupos). | Liche y 2 Raider avanzados (5 grupos). |
+| Intercepción con reservas | Rhino y 2 Viper avanzados (2 grupos). | Marauder y 2 Raider avanzados (4 grupos). |
+| Escolta comercial con 2 reservas | Bulk Freighter, Glaive y Raptor (7 grupos). | Logistics Carrier, Spectre y Heavy Raider (5 grupos). |
+| Escolta comercial con 1 reserva | Volvió la vigilancia general (5 grupos). | Volvió la vigilancia general (4 grupos). |
+| Sin reservas y con intendencia activa | Piquete de 2 Viper (3 grupos). | Piquete de 2 Raider (4 grupos). |
+| Estación dañada o actividad por debajo del nivel 3 | 0 grupos doctrinales en cada escenario. | 0 grupos doctrinales en cada escenario. |
+
+Registramos tráfico civil en los siete escenarios de las dos facciones. Las flotas regulares de seguridad y abastecimiento correspondieron al propietario. Los incidentes Cylon se observaron bajo control Colonial.
+
+## Noticias en guardados anteriores a la expansión
+
+Se guardaron perfiles Colonial y Cylon con `main` en `b99e13a`, antes de introducir las condiciones del dique, y se volvieron a abrir con la rama de Wayfarer. Se registraron las noticias que el motor ofrecía en cada estado y el texto que seleccionaba el puerto. Los perfiles de prueba cambiaron las condiciones de forma controlada y la última comprobación provocó una entrega real al atracar.
+
+- Los guardados anteriores mantuvieron sus partes civiles sin mostrar un aviso de nave terminada. El aviso del dique se habilitó al cumplirse el plazo del encargo, desapareció con daños y tras la entrega, y reapareció al restablecer el servicio. El texto indica que la recogida depende de los requisitos del encargo.
+- El parte civil correspondiente a cada uno de los cuatro niveles aparece si Wayfarer está en servicio. Durante una avería se retiran esos partes y en Wayfarer aparece el aviso del anillo. Antes del ajuste se seguía publicando el parte de turnos regulares de carga y reparación con el anillo dañado.
+- En una terminal externa, el aviso por reservas agotadas aparece desde que se reclama Wayfarer. Los guardados anteriores a la adquisición conservan las otras noticias disponibles sin mostrar ese aviso de suministros.
