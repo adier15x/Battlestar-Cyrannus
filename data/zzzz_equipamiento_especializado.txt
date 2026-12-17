@@ -135,7 +135,7 @@ outfit "BSG Cylon Bus superconductor Nexo"
 	"heat generation" 0.8
 	"bsg computer capacity" -1
 	"bsg ew power channel" -1
-	description "Reduce la energía utilizada por reparación y regeneración de escudos ya instaladas. El sistema disipa calor de forma continua."
+	description "Reduce la energía utilizada por reparación y regeneración de escudos ya instaladas. El sistema genera calor de forma continua."
 
 outfit "BSG Colonial Compensador de inercia Boreas"
 	"display name" "Compensador de inercia Bóreas"
