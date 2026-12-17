@@ -1,0 +1,73 @@
+# Los talleres de paso venden repuestos sin certificación. Los nuevos
+# proveedores de equipos certificados son astilleros de cada facción.
+
+outfit "BSG Industrial Kit de reparacion de casco"
+	"display name" "Kit industrial de reparación de casco"
+	plural "Kits industriales de reparación de casco"
+	category Systems
+	series Repair
+	cost 58000
+	thumbnail "outfit/small repair module"
+	mass 12
+	"outfit space" -14
+	"delayed hull repair rate" 0.1
+	"delayed hull energy" 0.4
+	"delayed hull heat" 0.12
+	"repair delay" 180
+	description "Las juntas y placas de servicio sellan daños menores del casco tras tres segundos sin recibir impactos. El equipo consume energía durante la reparación y necesita que la nave siga operativa."
+
+# Corredor Colonial.
+outfitter "BSG Inspeccion de Caprica"
+	"BSG Colonial DRADIS Pasivo"
+	"BSG Colonial Mineral Analysis Module"
+	"BSG Industrial Espectrometro de manifiestos Aduana"
+
+planet "Caprica Highport"
+	add outfitter "BSG Inspeccion de Caprica"
+
+outfitter "BSG Carena de Forgewater"
+	"C1 Coolant System"
+	"C2 Coolant System"
+	"BSG Colonial Supresor termico Brasa"
+	"BSG Industrial Kit de reparacion de casco"
+
+planet "BC Forgewater Repair Dock"
+	add outfitter "BSG Carena de Forgewater"
+
+outfitter "BSG Equipamiento militar de Picon"
+	"BSG Colonial Defensa Hermes"
+	"BSG Colonial Control de Cubierta"
+	"BSG Colonial Direccion de Tiro Artemis"
+	"BSG Colonial Proyector de Impulsos"
+	"BSG Colonial Arranque de contingencia Fenix"
+	"BSG Colonial Bancada de servicio de cubierta Argos"
+
+planet "Picon (BSG)"
+	add outfitter "BSG Equipamiento militar de Picon"
+
+# Corredor Cylon.
+outfitter "BSG Inspeccion de Vector Quarry"
+	"BSG Cylon DRADIS Integrado"
+	"BSG Cylon Analizador Mineral de Red"
+
+planet "Vector Quarry Anchorage"
+	add outfitter "BSG Inspeccion de Vector Quarry"
+
+outfitter "BSG Mantenimiento de Ash Refinery"
+	"C1 Coolant System"
+	"BSG Cylon Radiador hibrido Trama"
+	"BSG Cylon Gestor Termico"
+	"BSG Industrial Kit de reparacion de casco"
+
+planet "Ash Refinery Anchorage"
+	add outfitter "BSG Mantenimiento de Ash Refinery"
+
+outfitter "BSG Equipamiento militar de Cylon Foundry"
+	"BSG Cylon Recuperacion de Red"
+	"BSG Cylon Mantenimiento Grav"
+	"BSG Cylon Emisor de Fase"
+	"BSG Cylon Asistente de puente Centurion"
+	"BSG Cylon Modulador de fase Umbral"
+
+planet "Cylon Foundry"
+	add outfitter "BSG Equipamiento militar de Cylon Foundry"
