@@ -531,7 +531,7 @@ void deckScale()
     }
 }
 
-void energyDemand()
+void energyDemand(bool historical)
 {
     // El pulso eléctrico es una carga controlada, no una salva ni una misión.
     // Cuenta energía no servida antes de cada pulso para detectar el efecto
@@ -540,6 +540,8 @@ void energyDemand()
     for(const string &model : {string("Colonial Rhino"), string("Colonial Halberd")})
         for(const auto &item : {string(), aux, ascua})
         {
+            if(historical && item == ascua)
+                continue;
             auto ship = factory(model);
             if(!item.empty())
                 equip(*ship, item);
@@ -569,12 +571,49 @@ void energyDemand()
             require(ship->FuelLevel() >= 0., "Fuel became negative");
         }
 }
+
+void converterThreshold()
+{
+    const auto sample = [](double fuel, bool fitted) {
+        auto ship = factory("Colonial Rhino");
+        if(fitted)
+            equip(*ship, ascua);
+        ship->TransferEnergy(ship->EnergyLevel(), nullptr);
+        ship->TransferFuel(ship->FuelLevel() - fuel, nullptr);
+        const auto initial = ship->FuelLevel();
+        step(*ship);
+        const string group = "AS-02-" + std::to_string(fuel);
+        const string label = fitted ? "Ascua" : "fabrica";
+        metric(group, label, "combustible_inicial", initial);
+        metric(group, label, "combustible_final", ship->FuelLevel());
+        metric(group, label, "energia_final", ship->EnergyLevel());
+        metric(group, label, "calor_final", ship->HeatLevel());
+        require(ship->FuelLevel() >= 0., "Converter produced negative fuel");
+        return std::pair(initial - ship->FuelLevel(), ship->EnergyLevel());
+    };
+    for(double fuel : {0., .119, .12, .121, 1.})
+    {
+        const auto base = sample(fuel, false);
+        const auto converter = sample(fuel, true);
+        const bool usedFuel = converter.first - base.first > .1;
+        if(fuel != .12)
+            require(usedFuel == (fuel > .12), "Converter spent fuel on the wrong side of its threshold");
+        // Subtracting 580 - 0.12 can move the tie by a representable double.
+        if(usedFuel)
+            require(converter.second > base.second + 2.9, "Converter did not return energy");
+        else
+            require(converter.second <= base.second + 1e-6, "Converter generated energy without consuming fuel");
+    }
+}
 } // namespace
 
-int main(int, char *argv[])
+int main(int argc, char *argv[])
 {
     try
     {
+        const bool historical = argc > 1 && string(argv[argc - 1]) == "--historical";
+        if(historical)
+            argv[argc - 1] = nullptr;
         Files::Init(argv);
         Preferences::Load();
         PluginManager::LoadSettings();
@@ -606,6 +645,11 @@ int main(int, char *argv[])
                 ++failures;
             }
         };
+        if(historical)
+        {
+            run("demanda electrica AS-03 (preexpansion)", [] { energyDemand(true); });
+            return failures ? 1 : 0;
+        }
         run("estados", states);
         run("abordaje", boarding);
         run("escaneo", [&] { scan(player); });
@@ -614,7 +658,8 @@ int main(int, char *argv[])
         run("termica", heat);
         run("perfiles de campana", campaign);
         run("escala de cubierta AR-07", deckScale);
-        run("demanda electrica AS-03", energyDemand);
+        run("demanda electrica AS-03", [] { energyDemand(false); });
+        run("umbral de combustible AS-02", converterThreshold);
         return failures ? 1 : 0;
     }
     catch(const std::exception &failure)

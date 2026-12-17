@@ -28,6 +28,13 @@ MOTOR_SHA = "406661ebc4920816d02ac66e7e89e18554cfe0c8"
 METRICS = {"Remos": ("turret mounts", -1000)}
 SHOP_SEARCHES = {"Colonial": "infanter", "Centurion": "centuri", "tylium": "intermodal",
                  "Fria": "buses", "Module": "auxiliary power"}
+MARKETS = {
+    "Picon Orbital Yards": "Picon (BSG)",
+    "Bastion Service Array": "Sector Cylon",
+    "Cylon Bastion": "Sector Cylon",
+    "Forgewater Anchorage": "Forgewater",
+    "Ash Refinery Anchorage": "Ash Refinery",
+}
 HARNESS = """outfitter "Balance Test Stock"
 	"{outfit}"
 
@@ -78,6 +85,10 @@ def select_item(outfit, display_name):
     # El panel busca el nombre visible. Un fragmento ASCII permite usar las
     # teclas del motor de pruebas incluso cuando el nombre lleva tilde.
     search = SHOP_SEARCHES.get(outfit.split()[-1])
+    for text in ("mamparos", "condensadores", "asistente", "brecha"):
+        if text in display_name.lower():
+            search = text
+            break
     if not search:
         search = max(re.findall(r"[a-z0-9]+", display_name.split()[-1].lower()), key=len)
     return key("f") + "".join(key("Space" if char == " " else char) for char in search) + key("Return")
@@ -87,29 +98,35 @@ def scenario(name, body):
     return f'test "Audit {name}"\n\tstatus active\n\tsequence\n' + body + step(f'debug "AUDIT_OK_{name}"')
 
 
-def pilot(name, model, outfits="", escorts=()):
+def pilot(name, model, outfits="", escorts=(), port=PORT, fuel=1000000, crew=1):
+    system = MARKETS.get(port, SYSTEM)
     fixture = f'''test-data "{name} Pilot"
 	category savegame
 	contents
 		pilot Prueba Balance
 		date 16 11 3013
-		system "{SYSTEM}"
-		planet "{PORT}"
+		system "{system}"
+		planet "{port}"
 		clearance
+		"reputation with"
+			"BSG Colonial" 40
+			"BSG Cylon" 40
+		conditions
+			"balance piloto {name}"
 		account
 			credits 50000000
 			score 400
-		visited "{SYSTEM}"
+		visited "{system}"
 '''
     for index, ship in enumerate((model, *escorts), 1):
         fixture += f'''\t\tship "{ship}" "{ship}"
 			name "Balance {index}"
-			system "{SYSTEM}"
-			planet "{PORT}"
+			system "{system}"
+			planet "{port}"
 			hull 1000000
 			shields 1000000
-			fuel 1000000
-			crew 1
+			fuel {fuel}
+			crew {crew if index == 1 else 1}
 '''
         if index == 1 and outfits:
             fixture += "".join(f"\t\t{line}\n" for line in outfits.splitlines())
@@ -173,8 +190,10 @@ def refit_outfits(repo, model, removed):
             elif inside:
                 name, *quantity = shlex.split(line.strip(), comments=True)
                 owned[name] += int(quantity[0]) if quantity else 1
-    assert owned[removed] > 0, (model, removed)
-    owned[removed] -= 1
+    if removed:
+        assert owned[removed] > 0, (model, removed)
+        owned[removed] -= 1
+    assert owned, model
     return ("\toutfits\n"
             + "".join(f'\t\t"{item}" {count}\n' for item, count in owned.items() if count > 0))
 
@@ -186,15 +205,17 @@ def outfit_metric(record):
     return name, int(Decimal(value) * 1000)
 
 
-def purchase_fixture(repo, case, record, build, *, model=None, removed=None, escorts=(), extra=""):
+def purchase_fixture(repo, case, record, build, *, model=None, removed=None, escorts=(), extra="", market=False,
+                     fuel=1000000):
     item, license_name = record["id"], record["licencia"]
     model = model or build["casco"]
     removed = build["retirado"] if removed is None else removed
     refit = refit_outfits(repo, model, removed) if removed else ""
-    start, entry = pilot(case, model, refit, escorts)
+    port = record["puertos"].split(" | ")[0] if market else PORT
+    start, entry = pilot(case, model, refit, escorts, port, fuel)
     attr, delta = outfit_metric(record)
     attr_cond = attribute(attr)
-    buy = (condition(amount(item, 0), f'has "flagship model: {model}"')
+    buy = (condition(amount(item, 0), f'has "flagship model: {model}"', f'has "balance piloto {case}"')
            + assign("balance antes", attr_cond) + assign("balance saldo inicial", "credits")
            + key("o") + select_item(item, record["nombre"]))
     if license_name:
@@ -211,7 +232,8 @@ def purchase_fixture(repo, case, record, build, *, model=None, removed=None, esc
         end = (key("s") + condition(amount(item, 0), f'{attr_cond} == "balance antes"',
                                     'credits > "balance saldo compra"')
                + assign("balance saldo venta", "credits") + step('debug "Venta confirmada"') + key("Escape") + launch())
-    return HARNESS.format(outfit=item) + start + scenario(case, entry + buy + end)
+    stock = "" if market else HARNESS.format(outfit=item)
+    return stock + start + scenario(case, entry + buy + end)
 
 
 def native(args, case, fixture, *, config=None, filename=None, timeout=None):
@@ -222,10 +244,11 @@ def native(args, case, fixture, *, config=None, filename=None, timeout=None):
     if not repo_link.is_symlink():
         repo_link.symlink_to(args.repo, target_is_directory=True)
     (plugin / f"{filename or case}.txt").write_text(fixture, encoding="utf-8")
-    shutil.copyfile(args.source / "tests/integration/config/preferences.txt", config / "preferences.txt")
+    prefs = (args.source / "tests/integration/config/preferences.txt").read_text(encoding="utf-8")
+    (config / "preferences.txt").write_text(prefs + '\n"window size" 900 650\n', encoding="utf-8")
     log = config / f"{case}.log"
     env = {**os.environ, "SDL_VIDEODRIVER": "offscreen", "ALSOFT_DRIVERS": "null",
-           "LIBGL_ALWAYS_SOFTWARE": "1", "XDG_CACHE_HOME": str(config / "cache")}
+           "LIBGL_ALWAYS_SOFTWARE": "1", "LP_NUM_THREADS": "1", "XDG_CACHE_HOME": str(config / "cache")}
     command = [str(args.engine), "-r", str(args.resources), "-c", str(config), "--rng-seed", str(args.seed),
                "--tq-threads", "2", "--test", f"Audit {case}"]
     # Las zonas seleccionables de la tienda se construyen al dibujar el panel.
@@ -245,9 +268,39 @@ def native(args, case, fixture, *, config=None, filename=None, timeout=None):
 
 def catalog_case(args, index, record, build):
     case = f"tienda-{index:02d}"
-    status, log = native(args, case, purchase_fixture(args.repo, case, record, build))
+    status, log = native(args, case, purchase_fixture(args.repo, case, record, build, market=True))
     print(f"{status} {case} {record['id']}", flush=True)
     return case, record["id"], build["casco"], status, str(log.relative_to(args.out))
+
+
+def shop_batch(args, group, entries):
+    fixtures = []
+    checks = []
+    prepare = ""
+    for serial, (index, (record, build)) in enumerate(entries):
+        case = f"tienda-{index:02d}"
+        data = purchase_fixture(args.repo, case, record, build, market=True)
+        header = f'test "Audit {case}"\n\tstatus active\n\tsequence\n'
+        seed, seq = data.split(header)
+        fixtures.append(seed)
+        prepare += step(f'inject "{case} Pilot"')
+        seq = seq.removeprefix(step(f'inject "{case} Pilot"') + key("l") * 2)
+        seq = seq.replace("label salida\n", f"label salida-{case}\n").replace(
+            "branch salida\n", f"branch salida-{case}\n")
+        enter = key("Escape") + key("l") + key("Down") + key("l") if serial else key("l") * 2
+        checks.append(enter + seq)
+    fixture = "".join(fixtures) + scenario(group, prepare + "".join(checks))
+    status, log = native(args, group, fixture, timeout=args.timeout + 15 * len(entries))
+    markers = set(log.read_text(encoding="utf-8", errors="replace").splitlines())
+    results = []
+    for index, (record, build) in entries:
+        case = f"tienda-{index:02d}"
+        outcome = "PASS" if f"AUDIT_OK_{case}" in markers else "BLOCKED"
+        print(f"{outcome} {case} {record['id']}", flush=True)
+        results.append((case, record["id"], build["casco"], outcome, str(log.relative_to(args.out))))
+    if status != "PASS":
+        print(f"{status} {group}: {log.relative_to(args.out)}", flush=True)
+    return results
 
 
 def main():
@@ -277,7 +330,10 @@ def main():
             jobs[f"argos-antiguo-{side}"] = (legacy_carrier, side, records[ARGOS][0])
     for config in ("fabrica", "auxiliar", "ascua"):
         jobs[f"ftl-{config}"] = (ftl, config, *records[ASCUA])
-    requested = args.case or jobs
+    for begin in range(1, len(entries) + 1, 5):
+        label = f"lote-{begin:02d}"
+        jobs[label] = (shop_batch, label, list(enumerate(entries[begin - 1:begin + 4], begin)))
+    requested = args.case or [name for name in jobs if not name.startswith("lote-")]
     if missing := set(requested) - set(jobs):
         parser.error(f"Casos desconocidos o que requieren --historical: {', '.join(sorted(missing))}")
     with ThreadPoolExecutor(max_workers=args.workers) as pool:

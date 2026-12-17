@@ -1,0 +1,31 @@
+Compra confirmada
+Venta confirmada
+AUDIT_OK_tienda-16
+2026-12-17 11:19:54 | E | Test failed: asserted false
+- "Audit lote-16", step: 45 (assert)
+Condition: "balance despegue" = 0
+Condition: "balance despues" = 1355000
+Condition: "balance piloto tienda-16" = 1
+Condition: "balance piloto tienda-17" = 0
+Condition: "balance piloto tienda-18" = 0
+Condition: "balance piloto tienda-19" = 0
+Condition: "balance piloto tienda-20" = 0
+Condition: "balance saldo compra" = 49963000
+Condition: "balance saldo inicial" = 50000000
+Condition: "balance saldo venta" = 50000000
+Condition: "credits" = 50000000
+Condition: "flagship attribute: capture attack" = 0
+Condition: "flagship attribute: fuel capacity" = 1200000
+Condition: "flagship attribute: fuel consumption" = 0
+Condition: "flagship attribute: turret mounts" = 0
+Condition: "flagship landed" = 1
+Condition: "flagship model: Accord Engineering Tender" = 1
+Condition: "flagship model: Colonial Rhino" = 0
+Condition: "flagship model: Colonial Valkyrie" = 0
+Condition: "flagship model: Cylon Ananke Command Battleship" = 0
+Condition: "outfit (flagship installed): BSG Colonial Convertidor auxiliar Ascua" = 0
+Condition: "outfit (flagship installed): BSG Colonial Equipo de seguridad de la Infanteria Colonial" = 0
+Condition: "outfit (flagship installed): BSG Cylon Equipo de brecha Centurion" = 0
+Condition: "outfit (flagship installed): BSG Industrial Deposito intermodal de tylium" = 0
+Condition: "outfit (flagship installed): BSG Industrial Torreta tractora de estiba Remos" = 0
+2026-12-17 11:19:54 | E | Test failed: asserted false

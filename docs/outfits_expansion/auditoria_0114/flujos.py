@@ -116,9 +116,11 @@ def legacy_carrier(args, side, record):
 def ftl(args, config, record, build):
     case = f"ftl-{config}"
     model = "Colonial Rhino"
+    profile = args.out / case
+    results = []
     if config == "fabrica":
-        fixture, load = pilot(case, model)
-        prefix = HARNESS.format(outfit=ASCUA) + LINK + fixture
+        fixture, load = pilot(case, model, fuel=115)
+        prefix = HARNESS.format(outfit=ASCUA).replace("recharges all", "recharges shields hull energy") + LINK + fixture
         seq = load + launch()
     else:
         item = record if config == "ascua" else {
@@ -128,16 +130,21 @@ def ftl(args, config, record, build):
             # El precio de la fuente se fija a partir de la definición de producción.
             from ejecutar import price
             item["precio"] = str(price(args.repo, AUX))
-        prefix = purchase_fixture(args.repo, case, item, build, model=model, removed="",
-                                  extra=key("Escape") + launch())
-        prefix, seq = prefix.split(f'test "Audit {case}"\n\tstatus active\n\tsequence\n')
-        seq = seq.removesuffix(step(f'debug "AUDIT_OK_{case}"'))
-        prefix += LINK
+        purchase = f"{case}-instalacion"
+        fixture = purchase_fixture(args.repo, purchase, item, build, model=model, removed="",
+                                   extra=key("Escape") + launch(), fuel=115)
+        fixture = fixture.replace("recharges all", "recharges shields hull energy")
+        status, log = native(args, purchase, fixture + LINK, config=profile)
+        results.append(report(args, purchase, item["id"], model, status, log))
+        if status != "PASS":
+            return results
+        prefix = ""
+        seq = key("l") * 2 + condition(amount(item["id"], 1)) + launch()
     seq += assign("balance combustible salida", '"flagship fuel"')
     seq += step("label consumo") + step("apply", '"balance espera FTL" += 1')
-    seq += step("branch consumo", '"balance espera FTL" < 4200')
+    seq += step("branch consumo", '"balance espera FTL" < 360')
     seq += assign("balance combustible orden", '"flagship fuel"')
-    seq += condition('"flagship fuel" < 100' if config == "ascua" else '"flagship fuel" >= 500')
+    seq += condition('"flagship fuel" < 100' if config == "ascua" else '"flagship fuel" == 115')
     seq += step("navigate", f'travel "{ARRIVAL}"') + step("input", "command jump")
     seq += step("label llegada") + step("apply", '"balance reloj salto" += 1')
     seq += step("branch llegada", '"balance reloj salto" < 720', f'not "flagship system: {ARRIVAL}"')
@@ -145,6 +152,6 @@ def ftl(args, config, record, build):
     seq += condition(f'has "flagship system: {target}"')
     seq += condition('"flagship fuel" >= 0' if config == "ascua" else
                      '"flagship fuel" == "balance combustible orden" - 100')
-    status, log = native(args, case, prefix + scenario(case, seq), timeout=150)
-    return [report(args, case, ASCUA if config == "ascua" else AUX if config == "auxiliar" else "",
-                   model, status, log)]
+    status, log = native(args, case, prefix + scenario(case, seq), config=profile, timeout=150)
+    return results + [report(args, case, ASCUA if config == "ascua" else AUX if config == "auxiliar" else "",
+                             model, status, log)]

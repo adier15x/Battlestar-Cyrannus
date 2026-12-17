@@ -1,0 +1,33 @@
+Compra confirmada
+Venta confirmada
+AUDIT_OK_tienda-11
+2026-12-17 11:19:54 | E | Test failed: asserted false
+- "Audit lote-11", step: 40 (assert)
+Condition: "balance despegue" = 0
+Condition: "balance despues" = 4000
+Condition: "balance piloto tienda-11" = 1
+Condition: "balance piloto tienda-12" = 0
+Condition: "balance piloto tienda-13" = 0
+Condition: "balance piloto tienda-14" = 0
+Condition: "balance piloto tienda-15" = 0
+Condition: "balance saldo compra" = 49932000
+Condition: "balance saldo inicial" = 50000000
+Condition: "balance saldo venta" = 50000000
+Condition: "credits" = 50000000
+Condition: "flagship attribute: burn protection" = 0
+Condition: "flagship attribute: energy protection" = 0
+Condition: "flagship attribute: leak protection" = 0
+Condition: "flagship attribute: scan concealment" = 0
+Condition: "flagship attribute: shield protection" = 0
+Condition: "flagship landed" = 1
+Condition: "flagship model: Accord Engineering Tender" = 1
+Condition: "flagship model: Colonial Glaive" = 0
+Condition: "flagship model: Cylon Hel" = 0
+Condition: "flagship model: Cylon Spectre" = 0
+Condition: "license: BSG Cylon Certificacion de escolta especial" = 0
+Condition: "outfit (flagship installed): BSG Colonial Supresor termico Brasa" = 0
+Condition: "outfit (flagship installed): BSG Cylon Blindaje de buses Malla Fria" = 0
+Condition: "outfit (flagship installed): BSG Cylon Membranas de estanqueidad Sutura" = 0
+Condition: "outfit (flagship installed): BSG Cylon Modulador de fase Umbral" = 0
+Condition: "outfit (flagship installed): BSG Industrial Bodega de doble fondo Darsena" = 0
+2026-12-17 11:19:54 | E | Test failed: asserted false

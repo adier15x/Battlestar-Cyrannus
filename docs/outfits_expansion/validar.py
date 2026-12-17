@@ -261,12 +261,21 @@ def main():
         if node.t[0] == "planet":
             require(any(old.t == node.t for old in before), f"Puerto de venta inexistente: {node.t[1]}")
             shop_db.setdefault(node.children[0].t[2], set()).add(node.t[1])
+    conditional = {node.t[1]: node for node in after if node.t[0] == "outfitter"
+                   and any(child.t[0] == "to sell" for child in node.children)}
+    supplemental = []
     for row in catalog:
         item = equipment[row["id"]]
         require(item.meta["category"] in CATEGORIES and item.meta["category"] == row["categoria"], row["id"])
         require(item.meta["cost"] == float(row["precio"]) and item.meta["thumbnail"] == row["miniatura"], row["id"])
         markets = sales.get(row["id"], [])
-        require(len(markets) == 1 and shop_db[markets[0]] == set(row["puertos"].split(" | ")), "Stock/puerto inesperado")
+        primary = [market for market in markets if market in shop_db]
+        require(len(primary) == 1 and shop_db[primary[0]] == set(row["puertos"].split(" | ")),
+                f"Stock/puerto original inesperado: {row['id']}")
+        for market in set(markets) - set(primary):
+            require(args.base_actual is not None and market in conditional,
+                    f"Taller adicional sin condiciones: {row['id']} ({market})")
+            supplemental.append((row["id"], market, conditional[market].site))
         require(item.licenses == ({row["licencia"]} if row["licencia"] else set()), "Licencia distinta del catálogo")
         if row["licencia"]:
             grant = '"license: ' + row["licencia"] + '"'
@@ -278,6 +287,8 @@ def main():
     compare = ("outfit", "casco", "retirado", "maximo", "cascos_posibles") + tuple(
         f"{stat}_{stage}" for stat in (*FIELDS, *BASE_FIELDS) for stage in ("base", "con_equipo"))
     writer(args.out / "balance.csv", compare, rows_for_balance(ships, local_hulls, equipment, catalog))
+    if supplemental:
+        writer(args.out / "ventas-condicionales.csv", ("outfit", "taller", "fuente"), supplemental)
     print("PASS catálogo, recursos, licencias, stock y compatibilidad de 30 configuraciones.")
 
 
