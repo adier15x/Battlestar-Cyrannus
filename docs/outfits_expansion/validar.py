@@ -204,6 +204,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for key in ("base", "repo", "resources", "engine", "out"):
         parser.add_argument("--" + key, type=lambda text: Path(text).resolve(), required=True)
+    parser.add_argument("--base-actual", type=lambda text: Path(text).resolve(),
+                        help="Comprueba el contrato del catálogo sobre una revisión posterior a la PR #20")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     data = args.repo / DATA
@@ -213,13 +215,15 @@ def main():
         catalog = list(csv.DictReader(handle))
     expected = {"data": {DATA}, "images": thumbnail_paths(catalog, args.repo), "sounds": set()}
     require(not (args.base / DATA).exists(), "La revisión base ya contiene la expansión")
+    reference = args.base_actual or args.base
     for directory, added in expected.items():
-        before = {path.relative_to(args.base) for path in (args.base / directory).rglob("*") if path.is_file()}
+        before = {path.relative_to(reference) for path in (reference / directory).rglob("*") if path.is_file()}
         after = {path.relative_to(args.repo) for path in (args.repo / directory).rglob("*") if path.is_file()}
-        require(after - before == added, f"Archivos no previstos en {directory}")
+        require(after - before == (set() if args.base_actual else added), f"Archivos no previstos en {directory}")
         require(not (before - after), f"Se han eliminado fuentes de {directory}")
         for path in before:
-            require((args.base / path).read_bytes() == (args.repo / path).read_bytes(), f"Cambio ajeno: {path}")
+            if not args.base_actual or path != DATA:
+                require((reference / path).read_bytes() == (args.repo / path).read_bytes(), f"Cambio ajeno: {path}")
 
     vanilla, before, after = files(args.resources, False), files(args.base, True), files(args.repo, True)
     old_equipment, _, _, _ = index(vanilla + before)
@@ -227,8 +231,12 @@ def main():
     equipment, ships, _, groups = index(vanilla + after)
     validate_bases(ships, equipment)
     names = {row["id"] for row in catalog}
-    require(len(names) == len(catalog) == 30 and set(equipment) - set(old_equipment) == names,
-            "Definiciones nuevas distintas del catálogo")
+    expansion_nodes = [node for node in after if node.site.startswith(DATA.as_posix() + ":")]
+    declared = [node.t[1] for node in expansion_nodes if node.t[0] == "outfit"]
+    require(len(names) == len(catalog) == len(declared) == 30 and set(declared) == names
+            and names.isdisjoint(old_equipment), "Definiciones nuevas distintas del catálogo")
+    if not args.base_actual:
+        require(set(equipment) - set(old_equipment) == names, "La PR histórica añadió otros outfits")
     require(sum(row["concepto_propio"] == "sí" for row in catalog) == 8, "Conceptos propios inesperados")
     configured_hangars = {ship.id for ship in ships.values() if ship.chassis.attrs.get("bsg hangar service capacity", 0) > 0}
     require(configured_hangars == HANGARS, f"Portanaves habilitados inesperados: {configured_hangars}")
@@ -249,7 +257,6 @@ def main():
         for hull in HANGARS:
             require(int(native_ships[hull]["fighter bays"]) > 0, f"El motor no reconoce bahías en {hull}")
     shop_db = {}
-    expansion_nodes = [node for node in after if node.site.startswith(DATA.as_posix() + ":")]
     for node in expansion_nodes:
         if node.t[0] == "planet":
             require(any(old.t == node.t for old in before), f"Puerto de venta inexistente: {node.t[1]}")

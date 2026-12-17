@@ -470,6 +470,105 @@ void campaign()
         require(item != ascua || startFuel - ship->FuelLevel() > 200., "Expected tylium cost was not observed");
     }
 }
+
+void deckScale()
+{
+    const auto strike = pulse("\tpiercing 1\n\t\"hull damage\" 100\n");
+    const std::vector<std::vector<string>> carriers = {
+        {"Colonial Battlestar", "Viper Mk II", deck},
+        {"Cylon Basestar", "Cylon Raider (Hangar)", "BSG Cylon Mantenimiento Grav"},
+    };
+    for(const auto &type : carriers)
+    {
+        const int bays = factory(type[0])->BaysTotal("Fighter");
+        for(const int count : {0, 1, 2, bays / 2, bays})
+            for(const string &fit : {string("fabrica"), string("sin_modulo"), string("Argos")})
+            {
+                auto ship = factory(type[0]);
+                if(fit != "fabrica")
+                    equip(*ship, type[2], -1);
+                if(fit == "Argos")
+                    equip(*ship, argos);
+                std::vector<shared_ptr<Ship>> wing;
+                std::vector<double> initial;
+                std::vector<int> repaired;
+                for(int i = 0; i < count; ++i)
+                {
+                    auto craft = factory(type[1]);
+                    hit(*craft, strike, i % 2 ? .75 : .5);
+                    require(ship->Carry(craft), "Native bay capacity rejected the fighter");
+                    initial.push_back(craft->HullLevel());
+                    repaired.push_back(-1);
+                    wing.push_back(craft);
+                }
+                const string group = "AR-07-" + type[0] + "-" + std::to_string(count);
+                for(int frame = 1; frame <= 600; ++frame)
+                {
+                    step(*ship);
+                    double delta = 0.;
+                    for(int i = 0; i < count; ++i)
+                    {
+                        delta += wing[i]->HullLevel() - initial[i];
+                        if(repaired[i] == -1 && wing[i]->HullLevel() >= wing[i]->MaxHull() - 1e-6)
+                            repaired[i] = frame;
+                    }
+                    if(frame == 1 || frame == 30 || frame == 60 || frame == 180 || frame == 600)
+                    {
+                        const auto suffix = std::to_string(frame);
+                        metric(group, fit, "casco_total_recuperado_f" + suffix, delta);
+                        metric(group, fit, "energia_portanaves_f" + suffix, ship->EnergyLevel());
+                        metric(group, fit, "calor_portanaves_f" + suffix, ship->HeatLevel());
+                        metric(group, fit, "combustible_portanaves_f" + suffix, ship->FuelLevel());
+                    }
+                }
+                require(ship->BaysFree("Fighter") == bays - count, "Fighter count changed during repair");
+                for(int i = 0; i < count; ++i)
+                {
+                    require(wing[i]->HullLevel() <= wing[i]->MaxHull() + 1e-6, "Fighter repairs exceeded capacity");
+                    metric(group, fit, "caza_" + std::to_string(i + 1) + "_fotograma_completo", repaired[i]);
+                }
+            }
+    }
+}
+
+void energyDemand()
+{
+    // El pulso eléctrico es una carga controlada, no una salva ni una misión.
+    // Cuenta energía no servida antes de cada pulso para detectar el efecto
+    // aunque las baterías converjan al mismo estado final.
+    const auto demand = pulse("\tpiercing 1\n\t\"energy damage\" 20\n");
+    for(const string &model : {string("Colonial Rhino"), string("Colonial Halberd")})
+        for(const auto &item : {string(), aux, ascua})
+        {
+            auto ship = factory(model);
+            if(!item.empty())
+                equip(*ship, item);
+            ship->SetCommands(Command::FORWARD | Command::LEFT);
+            double unserved = 0.;
+            double low = ship->EnergyLevel();
+            const auto label = item.empty() ? "fabrica" : item;
+            for(int frame = 1; frame <= 1800; ++frame)
+            {
+                if(frame % 2 == 0)
+                {
+                    unserved += std::max(0., 20. - ship->EnergyLevel());
+                    hit(*ship, demand);
+                }
+                step(*ship);
+                low = std::min(low, ship->EnergyLevel());
+                if(frame % 60 == 0)
+                {
+                    const string group = "AS-03-" + model + "-" + std::to_string(frame);
+                    metric(group, label, "energia", ship->EnergyLevel());
+                    metric(group, label, "energia_minima", low);
+                    metric(group, label, "energia_no_servida_acumulada", unserved);
+                    metric(group, label, "combustible", ship->FuelLevel());
+                    metric(group, label, "calor", ship->HeatLevel());
+                }
+            }
+            require(ship->FuelLevel() >= 0., "Fuel became negative");
+        }
+}
 } // namespace
 
 int main(int, char *argv[])
@@ -514,6 +613,8 @@ int main(int, char *argv[])
         run("cubierta", carrier);
         run("termica", heat);
         run("perfiles de campana", campaign);
+        run("escala de cubierta AR-07", deckScale);
+        run("demanda electrica AS-03", energyDemand);
         return failures ? 1 : 0;
     }
     catch(const std::exception &failure)

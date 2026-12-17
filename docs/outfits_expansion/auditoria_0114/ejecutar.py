@@ -1,0 +1,297 @@
+#!/usr/bin/env python3
+"""Pruebas de auditoría en el ejecutable oficial de Endless Sky 0.11.4."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+import csv
+from decimal import Decimal
+import os
+from pathlib import Path
+import re
+import shlex
+import shutil
+import subprocess
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[2]
+SEED = 42
+PORT = "Balance Test Port"
+SYSTEM = "Balance Test System"
+ARGOS = "BSG Colonial Bancada de servicio de cubierta Argos"
+ASCUA = "BSG Colonial Convertidor auxiliar Ascua"
+CONTROL = "BSG Colonial Control de Cubierta"
+GRAV = "BSG Cylon Mantenimiento Grav"
+APP_VERSION = "0.11.4"
+MOTOR_SHA = "406661ebc4920816d02ac66e7e89e18554cfe0c8"
+
+# Excepciones a la primera clave numérica del catálogo. Remos comprueba
+# una montura consumida. El panel aplica estas claves al casco tras comprar.
+METRICS = {"Remos": ("turret mounts", -1000)}
+SHOP_SEARCHES = {"Colonial": "infanter", "Centurion": "centuri", "tylium": "intermodal",
+                 "Fria": "buses", "Module": "auxiliary power"}
+HARNESS = """outfitter "Balance Test Stock"
+	"{outfit}"
+
+planet "Balance Test Port"
+	landscape "land/desert0"
+	description "Taller de pruebas con un solo producto."
+	port
+		services all
+		recharges all
+	outfitter "Balance Test Stock"
+
+system "Balance Test System"
+	pos 53000 53700
+	habitable 1000
+	government Republic
+	object "Balance Test Port"
+		sprite "planet/earth"
+		distance 800
+		period 500
+"""
+
+
+def step(action, *lines):
+    return f"\t\t{action}\n" + "".join(f"\t\t\t{line}\n" for line in lines)
+
+
+def key(name):
+    return step("input", f"key {name}")
+
+
+def condition(*lines):
+    return step("assert", *lines)
+
+
+def assign(name, expression):
+    return step("apply", f'"{name}" = {expression}')
+
+
+def amount(outfit, expected):
+    return f'"outfit (flagship installed): {outfit}" == {expected}'
+
+
+def attribute(name):
+    return f'"flagship attribute: {name}"'
+
+
+def select_item(outfit, display_name):
+    # El panel busca el nombre visible. Un fragmento ASCII permite usar las
+    # teclas del motor de pruebas incluso cuando el nombre lleva tilde.
+    search = SHOP_SEARCHES.get(outfit.split()[-1])
+    if not search:
+        search = max(re.findall(r"[a-z0-9]+", display_name.split()[-1].lower()), key=len)
+    return key("f") + "".join(key("Space" if char == " " else char) for char in search) + key("Return")
+
+
+def scenario(name, body):
+    return f'test "Audit {name}"\n\tstatus active\n\tsequence\n' + body + step(f'debug "AUDIT_OK_{name}"')
+
+
+def pilot(name, model, outfits="", escorts=()):
+    fixture = f'''test-data "{name} Pilot"
+	category savegame
+	contents
+		pilot Prueba Balance
+		date 16 11 3013
+		system "{SYSTEM}"
+		planet "{PORT}"
+		clearance
+		account
+			credits 50000000
+			score 400
+		visited "{SYSTEM}"
+'''
+    for index, ship in enumerate((model, *escorts), 1):
+        fixture += f'''\t\tship "{ship}" "{ship}"
+			name "Balance {index}"
+			system "{SYSTEM}"
+			planet "{PORT}"
+			hull 1000000
+			shields 1000000
+			fuel 1000000
+			crew 1
+'''
+        if index == 1 and outfits:
+            fixture += "".join(f"\t\t{line}\n" for line in outfits.splitlines())
+    return fixture, step(f'inject "{name} Pilot"') + key("l") * 2
+
+
+def launch():
+    return (step("label salida") + key("d") + key("Return")
+            + step("apply", '"balance despegue" += 1')
+            + step("branch salida", '"balance despegue" < 12', 'has "flagship landed"')
+            + condition('not "flagship landed"'))
+
+
+def tabulate(repo):
+    with (repo / "docs/outfits_expansion/catalogo.csv").open(encoding="utf-8", newline="") as handle:
+        catalog = list(csv.DictReader(handle))
+    with (repo / "docs/outfits_expansion/balance.csv").open(encoding="utf-8", newline="") as handle:
+        builds = {line["outfit"]: line for line in csv.DictReader(handle)}
+    return [(record, builds[record["id"]]) for record in catalog]
+
+
+def price(repo, outfit):
+    for data in sorted((repo / "data").glob("*.txt")):
+        found = False
+        for line in data.read_text(encoding="utf-8").splitlines():
+            if line and not line[0].isspace():
+                found = shlex.split(line, comments=True) == ["outfit", outfit]
+            elif found and line.startswith("\t") and not line.startswith("\t\t"):
+                tokens = shlex.split(line.strip(), comments=True)
+                if len(tokens) == 2 and tokens[0] == "cost":
+                    return int(tokens[1])
+    raise ValueError(f"No se encontró el precio de {outfit}")
+
+
+def refit_outfits(repo, model, removed):
+    """Copia los outfits de fábrica salvo la pieza que se sustituye."""
+    from collections import Counter
+
+    owned = Counter()
+    sequence = []
+    for data in sorted((repo / "data").glob("*.txt")):
+        entries = []
+        for line in data.read_text(encoding="utf-8").splitlines():
+            if line and not line[0].isspace():
+                header, *rest = shlex.split(line, comments=True) or ("",)
+                if header == "ship" and rest and rest[0] == model and len(rest) == 1:
+                    entries.append([])
+                elif entries:
+                    sequence.extend(entries)
+                    entries = []
+            elif entries:
+                entries[-1].append(line)
+        sequence.extend(entries)
+    for block in sequence:
+        inside = False
+        for line in block:
+            if not line.strip():
+                continue
+            if not line.startswith("\t\t"):
+                inside = shlex.split(line.strip(), comments=True) == ["outfits"]
+            elif inside:
+                name, *quantity = shlex.split(line.strip(), comments=True)
+                owned[name] += int(quantity[0]) if quantity else 1
+    assert owned[removed] > 0, (model, removed)
+    owned[removed] -= 1
+    return ("\toutfits\n"
+            + "".join(f'\t\t"{item}" {count}\n' for item, count in owned.items() if count > 0))
+
+
+def outfit_metric(record):
+    if record["id"].split()[-1] in METRICS:
+        return METRICS[record["id"].split()[-1]]
+    name, value = record["atributos"].split(" | ", 1)[0].rsplit(" ", 1)
+    return name, int(Decimal(value) * 1000)
+
+
+def purchase_fixture(repo, case, record, build, *, model=None, removed=None, escorts=(), extra=""):
+    item, license_name = record["id"], record["licencia"]
+    model = model or build["casco"]
+    removed = build["retirado"] if removed is None else removed
+    refit = refit_outfits(repo, model, removed) if removed else ""
+    start, entry = pilot(case, model, refit, escorts)
+    attr, delta = outfit_metric(record)
+    attr_cond = attribute(attr)
+    buy = (condition(amount(item, 0), f'has "flagship model: {model}"')
+           + assign("balance antes", attr_cond) + assign("balance saldo inicial", "credits")
+           + key("o") + select_item(item, record["nombre"]))
+    if license_name:
+        buy += (condition(f'not "license: {license_name}"') + key("b")
+                + condition(amount(item, 0), 'credits == "balance saldo inicial"')
+                + key("Return") + step("apply", f'set "license: {license_name}"'))
+    buy += key("b") + condition(amount(item, 1), f'{attr_cond} == "balance antes" + {delta}',
+                                f'credits == "balance saldo inicial" - {record["precio"]}')
+    buy += assign("balance despues", attr_cond) + assign("balance saldo compra", "credits")
+    buy += step('debug "Compra confirmada"')
+    if extra:
+        end = extra
+    else:
+        end = (key("s") + condition(amount(item, 0), f'{attr_cond} == "balance antes"',
+                                    'credits > "balance saldo compra"')
+               + assign("balance saldo venta", "credits") + step('debug "Venta confirmada"') + key("Escape") + launch())
+    return HARNESS.format(outfit=item) + start + scenario(case, entry + buy + end)
+
+
+def native(args, case, fixture, *, config=None, filename=None, timeout=None):
+    config = config or args.out / case
+    plugin = config / "plugins/zz-OutfitAudit/data"
+    plugin.mkdir(parents=True, exist_ok=True)
+    repo_link = config / "plugins/Battlestar-Cyrannus"
+    if not repo_link.is_symlink():
+        repo_link.symlink_to(args.repo, target_is_directory=True)
+    (plugin / f"{filename or case}.txt").write_text(fixture, encoding="utf-8")
+    shutil.copyfile(args.source / "tests/integration/config/preferences.txt", config / "preferences.txt")
+    log = config / f"{case}.log"
+    env = {**os.environ, "SDL_VIDEODRIVER": "offscreen", "ALSOFT_DRIVERS": "null",
+           "LIBGL_ALWAYS_SOFTWARE": "1", "XDG_CACHE_HOME": str(config / "cache")}
+    command = [str(args.engine), "-r", str(args.resources), "-c", str(config), "--rng-seed", str(args.seed),
+               "--tq-threads", "2", "--test", f"Audit {case}"]
+    # Las zonas seleccionables de la tienda se construyen al dibujar el panel.
+    if '\n\t\t\tkey o\n' in fixture:
+        command.append("--debug")
+    try:
+        with log.open("w", encoding="utf-8") as stream:
+            outcome = subprocess.run(command, env=env, stdout=stream, stderr=subprocess.STDOUT,
+                                     timeout=timeout or args.timeout, check=False)
+    except subprocess.TimeoutExpired:
+        return "BLOCKED", log
+    output = log.read_text(encoding="utf-8", errors="replace")
+    if outcome.returncode or f"AUDIT_OK_{case}" not in output.splitlines():
+        return "FAIL", log
+    return "PASS", log
+
+
+def catalog_case(args, index, record, build):
+    case = f"tienda-{index:02d}"
+    status, log = native(args, case, purchase_fixture(args.repo, case, record, build))
+    print(f"{status} {case} {record['id']}", flush=True)
+    return case, record["id"], build["casco"], status, str(log.relative_to(args.out))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ("repo", "engine", "resources", "source", "out"):
+        default = REPO if name == "repo" else None
+        parser.add_argument(f"--{name}", type=lambda p: Path(p).absolute(), required=default is None, default=default)
+    parser.add_argument("--seed", type=int, default=SEED)
+    parser.add_argument("--workers", type=int, default=2)
+    parser.add_argument("--timeout", type=float, default=95)
+    parser.add_argument("--historical", type=lambda p: Path(p).absolute(), help="Checkout preexpansión para guardados antiguos")
+    parser.add_argument("--case", action="append", metavar="ID")
+    args = parser.parse_args()
+    sha = subprocess.check_output(["git", "-C", args.source, "rev-parse", "HEAD"], text=True).strip()
+    if sha != MOTOR_SHA:
+        parser.error(f"Se requiere el SHA oficial de Endless Sky {APP_VERSION}, se obtuvo {sha}")
+    args.out.mkdir(parents=True, exist_ok=True)
+    from flujos import argos, ftl, incompatible, legacy_carrier
+
+    entries = tabulate(args.repo)
+    jobs = {f"tienda-{index:02d}": (catalog_case, index, *row) for index, row in enumerate(entries, 1)}
+    records = {record["id"]: (record, build) for record, build in entries}
+    for side, model in (("colonial", "Colonial Glaive"), ("cylon", "Cylon Spectre")):
+        jobs[f"argos-{side}"] = (argos, side, *records[ARGOS])
+        jobs[f"argos-sin-toma-{side}"] = (incompatible, model, side, records[ARGOS][0])
+        if args.historical:
+            jobs[f"argos-antiguo-{side}"] = (legacy_carrier, side, records[ARGOS][0])
+    for config in ("fabrica", "auxiliar", "ascua"):
+        jobs[f"ftl-{config}"] = (ftl, config, *records[ASCUA])
+    requested = args.case or jobs
+    if missing := set(requested) - set(jobs):
+        parser.error(f"Casos desconocidos o que requieren --historical: {', '.join(sorted(missing))}")
+    with ThreadPoolExecutor(max_workers=args.workers) as pool:
+        pending = [pool.submit(fn, args, *values) for fn, *values in (jobs[case] for case in requested)]
+        results = []
+        for job in pending:
+            result = job.result()
+            results.extend(result if isinstance(result, list) else [result])
+    with (args.out / "integradas.csv").open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(("caso", "outfit_id", "casco", "estado", "log"))
+        writer.writerows(results)
+    return 0 if all(record[3] == "PASS" for record in results) else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
