@@ -25,16 +25,17 @@ class Scenario:
     model: str
     gift_id: str
     names: tuple = ()
+    deck: tuple = ()
 
 
 def depart(label="departure"):
     return key("d") + step(f"label {label}") + step(f"branch {label}", 'has "flagship landed"')
 
 
-def scenario(case, side, prerequisites, exercise, model, gift_id, names=(), *, source=None, ship="Bounder"):
+def scenario(case, side, prerequisites, exercise, model, gift_id, names=(), *, source=None, ship="Bounder", deck=()):
     system, planet = source or HQS[side]
     data = frontier.pilot(case, system, planet, prerequisites, exercise, ship=ship)
-    return Scenario(data, model, gift_id, names)
+    return Scenario(data, model, gift_id, names, deck)
 
 
 def choice_at(position):
@@ -53,14 +54,43 @@ def cases():
         standing = f'"reputation: BSG {side}" = 40'
         capital = "Colonial Battlestar" if side == "Colonial" else "Cylon Basestar"
         title = "Resolute" if side == "Colonial" else "Continuum"
+        fighter = "Viper Mk II" if side == "Colonial" else "Cylon Raider (Hangar)"
+        capital_setup = [standing, f'"{marks}" = 127', f'set "BSG {side} Front 3: done"',
+                         f'set "bsg {low} military promotion 4"']
         entries[f"{low}_promotion"] = scenario(
-            f"{low}_promotion", side,
-            [standing, f'"{marks}" = 127', f'set "BSG {side} Front 3: done"',
-             f'set "bsg {low} military promotion 4"'],
-            check(f'has "bsg {low} military promotion 5"', f'has "license: BSG {side} Capital Command"')
-            + assert_owned(capital) + key("Return") + depart() + assert_owned(capital),
+            f"{low}_promotion", side, capital_setup,
+            choice_at(0) + check(f'has "bsg {low} military promotion 5"', f'has "license: BSG {side} Capital Command"')
+            + assert_owned(capital) + assert_owned(fighter, 2) + depart()
+            + assert_owned(capital) + assert_owned(fighter, 2),
             capital, f"bsg13 {low} capital hull", (title,),
+            deck=tuple((fighter, f"{title} Cubierta {i}") for i in (1, 2)),
         )
+        entries[f"{low}_capital_defer"] = scenario(
+            f"{low}_capital_defer", side, capital_setup,
+            step("apply", '"commission balance" = credits') + key("Down") + key("Return")
+            + check(f'not "bsg {low} military promotion 5"', f'not "license: BSG {side} Capital Command"')
+            + check('credits == "commission balance"')
+            + assert_owned(capital, 0) + assert_owned(fighter, 0),
+            capital, "",
+        )
+        veteran = "Colonial Viper Mk VII" if side == "Colonial" else "Cylon War Raider"
+        escort, escort_name, line, line_name = (("Colonial Scythe", "Guardia de Picon", "Colonial Aesir", "Meridiano de Acero")
+                                                 if side == "Colonial" else
+                                                 ("Cylon Banshee", "Nodo Silente", "Cylon Fenrir", "Aqueronte"))
+        for tier, model, name, previous, flags, certification, gift in (
+            ("escort", escort, escort_name, veteran,
+             [f'set "BSG33 {side} Veteran 8: done"', f'set "bsg {low} escort rescue credited"'],
+             f"bsg32 {low} escort certified", f"bsg32 {low} permanent Escort"),
+            ("line", line, line_name, escort, [f'set "BSG {side} Development 07: done"'],
+             f"bsg14 {low} line assigned", f"bsg14 {low} line hull"),
+        ):
+            case = f"{low}_commission_{tier}"
+            entries[case] = scenario(
+                case, side, [standing, *flags],
+                choice_at(0) + check(f'has "{certification}"') + assert_owned(model)
+                + depart() + assert_owned(model),
+                model, gift, (name,), ship=previous,
+            )
         models = (("Colonial Viper (Advanced)", "Colonial Raptor (Advanced, Artillery)")
                   if side == "Colonial" else ("Cylon Raider (Advanced)", "Cylon Heavy Raider (Advanced, Artillery)"))
         given_names = ("Vigia-03", "Baluarte-04") if side == "Colonial" else ("Matriz-03", "Reticula-04")
@@ -113,7 +143,7 @@ def verify_save(config, case, info, original):
         raise ValueError(f"se esperaba un piloto guardado, se encontraron {saves}")
     text = saves[0].read_text(encoding="utf-8")
     player_ships = re.findall(r"^ship [^\n]+(?:\n\t[^\n]*)*", text, re.M)
-    if len(player_ships) != (2 if info.gift_id else 1):
+    if len(player_ships) != (2 if info.gift_id else 1) + len(info.deck):
         raise ValueError(f"{case}: flota inesperada: {player_ships}")
     if not info.gift_id:
         return
@@ -131,6 +161,9 @@ def verify_save(config, case, info, original):
     actual_name, = attrs["name"]
     if not original or case.endswith("_promotion"):
         assert actual_name in info.names, (actual_name, info.names)
+    for model, name in info.deck:
+        assert any(shlex.split(ship.splitlines()[0])[1] == model and f'\n\tname "{name}"\n' in ship
+                   for ship in player_ships), (case, model, name)
     print(f"{case}: {info.model}, {actual_name}, UUID registrado", flush=True)
 
 
@@ -198,7 +231,7 @@ def main():
     cli.add_argument("--workers", type=int, default=2)
     args = cli.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
-    selected = args.case or [case for case in scenarios if case.endswith(("_promotion", "_light_1", "_light_2", "_defer"))]
+    selected = args.case or list(cases())
     for case in selected:
         if case in seed_cases:
             scenarios[case] = return_seed(case, seed_cases[case], args.repo)
