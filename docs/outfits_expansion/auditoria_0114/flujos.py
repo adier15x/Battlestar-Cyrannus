@@ -269,3 +269,66 @@ def transfer(args, record, build):
         status, log = native(args, resumed, scenario(resumed, seq), config=config)
         result.append(report(args, resumed, ARGOS, recipient, status, log))
     return result
+
+
+def deck_cycles(args, side, record, build):
+    """Ordena ciclos de cubierta en el motor oficial con daño ambiental acotado."""
+    case = f"argos-ciclos-{side}"
+    model, replaced, fighter, bays = CARRIERS[side]
+    config = args.out / case
+    fighters = f'"ship model (all): {fighter}" == 2'
+    free_bays = '"flagship bays free: Fighter"'
+    monitor = f'''
+hazard "Balance Deck Exercise"
+	period 1
+	duration 2
+	strength 1
+	"constant strength"
+	"system-wide"
+	weapon
+		piercing 1
+		"hull damage" .12
+
+system "{SYSTEM}"
+	hazard "Balance Deck Exercise" 1
+		to spawn
+			has "balance daño cubierta"
+'''
+
+    def wait_for(label, command, requirement):
+        return (step("input", f"command {command}") + step(f"label {label}")
+                + step("apply", f'"balance reloj {label}" += 1')
+                + step(f"branch {label}", f'"balance reloj {label}" < 1800', *requirement[0])
+                + condition(*requirement[1]))
+
+    def run_cycles(amount_cycles):
+        exercise = condition(f'{free_bays} == {bays - 2}', fighters)
+        for number in range(1, amount_cycles + 1):
+            exercise += wait_for(f"lanzar{number}", "deploy",
+                                 ([f'{free_bays} < {bays}'], [f'{free_bays} == {bays}', fighters]))
+            exercise += (step("apply", 'set "balance daño cubierta"')
+                         + step(f"label dano{number}") + step("apply", f'"balance reloj dano{number}" += 1')
+                         + step(f"branch dano{number}", f'"balance reloj dano{number}" < 32')
+                         + step("apply", 'clear "balance daño cubierta"'))
+            exercise += wait_for(f"recoger{number}", "deploy",
+                                 ([f'{free_bays} > {bays-2}'], [f'{free_bays} == {bays-2}', fighters]))
+            exercise += step(f'debug "Ciclo de cubierta {number} verificado"')
+        return exercise
+
+    bought = f"{case}-preparacion"
+    fixture = purchase_fixture(args.repo, bought, record, build, model=model, removed=replaced,
+                               escorts=(fighter, fighter), extra=key("Escape") + launch())
+    status, log = native(args, bought, fixture + monitor, config=config)
+    results = [report(args, bought, ARGOS, model, status, log)]
+    if status != "PASS":
+        return results
+    load = key("l") * 2 + condition(amount(ARGOS, 1), f'"flagship bays: Fighter" == {bays}') + launch()
+    landing = (step("navigate", f'"travel destination" "{PORT}"')
+               + wait_for("aterrizaje", "land", (['not "flagship landed"'], ['has "flagship landed"', fighters])))
+    status, log = native(args, case, scenario(case, load + run_cycles(3) + landing), config=config)
+    results.append(report(args, case, ARGOS, model, status, log))
+    if status == "PASS":
+        resumed = case + "-reinicio"
+        status, log = native(args, resumed, scenario(resumed, load + run_cycles(1)), config=config)
+        results.append(report(args, resumed, ARGOS, model, status, log))
+    return results

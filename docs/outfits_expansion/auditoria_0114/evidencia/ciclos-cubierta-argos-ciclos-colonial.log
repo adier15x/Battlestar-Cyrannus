@@ -1,0 +1,19 @@
+2026-12-17 11:39:21 | E | Test failed: asserted false
+- "Audit argos-ciclos-colonial", step: 25 (assert)
+Condition: "balance despegue" = 1
+Condition: "balance reloj aterrizaje" = 0
+Condition: "balance reloj dano1" = 90
+Condition: "balance reloj dano2" = 0
+Condition: "balance reloj dano3" = 0
+Condition: "balance reloj lanzar1" = 3
+Condition: "balance reloj lanzar2" = 0
+Condition: "balance reloj lanzar3" = 0
+Condition: "balance reloj recoger1" = 1800
+Condition: "balance reloj recoger2" = 0
+Condition: "balance reloj recoger3" = 0
+Condition: "flagship bays free: Fighter" = 16
+Condition: "flagship bays: Fighter" = 16
+Condition: "flagship landed" = 0
+Condition: "outfit (flagship installed): BSG Colonial Bancada de servicio de cubierta Argos" = 1
+Condition: "ship model (all): Viper Mk II" = 0
+2026-12-17 11:39:21 | E | Test failed: asserted false

@@ -342,13 +342,14 @@ def main():
     args = parser.parse_args()
     verify_motor(args, parser)
     args.out.mkdir(parents=True, exist_ok=True)
-    from flujos import argos, capture, ftl, incompatible, legacy_carrier, transfer
+    from flujos import argos, capture, deck_cycles, ftl, incompatible, legacy_carrier, transfer
 
     entries = tabulate(args.repo)
     jobs = {f"tienda-{index:02d}": (catalog_case, index, *row) for index, row in enumerate(entries, 1)}
     records = {record["id"]: (record, build) for record, build in entries}
     for side, model in (("colonial", "Colonial Glaive"), ("cylon", "Cylon Spectre")):
         jobs[f"argos-{side}"] = (argos, side, *records[ARGOS])
+        jobs[f"argos-ciclos-{side}"] = (deck_cycles, side, *records[ARGOS])
         jobs[f"argos-sin-toma-{side}"] = (incompatible, model, side, records[ARGOS][0])
         if args.historical:
             jobs[f"argos-antiguo-{side}"] = (legacy_carrier, side, records[ARGOS][0])
@@ -363,7 +364,21 @@ def main():
     for index, (record, build) in enumerate(entries, 1):
         if record["faccion"] == "Industrial" and build["maximo"].isdigit() and int(build["maximo"]) > 1:
             jobs[f"industrial-{index:02d}"] = (industrial_case, index, record, build)
-    requested = args.case or [name for name in jobs if not name.startswith("lote-")]
+    groups = {
+        "AR-01": ("argos-colonial", "argos-cylon"),
+        "AR-02": ("argos-sin-toma-colonial", "argos-sin-toma-cylon"),
+        "AR-03": ("argos-colonial", "argos-cylon"),
+        "AR-04": ("argos-colonial", "argos-cylon"),
+        "AR-05": ("argos-traspaso",),
+        "AR-06": ("argos-captura",),
+        "AR-11": ("argos-ciclos-colonial", "argos-ciclos-cylon"),
+        "AS-04": ("ftl-fabrica", "ftl-auxiliar", "ftl-ascua", "ftl-ascua-comprado"),
+        "RG-03": ("argos-antiguo-colonial", "argos-antiguo-cylon"),
+        "RG-04": tuple(name for name in jobs if name.startswith("lote-")),
+        "RG-05": tuple(name for name in jobs if name.startswith("industrial-")),
+    }
+    selected = args.case or [name for name in jobs if not name.startswith("tienda-")]
+    requested = dict.fromkeys(name for case in selected for name in groups.get(case, (case,)))
     if missing := set(requested) - set(jobs):
         parser.error(f"Casos desconocidos o que requieren --historical: {', '.join(sorted(missing))}")
     with ThreadPoolExecutor(max_workers=args.workers) as pool:

@@ -1,0 +1,19 @@
+Motor y compilación oficial
+
+Endless Sky ver. 406661ebc4920816d02ac66e7e89e18554cfe0c80.11.4.0
+License GPLv3+: GNU GPL version 3 or later: <https://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+
+Compiled against SDL v2.32.10
+Using SDL v2.32.10
+
+
+Memoria del cgroup (bytes y eventos acumulados por el entorno)
+17179869184
+low 0
+high 0
+max 116676
+oom 547
+oom_kill 12
+oom_group_kill 0

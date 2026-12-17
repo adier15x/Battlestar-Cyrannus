@@ -1,0 +1,61 @@
+revision,caso,outfit_id,casco,puerto,atributo,fabrica,instalado,creditos_pagados,creditos_recuperados
+main,tienda-01,BSG Colonial Blindaje compuesto Cerbero,Colonial Glaive,Picon Orbital Yards,hull,8500.0,8660.0,156000,156000
+main,tienda-02,BSG Cylon Tejido estructural Silex,Cylon Spectre,Bastion Service Array,hull,8500.0,8585.0,147000,147000
+main,tienda-03,BSG Cylon Malla de contencion Itaca,Cylon Spectre,Bastion Service Array,ion protection,0.0,0.58,98000,98000
+main,tienda-04,BSG Colonial Mamparos redundantes Atlas,Colonial Glaive,Picon Orbital Yards,hull threshold,0.0,-24.0,116000,116000
+main,tienda-05,BSG Colonial Arranque de contingencia Fenix,Colonial Vanir,Picon Orbital Yards,delayed hull repair rate,0.0,0.56,228000,228000
+main,tienda-06,BSG Cylon Radiador hibrido Trama,Cylon Spectre,Bastion Service Array,cooling,29.0,31.1,104000,104000
+main,tienda-07,BSG Colonial Banco de condensadores Atlas,Colonial Halberd,Picon Orbital Yards,energy capacity,18000.0,19250.0,139000,139000
+main,tienda-08,BSG Cylon Bus superconductor Nexo,Cylon Spectre,Bastion Service Array,hull energy multiplier,0.0,-0.18,161000,161000
+main,tienda-09,BSG Colonial Compensador de inercia Boreas,Colonial Glaive (Advanced),Picon Orbital Yards,inertia reduction,0.0,0.14,124000,124000
+main,tienda-10,BSG Cylon Asistente de puente Centurion,Cylon Heavy Raider,Bastion Service Array,required crew,2.0,1.0,148000,148000
+main,tienda-11,BSG Industrial Bodega de doble fondo Darsena,Accord Engineering Tender,Forgewater Anchorage,scan concealment,0.0,4.0,68000,68000
+main,tienda-12,BSG Cylon Blindaje de buses Malla Fria,Cylon Spectre,Bastion Service Array,energy protection,0.0,0.35,131000,131000
+main,tienda-13,BSG Cylon Membranas de estanqueidad Sutura,Cylon Spectre,Bastion Service Array,leak protection,0.0,0.5,126000,126000
+main,tienda-14,BSG Colonial Supresor termico Brasa,Colonial Glaive,Picon Orbital Yards,burn protection,0.0,0.52,113000,113000
+main,tienda-15,BSG Cylon Modulador de fase Umbral,Cylon Hel,Bastion Service Array,shield protection,0.0,0.18,169000,169000
+main,tienda-16,BSG Industrial Deposito intermodal de tylium,Accord Engineering Tender,Forgewater Anchorage,fuel capacity,1200.0,1355.0,37000,37000
+main,tienda-17,BSG Colonial Equipo de seguridad de la Infanteria Colonial,Colonial Valkyrie,Picon Orbital Yards,capture attack,0.0,0.36,11800,11800
+main,tienda-18,BSG Cylon Equipo de brecha Centurion,Cylon Ananke Command Battleship,Bastion Service Array,capture attack,0.0,1.02,13400,13400
+main,tienda-19,BSG Colonial Convertidor auxiliar Ascua,Colonial Rhino,Picon Orbital Yards,fuel consumption,0.0,0.12,104000,104000
+main,tienda-20,BSG Industrial Torreta tractora de estiba Remos,Accord Engineering Tender,Forgewater Anchorage,turret mounts,1.0,0.0,105000,105000
+main,tienda-21,BSG Industrial Acumulador termico de sales Caldera,Accord Engineering Tender,Forgewater Anchorage,heat capacity,0.0,28.0,49000,49000
+main,tienda-22,BSG Colonial Bancada de servicio de cubierta Argos,Colonial Battlestar,Picon Orbital Yards,bsg hangar service capacity,1.0,0.0,315000,315000
+main,tienda-23,BSG Industrial Espectrometro de manifiestos Aduana,Accord Engineering Tender,Forgewater Anchorage,cargo scan power,0.0,5.0,78000,78000
+main,tienda-24,BSG Cylon Interferidor optico Caligo,Cylon Spectre,Bastion Service Array,optical jamming,0.0,0.55,139000,139000
+main,tienda-25,BSG Colonial Amortiguador de impacto Yunque,Colonial Glaive,Picon Orbital Yards,force protection,0.0,0.65,111000,111000
+main,tienda-26,BSG Cylon Aislador termico Crisalida,Cylon Spectre,Bastion Service Array,heat capacity,0.0,12.0,133000,133000
+main,tienda-27,BSG Industrial Panel de transito Heliostato,Accord Engineering Tender,Forgewater Anchorage,solar collection,0.0,2.25,87000,87000
+main,tienda-28,BSG Colonial Carenado de crucero Nereo,Colonial Raptor,Picon Orbital Yards,drag reduction,0.0,0.16,118000,118000
+main,tienda-29,BSG Industrial Modulo de literas Evacuacion,Accord Engineering Tender,Forgewater Anchorage,bunks,28.0,40.0,65000,65000
+main,tienda-30,BSG Cylon Desviador de alimentacion Vesta,Cylon Spectre,Bastion Service Array,fuel protection,0.0,0.55,119000,119000
+candidata,tienda-01,BSG Colonial Blindaje compuesto Cerbero,Colonial Glaive,Picon Orbital Yards,hull,8500.0,8660.0,156000,156000
+candidata,tienda-02,BSG Cylon Tejido estructural Silex,Cylon Spectre,Bastion Service Array,hull,8500.0,8585.0,147000,147000
+candidata,tienda-03,BSG Cylon Malla de contencion Itaca,Cylon Spectre,Bastion Service Array,ion protection,0.0,0.58,98000,98000
+candidata,tienda-04,BSG Colonial Mamparos redundantes Atlas,Colonial Glaive,Picon Orbital Yards,hull threshold,0.0,-24.0,116000,116000
+candidata,tienda-05,BSG Colonial Arranque de contingencia Fenix,Colonial Vanir,Picon Orbital Yards,delayed hull repair rate,0.0,0.56,228000,228000
+candidata,tienda-06,BSG Cylon Radiador hibrido Trama,Cylon Spectre,Bastion Service Array,cooling,29.0,31.1,104000,104000
+candidata,tienda-07,BSG Colonial Banco de condensadores Atlas,Colonial Halberd,Picon Orbital Yards,energy capacity,18000.0,19250.0,139000,139000
+candidata,tienda-08,BSG Cylon Bus superconductor Nexo,Cylon Spectre,Bastion Service Array,hull energy multiplier,0.0,-0.18,161000,161000
+candidata,tienda-09,BSG Colonial Compensador de inercia Boreas,Colonial Glaive (Advanced),Picon Orbital Yards,inertia reduction,0.0,0.14,124000,124000
+candidata,tienda-10,BSG Cylon Asistente de puente Centurion,Cylon Heavy Raider,Bastion Service Array,required crew,2.0,1.0,148000,148000
+candidata,tienda-11,BSG Industrial Bodega de doble fondo Darsena,Accord Engineering Tender,Forgewater Anchorage,scan concealment,0.0,4.0,68000,68000
+candidata,tienda-12,BSG Cylon Blindaje de buses Malla Fria,Cylon Spectre,Bastion Service Array,energy protection,0.0,0.35,131000,131000
+candidata,tienda-13,BSG Cylon Membranas de estanqueidad Sutura,Cylon Spectre,Bastion Service Array,leak protection,0.0,0.5,126000,126000
+candidata,tienda-14,BSG Colonial Supresor termico Brasa,Colonial Glaive,Picon Orbital Yards,burn protection,0.0,0.52,113000,113000
+candidata,tienda-15,BSG Cylon Modulador de fase Umbral,Cylon Hel,Bastion Service Array,shield protection,0.0,0.18,169000,169000
+candidata,tienda-16,BSG Industrial Deposito intermodal de tylium,Accord Engineering Tender,Forgewater Anchorage,fuel capacity,1200.0,1355.0,37000,37000
+candidata,tienda-17,BSG Colonial Equipo de seguridad de la Infanteria Colonial,Colonial Valkyrie,Picon Orbital Yards,capture attack,0.0,0.36,11800,11800
+candidata,tienda-18,BSG Cylon Equipo de brecha Centurion,Cylon Ananke Command Battleship,Bastion Service Array,capture attack,0.0,1.02,13400,13400
+candidata,tienda-19,BSG Colonial Convertidor auxiliar Ascua,Colonial Rhino,Picon Orbital Yards,fuel consumption,0.0,0.12,104000,104000
+candidata,tienda-20,BSG Industrial Torreta tractora de estiba Remos,Accord Engineering Tender,Forgewater Anchorage,turret mounts,1.0,0.0,105000,105000
+candidata,tienda-21,BSG Industrial Acumulador termico de sales Caldera,Accord Engineering Tender,Forgewater Anchorage,heat capacity,0.0,28.0,49000,49000
+candidata,tienda-22,BSG Colonial Bancada de servicio de cubierta Argos,Colonial Battlestar,Picon Orbital Yards,bsg hangar service capacity,1.0,0.0,315000,315000
+candidata,tienda-23,BSG Industrial Espectrometro de manifiestos Aduana,Accord Engineering Tender,Forgewater Anchorage,cargo scan power,0.0,5.0,78000,78000
+candidata,tienda-24,BSG Cylon Interferidor optico Caligo,Cylon Spectre,Bastion Service Array,optical jamming,0.0,0.55,139000,139000
+candidata,tienda-25,BSG Colonial Amortiguador de impacto Yunque,Colonial Glaive,Picon Orbital Yards,force protection,0.0,0.65,111000,111000
+candidata,tienda-26,BSG Cylon Aislador termico Crisalida,Cylon Spectre,Bastion Service Array,heat capacity,0.0,12.0,133000,133000
+candidata,tienda-27,BSG Industrial Panel de transito Heliostato,Accord Engineering Tender,Forgewater Anchorage,solar collection,0.0,2.25,87000,87000
+candidata,tienda-28,BSG Colonial Carenado de crucero Nereo,Colonial Raptor,Picon Orbital Yards,drag reduction,0.0,0.16,118000,118000
+candidata,tienda-29,BSG Industrial Modulo de literas Evacuacion,Accord Engineering Tender,Forgewater Anchorage,bunks,28.0,40.0,65000,65000
+candidata,tienda-30,BSG Cylon Desviador de alimentacion Vesta,Cylon Spectre,Bastion Service Array,fuel protection,0.0,0.55,119000,119000

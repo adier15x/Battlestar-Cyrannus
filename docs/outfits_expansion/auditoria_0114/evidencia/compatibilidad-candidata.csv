@@ -1,0 +1,28 @@
+ensayo,configuracion,metrica,valor
+AR-10-Colonial Battlestar-fabrica,BSG Colonial Bancada de servicio de cubierta Argos,unidad_admisible,0
+AR-10-Colonial Battlestar-sin_reparador,BSG Colonial Bancada de servicio de cubierta Argos,unidad_admisible,1
+AR-10-Colonial Battlestar-con_Argos,BSG Colonial Bancada de servicio de cubierta Argos,unidad_admisible,0
+AR-10-Colonial Battlestar-con_Argos,BSG Colonial Control de Cubierta,unidad_admisible,0
+AR-10-Colonial Battlestar-con_Argos,BSG Cylon Mantenimiento Grav,unidad_admisible,0
+AR-10-Colonial Battlestar-con_Argos,BSG Colonial Arranque de contingencia Fenix,unidad_admisible,0
+AR-10-Colonial Battlestar-con_Argos,BSG Cylon Bus superconductor Nexo,unidad_admisible,1
+AR-10-Colonial Battlestar-con_Argos,BSG Colonial Convertidor auxiliar Ascua,unidad_admisible,1
+AR-10-Cylon Basestar-fabrica,BSG Colonial Bancada de servicio de cubierta Argos,unidad_admisible,0
+AR-10-Cylon Basestar-sin_reparador,BSG Colonial Bancada de servicio de cubierta Argos,unidad_admisible,1
+AR-10-Cylon Basestar-con_Argos,BSG Colonial Bancada de servicio de cubierta Argos,unidad_admisible,0
+AR-10-Cylon Basestar-con_Argos,BSG Colonial Control de Cubierta,unidad_admisible,0
+AR-10-Cylon Basestar-con_Argos,BSG Cylon Mantenimiento Grav,unidad_admisible,0
+AR-10-Cylon Basestar-con_Argos,BSG Colonial Arranque de contingencia Fenix,unidad_admisible,0
+AR-10-Cylon Basestar-con_Argos,BSG Cylon Bus superconductor Nexo,unidad_admisible,1
+AR-10-Cylon Basestar-con_Argos,BSG Colonial Convertidor auxiliar Ascua,unidad_admisible,1
+AS-06-Rhino-con_auxiliar,BSG Colonial Convertidor auxiliar Ascua,unidad_admisible,0
+AS-06-Rhino-con_Ascua,BSG Colonial Auxiliary Power Module,unidad_admisible,0
+AS-06-Rhino-con_Ascua,BSG Cylon Bus superconductor Nexo,unidad_admisible,0
+AS-06-Rhino-con_Ascua,BSG Colonial Arranque de contingencia Fenix,unidad_admisible,0
+AS-06-Rhino-con_Ascua,BSG Colonial Banco de condensadores Atlas,unidad_admisible,0
+AS-06-Rhino-con_Ascua,BSG Cylon Radiador hibrido Trama,unidad_admisible,0
+AS-06-Rhino-con_Ascua,BSG Cylon Desviador de alimentacion Vesta,unidad_admisible,0
+AS-06-Rhino-con_Ascua,BSG Cylon Membranas de estanqueidad Sutura,unidad_admisible,0
+AS-06-Rhino-con_Ascua,BSG Industrial Deposito intermodal de tylium,unidad_admisible,1
+AS-06-Rhino-con_Ascua,BSG Industrial Acumulador termico de sales Caldera,unidad_admisible,1
+AS-06-Rhino-con_Ascua,BSG Industrial Panel de transito Heliostato,unidad_admisible,1

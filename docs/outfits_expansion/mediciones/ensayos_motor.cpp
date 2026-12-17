@@ -531,6 +531,52 @@ void deckScale()
     }
 }
 
+void deckPressure()
+{
+    const auto strike = pulse("\tpiercing 1\n\t\"hull damage\" 100\n");
+    const std::vector<std::vector<string>> ships = {
+        {"Colonial Battlestar", "Viper Mk II", deck},
+        {"Cylon Basestar", "Cylon Raider (Hangar)", "BSG Cylon Mantenimiento Grav"},
+    };
+    for(const auto &type : ships)
+        for(const string &fit : {string("fabrica"), string("sin_modulo"), string("Argos")})
+            for(const string &load : {string("continuo"), string("intermitente"), string("sin_reserva")})
+            {
+                auto ship = factory(type[0]);
+                auto craft = factory(type[1]);
+                auto deployed = factory(type[1]);
+                if(fit != "fabrica")
+                    equip(*ship, type[2], -1);
+                if(fit == "Argos")
+                    equip(*ship, argos);
+                hit(*ship, strike, 3.5);
+                hit(*craft, strike, .75);
+                hit(*deployed, strike, .75);
+                require(ship->Carry(craft), "Fighter needs a compatible bay");
+                const string group = "AR-08-" + type[0] + "-" + load;
+                for(int frame = 1; frame <= 900; ++frame)
+                {
+                    if(frame <= 360 && frame % (load == "continuo" ? 6 : 60) == 0)
+                        hit(*ship, strike, .2);
+                    if(frame <= 360 && load == "sin_reserva")
+                        ship->TransferEnergy(ship->EnergyLevel(), nullptr);
+                    step(*ship);
+                    step(*deployed);
+                    if(frame == 1 || frame == 120 || frame == 360 || frame == 600 || frame == 900)
+                    {
+                        const auto suffix = std::to_string(frame);
+                        metric(group, fit, "dano_portanaves_f" + suffix, ship->MaxHull() - ship->HullLevel());
+                        metric(group, fit, "dano_caza_acoplado_f" + suffix, craft->MaxHull() - craft->HullLevel());
+                        metric(group, fit, "dano_caza_desplegado_f" + suffix, deployed->MaxHull() - deployed->HullLevel());
+                        metric(group, fit, "energia_f" + suffix, ship->EnergyLevel());
+                        metric(group, fit, "calor_f" + suffix, ship->HeatLevel());
+                        metric(group, fit, "combustible_f" + suffix, ship->FuelLevel());
+                    }
+                }
+                require(craft->HullLevel() <= craft->MaxHull() + 1e-6, "Deck damage exceeded the craft hull bounds");
+            }
+}
+
 void energyDemand(bool historical)
 {
     // El pulso eléctrico es una carga controlada, no una salva ni una misión.
@@ -549,7 +595,7 @@ void energyDemand(bool historical)
             double unserved = 0.;
             double low = ship->EnergyLevel();
             const auto label = item.empty() ? "fabrica" : item;
-            for(int frame = 1; frame <= 1800; ++frame)
+            for(int frame = 1; frame <= 7200; ++frame)
             {
                 if(frame % 2 == 0)
                 {
@@ -558,7 +604,7 @@ void energyDemand(bool historical)
                 }
                 step(*ship);
                 low = std::min(low, ship->EnergyLevel());
-                if(frame % 60 == 0)
+                if((frame <= 1800 && frame % 60 == 0) || frame % 600 == 0)
                 {
                     const string group = "AS-03-" + model + "-" + std::to_string(frame);
                     metric(group, label, "energia", ship->EnergyLevel());
@@ -607,14 +653,51 @@ void converterThreshold()
             require(converter.second <= base.second + 1e-6, "Converter generated energy without consuming fuel");
     }
 }
+
+void compatibility()
+{
+    const string grav = "BSG Cylon Mantenimiento Grav";
+    const string fenix = "BSG Colonial Arranque de contingencia Fenix";
+    const string nexo = "BSG Cylon Bus superconductor Nexo";
+    const auto fit = [](const string &caseName, Ship &ship, const string &item) {
+        const int quantity = ship.Attributes().CanAdd(*outfit(item), 1);
+        metric(caseName, item, "unidad_admisible", quantity);
+        return quantity;
+    };
+    const std::vector<std::pair<string, string>> carriers = {{"Colonial Battlestar", deck}, {"Cylon Basestar", grav}};
+    for(const auto &[model, stock] : carriers)
+    {
+        auto ship = factory(model);
+        const string group = "AR-10-" + model;
+        require(!fit(group + "-fabrica", *ship, argos), "Stock repair should occupy the control channel");
+        equip(*ship, stock, -1);
+        require(fit(group + "-sin_reparador", *ship, argos), "Argos should fit a free service socket");
+        equip(*ship, argos);
+        for(const auto &item : {argos, deck, grav, fenix, nexo, ascua})
+            fit(group + "-con_Argos", *ship, item);
+    }
+    auto rhino = factory("Colonial Rhino");
+    equip(*rhino, aux);
+    require(!fit("AS-06-Rhino-con_auxiliar", *rhino, ascua), "Two power modules used the same channel");
+    equip(*rhino, aux, -1);
+    equip(*rhino, ascua);
+    const std::vector<string> alternatives = {aux, nexo, fenix, "BSG Colonial Banco de condensadores Atlas",
+        "BSG Cylon Radiador hibrido Trama", "BSG Cylon Desviador de alimentacion Vesta",
+        "BSG Cylon Membranas de estanqueidad Sutura", "BSG Industrial Deposito intermodal de tylium",
+        "BSG Industrial Acumulador termico de sales Caldera", "BSG Industrial Panel de transito Heliostato"};
+    for(const auto &item : alternatives)
+        fit("AS-06-Rhino-con_Ascua", *rhino, item);
+}
 } // namespace
 
 int main(int argc, char *argv[])
 {
     try
     {
-        const bool historical = argc > 1 && string(argv[argc - 1]) == "--historical";
-        if(historical)
+        const string mode = argc > 1 ? argv[argc - 1] : "";
+        const bool historical = mode == "--historical";
+        const bool fitting = mode == "--compatibilidad";
+        if(historical || fitting)
             argv[argc - 1] = nullptr;
         Files::Init(argv);
         Preferences::Load();
@@ -652,6 +735,11 @@ int main(int argc, char *argv[])
             run("demanda electrica AS-03 (preexpansion)", [] { energyDemand(true); });
             return failures ? 1 : 0;
         }
+        if(fitting)
+        {
+            run("combinaciones AR-10 y AS-06", compatibility);
+            return failures ? 1 : 0;
+        }
         run("estados", states);
         run("abordaje", boarding);
         run("escaneo", [&] { scan(player); });
@@ -660,6 +748,7 @@ int main(int argc, char *argv[])
         run("termica", heat);
         run("perfiles de campana", campaign);
         run("escala de cubierta AR-07", deckScale);
+        run("presion de cubierta AR-08 y AR-09", deckPressure);
         run("demanda electrica AS-03", [] { energyDemand(false); });
         run("umbral de combustible AS-02", converterThreshold);
         return failures ? 1 : 0;

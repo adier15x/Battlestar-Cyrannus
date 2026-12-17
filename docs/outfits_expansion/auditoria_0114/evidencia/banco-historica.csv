@@ -149,6 +149,51 @@ AS-03-Colonial Rhino-1800,fabrica,energia_minima,6.5
 AS-03-Colonial Rhino-1800,fabrica,energia_no_servida_acumulada,5206.5
 AS-03-Colonial Rhino-1800,fabrica,combustible,580.000074
 AS-03-Colonial Rhino-1800,fabrica,calor,3.5
+AS-03-Colonial Rhino-2400,fabrica,energia,6.5
+AS-03-Colonial Rhino-2400,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-2400,fabrica,energia_no_servida_acumulada,7306.5
+AS-03-Colonial Rhino-2400,fabrica,combustible,580.000065
+AS-03-Colonial Rhino-2400,fabrica,calor,3.5
+AS-03-Colonial Rhino-3000,fabrica,energia,6.5
+AS-03-Colonial Rhino-3000,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-3000,fabrica,energia_no_servida_acumulada,9406.5
+AS-03-Colonial Rhino-3000,fabrica,combustible,580.000061
+AS-03-Colonial Rhino-3000,fabrica,calor,3.5
+AS-03-Colonial Rhino-3600,fabrica,energia,6.5
+AS-03-Colonial Rhino-3600,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-3600,fabrica,energia_no_servida_acumulada,11506.5
+AS-03-Colonial Rhino-3600,fabrica,combustible,580.000058
+AS-03-Colonial Rhino-3600,fabrica,calor,3.5
+AS-03-Colonial Rhino-4200,fabrica,energia,6.5
+AS-03-Colonial Rhino-4200,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-4200,fabrica,energia_no_servida_acumulada,13606.5
+AS-03-Colonial Rhino-4200,fabrica,combustible,580.000056
+AS-03-Colonial Rhino-4200,fabrica,calor,3.5
+AS-03-Colonial Rhino-4800,fabrica,energia,6.5
+AS-03-Colonial Rhino-4800,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-4800,fabrica,energia_no_servida_acumulada,15706.5
+AS-03-Colonial Rhino-4800,fabrica,combustible,580.000054
+AS-03-Colonial Rhino-4800,fabrica,calor,3.5
+AS-03-Colonial Rhino-5400,fabrica,energia,6.5
+AS-03-Colonial Rhino-5400,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-5400,fabrica,energia_no_servida_acumulada,17806.5
+AS-03-Colonial Rhino-5400,fabrica,combustible,580.000053
+AS-03-Colonial Rhino-5400,fabrica,calor,3.5
+AS-03-Colonial Rhino-6000,fabrica,energia,6.5
+AS-03-Colonial Rhino-6000,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-6000,fabrica,energia_no_servida_acumulada,19906.5
+AS-03-Colonial Rhino-6000,fabrica,combustible,580.000052
+AS-03-Colonial Rhino-6000,fabrica,calor,3.5
+AS-03-Colonial Rhino-6600,fabrica,energia,6.5
+AS-03-Colonial Rhino-6600,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-6600,fabrica,energia_no_servida_acumulada,22006.5
+AS-03-Colonial Rhino-6600,fabrica,combustible,580.000052
+AS-03-Colonial Rhino-6600,fabrica,calor,3.5
+AS-03-Colonial Rhino-7200,fabrica,energia,6.5
+AS-03-Colonial Rhino-7200,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-7200,fabrica,energia_no_servida_acumulada,24106.5
+AS-03-Colonial Rhino-7200,fabrica,combustible,580.000051
+AS-03-Colonial Rhino-7200,fabrica,calor,3.5
 AS-03-Colonial Rhino-60,BSG Colonial Auxiliary Power Module,energia,947
 AS-03-Colonial Rhino-60,BSG Colonial Auxiliary Power Module,energia_minima,947
 AS-03-Colonial Rhino-60,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
@@ -299,6 +344,51 @@ AS-03-Colonial Rhino-1800,BSG Colonial Auxiliary Power Module,energia_minima,7.4
 AS-03-Colonial Rhino-1800,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,3497.45
 AS-03-Colonial Rhino-1800,BSG Colonial Auxiliary Power Module,combustible,580.000074
 AS-03-Colonial Rhino-1800,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-2400,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-2400,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-2400,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,5027.45
+AS-03-Colonial Rhino-2400,BSG Colonial Auxiliary Power Module,combustible,580.000065
+AS-03-Colonial Rhino-2400,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-3000,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-3000,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-3000,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,6557.45
+AS-03-Colonial Rhino-3000,BSG Colonial Auxiliary Power Module,combustible,580.000061
+AS-03-Colonial Rhino-3000,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-3600,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-3600,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-3600,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,8087.45
+AS-03-Colonial Rhino-3600,BSG Colonial Auxiliary Power Module,combustible,580.000058
+AS-03-Colonial Rhino-3600,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-4200,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-4200,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-4200,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,9617.45
+AS-03-Colonial Rhino-4200,BSG Colonial Auxiliary Power Module,combustible,580.000056
+AS-03-Colonial Rhino-4200,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-4800,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-4800,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-4800,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,11147.45
+AS-03-Colonial Rhino-4800,BSG Colonial Auxiliary Power Module,combustible,580.000054
+AS-03-Colonial Rhino-4800,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-5400,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-5400,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-5400,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,12677.45
+AS-03-Colonial Rhino-5400,BSG Colonial Auxiliary Power Module,combustible,580.000053
+AS-03-Colonial Rhino-5400,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-6000,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-6000,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-6000,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,14207.45
+AS-03-Colonial Rhino-6000,BSG Colonial Auxiliary Power Module,combustible,580.000052
+AS-03-Colonial Rhino-6000,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-6600,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-6600,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-6600,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,15737.45
+AS-03-Colonial Rhino-6600,BSG Colonial Auxiliary Power Module,combustible,580.000052
+AS-03-Colonial Rhino-6600,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-7200,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-7200,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-7200,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,17267.45
+AS-03-Colonial Rhino-7200,BSG Colonial Auxiliary Power Module,combustible,580.000051
+AS-03-Colonial Rhino-7200,BSG Colonial Auxiliary Power Module,calor,3.5
 AS-03-Colonial Halberd-60,fabrica,energia,18011.4
 AS-03-Colonial Halberd-60,fabrica,energia_minima,18000
 AS-03-Colonial Halberd-60,fabrica,energia_no_servida_acumulada,0
@@ -449,6 +539,51 @@ AS-03-Colonial Halberd-1800,fabrica,energia_minima,18000
 AS-03-Colonial Halberd-1800,fabrica,energia_no_servida_acumulada,0
 AS-03-Colonial Halberd-1800,fabrica,combustible,700.000097
 AS-03-Colonial Halberd-1800,fabrica,calor,6.1
+AS-03-Colonial Halberd-2400,fabrica,energia,18011.4
+AS-03-Colonial Halberd-2400,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-2400,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-2400,fabrica,combustible,700.000082
+AS-03-Colonial Halberd-2400,fabrica,calor,6.1
+AS-03-Colonial Halberd-3000,fabrica,energia,18011.4
+AS-03-Colonial Halberd-3000,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-3000,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-3000,fabrica,combustible,700.000073
+AS-03-Colonial Halberd-3000,fabrica,calor,6.1
+AS-03-Colonial Halberd-3600,fabrica,energia,18011.4
+AS-03-Colonial Halberd-3600,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-3600,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-3600,fabrica,combustible,700.000068
+AS-03-Colonial Halberd-3600,fabrica,calor,6.1
+AS-03-Colonial Halberd-4200,fabrica,energia,18011.4
+AS-03-Colonial Halberd-4200,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-4200,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-4200,fabrica,combustible,700.000064
+AS-03-Colonial Halberd-4200,fabrica,calor,6.1
+AS-03-Colonial Halberd-4800,fabrica,energia,18011.4
+AS-03-Colonial Halberd-4800,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-4800,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-4800,fabrica,combustible,700.000062
+AS-03-Colonial Halberd-4800,fabrica,calor,6.1
+AS-03-Colonial Halberd-5400,fabrica,energia,18011.4
+AS-03-Colonial Halberd-5400,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-5400,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-5400,fabrica,combustible,700.00006
+AS-03-Colonial Halberd-5400,fabrica,calor,6.1
+AS-03-Colonial Halberd-6000,fabrica,energia,18011.4
+AS-03-Colonial Halberd-6000,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-6000,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-6000,fabrica,combustible,700.000058
+AS-03-Colonial Halberd-6000,fabrica,calor,6.1
+AS-03-Colonial Halberd-6600,fabrica,energia,18011.4
+AS-03-Colonial Halberd-6600,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-6600,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-6600,fabrica,combustible,700.000057
+AS-03-Colonial Halberd-6600,fabrica,calor,6.1
+AS-03-Colonial Halberd-7200,fabrica,energia,18011.4
+AS-03-Colonial Halberd-7200,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-7200,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-7200,fabrica,combustible,700.000056
+AS-03-Colonial Halberd-7200,fabrica,calor,6.1
 AS-03-Colonial Halberd-60,BSG Colonial Auxiliary Power Module,energia,18013.3
 AS-03-Colonial Halberd-60,BSG Colonial Auxiliary Power Module,energia_minima,18000
 AS-03-Colonial Halberd-60,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
@@ -599,3 +734,48 @@ AS-03-Colonial Halberd-1800,BSG Colonial Auxiliary Power Module,energia_minima,1
 AS-03-Colonial Halberd-1800,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
 AS-03-Colonial Halberd-1800,BSG Colonial Auxiliary Power Module,combustible,700.000097
 AS-03-Colonial Halberd-1800,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-2400,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-2400,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-2400,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-2400,BSG Colonial Auxiliary Power Module,combustible,700.000082
+AS-03-Colonial Halberd-2400,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-3000,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-3000,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-3000,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-3000,BSG Colonial Auxiliary Power Module,combustible,700.000073
+AS-03-Colonial Halberd-3000,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-3600,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-3600,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-3600,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-3600,BSG Colonial Auxiliary Power Module,combustible,700.000068
+AS-03-Colonial Halberd-3600,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-4200,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-4200,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-4200,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-4200,BSG Colonial Auxiliary Power Module,combustible,700.000064
+AS-03-Colonial Halberd-4200,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-4800,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-4800,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-4800,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-4800,BSG Colonial Auxiliary Power Module,combustible,700.000062
+AS-03-Colonial Halberd-4800,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-5400,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-5400,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-5400,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-5400,BSG Colonial Auxiliary Power Module,combustible,700.00006
+AS-03-Colonial Halberd-5400,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-6000,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-6000,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-6000,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-6000,BSG Colonial Auxiliary Power Module,combustible,700.000058
+AS-03-Colonial Halberd-6000,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-6600,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-6600,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-6600,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-6600,BSG Colonial Auxiliary Power Module,combustible,700.000057
+AS-03-Colonial Halberd-6600,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-7200,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-7200,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-7200,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-7200,BSG Colonial Auxiliary Power Module,combustible,700.000056
+AS-03-Colonial Halberd-7200,BSG Colonial Auxiliary Power Module,calor,6.1

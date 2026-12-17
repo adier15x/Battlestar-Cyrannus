@@ -1,0 +1,25 @@
+caso,outfit_id,cantidad,espacio_libre,bodega_libre_t
+industrial-29,BSG Industrial Modulo de literas Evacuacion,12,172.0,2.0
+industrial-29,BSG Industrial Modulo de literas Evacuacion,2,272.0,92.0
+industrial-29,BSG Industrial Modulo de literas Evacuacion,6,232.0,56.0
+industrial-29,BSG Industrial Modulo de literas Evacuacion,1,282.0,101.0
+industrial-11,BSG Industrial Bodega de doble fondo Darsena,11,215.0,0.0
+industrial-11,BSG Industrial Bodega de doble fondo Darsena,2,278.0,90.0
+industrial-11,BSG Industrial Bodega de doble fondo Darsena,5,257.0,60.0
+industrial-11,BSG Industrial Bodega de doble fondo Darsena,1,285.0,100.0
+industrial-16,BSG Industrial Deposito intermodal de tylium,15,157.0,5.0
+industrial-16,BSG Industrial Deposito intermodal de tylium,2,274.0,96.0
+industrial-16,BSG Industrial Deposito intermodal de tylium,7,229.0,61.0
+industrial-16,BSG Industrial Deposito intermodal de tylium,1,283.0,103.0
+industrial-21,BSG Industrial Acumulador termico de sales Caldera,14,152.0,110.0
+industrial-21,BSG Industrial Acumulador termico de sales Caldera,2,272.0,110.0
+industrial-21,BSG Industrial Acumulador termico de sales Caldera,29,2.0,110.0
+industrial-21,BSG Industrial Acumulador termico de sales Caldera,1,282.0,110.0
+industrial-23,BSG Industrial Espectrometro de manifiestos Aduana,2,280.0,110.0
+industrial-23,BSG Industrial Espectrometro de manifiestos Aduana,24,148.0,110.0
+industrial-23,BSG Industrial Espectrometro de manifiestos Aduana,48,4.0,110.0
+industrial-23,BSG Industrial Espectrometro de manifiestos Aduana,1,286.0,110.0
+industrial-27,BSG Industrial Panel de transito Heliostato,19,7.0,110.0
+industrial-27,BSG Industrial Panel de transito Heliostato,2,262.0,110.0
+industrial-27,BSG Industrial Panel de transito Heliostato,9,157.0,110.0
+industrial-27,BSG Industrial Panel de transito Heliostato,1,277.0,110.0

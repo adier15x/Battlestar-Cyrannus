@@ -13,6 +13,13 @@
     "cambio_datos": "a11af1735f2368b684a4ba2672a5d228eb70bcf7"
   },
   "plataforma": "Linux x86-64, SDL offscreen, OpenAL null",
+  "banco": {
+    "compilador": "GNU 14.2.0",
+    "cmake": "3.31.6",
+    "optimizacion": "-O1",
+    "filas_base_y_candidata": 2703,
+    "sha256_series_base_y_candidata": "55d3cc5d76eecbd6bee8ad2021b0eafb69cc81cd317722ecf4bd4c414ac1ae9b"
+  },
   "reloj_simulacion_hz": 60,
   "semilla_determinista": 42,
   "semillas_duelo_programadas": [

@@ -936,6 +936,546 @@ AR-07-Cylon Basestar-24,Argos,caza_21_fotograma_completo,264
 AR-07-Cylon Basestar-24,Argos,caza_22_fotograma_completo,-1
 AR-07-Cylon Basestar-24,Argos,caza_23_fotograma_completo,136
 AR-07-Cylon Basestar-24,Argos,caza_24_fotograma_completo,560
+AR-08-Colonial Battlestar-continuo,fabrica,dano_portanaves_f1,349.15
+AR-08-Colonial Battlestar-continuo,fabrica,dano_caza_acoplado_f1,74.9806
+AR-08-Colonial Battlestar-continuo,fabrica,dano_caza_desplegado_f1,74.9806
+AR-08-Colonial Battlestar-continuo,fabrica,energia_f1,18041.32
+AR-08-Colonial Battlestar-continuo,fabrica,calor_f1,0
+AR-08-Colonial Battlestar-continuo,fabrica,combustible_f1,1450.0045
+AR-08-Colonial Battlestar-continuo,fabrica,dano_portanaves_f120,648
+AR-08-Colonial Battlestar-continuo,fabrica,dano_caza_acoplado_f120,72.672
+AR-08-Colonial Battlestar-continuo,fabrica,dano_caza_desplegado_f120,72.672
+AR-08-Colonial Battlestar-continuo,fabrica,energia_f120,18041.8
+AR-08-Colonial Battlestar-continuo,fabrica,calor_f120,0
+AR-08-Colonial Battlestar-continuo,fabrica,combustible_f120,1450.0045
+AR-08-Colonial Battlestar-continuo,fabrica,dano_portanaves_f360,1244
+AR-08-Colonial Battlestar-continuo,fabrica,dano_caza_acoplado_f360,68.016
+AR-08-Colonial Battlestar-continuo,fabrica,dano_caza_desplegado_f360,68.016
+AR-08-Colonial Battlestar-continuo,fabrica,energia_f360,18041.8
+AR-08-Colonial Battlestar-continuo,fabrica,calor_f360,0
+AR-08-Colonial Battlestar-continuo,fabrica,combustible_f360,1450.0045
+AR-08-Colonial Battlestar-continuo,fabrica,dano_portanaves_f600,1040
+AR-08-Colonial Battlestar-continuo,fabrica,dano_caza_acoplado_f600,63.36
+AR-08-Colonial Battlestar-continuo,fabrica,dano_caza_desplegado_f600,63.36
+AR-08-Colonial Battlestar-continuo,fabrica,energia_f600,18041.8
+AR-08-Colonial Battlestar-continuo,fabrica,calor_f600,0
+AR-08-Colonial Battlestar-continuo,fabrica,combustible_f600,1450.0045
+AR-08-Colonial Battlestar-continuo,fabrica,dano_portanaves_f900,785
+AR-08-Colonial Battlestar-continuo,fabrica,dano_caza_acoplado_f900,57.54
+AR-08-Colonial Battlestar-continuo,fabrica,dano_caza_desplegado_f900,57.54
+AR-08-Colonial Battlestar-continuo,fabrica,energia_f900,18041.8
+AR-08-Colonial Battlestar-continuo,fabrica,calor_f900,0
+AR-08-Colonial Battlestar-continuo,fabrica,combustible_f900,1450.0045
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_portanaves_f1,349.15
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_caza_acoplado_f1,74.9806
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_caza_desplegado_f1,74.9806
+AR-08-Colonial Battlestar-intermitente,fabrica,energia_f1,18041.32
+AR-08-Colonial Battlestar-intermitente,fabrica,calor_f1,0
+AR-08-Colonial Battlestar-intermitente,fabrica,combustible_f1,1450.0045
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_portanaves_f120,288
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_caza_acoplado_f120,72.672
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_caza_desplegado_f120,72.672
+AR-08-Colonial Battlestar-intermitente,fabrica,energia_f120,18041.8
+AR-08-Colonial Battlestar-intermitente,fabrica,calor_f120,0
+AR-08-Colonial Battlestar-intermitente,fabrica,combustible_f120,1450.0045
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_portanaves_f360,164
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_caza_acoplado_f360,68.016
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_caza_desplegado_f360,68.016
+AR-08-Colonial Battlestar-intermitente,fabrica,energia_f360,18041.8
+AR-08-Colonial Battlestar-intermitente,fabrica,calor_f360,0
+AR-08-Colonial Battlestar-intermitente,fabrica,combustible_f360,1450.0045
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_portanaves_f600,0
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_caza_acoplado_f600,23.36
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_caza_desplegado_f600,63.36
+AR-08-Colonial Battlestar-intermitente,fabrica,energia_f600,18041.8
+AR-08-Colonial Battlestar-intermitente,fabrica,calor_f600,0
+AR-08-Colonial Battlestar-intermitente,fabrica,combustible_f600,1450.0045
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_portanaves_f900,0
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_caza_acoplado_f900,0
+AR-08-Colonial Battlestar-intermitente,fabrica,dano_caza_desplegado_f900,57.54
+AR-08-Colonial Battlestar-intermitente,fabrica,energia_f900,18041.8
+AR-08-Colonial Battlestar-intermitente,fabrica,calor_f900,0
+AR-08-Colonial Battlestar-intermitente,fabrica,combustible_f900,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_portanaves_f1,350
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_caza_acoplado_f1,74.9806
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_caza_desplegado_f1,74.9806
+AR-08-Colonial Battlestar-sin_reserva,fabrica,energia_f1,41.8
+AR-08-Colonial Battlestar-sin_reserva,fabrica,calor_f1,0
+AR-08-Colonial Battlestar-sin_reserva,fabrica,combustible_f1,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_portanaves_f120,390
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_caza_acoplado_f120,72.672
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_caza_desplegado_f120,72.672
+AR-08-Colonial Battlestar-sin_reserva,fabrica,energia_f120,41.8
+AR-08-Colonial Battlestar-sin_reserva,fabrica,calor_f120,0
+AR-08-Colonial Battlestar-sin_reserva,fabrica,combustible_f120,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_portanaves_f360,470
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_caza_acoplado_f360,68.016
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_caza_desplegado_f360,68.016
+AR-08-Colonial Battlestar-sin_reserva,fabrica,energia_f360,41.8
+AR-08-Colonial Battlestar-sin_reserva,fabrica,calor_f360,0
+AR-08-Colonial Battlestar-sin_reserva,fabrica,combustible_f360,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_portanaves_f600,266
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_caza_acoplado_f600,63.36
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_caza_desplegado_f600,63.36
+AR-08-Colonial Battlestar-sin_reserva,fabrica,energia_f600,9958.6
+AR-08-Colonial Battlestar-sin_reserva,fabrica,calor_f600,0
+AR-08-Colonial Battlestar-sin_reserva,fabrica,combustible_f600,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_portanaves_f900,11
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_caza_acoplado_f900,57.54
+AR-08-Colonial Battlestar-sin_reserva,fabrica,dano_caza_desplegado_f900,57.54
+AR-08-Colonial Battlestar-sin_reserva,fabrica,energia_f900,18041.8
+AR-08-Colonial Battlestar-sin_reserva,fabrica,calor_f900,0
+AR-08-Colonial Battlestar-sin_reserva,fabrica,combustible_f900,1450.0045
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_portanaves_f1,349.35
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_caza_acoplado_f1,74.9806
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_caza_desplegado_f1,74.9806
+AR-08-Colonial Battlestar-continuo,sin_modulo,energia_f1,18041.8
+AR-08-Colonial Battlestar-continuo,sin_modulo,calor_f1,0
+AR-08-Colonial Battlestar-continuo,sin_modulo,combustible_f1,1450.0045
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_portanaves_f120,672
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_caza_acoplado_f120,72.672
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_caza_desplegado_f120,72.672
+AR-08-Colonial Battlestar-continuo,sin_modulo,energia_f120,18041.8
+AR-08-Colonial Battlestar-continuo,sin_modulo,calor_f120,0
+AR-08-Colonial Battlestar-continuo,sin_modulo,combustible_f120,1450.0045
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_portanaves_f360,1316
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_caza_acoplado_f360,68.016
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_caza_desplegado_f360,68.016
+AR-08-Colonial Battlestar-continuo,sin_modulo,energia_f360,18041.8
+AR-08-Colonial Battlestar-continuo,sin_modulo,calor_f360,0
+AR-08-Colonial Battlestar-continuo,sin_modulo,combustible_f360,1450.0045
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_portanaves_f600,1160
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_caza_acoplado_f600,63.36
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_caza_desplegado_f600,63.36
+AR-08-Colonial Battlestar-continuo,sin_modulo,energia_f600,18041.8
+AR-08-Colonial Battlestar-continuo,sin_modulo,calor_f600,0
+AR-08-Colonial Battlestar-continuo,sin_modulo,combustible_f600,1450.0045
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_portanaves_f900,965
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_caza_acoplado_f900,57.54
+AR-08-Colonial Battlestar-continuo,sin_modulo,dano_caza_desplegado_f900,57.54
+AR-08-Colonial Battlestar-continuo,sin_modulo,energia_f900,18041.8
+AR-08-Colonial Battlestar-continuo,sin_modulo,calor_f900,0
+AR-08-Colonial Battlestar-continuo,sin_modulo,combustible_f900,1450.0045
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_portanaves_f1,349.35
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_caza_acoplado_f1,74.9806
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_caza_desplegado_f1,74.9806
+AR-08-Colonial Battlestar-intermitente,sin_modulo,energia_f1,18041.8
+AR-08-Colonial Battlestar-intermitente,sin_modulo,calor_f1,0
+AR-08-Colonial Battlestar-intermitente,sin_modulo,combustible_f1,1450.0045
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_portanaves_f120,312
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_caza_acoplado_f120,72.672
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_caza_desplegado_f120,72.672
+AR-08-Colonial Battlestar-intermitente,sin_modulo,energia_f120,18041.8
+AR-08-Colonial Battlestar-intermitente,sin_modulo,calor_f120,0
+AR-08-Colonial Battlestar-intermitente,sin_modulo,combustible_f120,1450.0045
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_portanaves_f360,236
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_caza_acoplado_f360,68.016
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_caza_desplegado_f360,68.016
+AR-08-Colonial Battlestar-intermitente,sin_modulo,energia_f360,18041.8
+AR-08-Colonial Battlestar-intermitente,sin_modulo,calor_f360,0
+AR-08-Colonial Battlestar-intermitente,sin_modulo,combustible_f360,1450.0045
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_portanaves_f600,80
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_caza_acoplado_f600,63.36
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_caza_desplegado_f600,63.36
+AR-08-Colonial Battlestar-intermitente,sin_modulo,energia_f600,18041.8
+AR-08-Colonial Battlestar-intermitente,sin_modulo,calor_f600,0
+AR-08-Colonial Battlestar-intermitente,sin_modulo,combustible_f600,1450.0045
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_portanaves_f900,0
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_caza_acoplado_f900,0
+AR-08-Colonial Battlestar-intermitente,sin_modulo,dano_caza_desplegado_f900,57.54
+AR-08-Colonial Battlestar-intermitente,sin_modulo,energia_f900,18041.8
+AR-08-Colonial Battlestar-intermitente,sin_modulo,calor_f900,0
+AR-08-Colonial Battlestar-intermitente,sin_modulo,combustible_f900,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_portanaves_f1,349.35
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_caza_acoplado_f1,74.9806
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_caza_desplegado_f1,74.9806
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,energia_f1,41.8
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,calor_f1,0
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,combustible_f1,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_portanaves_f120,312
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_caza_acoplado_f120,72.672
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_caza_desplegado_f120,72.672
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,energia_f120,41.8
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,calor_f120,0
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,combustible_f120,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_portanaves_f360,236
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_caza_acoplado_f360,68.016
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_caza_desplegado_f360,68.016
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,energia_f360,41.8
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,calor_f360,0
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,combustible_f360,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_portanaves_f600,80
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_caza_acoplado_f600,63.36
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_caza_desplegado_f600,63.36
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,energia_f600,10073.8
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,calor_f600,0
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,combustible_f600,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_portanaves_f900,0
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_caza_acoplado_f900,0
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,dano_caza_desplegado_f900,57.54
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,energia_f900,18041.8
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,calor_f900,0
+AR-08-Colonial Battlestar-sin_reserva,sin_modulo,combustible_f900,1450.0045
+AR-08-Colonial Battlestar-continuo,Argos,dano_portanaves_f1,348.93
+AR-08-Colonial Battlestar-continuo,Argos,dano_caza_acoplado_f1,74.9806
+AR-08-Colonial Battlestar-continuo,Argos,dano_caza_desplegado_f1,74.9806
+AR-08-Colonial Battlestar-continuo,Argos,energia_f1,18040.8
+AR-08-Colonial Battlestar-continuo,Argos,calor_f1,0
+AR-08-Colonial Battlestar-continuo,Argos,combustible_f1,1450.0045
+AR-08-Colonial Battlestar-continuo,Argos,dano_portanaves_f120,621.6
+AR-08-Colonial Battlestar-continuo,Argos,dano_caza_acoplado_f120,72.672
+AR-08-Colonial Battlestar-continuo,Argos,dano_caza_desplegado_f120,72.672
+AR-08-Colonial Battlestar-continuo,Argos,energia_f120,18041.8
+AR-08-Colonial Battlestar-continuo,Argos,calor_f120,0
+AR-08-Colonial Battlestar-continuo,Argos,combustible_f120,1450.0045
+AR-08-Colonial Battlestar-continuo,Argos,dano_portanaves_f360,1164.8
+AR-08-Colonial Battlestar-continuo,Argos,dano_caza_acoplado_f360,68.016
+AR-08-Colonial Battlestar-continuo,Argos,dano_caza_desplegado_f360,68.016
+AR-08-Colonial Battlestar-continuo,Argos,energia_f360,18041.8
+AR-08-Colonial Battlestar-continuo,Argos,calor_f360,0
+AR-08-Colonial Battlestar-continuo,Argos,combustible_f360,1450.0045
+AR-08-Colonial Battlestar-continuo,Argos,dano_portanaves_f600,908
+AR-08-Colonial Battlestar-continuo,Argos,dano_caza_acoplado_f600,63.36
+AR-08-Colonial Battlestar-continuo,Argos,dano_caza_desplegado_f600,63.36
+AR-08-Colonial Battlestar-continuo,Argos,energia_f600,18041.8
+AR-08-Colonial Battlestar-continuo,Argos,calor_f600,0
+AR-08-Colonial Battlestar-continuo,Argos,combustible_f600,1450.0045
+AR-08-Colonial Battlestar-continuo,Argos,dano_portanaves_f900,587
+AR-08-Colonial Battlestar-continuo,Argos,dano_caza_acoplado_f900,57.54
+AR-08-Colonial Battlestar-continuo,Argos,dano_caza_desplegado_f900,57.54
+AR-08-Colonial Battlestar-continuo,Argos,energia_f900,18041.8
+AR-08-Colonial Battlestar-continuo,Argos,calor_f900,0
+AR-08-Colonial Battlestar-continuo,Argos,combustible_f900,1450.0045
+AR-08-Colonial Battlestar-intermitente,Argos,dano_portanaves_f1,348.93
+AR-08-Colonial Battlestar-intermitente,Argos,dano_caza_acoplado_f1,74.9806
+AR-08-Colonial Battlestar-intermitente,Argos,dano_caza_desplegado_f1,74.9806
+AR-08-Colonial Battlestar-intermitente,Argos,energia_f1,18040.8
+AR-08-Colonial Battlestar-intermitente,Argos,calor_f1,0
+AR-08-Colonial Battlestar-intermitente,Argos,combustible_f1,1450.0045
+AR-08-Colonial Battlestar-intermitente,Argos,dano_portanaves_f120,261.6
+AR-08-Colonial Battlestar-intermitente,Argos,dano_caza_acoplado_f120,72.672
+AR-08-Colonial Battlestar-intermitente,Argos,dano_caza_desplegado_f120,72.672
+AR-08-Colonial Battlestar-intermitente,Argos,energia_f120,18041.8
+AR-08-Colonial Battlestar-intermitente,Argos,calor_f120,0
+AR-08-Colonial Battlestar-intermitente,Argos,combustible_f120,1450.0045
+AR-08-Colonial Battlestar-intermitente,Argos,dano_portanaves_f360,84.8
+AR-08-Colonial Battlestar-intermitente,Argos,dano_caza_acoplado_f360,68.016
+AR-08-Colonial Battlestar-intermitente,Argos,dano_caza_desplegado_f360,68.016
+AR-08-Colonial Battlestar-intermitente,Argos,energia_f360,18041.8
+AR-08-Colonial Battlestar-intermitente,Argos,calor_f360,0
+AR-08-Colonial Battlestar-intermitente,Argos,combustible_f360,1450.0045
+AR-08-Colonial Battlestar-intermitente,Argos,dano_portanaves_f600,0
+AR-08-Colonial Battlestar-intermitente,Argos,dano_caza_acoplado_f600,0
+AR-08-Colonial Battlestar-intermitente,Argos,dano_caza_desplegado_f600,63.36
+AR-08-Colonial Battlestar-intermitente,Argos,energia_f600,18041.8
+AR-08-Colonial Battlestar-intermitente,Argos,calor_f600,0
+AR-08-Colonial Battlestar-intermitente,Argos,combustible_f600,1450.0045
+AR-08-Colonial Battlestar-intermitente,Argos,dano_portanaves_f900,0
+AR-08-Colonial Battlestar-intermitente,Argos,dano_caza_acoplado_f900,0
+AR-08-Colonial Battlestar-intermitente,Argos,dano_caza_desplegado_f900,57.54
+AR-08-Colonial Battlestar-intermitente,Argos,energia_f900,18041.8
+AR-08-Colonial Battlestar-intermitente,Argos,calor_f900,0
+AR-08-Colonial Battlestar-intermitente,Argos,combustible_f900,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_portanaves_f1,350
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_caza_acoplado_f1,74.9806
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_caza_desplegado_f1,74.9806
+AR-08-Colonial Battlestar-sin_reserva,Argos,energia_f1,41.8
+AR-08-Colonial Battlestar-sin_reserva,Argos,calor_f1,0
+AR-08-Colonial Battlestar-sin_reserva,Argos,combustible_f1,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_portanaves_f120,390
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_caza_acoplado_f120,72.672
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_caza_desplegado_f120,72.672
+AR-08-Colonial Battlestar-sin_reserva,Argos,energia_f120,41.8
+AR-08-Colonial Battlestar-sin_reserva,Argos,calor_f120,0
+AR-08-Colonial Battlestar-sin_reserva,Argos,combustible_f120,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_portanaves_f360,470
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_caza_acoplado_f360,68.016
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_caza_desplegado_f360,68.016
+AR-08-Colonial Battlestar-sin_reserva,Argos,energia_f360,41.8
+AR-08-Colonial Battlestar-sin_reserva,Argos,calor_f360,0
+AR-08-Colonial Battlestar-sin_reserva,Argos,combustible_f360,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_portanaves_f600,213.2
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_caza_acoplado_f600,63.36
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_caza_desplegado_f600,63.36
+AR-08-Colonial Battlestar-sin_reserva,Argos,energia_f600,9833.8
+AR-08-Colonial Battlestar-sin_reserva,Argos,calor_f600,0
+AR-08-Colonial Battlestar-sin_reserva,Argos,combustible_f600,1450.0045
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_portanaves_f900,0
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_caza_acoplado_f900,0
+AR-08-Colonial Battlestar-sin_reserva,Argos,dano_caza_desplegado_f900,57.54
+AR-08-Colonial Battlestar-sin_reserva,Argos,energia_f900,18041.8
+AR-08-Colonial Battlestar-sin_reserva,Argos,calor_f900,0
+AR-08-Colonial Battlestar-sin_reserva,Argos,combustible_f900,1450.0045
+AR-08-Cylon Basestar-continuo,fabrica,dano_portanaves_f1,349.35
+AR-08-Cylon Basestar-continuo,fabrica,dano_caza_acoplado_f1,74.9806
+AR-08-Cylon Basestar-continuo,fabrica,dano_caza_desplegado_f1,74.9806
+AR-08-Cylon Basestar-continuo,fabrica,energia_f1,18042.25
+AR-08-Cylon Basestar-continuo,fabrica,calor_f1,0
+AR-08-Cylon Basestar-continuo,fabrica,combustible_f1,1450.0045
+AR-08-Cylon Basestar-continuo,fabrica,dano_portanaves_f120,672
+AR-08-Cylon Basestar-continuo,fabrica,dano_caza_acoplado_f120,72.672
+AR-08-Cylon Basestar-continuo,fabrica,dano_caza_desplegado_f120,72.672
+AR-08-Cylon Basestar-continuo,fabrica,energia_f120,18042.25
+AR-08-Cylon Basestar-continuo,fabrica,calor_f120,0
+AR-08-Cylon Basestar-continuo,fabrica,combustible_f120,1450.0045
+AR-08-Cylon Basestar-continuo,fabrica,dano_portanaves_f360,1316
+AR-08-Cylon Basestar-continuo,fabrica,dano_caza_acoplado_f360,68.016
+AR-08-Cylon Basestar-continuo,fabrica,dano_caza_desplegado_f360,68.016
+AR-08-Cylon Basestar-continuo,fabrica,energia_f360,18042.25
+AR-08-Cylon Basestar-continuo,fabrica,calor_f360,0
+AR-08-Cylon Basestar-continuo,fabrica,combustible_f360,1450.0045
+AR-08-Cylon Basestar-continuo,fabrica,dano_portanaves_f600,1114.7
+AR-08-Cylon Basestar-continuo,fabrica,dano_caza_acoplado_f600,63.36
+AR-08-Cylon Basestar-continuo,fabrica,dano_caza_desplegado_f600,63.36
+AR-08-Cylon Basestar-continuo,fabrica,energia_f600,18042.25
+AR-08-Cylon Basestar-continuo,fabrica,calor_f600,0
+AR-08-Cylon Basestar-continuo,fabrica,combustible_f600,1450.0045
+AR-08-Cylon Basestar-continuo,fabrica,dano_portanaves_f900,829.7
+AR-08-Cylon Basestar-continuo,fabrica,dano_caza_acoplado_f900,57.54
+AR-08-Cylon Basestar-continuo,fabrica,dano_caza_desplegado_f900,57.54
+AR-08-Cylon Basestar-continuo,fabrica,energia_f900,18042.25
+AR-08-Cylon Basestar-continuo,fabrica,calor_f900,0
+AR-08-Cylon Basestar-continuo,fabrica,combustible_f900,1450.0045
+AR-08-Cylon Basestar-intermitente,fabrica,dano_portanaves_f1,349.35
+AR-08-Cylon Basestar-intermitente,fabrica,dano_caza_acoplado_f1,74.9806
+AR-08-Cylon Basestar-intermitente,fabrica,dano_caza_desplegado_f1,74.9806
+AR-08-Cylon Basestar-intermitente,fabrica,energia_f1,18042.25
+AR-08-Cylon Basestar-intermitente,fabrica,calor_f1,0
+AR-08-Cylon Basestar-intermitente,fabrica,combustible_f1,1450.0045
+AR-08-Cylon Basestar-intermitente,fabrica,dano_portanaves_f120,312
+AR-08-Cylon Basestar-intermitente,fabrica,dano_caza_acoplado_f120,72.672
+AR-08-Cylon Basestar-intermitente,fabrica,dano_caza_desplegado_f120,72.672
+AR-08-Cylon Basestar-intermitente,fabrica,energia_f120,18042.25
+AR-08-Cylon Basestar-intermitente,fabrica,calor_f120,0
+AR-08-Cylon Basestar-intermitente,fabrica,combustible_f120,1450.0045
+AR-08-Cylon Basestar-intermitente,fabrica,dano_portanaves_f360,236
+AR-08-Cylon Basestar-intermitente,fabrica,dano_caza_acoplado_f360,68.016
+AR-08-Cylon Basestar-intermitente,fabrica,dano_caza_desplegado_f360,68.016
+AR-08-Cylon Basestar-intermitente,fabrica,energia_f360,18042.25
+AR-08-Cylon Basestar-intermitente,fabrica,calor_f360,0
+AR-08-Cylon Basestar-intermitente,fabrica,combustible_f360,1450.0045
+AR-08-Cylon Basestar-intermitente,fabrica,dano_portanaves_f600,34.7
+AR-08-Cylon Basestar-intermitente,fabrica,dano_caza_acoplado_f600,63.36
+AR-08-Cylon Basestar-intermitente,fabrica,dano_caza_desplegado_f600,63.36
+AR-08-Cylon Basestar-intermitente,fabrica,energia_f600,18042.25
+AR-08-Cylon Basestar-intermitente,fabrica,calor_f600,0
+AR-08-Cylon Basestar-intermitente,fabrica,combustible_f600,1450.0045
+AR-08-Cylon Basestar-intermitente,fabrica,dano_portanaves_f900,0
+AR-08-Cylon Basestar-intermitente,fabrica,dano_caza_acoplado_f900,0
+AR-08-Cylon Basestar-intermitente,fabrica,dano_caza_desplegado_f900,57.54
+AR-08-Cylon Basestar-intermitente,fabrica,energia_f900,18042.25
+AR-08-Cylon Basestar-intermitente,fabrica,calor_f900,0
+AR-08-Cylon Basestar-intermitente,fabrica,combustible_f900,1450.0045
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_portanaves_f1,349.35
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_caza_acoplado_f1,74.9806
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_caza_desplegado_f1,74.9806
+AR-08-Cylon Basestar-sin_reserva,fabrica,energia_f1,42.25
+AR-08-Cylon Basestar-sin_reserva,fabrica,calor_f1,0
+AR-08-Cylon Basestar-sin_reserva,fabrica,combustible_f1,1450.0045
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_portanaves_f120,312
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_caza_acoplado_f120,72.672
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_caza_desplegado_f120,72.672
+AR-08-Cylon Basestar-sin_reserva,fabrica,energia_f120,42.25
+AR-08-Cylon Basestar-sin_reserva,fabrica,calor_f120,0
+AR-08-Cylon Basestar-sin_reserva,fabrica,combustible_f120,1450.0045
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_portanaves_f360,236
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_caza_acoplado_f360,68.016
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_caza_desplegado_f360,68.016
+AR-08-Cylon Basestar-sin_reserva,fabrica,energia_f360,42.25
+AR-08-Cylon Basestar-sin_reserva,fabrica,calor_f360,0
+AR-08-Cylon Basestar-sin_reserva,fabrica,combustible_f360,1450.0045
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_portanaves_f600,34.7
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_caza_acoplado_f600,63.36
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_caza_desplegado_f600,63.36
+AR-08-Cylon Basestar-sin_reserva,fabrica,energia_f600,10115.81
+AR-08-Cylon Basestar-sin_reserva,fabrica,calor_f600,0
+AR-08-Cylon Basestar-sin_reserva,fabrica,combustible_f600,1450.0045
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_portanaves_f900,0
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_caza_acoplado_f900,0
+AR-08-Cylon Basestar-sin_reserva,fabrica,dano_caza_desplegado_f900,57.54
+AR-08-Cylon Basestar-sin_reserva,fabrica,energia_f900,18042.25
+AR-08-Cylon Basestar-sin_reserva,fabrica,calor_f900,0
+AR-08-Cylon Basestar-sin_reserva,fabrica,combustible_f900,1450.0045
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_portanaves_f1,349.35
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_caza_acoplado_f1,74.9806
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_caza_desplegado_f1,74.9806
+AR-08-Cylon Basestar-continuo,sin_modulo,energia_f1,18042.25
+AR-08-Cylon Basestar-continuo,sin_modulo,calor_f1,0
+AR-08-Cylon Basestar-continuo,sin_modulo,combustible_f1,1450.0045
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_portanaves_f120,672
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_caza_acoplado_f120,72.672
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_caza_desplegado_f120,72.672
+AR-08-Cylon Basestar-continuo,sin_modulo,energia_f120,18042.25
+AR-08-Cylon Basestar-continuo,sin_modulo,calor_f120,0
+AR-08-Cylon Basestar-continuo,sin_modulo,combustible_f120,1450.0045
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_portanaves_f360,1316
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_caza_acoplado_f360,68.016
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_caza_desplegado_f360,68.016
+AR-08-Cylon Basestar-continuo,sin_modulo,energia_f360,18042.25
+AR-08-Cylon Basestar-continuo,sin_modulo,calor_f360,0
+AR-08-Cylon Basestar-continuo,sin_modulo,combustible_f360,1450.0045
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_portanaves_f600,1160
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_caza_acoplado_f600,63.36
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_caza_desplegado_f600,63.36
+AR-08-Cylon Basestar-continuo,sin_modulo,energia_f600,18042.25
+AR-08-Cylon Basestar-continuo,sin_modulo,calor_f600,0
+AR-08-Cylon Basestar-continuo,sin_modulo,combustible_f600,1450.0045
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_portanaves_f900,965
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_caza_acoplado_f900,57.54
+AR-08-Cylon Basestar-continuo,sin_modulo,dano_caza_desplegado_f900,57.54
+AR-08-Cylon Basestar-continuo,sin_modulo,energia_f900,18042.25
+AR-08-Cylon Basestar-continuo,sin_modulo,calor_f900,0
+AR-08-Cylon Basestar-continuo,sin_modulo,combustible_f900,1450.0045
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_portanaves_f1,349.35
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_caza_acoplado_f1,74.9806
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_caza_desplegado_f1,74.9806
+AR-08-Cylon Basestar-intermitente,sin_modulo,energia_f1,18042.25
+AR-08-Cylon Basestar-intermitente,sin_modulo,calor_f1,0
+AR-08-Cylon Basestar-intermitente,sin_modulo,combustible_f1,1450.0045
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_portanaves_f120,312
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_caza_acoplado_f120,72.672
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_caza_desplegado_f120,72.672
+AR-08-Cylon Basestar-intermitente,sin_modulo,energia_f120,18042.25
+AR-08-Cylon Basestar-intermitente,sin_modulo,calor_f120,0
+AR-08-Cylon Basestar-intermitente,sin_modulo,combustible_f120,1450.0045
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_portanaves_f360,236
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_caza_acoplado_f360,68.016
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_caza_desplegado_f360,68.016
+AR-08-Cylon Basestar-intermitente,sin_modulo,energia_f360,18042.25
+AR-08-Cylon Basestar-intermitente,sin_modulo,calor_f360,0
+AR-08-Cylon Basestar-intermitente,sin_modulo,combustible_f360,1450.0045
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_portanaves_f600,80
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_caza_acoplado_f600,63.36
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_caza_desplegado_f600,63.36
+AR-08-Cylon Basestar-intermitente,sin_modulo,energia_f600,18042.25
+AR-08-Cylon Basestar-intermitente,sin_modulo,calor_f600,0
+AR-08-Cylon Basestar-intermitente,sin_modulo,combustible_f600,1450.0045
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_portanaves_f900,0
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_caza_acoplado_f900,0
+AR-08-Cylon Basestar-intermitente,sin_modulo,dano_caza_desplegado_f900,57.54
+AR-08-Cylon Basestar-intermitente,sin_modulo,energia_f900,18042.25
+AR-08-Cylon Basestar-intermitente,sin_modulo,calor_f900,0
+AR-08-Cylon Basestar-intermitente,sin_modulo,combustible_f900,1450.0045
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_portanaves_f1,349.35
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_caza_acoplado_f1,74.9806
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_caza_desplegado_f1,74.9806
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,energia_f1,42.25
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,calor_f1,0
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,combustible_f1,1450.0045
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_portanaves_f120,312
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_caza_acoplado_f120,72.672
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_caza_desplegado_f120,72.672
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,energia_f120,42.25
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,calor_f120,0
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,combustible_f120,1450.0045
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_portanaves_f360,236
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_caza_acoplado_f360,68.016
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_caza_desplegado_f360,68.016
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,energia_f360,42.25
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,calor_f360,0
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,combustible_f360,1450.0045
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_portanaves_f600,80
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_caza_acoplado_f600,63.36
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_caza_desplegado_f600,63.36
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,energia_f600,10182.25
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,calor_f600,0
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,combustible_f600,1450.0045
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_portanaves_f900,0
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_caza_acoplado_f900,0
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,dano_caza_desplegado_f900,57.54
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,energia_f900,18042.25
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,calor_f900,0
+AR-08-Cylon Basestar-sin_reserva,sin_modulo,combustible_f900,1450.0045
+AR-08-Cylon Basestar-continuo,Argos,dano_portanaves_f1,348.93
+AR-08-Cylon Basestar-continuo,Argos,dano_caza_acoplado_f1,74.9806
+AR-08-Cylon Basestar-continuo,Argos,dano_caza_desplegado_f1,74.9806
+AR-08-Cylon Basestar-continuo,Argos,energia_f1,18041.25
+AR-08-Cylon Basestar-continuo,Argos,calor_f1,0
+AR-08-Cylon Basestar-continuo,Argos,combustible_f1,1450.0045
+AR-08-Cylon Basestar-continuo,Argos,dano_portanaves_f120,621.6
+AR-08-Cylon Basestar-continuo,Argos,dano_caza_acoplado_f120,72.672
+AR-08-Cylon Basestar-continuo,Argos,dano_caza_desplegado_f120,72.672
+AR-08-Cylon Basestar-continuo,Argos,energia_f120,18042.25
+AR-08-Cylon Basestar-continuo,Argos,calor_f120,0
+AR-08-Cylon Basestar-continuo,Argos,combustible_f120,1450.0045
+AR-08-Cylon Basestar-continuo,Argos,dano_portanaves_f360,1164.8
+AR-08-Cylon Basestar-continuo,Argos,dano_caza_acoplado_f360,68.016
+AR-08-Cylon Basestar-continuo,Argos,dano_caza_desplegado_f360,68.016
+AR-08-Cylon Basestar-continuo,Argos,energia_f360,18042.25
+AR-08-Cylon Basestar-continuo,Argos,calor_f360,0
+AR-08-Cylon Basestar-continuo,Argos,combustible_f360,1450.0045
+AR-08-Cylon Basestar-continuo,Argos,dano_portanaves_f600,908
+AR-08-Cylon Basestar-continuo,Argos,dano_caza_acoplado_f600,63.36
+AR-08-Cylon Basestar-continuo,Argos,dano_caza_desplegado_f600,63.36
+AR-08-Cylon Basestar-continuo,Argos,energia_f600,18042.25
+AR-08-Cylon Basestar-continuo,Argos,calor_f600,0
+AR-08-Cylon Basestar-continuo,Argos,combustible_f600,1450.0045
+AR-08-Cylon Basestar-continuo,Argos,dano_portanaves_f900,587
+AR-08-Cylon Basestar-continuo,Argos,dano_caza_acoplado_f900,57.54
+AR-08-Cylon Basestar-continuo,Argos,dano_caza_desplegado_f900,57.54
+AR-08-Cylon Basestar-continuo,Argos,energia_f900,18042.25
+AR-08-Cylon Basestar-continuo,Argos,calor_f900,0
+AR-08-Cylon Basestar-continuo,Argos,combustible_f900,1450.0045
+AR-08-Cylon Basestar-intermitente,Argos,dano_portanaves_f1,348.93
+AR-08-Cylon Basestar-intermitente,Argos,dano_caza_acoplado_f1,74.9806
+AR-08-Cylon Basestar-intermitente,Argos,dano_caza_desplegado_f1,74.9806
+AR-08-Cylon Basestar-intermitente,Argos,energia_f1,18041.25
+AR-08-Cylon Basestar-intermitente,Argos,calor_f1,0
+AR-08-Cylon Basestar-intermitente,Argos,combustible_f1,1450.0045
+AR-08-Cylon Basestar-intermitente,Argos,dano_portanaves_f120,261.6
+AR-08-Cylon Basestar-intermitente,Argos,dano_caza_acoplado_f120,72.672
+AR-08-Cylon Basestar-intermitente,Argos,dano_caza_desplegado_f120,72.672
+AR-08-Cylon Basestar-intermitente,Argos,energia_f120,18042.25
+AR-08-Cylon Basestar-intermitente,Argos,calor_f120,0
+AR-08-Cylon Basestar-intermitente,Argos,combustible_f120,1450.0045
+AR-08-Cylon Basestar-intermitente,Argos,dano_portanaves_f360,84.8
+AR-08-Cylon Basestar-intermitente,Argos,dano_caza_acoplado_f360,68.016
+AR-08-Cylon Basestar-intermitente,Argos,dano_caza_desplegado_f360,68.016
+AR-08-Cylon Basestar-intermitente,Argos,energia_f360,18042.25
+AR-08-Cylon Basestar-intermitente,Argos,calor_f360,0
+AR-08-Cylon Basestar-intermitente,Argos,combustible_f360,1450.0045
+AR-08-Cylon Basestar-intermitente,Argos,dano_portanaves_f600,0
+AR-08-Cylon Basestar-intermitente,Argos,dano_caza_acoplado_f600,0
+AR-08-Cylon Basestar-intermitente,Argos,dano_caza_desplegado_f600,63.36
+AR-08-Cylon Basestar-intermitente,Argos,energia_f600,18042.25
+AR-08-Cylon Basestar-intermitente,Argos,calor_f600,0
+AR-08-Cylon Basestar-intermitente,Argos,combustible_f600,1450.0045
+AR-08-Cylon Basestar-intermitente,Argos,dano_portanaves_f900,0
+AR-08-Cylon Basestar-intermitente,Argos,dano_caza_acoplado_f900,0
+AR-08-Cylon Basestar-intermitente,Argos,dano_caza_desplegado_f900,57.54
+AR-08-Cylon Basestar-intermitente,Argos,energia_f900,18042.25
+AR-08-Cylon Basestar-intermitente,Argos,calor_f900,0
+AR-08-Cylon Basestar-intermitente,Argos,combustible_f900,1450.0045
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_portanaves_f1,350
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_caza_acoplado_f1,74.9806
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_caza_desplegado_f1,74.9806
+AR-08-Cylon Basestar-sin_reserva,Argos,energia_f1,42.25
+AR-08-Cylon Basestar-sin_reserva,Argos,calor_f1,0
+AR-08-Cylon Basestar-sin_reserva,Argos,combustible_f1,1450.0045
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_portanaves_f120,390
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_caza_acoplado_f120,72.672
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_caza_desplegado_f120,72.672
+AR-08-Cylon Basestar-sin_reserva,Argos,energia_f120,42.25
+AR-08-Cylon Basestar-sin_reserva,Argos,calor_f120,0
+AR-08-Cylon Basestar-sin_reserva,Argos,combustible_f120,1450.0045
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_portanaves_f360,470
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_caza_acoplado_f360,68.016
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_caza_desplegado_f360,68.016
+AR-08-Cylon Basestar-sin_reserva,Argos,energia_f360,42.25
+AR-08-Cylon Basestar-sin_reserva,Argos,calor_f360,0
+AR-08-Cylon Basestar-sin_reserva,Argos,combustible_f360,1450.0045
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_portanaves_f600,213.2
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_caza_acoplado_f600,63.36
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_caza_desplegado_f600,63.36
+AR-08-Cylon Basestar-sin_reserva,Argos,energia_f600,9942.25
+AR-08-Cylon Basestar-sin_reserva,Argos,calor_f600,0
+AR-08-Cylon Basestar-sin_reserva,Argos,combustible_f600,1450.0045
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_portanaves_f900,0
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_caza_acoplado_f900,0
+AR-08-Cylon Basestar-sin_reserva,Argos,dano_caza_desplegado_f900,57.54
+AR-08-Cylon Basestar-sin_reserva,Argos,energia_f900,18042.25
+AR-08-Cylon Basestar-sin_reserva,Argos,calor_f900,0
+AR-08-Cylon Basestar-sin_reserva,Argos,combustible_f900,1450.0045
 AS-03-Colonial Rhino-60,fabrica,energia,890
 AS-03-Colonial Rhino-60,fabrica,energia_minima,890
 AS-03-Colonial Rhino-60,fabrica,energia_no_servida_acumulada,0
@@ -1086,6 +1626,51 @@ AS-03-Colonial Rhino-1800,fabrica,energia_minima,6.5
 AS-03-Colonial Rhino-1800,fabrica,energia_no_servida_acumulada,5206.5
 AS-03-Colonial Rhino-1800,fabrica,combustible,580.000074
 AS-03-Colonial Rhino-1800,fabrica,calor,3.5
+AS-03-Colonial Rhino-2400,fabrica,energia,6.5
+AS-03-Colonial Rhino-2400,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-2400,fabrica,energia_no_servida_acumulada,7306.5
+AS-03-Colonial Rhino-2400,fabrica,combustible,580.000065
+AS-03-Colonial Rhino-2400,fabrica,calor,3.5
+AS-03-Colonial Rhino-3000,fabrica,energia,6.5
+AS-03-Colonial Rhino-3000,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-3000,fabrica,energia_no_servida_acumulada,9406.5
+AS-03-Colonial Rhino-3000,fabrica,combustible,580.000061
+AS-03-Colonial Rhino-3000,fabrica,calor,3.5
+AS-03-Colonial Rhino-3600,fabrica,energia,6.5
+AS-03-Colonial Rhino-3600,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-3600,fabrica,energia_no_servida_acumulada,11506.5
+AS-03-Colonial Rhino-3600,fabrica,combustible,580.000058
+AS-03-Colonial Rhino-3600,fabrica,calor,3.5
+AS-03-Colonial Rhino-4200,fabrica,energia,6.5
+AS-03-Colonial Rhino-4200,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-4200,fabrica,energia_no_servida_acumulada,13606.5
+AS-03-Colonial Rhino-4200,fabrica,combustible,580.000056
+AS-03-Colonial Rhino-4200,fabrica,calor,3.5
+AS-03-Colonial Rhino-4800,fabrica,energia,6.5
+AS-03-Colonial Rhino-4800,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-4800,fabrica,energia_no_servida_acumulada,15706.5
+AS-03-Colonial Rhino-4800,fabrica,combustible,580.000054
+AS-03-Colonial Rhino-4800,fabrica,calor,3.5
+AS-03-Colonial Rhino-5400,fabrica,energia,6.5
+AS-03-Colonial Rhino-5400,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-5400,fabrica,energia_no_servida_acumulada,17806.5
+AS-03-Colonial Rhino-5400,fabrica,combustible,580.000053
+AS-03-Colonial Rhino-5400,fabrica,calor,3.5
+AS-03-Colonial Rhino-6000,fabrica,energia,6.5
+AS-03-Colonial Rhino-6000,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-6000,fabrica,energia_no_servida_acumulada,19906.5
+AS-03-Colonial Rhino-6000,fabrica,combustible,580.000052
+AS-03-Colonial Rhino-6000,fabrica,calor,3.5
+AS-03-Colonial Rhino-6600,fabrica,energia,6.5
+AS-03-Colonial Rhino-6600,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-6600,fabrica,energia_no_servida_acumulada,22006.5
+AS-03-Colonial Rhino-6600,fabrica,combustible,580.000052
+AS-03-Colonial Rhino-6600,fabrica,calor,3.5
+AS-03-Colonial Rhino-7200,fabrica,energia,6.5
+AS-03-Colonial Rhino-7200,fabrica,energia_minima,6.5
+AS-03-Colonial Rhino-7200,fabrica,energia_no_servida_acumulada,24106.5
+AS-03-Colonial Rhino-7200,fabrica,combustible,580.000051
+AS-03-Colonial Rhino-7200,fabrica,calor,3.5
 AS-03-Colonial Rhino-60,BSG Colonial Auxiliary Power Module,energia,947
 AS-03-Colonial Rhino-60,BSG Colonial Auxiliary Power Module,energia_minima,947
 AS-03-Colonial Rhino-60,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
@@ -1236,6 +1821,51 @@ AS-03-Colonial Rhino-1800,BSG Colonial Auxiliary Power Module,energia_minima,7.4
 AS-03-Colonial Rhino-1800,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,3497.45
 AS-03-Colonial Rhino-1800,BSG Colonial Auxiliary Power Module,combustible,580.000074
 AS-03-Colonial Rhino-1800,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-2400,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-2400,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-2400,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,5027.45
+AS-03-Colonial Rhino-2400,BSG Colonial Auxiliary Power Module,combustible,580.000065
+AS-03-Colonial Rhino-2400,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-3000,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-3000,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-3000,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,6557.45
+AS-03-Colonial Rhino-3000,BSG Colonial Auxiliary Power Module,combustible,580.000061
+AS-03-Colonial Rhino-3000,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-3600,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-3600,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-3600,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,8087.45
+AS-03-Colonial Rhino-3600,BSG Colonial Auxiliary Power Module,combustible,580.000058
+AS-03-Colonial Rhino-3600,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-4200,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-4200,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-4200,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,9617.45
+AS-03-Colonial Rhino-4200,BSG Colonial Auxiliary Power Module,combustible,580.000056
+AS-03-Colonial Rhino-4200,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-4800,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-4800,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-4800,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,11147.45
+AS-03-Colonial Rhino-4800,BSG Colonial Auxiliary Power Module,combustible,580.000054
+AS-03-Colonial Rhino-4800,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-5400,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-5400,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-5400,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,12677.45
+AS-03-Colonial Rhino-5400,BSG Colonial Auxiliary Power Module,combustible,580.000053
+AS-03-Colonial Rhino-5400,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-6000,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-6000,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-6000,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,14207.45
+AS-03-Colonial Rhino-6000,BSG Colonial Auxiliary Power Module,combustible,580.000052
+AS-03-Colonial Rhino-6000,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-6600,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-6600,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-6600,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,15737.45
+AS-03-Colonial Rhino-6600,BSG Colonial Auxiliary Power Module,combustible,580.000052
+AS-03-Colonial Rhino-6600,BSG Colonial Auxiliary Power Module,calor,3.5
+AS-03-Colonial Rhino-7200,BSG Colonial Auxiliary Power Module,energia,7.45
+AS-03-Colonial Rhino-7200,BSG Colonial Auxiliary Power Module,energia_minima,7.45
+AS-03-Colonial Rhino-7200,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,17267.45
+AS-03-Colonial Rhino-7200,BSG Colonial Auxiliary Power Module,combustible,580.000051
+AS-03-Colonial Rhino-7200,BSG Colonial Auxiliary Power Module,calor,3.5
 AS-03-Colonial Rhino-60,BSG Colonial Convertidor auxiliar Ascua,energia,1070
 AS-03-Colonial Rhino-60,BSG Colonial Convertidor auxiliar Ascua,energia_minima,1070
 AS-03-Colonial Rhino-60,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
@@ -1386,6 +2016,51 @@ AS-03-Colonial Rhino-1800,BSG Colonial Convertidor auxiliar Ascua,energia_minima
 AS-03-Colonial Rhino-1800,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
 AS-03-Colonial Rhino-1800,BSG Colonial Convertidor auxiliar Ascua,combustible,364.790894
 AS-03-Colonial Rhino-1800,BSG Colonial Convertidor auxiliar Ascua,calor,3.5
+AS-03-Colonial Rhino-2400,BSG Colonial Convertidor auxiliar Ascua,energia,9.5
+AS-03-Colonial Rhino-2400,BSG Colonial Convertidor auxiliar Ascua,energia_minima,9.5
+AS-03-Colonial Rhino-2400,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,109.5
+AS-03-Colonial Rhino-2400,BSG Colonial Convertidor auxiliar Ascua,combustible,292.832352
+AS-03-Colonial Rhino-2400,BSG Colonial Convertidor auxiliar Ascua,calor,3.5
+AS-03-Colonial Rhino-3000,BSG Colonial Convertidor auxiliar Ascua,energia,9.5
+AS-03-Colonial Rhino-3000,BSG Colonial Convertidor auxiliar Ascua,energia_minima,9.5
+AS-03-Colonial Rhino-3000,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,409.5
+AS-03-Colonial Rhino-3000,BSG Colonial Convertidor auxiliar Ascua,combustible,220.870108
+AS-03-Colonial Rhino-3000,BSG Colonial Convertidor auxiliar Ascua,calor,3.5
+AS-03-Colonial Rhino-3600,BSG Colonial Convertidor auxiliar Ascua,energia,9.5
+AS-03-Colonial Rhino-3600,BSG Colonial Convertidor auxiliar Ascua,energia_minima,9.5
+AS-03-Colonial Rhino-3600,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,709.5
+AS-03-Colonial Rhino-3600,BSG Colonial Convertidor auxiliar Ascua,combustible,148.90567
+AS-03-Colonial Rhino-3600,BSG Colonial Convertidor auxiliar Ascua,calor,3.5
+AS-03-Colonial Rhino-4200,BSG Colonial Convertidor auxiliar Ascua,energia,9.5
+AS-03-Colonial Rhino-4200,BSG Colonial Convertidor auxiliar Ascua,energia_minima,9.5
+AS-03-Colonial Rhino-4200,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,1009.5
+AS-03-Colonial Rhino-4200,BSG Colonial Convertidor auxiliar Ascua,combustible,76.9397808
+AS-03-Colonial Rhino-4200,BSG Colonial Convertidor auxiliar Ascua,calor,3.5
+AS-03-Colonial Rhino-4800,BSG Colonial Convertidor auxiliar Ascua,energia,9.5
+AS-03-Colonial Rhino-4800,BSG Colonial Convertidor auxiliar Ascua,energia_minima,9.5
+AS-03-Colonial Rhino-4800,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,1309.5
+AS-03-Colonial Rhino-4800,BSG Colonial Convertidor auxiliar Ascua,combustible,4.97286144
+AS-03-Colonial Rhino-4800,BSG Colonial Convertidor auxiliar Ascua,calor,3.5
+AS-03-Colonial Rhino-5400,BSG Colonial Convertidor auxiliar Ascua,energia,6.5
+AS-03-Colonial Rhino-5400,BSG Colonial Convertidor auxiliar Ascua,energia_minima,6.5
+AS-03-Colonial Rhino-5400,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,3283.5
+AS-03-Colonial Rhino-5400,BSG Colonial Convertidor auxiliar Ascua,combustible,0.0851722278
+AS-03-Colonial Rhino-5400,BSG Colonial Convertidor auxiliar Ascua,calor,3.5
+AS-03-Colonial Rhino-6000,BSG Colonial Convertidor auxiliar Ascua,energia,6.5
+AS-03-Colonial Rhino-6000,BSG Colonial Convertidor auxiliar Ascua,energia_minima,6.5
+AS-03-Colonial Rhino-6000,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,5383.5
+AS-03-Colonial Rhino-6000,BSG Colonial Convertidor auxiliar Ascua,combustible,0.11688614
+AS-03-Colonial Rhino-6000,BSG Colonial Convertidor auxiliar Ascua,calor,3.5
+AS-03-Colonial Rhino-6600,BSG Colonial Convertidor auxiliar Ascua,energia,6.5
+AS-03-Colonial Rhino-6600,BSG Colonial Convertidor auxiliar Ascua,energia_minima,6.5
+AS-03-Colonial Rhino-6600,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,7480.5
+AS-03-Colonial Rhino-6600,BSG Colonial Convertidor auxiliar Ascua,combustible,0.0281237439
+AS-03-Colonial Rhino-6600,BSG Colonial Convertidor auxiliar Ascua,calor,3.5
+AS-03-Colonial Rhino-7200,BSG Colonial Convertidor auxiliar Ascua,energia,6.5
+AS-03-Colonial Rhino-7200,BSG Colonial Convertidor auxiliar Ascua,energia_minima,6.5
+AS-03-Colonial Rhino-7200,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,9580.5
+AS-03-Colonial Rhino-7200,BSG Colonial Convertidor auxiliar Ascua,combustible,0.0589724333
+AS-03-Colonial Rhino-7200,BSG Colonial Convertidor auxiliar Ascua,calor,3.5
 AS-03-Colonial Halberd-60,fabrica,energia,18011.4
 AS-03-Colonial Halberd-60,fabrica,energia_minima,18000
 AS-03-Colonial Halberd-60,fabrica,energia_no_servida_acumulada,0
@@ -1536,6 +2211,51 @@ AS-03-Colonial Halberd-1800,fabrica,energia_minima,18000
 AS-03-Colonial Halberd-1800,fabrica,energia_no_servida_acumulada,0
 AS-03-Colonial Halberd-1800,fabrica,combustible,700.000097
 AS-03-Colonial Halberd-1800,fabrica,calor,6.1
+AS-03-Colonial Halberd-2400,fabrica,energia,18011.4
+AS-03-Colonial Halberd-2400,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-2400,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-2400,fabrica,combustible,700.000082
+AS-03-Colonial Halberd-2400,fabrica,calor,6.1
+AS-03-Colonial Halberd-3000,fabrica,energia,18011.4
+AS-03-Colonial Halberd-3000,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-3000,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-3000,fabrica,combustible,700.000073
+AS-03-Colonial Halberd-3000,fabrica,calor,6.1
+AS-03-Colonial Halberd-3600,fabrica,energia,18011.4
+AS-03-Colonial Halberd-3600,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-3600,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-3600,fabrica,combustible,700.000068
+AS-03-Colonial Halberd-3600,fabrica,calor,6.1
+AS-03-Colonial Halberd-4200,fabrica,energia,18011.4
+AS-03-Colonial Halberd-4200,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-4200,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-4200,fabrica,combustible,700.000064
+AS-03-Colonial Halberd-4200,fabrica,calor,6.1
+AS-03-Colonial Halberd-4800,fabrica,energia,18011.4
+AS-03-Colonial Halberd-4800,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-4800,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-4800,fabrica,combustible,700.000062
+AS-03-Colonial Halberd-4800,fabrica,calor,6.1
+AS-03-Colonial Halberd-5400,fabrica,energia,18011.4
+AS-03-Colonial Halberd-5400,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-5400,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-5400,fabrica,combustible,700.00006
+AS-03-Colonial Halberd-5400,fabrica,calor,6.1
+AS-03-Colonial Halberd-6000,fabrica,energia,18011.4
+AS-03-Colonial Halberd-6000,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-6000,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-6000,fabrica,combustible,700.000058
+AS-03-Colonial Halberd-6000,fabrica,calor,6.1
+AS-03-Colonial Halberd-6600,fabrica,energia,18011.4
+AS-03-Colonial Halberd-6600,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-6600,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-6600,fabrica,combustible,700.000057
+AS-03-Colonial Halberd-6600,fabrica,calor,6.1
+AS-03-Colonial Halberd-7200,fabrica,energia,18011.4
+AS-03-Colonial Halberd-7200,fabrica,energia_minima,18000
+AS-03-Colonial Halberd-7200,fabrica,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-7200,fabrica,combustible,700.000056
+AS-03-Colonial Halberd-7200,fabrica,calor,6.1
 AS-03-Colonial Halberd-60,BSG Colonial Auxiliary Power Module,energia,18013.3
 AS-03-Colonial Halberd-60,BSG Colonial Auxiliary Power Module,energia_minima,18000
 AS-03-Colonial Halberd-60,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
@@ -1686,6 +2406,51 @@ AS-03-Colonial Halberd-1800,BSG Colonial Auxiliary Power Module,energia_minima,1
 AS-03-Colonial Halberd-1800,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
 AS-03-Colonial Halberd-1800,BSG Colonial Auxiliary Power Module,combustible,700.000097
 AS-03-Colonial Halberd-1800,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-2400,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-2400,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-2400,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-2400,BSG Colonial Auxiliary Power Module,combustible,700.000082
+AS-03-Colonial Halberd-2400,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-3000,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-3000,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-3000,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-3000,BSG Colonial Auxiliary Power Module,combustible,700.000073
+AS-03-Colonial Halberd-3000,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-3600,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-3600,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-3600,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-3600,BSG Colonial Auxiliary Power Module,combustible,700.000068
+AS-03-Colonial Halberd-3600,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-4200,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-4200,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-4200,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-4200,BSG Colonial Auxiliary Power Module,combustible,700.000064
+AS-03-Colonial Halberd-4200,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-4800,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-4800,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-4800,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-4800,BSG Colonial Auxiliary Power Module,combustible,700.000062
+AS-03-Colonial Halberd-4800,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-5400,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-5400,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-5400,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-5400,BSG Colonial Auxiliary Power Module,combustible,700.00006
+AS-03-Colonial Halberd-5400,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-6000,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-6000,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-6000,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-6000,BSG Colonial Auxiliary Power Module,combustible,700.000058
+AS-03-Colonial Halberd-6000,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-6600,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-6600,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-6600,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-6600,BSG Colonial Auxiliary Power Module,combustible,700.000057
+AS-03-Colonial Halberd-6600,BSG Colonial Auxiliary Power Module,calor,6.1
+AS-03-Colonial Halberd-7200,BSG Colonial Auxiliary Power Module,energia,18013.3
+AS-03-Colonial Halberd-7200,BSG Colonial Auxiliary Power Module,energia_minima,18000
+AS-03-Colonial Halberd-7200,BSG Colonial Auxiliary Power Module,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-7200,BSG Colonial Auxiliary Power Module,combustible,700.000056
+AS-03-Colonial Halberd-7200,BSG Colonial Auxiliary Power Module,calor,6.1
 AS-03-Colonial Halberd-60,BSG Colonial Convertidor auxiliar Ascua,energia,18017.4
 AS-03-Colonial Halberd-60,BSG Colonial Convertidor auxiliar Ascua,energia_minima,18000
 AS-03-Colonial Halberd-60,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
@@ -1836,6 +2601,51 @@ AS-03-Colonial Halberd-1800,BSG Colonial Convertidor auxiliar Ascua,energia_mini
 AS-03-Colonial Halberd-1800,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
 AS-03-Colonial Halberd-1800,BSG Colonial Convertidor auxiliar Ascua,combustible,485.048228
 AS-03-Colonial Halberd-1800,BSG Colonial Convertidor auxiliar Ascua,calor,6.1
+AS-03-Colonial Halberd-2400,BSG Colonial Convertidor auxiliar Ascua,energia,18017.4
+AS-03-Colonial Halberd-2400,BSG Colonial Convertidor auxiliar Ascua,energia_minima,18000
+AS-03-Colonial Halberd-2400,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-2400,BSG Colonial Convertidor auxiliar Ascua,combustible,413.10144
+AS-03-Colonial Halberd-2400,BSG Colonial Convertidor auxiliar Ascua,calor,6.1
+AS-03-Colonial Halberd-3000,BSG Colonial Convertidor auxiliar Ascua,energia,18017.4
+AS-03-Colonial Halberd-3000,BSG Colonial Convertidor auxiliar Ascua,energia_minima,18000
+AS-03-Colonial Halberd-3000,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-3000,BSG Colonial Convertidor auxiliar Ascua,combustible,341.147757
+AS-03-Colonial Halberd-3000,BSG Colonial Convertidor auxiliar Ascua,calor,6.1
+AS-03-Colonial Halberd-3600,BSG Colonial Convertidor auxiliar Ascua,energia,18017.4
+AS-03-Colonial Halberd-3600,BSG Colonial Convertidor auxiliar Ascua,energia_minima,18000
+AS-03-Colonial Halberd-3600,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-3600,BSG Colonial Convertidor auxiliar Ascua,combustible,269.190035
+AS-03-Colonial Halberd-3600,BSG Colonial Convertidor auxiliar Ascua,calor,6.1
+AS-03-Colonial Halberd-4200,BSG Colonial Convertidor auxiliar Ascua,energia,18017.4
+AS-03-Colonial Halberd-4200,BSG Colonial Convertidor auxiliar Ascua,energia_minima,18000
+AS-03-Colonial Halberd-4200,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-4200,BSG Colonial Convertidor auxiliar Ascua,combustible,197.229665
+AS-03-Colonial Halberd-4200,BSG Colonial Convertidor auxiliar Ascua,calor,6.1
+AS-03-Colonial Halberd-4800,BSG Colonial Convertidor auxiliar Ascua,energia,18017.4
+AS-03-Colonial Halberd-4800,BSG Colonial Convertidor auxiliar Ascua,energia_minima,18000
+AS-03-Colonial Halberd-4800,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-4800,BSG Colonial Convertidor auxiliar Ascua,combustible,125.267426
+AS-03-Colonial Halberd-4800,BSG Colonial Convertidor auxiliar Ascua,calor,6.1
+AS-03-Colonial Halberd-5400,BSG Colonial Convertidor auxiliar Ascua,energia,18017.4
+AS-03-Colonial Halberd-5400,BSG Colonial Convertidor auxiliar Ascua,energia_minima,18000
+AS-03-Colonial Halberd-5400,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-5400,BSG Colonial Convertidor auxiliar Ascua,combustible,53.3037989
+AS-03-Colonial Halberd-5400,BSG Colonial Convertidor auxiliar Ascua,calor,6.1
+AS-03-Colonial Halberd-6000,BSG Colonial Convertidor auxiliar Ascua,energia,18011.4
+AS-03-Colonial Halberd-6000,BSG Colonial Convertidor auxiliar Ascua,energia_minima,18000
+AS-03-Colonial Halberd-6000,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-6000,BSG Colonial Convertidor auxiliar Ascua,combustible,0.0590993934
+AS-03-Colonial Halberd-6000,BSG Colonial Convertidor auxiliar Ascua,calor,6.1
+AS-03-Colonial Halberd-6600,BSG Colonial Convertidor auxiliar Ascua,energia,18011.4
+AS-03-Colonial Halberd-6600,BSG Colonial Convertidor auxiliar Ascua,energia_minima,18000
+AS-03-Colonial Halberd-6600,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-6600,BSG Colonial Convertidor auxiliar Ascua,combustible,0.0935474123
+AS-03-Colonial Halberd-6600,BSG Colonial Convertidor auxiliar Ascua,calor,6.1
+AS-03-Colonial Halberd-7200,BSG Colonial Convertidor auxiliar Ascua,energia,18011.4
+AS-03-Colonial Halberd-7200,BSG Colonial Convertidor auxiliar Ascua,energia_minima,18000
+AS-03-Colonial Halberd-7200,BSG Colonial Convertidor auxiliar Ascua,energia_no_servida_acumulada,0
+AS-03-Colonial Halberd-7200,BSG Colonial Convertidor auxiliar Ascua,combustible,0.00730142011
+AS-03-Colonial Halberd-7200,BSG Colonial Convertidor auxiliar Ascua,calor,6.1
 AS-02-0.000000,fabrica,combustible_inicial,0
 AS-02-0.000000,fabrica,combustible_final,0.0045
 AS-02-0.000000,fabrica,energia_final,8.3
