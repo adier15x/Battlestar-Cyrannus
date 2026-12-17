@@ -16,3 +16,16 @@ El inventario asigna familia, rol efectivo, afiliación, categoría y procedenci
 | Freighters, transportes, naves mineras, auxiliares, prefecturas, Undertow y unidades especiales | Identidades del complemento conservadas. Su coste, stock, porte y referencias figuran en el inventario. |
 
 Las naves con sufijos de hangar mantienen la categoría Fighter y sus propios montajes. Las variantes en línea se identifican por archivo y línea. El inventario consigna el origen de la estadística, la herencia efectiva y la diferencia con la exportación nativa. Las afiliaciones múltiples provienen de usos en flotas o misiones.
+
+## Guardia orbital en la edición ES
+
+| Patrulla | Probabilidad por aparición | Colonial | Cylon |
+| --- | ---: | --- | --- |
+| Guardia regular | 50 % | Viper de guardia | Raider de guardia |
+| Escolta | 30 % | Viper de escolta con supresor Brasa | Raider de escolta con malla Ítaca |
+| Reconocimiento | 10 % | Raptor con DRADIS pasivo | Heavy Raider con DRADIS integrado |
+| Veterana | 10 % | Raptor con Hermes y condensadores Atlas | Heavy Raider con Recuperación de Red y radiador Trama |
+
+Las escoltas sustituyen el inhibidor genérico por protección térmica Colonial o contra ionización Cylon. El Raptor de reconocimiento inspecciona equipos y el Heavy Raider también puede inspeccionar carga. Las patrullas de dos naves incluyen un caza de guardia junto a la variante especializada.
+
+La guardia Colonial se encuentra en Caprica, Picon, Sagittaron, Estrecho de Virgon, Paso de Tauron y Tylium Steps. La Cylon opera en Sector Cylon, Nexo Cylon, Cylon Foundry y Ferrum Relay.
