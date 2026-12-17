@@ -22,10 +22,14 @@ Las naves con sufijos de hangar mantienen la categoría Fighter y sus propios mo
 | Patrulla | Probabilidad por aparición | Colonial | Cylon |
 | --- | ---: | --- | --- |
 | Guardia regular | 50 % | Viper de guardia | Raider de guardia |
-| Escolta | 30 % | Viper de escolta con supresor Brasa | Raider de escolta con malla Ítaca |
+| Escolta | 20 % | Viper de escolta con supresor Brasa | Raider de escolta con malla Ítaca |
+| Inspección | 10 % | Raptor con Aduana, Cerbero e Infantería Colonial | Heavy Raider con Aduana, Sílex y equipo de brecha Centurión |
 | Reconocimiento | 10 % | Raptor con DRADIS pasivo | Heavy Raider con DRADIS integrado |
-| Veterana | 10 % | Raptor con Hermes y condensadores Atlas | Heavy Raider con Recuperación de Red y radiador Trama |
+| Veterana de guerra electrónica | 5 % | Raptor con Hermes y condensadores Atlas | Heavy Raider con Recuperación de Red y radiador Trama |
+| Veterana de recuperación | 5 % | Raptor con Fénix y navegación inercial | Heavy Raider con Mantenimiento Grav y Umbral |
 
 Las escoltas sustituyen el inhibidor genérico por protección térmica Colonial o contra ionización Cylon. El Raptor de reconocimiento inspecciona equipos y el Heavy Raider también puede inspeccionar carga. Las patrullas de dos naves incluyen un caza de guardia junto a la variante especializada.
 
 La guardia Colonial se encuentra en Caprica, Picon, Sagittaron, Estrecho de Virgon, Paso de Tauron y Tylium Steps. La Cylon opera en Sector Cylon, Nexo Cylon, Cylon Foundry y Ferrum Relay.
+
+[Mediciones de mercado y encuentros de patrulla](../outfits_expansion/mediciones/PATRULLAS.md)

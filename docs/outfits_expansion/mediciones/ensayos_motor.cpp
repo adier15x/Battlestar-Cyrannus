@@ -1,3 +1,4 @@
+#include "AI.h"
 #include "CaptureOdds.h"
 #include "CargoHold.h"
 #include "CollisionSet.h"
@@ -10,6 +11,8 @@
 #include "GameData.h"
 #include "Government.h"
 #include "Outfit.h"
+#include "Personality.h"
+#include "Planet.h"
 #include "PlayerInfo.h"
 #include "PluginManager.h"
 #include "Politics.h"
@@ -19,6 +22,7 @@
 #include "Set.h"
 #include "Ship.h"
 #include "ShipEvent.h"
+#include "Shop.h"
 #include "System.h"
 #include "TaskQueue.h"
 #include "Visual.h"
@@ -36,6 +40,7 @@
 #include <sstream>
 #include <stdexcept>
 #include <string>
+#include <string_view>
 #include <thread>
 #include <vector>
 
@@ -470,6 +475,212 @@ void campaign()
         require(item != ascua || startFuel - ship->FuelLevel() > 200., "Expected tylium cost was not observed");
     }
 }
+
+void patrols(PlayerInfo &player)
+{
+    struct Patrol {
+        string faction;
+        string system;
+        string hull;
+        string boardingKit;
+        string repair;
+    };
+    const std::vector<Patrol> patrols = {
+        {"BSG Colonial", "Picon (BSG)", "Colonial Raptor", infanteria,
+            "BSG Colonial Arranque de contingencia Fenix"},
+        {"BSG Cylon", "Cylon Foundry", "Cylon Heavy Raider", brecha, "BSG Cylon Mantenimiento Grav"}
+    };
+    const auto strike = pulse("\tpiercing 1\n\t\"hull damage\" 450\n");
+    for(const auto &[faction, system, hull, boardingKit, repair] : patrols)
+    {
+        location = GameData::Systems().Find(system);
+        require(location, "Missing patrol system: " + system);
+        player.SetSystem(*location);
+        const auto *government = GameData::Governments().Find(faction);
+        require(government && government->CanEnforce(location), "Missing patrol authority: " + faction);
+        government->SetReputation(20.);
+        const string inspection = hull + " (Puesto de inspeccion)";
+        const string recovery = hull + " (Recuperacion veterana)";
+
+        // Feed the game's AI a target at a fixed distance to measure the two
+        // scan channels independently of acceleration and pursuit.
+        const auto inspect = [&](const string &label, const string &variant, bool unfit, int distance) {
+            auto scanner = factory(variant);
+            scanner->SetGovernment(government);
+            scanner->SetIsSpecial(false);
+            Personality personality;
+            std::istringstream config("personality heroic staying\n");
+            DataFile data(config);
+            personality.Load(*data.begin());
+            scanner->SetPersonality(personality);
+            if(unfit)
+                equip(*scanner, aduana, -1);
+            auto target = factory("Star Barge", Point(distance, 0.));
+            AI::List<Ship> ships{scanner, target};
+            AI::List<Minable> minables;
+            AI::List<Flotsam> flotsam;
+            AI ai(player, ships, minables, flotsam);
+            Command keys;
+            step(*scanner);
+            step(*target);
+            int cargo = -1;
+            int outfits = -1;
+            std::list<ShipEvent> events;
+            for(int frame = 1; frame <= 600; ++frame)
+            {
+                ai.Step(keys);
+                const int result = scanner->Scan(player);
+                if((result & ShipEvent::SCAN_CARGO) && cargo < 0)
+                    cargo = frame;
+                if((result & ShipEvent::SCAN_OUTFITS) && outfits < 0)
+                    outfits = frame;
+                if(result)
+                {
+                    events.emplace_back(scanner, target, result);
+                    ai.UpdateEvents(events);
+                    events.clear();
+                }
+            }
+            const auto group = "IA-escaneo-" + faction + "-" + std::to_string(distance);
+            metric(group, label, "carga_fotogramas_o_menos1", cargo);
+            metric(group, label, "equipos_fotogramas_o_menos1", outfits);
+            return std::pair(cargo, outfits);
+        };
+        require(inspect("control", inspection, true, 150) == std::pair(-1, -1), "Scanner control failed");
+        const auto aduanaClose = inspect("Aduana", inspection, false, 150);
+        const auto aduanaFar = inspect("Aduana", inspection, false, 280);
+        const auto dradis = inspect("DRADIS", hull + " (Enlace de patrulla)", false, 280);
+        require(aduanaClose.first > 0 && aduanaClose.second < 0 && aduanaFar.first < 0 && dradis.second > 0,
+            "Patrol scan did not match its range and role: " + faction);
+
+        // Measure capturing an NPC of the actual patrol at equal crew.
+        // The opposing boarding party carries its faction's standard kit.
+        auto attacker = factory("Star Barge");
+        attacker->AddCrew(2 - attacker->Crew());
+        equip(*attacker, faction == "BSG Colonial" ? brecha : infanteria, 2);
+        auto defender = factory(inspection);
+        defender->SetGovernment(government);
+        defender->AddCrew(2 - defender->Crew());
+        require(attacker->Crew() == 2 && defender->Crew() == 2, "Invalid boarding crew");
+        const auto capture = [&](const string &label) {
+            CaptureOdds odds(*attacker, *defender);
+            odds.Calculate();
+            const auto chance = odds.Odds(2, 2);
+            metric("abordaje-NPC-" + faction, label, "probabilidad_captura_pct", chance * 100.);
+            metric("abordaje-NPC-" + faction, label, "potencia_defensa", odds.DefenderPower(2));
+            return chance;
+        };
+        const auto equipped = capture("dos equipos en el defensor");
+        equip(*defender, boardingKit, -2);
+        require(capture("control sin equipo del defensor") > equipped, "No boarding protection: " + faction);
+
+        // Match both control and refit on the same hull. The incoming damage
+        // represents a break in combat followed by four seconds of disengagement.
+        const auto recover = [&](const string &label, bool unfit) {
+            auto ship = factory(recovery);
+            ship->SetGovernment(government);
+            if(unfit)
+                equip(*ship, repair, -1);
+            hit(*ship, strike);
+            const auto damaged = ship->HullLevel();
+            const auto fuel = ship->FuelLevel();
+            for(int frame = 0; frame < 240; ++frame)
+                step(*ship);
+            const auto recovered = ship->HullLevel() - damaged;
+            metric("recuperacion-NPC-" + faction, label, "casco_recuperado_4s", recovered);
+            metric("recuperacion-NPC-" + faction, label, "combustible_consumido_4s", fuel - ship->FuelLevel());
+            return recovered;
+        };
+        const auto baseline = recover("control", true);
+        require(recover("veterano", false) > baseline, "No veteran repair benefit: " + faction);
+    }
+}
+
+void patrol_market(PlayerInfo &player)
+{
+    struct Market {
+        string port;
+        string shop;
+    };
+    struct Route {
+        string faction;
+        string academy;
+        string starter;
+        string alternate;
+        std::vector<Market> stops;
+    };
+    const std::vector<Route> routes = {
+        {"Colonial", "BSG Colonial Flight Academy", "Colonial Raptor (Artillery)", "Colonial Viper", {
+            {"Caprica Highport", "BSG Inspeccion de Caprica"},
+            {"BC Forgewater Repair Dock", "BSG Carena de Forgewater"},
+            {"Picon (BSG)", "BSG Equipamiento militar de Picon"},
+        }},
+        {"Cylon", "BSG Cylon Flight Academy", "Cylon Heavy Raider (Artillery)", "Cylon Raider", {
+            {"Vector Quarry Anchorage", "BSG Inspeccion de Vector Quarry"},
+            {"Ash Refinery Anchorage", "BSG Mantenimiento de Ash Refinery"},
+            {"Cylon Foundry", "BSG Equipamiento militar de Cylon Foundry"},
+        }},
+    };
+    for(const auto &[faction, academy, starter, alternate, stops] : routes)
+    {
+        const auto *school = GameData::Planets().Find(academy);
+        require(school && !school->HasOutfitter(), "Unexpected academy outfitter: " + academy);
+        // Use the allocation and the native day-one ship prices; this is a
+        // controlled budget, even in the two later progression checkpoints.
+        constexpr int64_t allocation = 3100000;
+        const string license = "BSG " + faction + " Certificacion de escolta especial";
+        for(const auto &model : {starter, alternate})
+        {
+            const auto *ship = GameData::Ships().Find(model);
+            require(ship && school->ShipyardStock().Has(ship), "Ship unavailable in academy: " + model);
+            const auto budget = allocation - ship->Cost();
+            require(budget >= 0, "Academy ship exceeds allocation: " + model);
+            metric("academia-" + faction, model, "remanente_por_precio_de_fabrica", budget);
+            for(const auto &[port, shopName] : stops)
+            {
+                const auto *planet = GameData::Planets().Find(port);
+                const auto *shop = GameData::Outfitters().Find(shopName);
+                require(planet && shop && planet->HasOutfitter(), "Missing Phase 1 shop: " + port);
+                const bool military = port == stops.back().port;
+                for(const bool certified : {false, true})
+                {
+                    if(certified && !military)
+                        continue;
+                    if(certified)
+                        player.AddLicense(license);
+                    const auto group = "mercado-" + faction + "-" + port + "-" + model
+                        + (certified ? "-certificado" : "-sin-certificar");
+                    int buyable = 0;
+                    int installable = 0;
+                    const auto &localStock = planet->OutfitterStock();
+                    for(const auto *item : shop->Stock())
+                    {
+                        require(localStock.Has(item), "Shop is not attached to port: " + port);
+                        bool licensed = true;
+                        for(const auto &permit : item->Licenses())
+                        {
+                            require(!localStock.Has(GameData::Outfits().Find(permit + " License")),
+                                "Certification can unexpectedly be bought at " + port);
+                            licensed &= player.HasLicense(permit);
+                        }
+                        const bool buy = licensed && item->Cost() <= budget;
+                        const bool install = buy && ship->Attributes().CanAdd(*item, 1) == 1;
+                        buyable += buy;
+                        installable += install;
+                        metric(group, item->TrueName(), "precio", item->Cost());
+                        metric(group, item->TrueName(), "comprable", buy);
+                        metric(group, item->TrueName(), "instalable_sin_sustitucion", install);
+                    }
+                    require(buyable == (military && !certified ? 0 : static_cast<int>(shop->Stock().size())),
+                        "Unexpected offer eligibility: " + group);
+                    metric(group, "total", "comprables", buyable);
+                    metric(group, "total", "instalables_sin_sustitucion", installable);
+                    player.RemoveLicense(license);
+                }
+            }
+        }
+    }
+}
 } // namespace
 
 int main(int, char *argv[])
@@ -507,13 +718,21 @@ int main(int, char *argv[])
                 ++failures;
             }
         };
-        run("estados", states);
-        run("abordaje", boarding);
-        run("escaneo", [&] { scan(player); });
-        run("salvamento", salvage);
-        run("cubierta", carrier);
-        run("termica", heat);
-        run("perfiles de campana", campaign);
+        const std::string_view mode = argv[1] ? argv[1] : "";
+        if(mode == "--patrullas")
+            run("patrullas", [&] { patrols(player); });
+        else if(mode == "--mercado-patrullas")
+            run("mercados de patrulla", [&] { patrol_market(player); });
+        else
+        {
+            run("estados", states);
+            run("abordaje", boarding);
+            run("escaneo", [&] { scan(player); });
+            run("salvamento", salvage);
+            run("cubierta", carrier);
+            run("termica", heat);
+            run("perfiles de campana", campaign);
+        }
         return failures ? 1 : 0;
     }
     catch(const std::exception &failure)
