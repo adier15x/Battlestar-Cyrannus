@@ -3,15 +3,18 @@
 #include "CargoHold.h"
 #include "CollisionSet.h"
 #include "Command.h"
+#include "ConditionsStore.h"
 #include "DamageDealt.h"
 #include "DamageProfile.h"
 #include "DataFile.h"
 #include "Files.h"
+#include "Fleet.h"
 #include "Flotsam.h"
 #include "GameData.h"
 #include "Government.h"
 #include "Outfit.h"
-#include "Personality.h"
+#include "Mission.h"
+#include "PilotProfile.h"
 #include "Planet.h"
 #include "PlayerInfo.h"
 #include "PluginManager.h"
@@ -23,6 +26,7 @@
 #include "Ship.h"
 #include "ShipEvent.h"
 #include "Shop.h"
+#include "StartConditions.h"
 #include "System.h"
 #include "TaskQueue.h"
 #include "Visual.h"
@@ -501,22 +505,31 @@ void patrols(PlayerInfo &player)
         government->SetReputation(20.);
         const string inspection = hull + " (Puesto de inspeccion)";
         const string recovery = hull + " (Recuperacion veterana)";
+        const auto *fleet = GameData::Fleets().Find("BC Guardia " + faction.substr(4));
+        require(fleet, "Missing flight patrol: " + faction);
 
-        // Feed the game's AI a target at a fixed distance to measure the two
-        // scan channels independently of acceleration and pursuit.
+        // Use a production patrol at fixed positions to measure its two scan
+        // channels independently of acceleration and pursuit.
         const auto inspect = [&](const string &label, const string &variant, bool unfit, int distance) {
-            auto scanner = factory(variant);
-            scanner->SetGovernment(government);
-            scanner->SetIsSpecial(false);
-            Personality personality;
-            std::istringstream config("personality heroic staying\n");
-            DataFile data(config);
-            personality.Load(*data.begin());
-            scanner->SetPersonality(personality);
+            AI::List<Ship> ships;
+            shared_ptr<Ship> scanner;
+            for(int attempt = 0; attempt < 128 && !scanner; ++attempt)
+            {
+                ships.clear();
+                fleet->Place(*location, ships, false, false);
+                for(const auto &ship : ships)
+                    if(ship->VariantName() == variant)
+                        scanner = ship;
+            }
+            require(scanner && ships.size() == 2 && !scanner->GetParent(), "Scanner must lead its patrol: " + variant);
+            const auto escort = std::ranges::find_if(ships, [&](const auto &ship) { return ship->GetParent() == scanner; });
+            require(escort != ships.end(), "Scanner lost its patrol escort: " + variant);
+            (*escort)->Place(Point(-200., 0.), Point(), Angle(), false);
+            scanner->Place(Point(), Point(), Angle(), false);
             if(unfit)
                 equip(*scanner, aduana, -1);
             auto target = factory("Star Barge", Point(distance, 0.));
-            AI::List<Ship> ships{scanner, target};
+            ships.push_back(target);
             AI::List<Minable> minables;
             AI::List<Flotsam> flotsam;
             AI ai(player, ships, minables, flotsam);
@@ -547,11 +560,13 @@ void patrols(PlayerInfo &player)
             return std::pair(cargo, outfits);
         };
         require(inspect("control", inspection, true, 150) == std::pair(-1, -1), "Scanner control failed");
-        const auto aduanaClose = inspect("Aduana", inspection, false, 150);
-        const auto aduanaFar = inspect("Aduana", inspection, false, 280);
-        const auto dradis = inspect("DRADIS", hull + " (Enlace de patrulla)", false, 280);
-        require(aduanaClose.first > 0 && aduanaClose.second < 0 && aduanaFar.first < 0 && dradis.second > 0,
-            "Patrol scan did not match its range and role: " + faction);
+        const auto [aduanaCargo, aduanaOutfits] = inspect("Aduana", inspection, false, 150);
+        require(aduanaCargo > 0 && aduanaOutfits < 0, "Aduana did not complete its cargo scan: " + faction);
+        require(inspect("Aduana", inspection, false, 280) == std::pair(-1, -1), "Aduana exceeded its scan range");
+        const auto [dradisCargo, dradisOutfits] = inspect("DRADIS", hull + " (Enlace de patrulla)", false, 280);
+        require(dradisOutfits > 0, "DRADIS did not scan outfits: " + faction);
+        require(faction == "BSG Cylon" ? dradisCargo > 0 : dradisCargo < 0,
+            "DRADIS cargo scan did not match the faction's capability: " + faction);
 
         // Measure capturing an NPC of the actual patrol at equal crew.
         // The opposing boarding party carries its faction's standard kit.
@@ -593,6 +608,96 @@ void patrols(PlayerInfo &player)
         };
         const auto baseline = recover("control", true);
         require(recover("veterano", false) > baseline, "No veteran repair benefit: " + faction);
+    }
+}
+
+void patrol_certification(PlayerInfo &player)
+{
+    struct Campaign {
+        string faction;
+        string start;
+        string port;
+        string hull;
+        string installedScanner;
+    };
+    const std::vector<Campaign> campaigns = {
+        {"Colonial", "bsg_colonial_pilot", "Forgewater Anchorage", "Colonial Raptor (Artillery)",
+            "BSG Colonial DRADIS Pasivo"},
+        {"Cylon", "bsg_cylon_pilot", "Vector Quarry Anchorage", "Cylon Heavy Raider (Artillery)",
+            "BSG Cylon DRADIS Integrado"}
+    };
+    for(const auto &[faction, startId, port, hull, installedScanner] : campaigns)
+    {
+        const auto &starts = GameData::StartOptions();
+        const auto start = std::ranges::find(starts, startId, &StartConditions::Identifier);
+        require(start != starts.end(), "Missing campaign: " + startId);
+        player.New(*start, std::make_shared<PilotProfile>());
+        const auto *planet = GameData::Planets().Find(port);
+        require(planet && planet->GetSystem(), "Missing campaign port: " + port);
+        location = planet->GetSystem();
+        player.SetSystem(*location);
+        player.SetPlanet(planet);
+        auto ship = factory(hull);
+        ship->SetPlanet(planet);
+        player.CaptureShip(ship);
+        player.UpdateCargoCapacities();
+        require(player.Flagship() == ship.get(), "Missing campaign flagship: " + hull);
+        equip(*ship, installedScanner, -1);
+        const string missionPrefix = "BSG16 " + faction + " Escort ";
+        player.Conditions().Set(missionPrefix + "1: done", 1);
+        const auto *mission = GameData::Missions().Find(missionPrefix + "2");
+        require(mission, "Missing certification mission: " + faction);
+        for(const auto &item : {string("Cargo Scanner"), aduana, string("BSG Cylon DRADIS Integrado"),
+            string("BSG Colonial DRADIS Pasivo")})
+        {
+            equip(*ship, item);
+            const bool cargo = item != "BSG Colonial DRADIS Pasivo";
+            require(mission->CanOffer(player) == cargo && mission->CanAccept(player) == cargo,
+                "Certification rejected scanner interoperability: " + faction + " / " + item);
+            equip(*ship, item, -1);
+        }
+        const auto *generic = outfit("Cargo Scanner");
+        require(player.Cargo().Add(generic, 1) == 1, "Cannot stage a scanner in cargo");
+        require(!mission->CanOffer(player) && !mission->CanAccept(player), "Uninstalled scanner opened certification");
+
+        const string permit = "BSG " + faction + " Certificacion de escolta especial";
+        for(const bool certified : {false, true})
+        {
+            if(certified)
+                player.AddLicense(permit);
+            int systems = 0;
+            for(const auto &[name, system] : GameData::Systems())
+                for(const auto &side : {"BC Guardia Colonial", "BC Guardia Cylon"})
+                {
+                    const auto *regular = GameData::Fleets().Find(side);
+                    const auto *veterans = GameData::Fleets().Find(string(side) + " Reforzada");
+                    require(regular && veterans, "Missing orbital guard profile");
+                    const auto &fleets = system.Fleets();
+                    const auto uses = std::ranges::find(fleets, regular, &RandomEvent<Fleet>::Get);
+                    if(uses == fleets.end())
+                        continue;
+                    const auto reinforced = std::ranges::find(fleets, veterans, &RandomEvent<Fleet>::Get);
+                    require(reinforced != fleets.end() && uses->Period() == reinforced->Period(),
+                        "Guard cadence mismatch: " + name);
+                    require(uses->CanTrigger() == !certified && reinforced->CanTrigger() == certified,
+                        "Veteran guard trigger ignored certification: " + faction + " / " + name);
+                    ++systems;
+                }
+            require(systems == 10, "Unexpected orbital guard coverage");
+        }
+        const auto *sagittaron = GameData::Systems().Find("Sagittaron (BSG)");
+        const auto *regular = GameData::Fleets().Find("BC Guardia Colonial");
+        const auto *reinforced = GameData::Fleets().Find("BC Guardia Colonial Reforzada");
+        require(sagittaron && regular && reinforced, "Missing Sagittaron patrol profiles");
+        player.Conditions().Set("bsg jano colonial outcome relief", 1);
+        require(std::ranges::none_of(sagittaron->Fleets(), [&](const auto &entry) {
+            return entry.Get() == reinforced && entry.CanTrigger();
+        }), "Reinforced guard returned after Jano relief");
+        player.RemoveLicense(permit);
+        require(std::ranges::none_of(sagittaron->Fleets(), [&](const auto &entry) {
+            return entry.Get() == regular && entry.CanTrigger();
+        }), "Regular guard returned after Jano relief");
+        std::cerr << "PASS certificacion " << faction << '\n';
     }
 }
 
@@ -642,6 +747,8 @@ void patrol_market(PlayerInfo &player)
                 const auto *shop = GameData::Outfitters().Find(shopName);
                 require(planet && shop && planet->HasOutfitter(), "Missing Phase 1 shop: " + port);
                 const bool military = port == stops.back().port;
+                std::vector<const Outfit *> offers(shop->Stock().begin(), shop->Stock().end());
+                std::ranges::sort(offers, {}, &Outfit::TrueName);
                 for(const bool certified : {false, true})
                 {
                     if(certified && !military)
@@ -653,7 +760,7 @@ void patrol_market(PlayerInfo &player)
                     int buyable = 0;
                     int installable = 0;
                     const auto &localStock = planet->OutfitterStock();
-                    for(const auto *item : shop->Stock())
+                    for(const auto *item : offers)
                     {
                         require(localStock.Has(item), "Shop is not attached to port: " + port);
                         bool licensed = true;
@@ -671,7 +778,7 @@ void patrol_market(PlayerInfo &player)
                         metric(group, item->TrueName(), "comprable", buy);
                         metric(group, item->TrueName(), "instalable_sin_sustitucion", install);
                     }
-                    require(buyable == (military && !certified ? 0 : static_cast<int>(shop->Stock().size())),
+                    require(buyable == (military && !certified ? 0 : static_cast<int>(offers.size())),
                         "Unexpected offer eligibility: " + group);
                     metric(group, "total", "comprables", buyable);
                     metric(group, "total", "instalables_sin_sustitucion", installable);
@@ -721,6 +828,8 @@ int main(int, char *argv[])
         const std::string_view mode = argv[1] ? argv[1] : "";
         if(mode == "--patrullas")
             run("patrullas", [&] { patrols(player); });
+        else if(mode == "--certificaciones")
+            run("certificaciones", [&] { patrol_certification(player); });
         else if(mode == "--mercado-patrullas")
             run("mercados de patrulla", [&] { patrol_market(player); });
         else

@@ -97,11 +97,27 @@ fleet "BC Guardia Colonial"
 		"Colonial Viper (Guardia orbital)"
 		"Colonial Viper (Escolta orbital)"
 	variant 2
-		"Colonial Viper (Guardia orbital)"
 		"Colonial Raptor (Puesto de inspeccion)"
-	variant 2
 		"Colonial Viper (Guardia orbital)"
+	variant 4
 		"Colonial Raptor (Enlace de patrulla)"
+		"Colonial Viper (Guardia orbital)"
+
+fleet "BC Guardia Colonial Reforzada"
+	government "BSG Colonial"
+	personality heroic
+	cargo 0
+	variant 10
+		"Colonial Viper (Guardia orbital)"
+	variant 4
+		"Colonial Viper (Guardia orbital)"
+		"Colonial Viper (Escolta orbital)"
+	variant 2
+		"Colonial Raptor (Puesto de inspeccion)"
+		"Colonial Viper (Guardia orbital)"
+	variant 2
+		"Colonial Raptor (Enlace de patrulla)"
+		"Colonial Viper (Guardia orbital)"
 	variant 1
 		"Colonial Viper (Guardia orbital)"
 		"Colonial Raptor (Patrulla veterana)"
@@ -228,11 +244,27 @@ fleet "BC Guardia Cylon"
 		"Cylon Raider (Guardia orbital)"
 		"Cylon Raider (Escolta orbital)"
 	variant 2
-		"Cylon Raider (Guardia orbital)"
 		"Cylon Heavy Raider (Puesto de inspeccion)"
-	variant 2
 		"Cylon Raider (Guardia orbital)"
+	variant 4
 		"Cylon Heavy Raider (Enlace de patrulla)"
+		"Cylon Raider (Guardia orbital)"
+
+fleet "BC Guardia Cylon Reforzada"
+	government "BSG Cylon"
+	personality heroic
+	cargo 0
+	variant 10
+		"Cylon Raider (Guardia orbital)"
+	variant 4
+		"Cylon Raider (Guardia orbital)"
+		"Cylon Raider (Escolta orbital)"
+	variant 2
+		"Cylon Heavy Raider (Puesto de inspeccion)"
+		"Cylon Raider (Guardia orbital)"
+	variant 2
+		"Cylon Heavy Raider (Enlace de patrulla)"
+		"Cylon Raider (Guardia orbital)"
 	variant 1
 		"Cylon Raider (Guardia orbital)"
 		"Cylon Heavy Raider (Patrulla veterana)"

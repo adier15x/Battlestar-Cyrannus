@@ -134,6 +134,9 @@
 		"not" "BSG16 Colonial Escort 2: done"
 		"reputation: BSG Colonial" ">=" "0"
 		"has" "BSG16 Colonial Escort 1: done"
+		"flagship attribute: cargo scan power" > 0
+	"to" "accept"
+		"flagship attribute: cargo scan power" > 0
 	"waypoint" "Forgewater"
 	"on" "offer"
 		"conversation"
@@ -144,8 +147,6 @@
 					"accept"
 				"Volvere cuando este preparado."
 					"defer"
-	"on" "accept"
-		"require" "Cargo Scanner"
 	"npc" "scan cargo" "save"
 		"government" "BSG Survey Target"
 		"system" "Forgewater"
@@ -689,6 +690,9 @@
 		"not" "BSG16 Cylon Escort 2: done"
 		"reputation: BSG Cylon" ">=" "0"
 		"has" "BSG16 Cylon Escort 1: done"
+		"flagship attribute: cargo scan power" > 0
+	"to" "accept"
+		"flagship attribute: cargo scan power" > 0
 	"waypoint" "Vector Quarry"
 	"waypoint" "Ash Refinery"
 	"on" "offer"
@@ -700,8 +704,6 @@
 					"accept"
 				"Volvere cuando este preparado."
 					"defer"
-	"on" "accept"
-		"require" "Cargo Scanner"
 	"npc" "scan cargo" "save"
 		"government" "BSG Survey Target"
 		"system" "Vector Quarry"

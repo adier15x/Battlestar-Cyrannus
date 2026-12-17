@@ -25,15 +25,6 @@ mercado-Colonial-BC Forgewater Repair Dock-Colonial Raptor (Artillery)-sin-certi
 mercado-Colonial-BC Forgewater Repair Dock-Colonial Raptor (Artillery)-sin-certificar,C2 Coolant System,instalable_sin_sustitucion,1
 mercado-Colonial-BC Forgewater Repair Dock-Colonial Raptor (Artillery)-sin-certificar,total,comprables,4
 mercado-Colonial-BC Forgewater Repair Dock-Colonial Raptor (Artillery)-sin-certificar,total,instalables_sin_sustitucion,4
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Defensa Hermes,precio,125000
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Defensa Hermes,comprable,0
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Defensa Hermes,instalable_sin_sustitucion,0
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Direccion de Tiro Artemis,precio,135000
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Direccion de Tiro Artemis,comprable,0
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Direccion de Tiro Artemis,instalable_sin_sustitucion,0
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Proyector de Impulsos,precio,190000
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Proyector de Impulsos,comprable,0
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Proyector de Impulsos,instalable_sin_sustitucion,0
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Arranque de contingencia Fenix,precio,228000
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Arranque de contingencia Fenix,comprable,0
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Arranque de contingencia Fenix,instalable_sin_sustitucion,0
@@ -43,17 +34,17 @@ mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colo
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Control de Cubierta,precio,105000
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Control de Cubierta,comprable,0
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Control de Cubierta,instalable_sin_sustitucion,0
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Defensa Hermes,precio,125000
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Defensa Hermes,comprable,0
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Defensa Hermes,instalable_sin_sustitucion,0
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Direccion de Tiro Artemis,precio,135000
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Direccion de Tiro Artemis,comprable,0
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Direccion de Tiro Artemis,instalable_sin_sustitucion,0
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Proyector de Impulsos,precio,190000
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Proyector de Impulsos,comprable,0
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,BSG Colonial Proyector de Impulsos,instalable_sin_sustitucion,0
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,total,comprables,0
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-sin-certificar,total,instalables_sin_sustitucion,0
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Defensa Hermes,precio,125000
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Defensa Hermes,comprable,1
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Defensa Hermes,instalable_sin_sustitucion,1
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Direccion de Tiro Artemis,precio,135000
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Direccion de Tiro Artemis,comprable,1
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Direccion de Tiro Artemis,instalable_sin_sustitucion,1
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Proyector de Impulsos,precio,190000
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Proyector de Impulsos,comprable,1
-mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Proyector de Impulsos,instalable_sin_sustitucion,0
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Arranque de contingencia Fenix,precio,228000
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Arranque de contingencia Fenix,comprable,1
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Arranque de contingencia Fenix,instalable_sin_sustitucion,1
@@ -63,6 +54,15 @@ mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonia
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Control de Cubierta,precio,105000
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Control de Cubierta,comprable,1
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Control de Cubierta,instalable_sin_sustitucion,1
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Defensa Hermes,precio,125000
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Defensa Hermes,comprable,1
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Defensa Hermes,instalable_sin_sustitucion,1
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Direccion de Tiro Artemis,precio,135000
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Direccion de Tiro Artemis,comprable,1
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Direccion de Tiro Artemis,instalable_sin_sustitucion,1
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Proyector de Impulsos,precio,190000
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Proyector de Impulsos,comprable,1
+mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,BSG Colonial Proyector de Impulsos,instalable_sin_sustitucion,0
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,total,comprables,6
 mercado-Colonial-Picon (BSG)-Colonial Raptor (Artillery)-certificado,total,instalables_sin_sustitucion,4
 academia-Colonial,Colonial Viper,remanente_por_precio_de_fabrica,1060000
@@ -91,15 +91,6 @@ mercado-Colonial-BC Forgewater Repair Dock-Colonial Viper-sin-certificar,C2 Cool
 mercado-Colonial-BC Forgewater Repair Dock-Colonial Viper-sin-certificar,C2 Coolant System,instalable_sin_sustitucion,1
 mercado-Colonial-BC Forgewater Repair Dock-Colonial Viper-sin-certificar,total,comprables,4
 mercado-Colonial-BC Forgewater Repair Dock-Colonial Viper-sin-certificar,total,instalables_sin_sustitucion,3
-mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Defensa Hermes,precio,125000
-mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Defensa Hermes,comprable,0
-mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Defensa Hermes,instalable_sin_sustitucion,0
-mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Direccion de Tiro Artemis,precio,135000
-mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Direccion de Tiro Artemis,comprable,0
-mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Direccion de Tiro Artemis,instalable_sin_sustitucion,0
-mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Proyector de Impulsos,precio,190000
-mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Proyector de Impulsos,comprable,0
-mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Proyector de Impulsos,instalable_sin_sustitucion,0
 mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Arranque de contingencia Fenix,precio,228000
 mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Arranque de contingencia Fenix,comprable,0
 mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Arranque de contingencia Fenix,instalable_sin_sustitucion,0
@@ -109,17 +100,17 @@ mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Bancada 
 mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Control de Cubierta,precio,105000
 mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Control de Cubierta,comprable,0
 mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Control de Cubierta,instalable_sin_sustitucion,0
+mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Defensa Hermes,precio,125000
+mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Defensa Hermes,comprable,0
+mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Defensa Hermes,instalable_sin_sustitucion,0
+mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Direccion de Tiro Artemis,precio,135000
+mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Direccion de Tiro Artemis,comprable,0
+mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Direccion de Tiro Artemis,instalable_sin_sustitucion,0
+mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Proyector de Impulsos,precio,190000
+mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Proyector de Impulsos,comprable,0
+mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,BSG Colonial Proyector de Impulsos,instalable_sin_sustitucion,0
 mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,total,comprables,0
 mercado-Colonial-Picon (BSG)-Colonial Viper-sin-certificar,total,instalables_sin_sustitucion,0
-mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Defensa Hermes,precio,125000
-mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Defensa Hermes,comprable,1
-mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Defensa Hermes,instalable_sin_sustitucion,0
-mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Direccion de Tiro Artemis,precio,135000
-mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Direccion de Tiro Artemis,comprable,1
-mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Direccion de Tiro Artemis,instalable_sin_sustitucion,0
-mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Proyector de Impulsos,precio,190000
-mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Proyector de Impulsos,comprable,1
-mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Proyector de Impulsos,instalable_sin_sustitucion,0
 mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Arranque de contingencia Fenix,precio,228000
 mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Arranque de contingencia Fenix,comprable,1
 mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Arranque de contingencia Fenix,instalable_sin_sustitucion,0
@@ -129,6 +120,15 @@ mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Bancada de 
 mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Control de Cubierta,precio,105000
 mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Control de Cubierta,comprable,1
 mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Control de Cubierta,instalable_sin_sustitucion,0
+mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Defensa Hermes,precio,125000
+mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Defensa Hermes,comprable,1
+mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Defensa Hermes,instalable_sin_sustitucion,0
+mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Direccion de Tiro Artemis,precio,135000
+mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Direccion de Tiro Artemis,comprable,1
+mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Direccion de Tiro Artemis,instalable_sin_sustitucion,0
+mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Proyector de Impulsos,precio,190000
+mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Proyector de Impulsos,comprable,1
+mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,BSG Colonial Proyector de Impulsos,instalable_sin_sustitucion,0
 mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,total,comprables,6
 mercado-Colonial-Picon (BSG)-Colonial Viper-certificado,total,instalables_sin_sustitucion,0
 academia-Cylon,Cylon Heavy Raider (Artillery),remanente_por_precio_de_fabrica,579000
@@ -154,38 +154,38 @@ mercado-Cylon-Ash Refinery Anchorage-Cylon Heavy Raider (Artillery)-sin-certific
 mercado-Cylon-Ash Refinery Anchorage-Cylon Heavy Raider (Artillery)-sin-certificar,C1 Coolant System,instalable_sin_sustitucion,1
 mercado-Cylon-Ash Refinery Anchorage-Cylon Heavy Raider (Artillery)-sin-certificar,total,comprables,4
 mercado-Cylon-Ash Refinery Anchorage-Cylon Heavy Raider (Artillery)-sin-certificar,total,instalables_sin_sustitucion,4
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Recuperacion de Red,precio,118000
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Recuperacion de Red,comprable,0
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Recuperacion de Red,instalable_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Mantenimiento Grav,precio,113000
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Mantenimiento Grav,comprable,0
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Mantenimiento Grav,instalable_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Emisor de Fase,precio,198000
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Emisor de Fase,comprable,0
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Emisor de Fase,instalable_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Modulador de fase Umbral,precio,169000
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Modulador de fase Umbral,comprable,0
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Modulador de fase Umbral,instalable_sin_sustitucion,0
 mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Asistente de puente Centurion,precio,148000
 mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Asistente de puente Centurion,comprable,0
 mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Asistente de puente Centurion,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Emisor de Fase,precio,198000
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Emisor de Fase,comprable,0
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Emisor de Fase,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Mantenimiento Grav,precio,113000
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Mantenimiento Grav,comprable,0
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Mantenimiento Grav,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Modulador de fase Umbral,precio,169000
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Modulador de fase Umbral,comprable,0
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Modulador de fase Umbral,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Recuperacion de Red,precio,118000
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Recuperacion de Red,comprable,0
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,BSG Cylon Recuperacion de Red,instalable_sin_sustitucion,0
 mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,total,comprables,0
 mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-sin-certificar,total,instalables_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Recuperacion de Red,precio,118000
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Recuperacion de Red,comprable,1
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Recuperacion de Red,instalable_sin_sustitucion,1
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Mantenimiento Grav,precio,113000
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Mantenimiento Grav,comprable,1
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Mantenimiento Grav,instalable_sin_sustitucion,1
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Emisor de Fase,precio,198000
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Emisor de Fase,comprable,1
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Emisor de Fase,instalable_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Modulador de fase Umbral,precio,169000
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Modulador de fase Umbral,comprable,1
-mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Modulador de fase Umbral,instalable_sin_sustitucion,1
 mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Asistente de puente Centurion,precio,148000
 mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Asistente de puente Centurion,comprable,1
 mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Asistente de puente Centurion,instalable_sin_sustitucion,1
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Emisor de Fase,precio,198000
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Emisor de Fase,comprable,1
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Emisor de Fase,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Mantenimiento Grav,precio,113000
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Mantenimiento Grav,comprable,1
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Mantenimiento Grav,instalable_sin_sustitucion,1
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Modulador de fase Umbral,precio,169000
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Modulador de fase Umbral,comprable,1
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Modulador de fase Umbral,instalable_sin_sustitucion,1
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Recuperacion de Red,precio,118000
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Recuperacion de Red,comprable,1
+mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,BSG Cylon Recuperacion de Red,instalable_sin_sustitucion,1
 mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,total,comprables,5
 mercado-Cylon-Cylon Foundry-Cylon Heavy Raider (Artillery)-certificado,total,instalables_sin_sustitucion,4
 academia-Cylon,Cylon Raider,remanente_por_precio_de_fabrica,1060000
@@ -211,37 +211,37 @@ mercado-Cylon-Ash Refinery Anchorage-Cylon Raider-sin-certificar,C1 Coolant Syst
 mercado-Cylon-Ash Refinery Anchorage-Cylon Raider-sin-certificar,C1 Coolant System,instalable_sin_sustitucion,1
 mercado-Cylon-Ash Refinery Anchorage-Cylon Raider-sin-certificar,total,comprables,4
 mercado-Cylon-Ash Refinery Anchorage-Cylon Raider-sin-certificar,total,instalables_sin_sustitucion,2
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Recuperacion de Red,precio,118000
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Recuperacion de Red,comprable,0
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Recuperacion de Red,instalable_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Mantenimiento Grav,precio,113000
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Mantenimiento Grav,comprable,0
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Mantenimiento Grav,instalable_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Emisor de Fase,precio,198000
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Emisor de Fase,comprable,0
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Emisor de Fase,instalable_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Modulador de fase Umbral,precio,169000
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Modulador de fase Umbral,comprable,0
-mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Modulador de fase Umbral,instalable_sin_sustitucion,0
 mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Asistente de puente Centurion,precio,148000
 mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Asistente de puente Centurion,comprable,0
 mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Asistente de puente Centurion,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Emisor de Fase,precio,198000
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Emisor de Fase,comprable,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Emisor de Fase,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Mantenimiento Grav,precio,113000
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Mantenimiento Grav,comprable,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Mantenimiento Grav,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Modulador de fase Umbral,precio,169000
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Modulador de fase Umbral,comprable,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Modulador de fase Umbral,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Recuperacion de Red,precio,118000
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Recuperacion de Red,comprable,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,BSG Cylon Recuperacion de Red,instalable_sin_sustitucion,0
 mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,total,comprables,0
 mercado-Cylon-Cylon Foundry-Cylon Raider-sin-certificar,total,instalables_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Recuperacion de Red,precio,118000
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Recuperacion de Red,comprable,1
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Recuperacion de Red,instalable_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Mantenimiento Grav,precio,113000
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Mantenimiento Grav,comprable,1
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Mantenimiento Grav,instalable_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Emisor de Fase,precio,198000
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Emisor de Fase,comprable,1
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Emisor de Fase,instalable_sin_sustitucion,0
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Modulador de fase Umbral,precio,169000
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Modulador de fase Umbral,comprable,1
-mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Modulador de fase Umbral,instalable_sin_sustitucion,0
 mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Asistente de puente Centurion,precio,148000
 mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Asistente de puente Centurion,comprable,1
 mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Asistente de puente Centurion,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Emisor de Fase,precio,198000
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Emisor de Fase,comprable,1
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Emisor de Fase,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Mantenimiento Grav,precio,113000
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Mantenimiento Grav,comprable,1
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Mantenimiento Grav,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Modulador de fase Umbral,precio,169000
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Modulador de fase Umbral,comprable,1
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Modulador de fase Umbral,instalable_sin_sustitucion,0
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Recuperacion de Red,precio,118000
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Recuperacion de Red,comprable,1
+mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,BSG Cylon Recuperacion de Red,instalable_sin_sustitucion,0
 mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,total,comprables,5
 mercado-Cylon-Cylon Foundry-Cylon Raider-certificado,total,instalables_sin_sustitucion,0

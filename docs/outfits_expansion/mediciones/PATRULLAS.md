@@ -1,6 +1,6 @@
 # Balance de patrullas y progresión de compra
 
-Pruebas de la edición ES en Endless Sky 0.11.4, revisión del motor 406661eb. La matriz comercial carga también las tiendas de [la primera entrega](https://github.com/adier15x/Battlestar-Cyrannus/pull/26). El motor de pruebas usa perfiles desechables.
+Pruebas de la edición ES en Endless Sky 0.11.4, revisión del motor 406661eb. El candidato de integración reúne las guardias orbitales y las tiendas de la primera entrega. El motor de pruebas usa perfiles desechables. [PR de las tiendas](https://github.com/adier15x/Battlestar-Cyrannus/pull/26)
 
 ## Campañas Colonial y Cylon
 
@@ -20,18 +20,20 @@ Se usó ese remanente como presupuesto fijo en los puntos de control de cada cam
 
 En Vector Quarry, el Heavy Raider (Artillery) ya ocupa su canal de sensores con DRADIS integrado. Su analizador mineral es una sustitución. El Raider carece de canal de sensores. Tras certificarse, los dos interceptores de academia tienen cero montajes directos entre las nuevas opciones militares. El cuello de botella en estos perfiles es el casco y sus canales.
 
-La certificación Colonial se concede al completar «El manifiesto de Leda». La Cylon se concede al completar «El inventario de las tres copias». La comparación comercial carga el estado anterior y posterior a la certificación como puntos de control. La navegación de campaña se verificó en el tramo inicial y la entrega indicada. [Precios, compra y montaje por modelo](mercado-patrullas.csv)
+La certificación Colonial se concede al completar «El manifiesto de Leda». La Cylon se concede al completar «El inventario de las tres copias». Se comprobó que las dos misiones se ofrecen y se pueden aceptar con Aduana, DRADIS integrado o el escáner estándar instalados. El requisito comprueba la capacidad de escanear carga de la nave insignia. La comparación comercial carga el estado anterior y posterior a la certificación como puntos de control. [Precios, compra y montaje por modelo](mercado-patrullas.csv)
 
 ## Encuentros de patrulla
 
-La prueba arrancó en los sistemas reales con tráfico activo. Se observaron las seis composiciones en Picon y Cylon Foundry, incluidas las variantes nuevas de inspección y recuperación.
+La prueba arrancó en los sistemas reales con tráfico activo. Entre las dos fases, el ensayo activó la certificación de la facción contraria a la guardia observada. Así se comprobó que el hito desbloquea también las veteranas enemigas. Las etapas tienen distinta duración y registran apariciones observadas.
 
-| Sistema | Regular | Escolta | Inspección | Reconocimiento | Veterana electrónica | Veterana de recuperación |
+| Sistema y etapa | Regular | Escolta | Inspección | Reconocimiento | Veterana electrónica | Veterana de recuperación |
 |---|---:|---:|---:|---:|---:|---:|
-| Picon | 58 | 38 | 9 | 12 | 9 | 9 |
-| Cylon Foundry | 57 | 25 | 12 | 11 | 9 | 5 |
+| Picon, antes | 15 | 7 | 1 | 9 | 0 | 0 |
+| Picon, después | 56 | 25 | 10 | 11 | 3 | 8 |
+| Cylon Foundry, antes | 14 | 4 | 0 | 6 | 0 | 0 |
+| Cylon Foundry, después | 73 | 29 | 6 | 13 | 7 | 6 |
 
-**Escaneos.** La IA recibió un objetivo no hostil a una distancia fija. Aduana completó el escaneo de carga a 150 unidades en 110 fotogramas (1,83 s) en ambas facciones. A 280 unidades quedó fuera de alcance. A esa distancia, el DRADIS Colonial escaneó equipos en 310 fotogramas (5,17 s). El Cylon escaneó carga en 132 (2,20 s) y equipos en 299 (4,98 s).
+**Escaneos.** La IA de una patrulla completa recibió un objetivo no hostil a una distancia fija. La nave con sensores lideró cada formación. Aduana completó el escaneo de carga a 150 unidades en 110 fotogramas (1,83 s) en ambas facciones. A 280 unidades quedó fuera de alcance. A esa distancia, el DRADIS Colonial escaneó equipos en 310 fotogramas (5,17 s). El Cylon escaneó carga en 132 (2,20 s) y equipos en 299 (4,98 s). La prueba exige que funcionen los dos canales del DRADIS Cylon.
 
 **Abordajes.** Se calculó con CaptureOdds la probabilidad de que el jugador capture la variante de inspección, con dos tripulantes por bando. El atacante llevaba dos equipos de su propia facción. El escenario compara al mismo defensor con y sin su equipo de abordaje.
 
@@ -42,21 +44,18 @@ La prueba arrancó en los sistemas reales con tráfico activo. Se observaron las
 
 **Combate.** Tras un impacto de 450 al casco y cuatro segundos de tregua, Fénix recuperó 79,28 puntos de casco en el Raptor (6,48 en su control) y consumió 20,30 unidades adicionales de tylium. Grav recuperó 51,48 puntos en el Heavy Raider (6,48 en su control). En ocho duelos de IA contra IA, con dos semillas y montajes emparejados, la nave Cylon incapacitó primero a la Colonial en los ocho casos. Añadir Fénix o Grav no cambió el vencedor de estos cruces concretos. La reparación medida corresponde a una pausa entre impactos.
 
+Durante la auditoría, el Heavy Raider también ganó seis duelos con las configuraciones de patrulla anteriores al borrador. Los controles incluyeron el intercambio de bandos en el banco y un cañón común.
+
 [Escaneos, abordaje y recuperación](motor-patrullas.csv) · [Duelos por semilla y montaje](duelos-patrulla.csv)
 
 ## Reproducción
 
-Compila el banco con las [instrucciones de mediciones](README.md). Para el mercado, carga la versión de las tiendas probada. Si ya está incluida en el checkout, basta con cargar el plugin de Cyrannus.
+Compila el banco y vincula el checkout del candidato de integración como único plugin de Cyrannus. [Instrucciones de mediciones](README.md)
 
 ~~~bash
-git fetch origin feature/especialidades-puertos
-git worktree add --detach "$CHECK/tiendas" 2df27c34
-mkdir -p "$CHECK/native/plugins/zz_Especialidades/data"
-ln -s "$CHECK/tiendas/data/zzzz_especialidades_de_puertos.txt" \
-  "$CHECK/native/plugins/zz_Especialidades/data/"
-
 export SDL_VIDEODRIVER=offscreen ALSOFT_DRIVERS=null
 "$CHECK/build/ensayos_motor" --patrullas -r "$APP" -c "$CHECK/native"
+"$CHECK/build/ensayos_motor" --certificaciones -r "$APP" -c "$CHECK/native"
 "$CHECK/build/ensayos_motor" --mercado-patrullas -r "$APP" -c "$CHECK/native"
 python3 "$SUITE/duelos_patrulla.py" --engine "$APP/AppRun" \
   --source "$ES_SOURCE" --resources "$APP" --out "$CHECK/duelos"
