@@ -1,0 +1,33 @@
+ensayo,configuracion,metrica,valor
+IA-escaneo-BSG Colonial-150,control,carga_fotogramas_o_menos1,-1
+IA-escaneo-BSG Colonial-150,control,equipos_fotogramas_o_menos1,-1
+IA-escaneo-BSG Colonial-150,Aduana,carga_fotogramas_o_menos1,110
+IA-escaneo-BSG Colonial-150,Aduana,equipos_fotogramas_o_menos1,-1
+IA-escaneo-BSG Colonial-280,Aduana,carga_fotogramas_o_menos1,-1
+IA-escaneo-BSG Colonial-280,Aduana,equipos_fotogramas_o_menos1,-1
+IA-escaneo-BSG Colonial-280,DRADIS,carga_fotogramas_o_menos1,-1
+IA-escaneo-BSG Colonial-280,DRADIS,equipos_fotogramas_o_menos1,310
+abordaje-NPC-BSG Colonial,dos equipos en el defensor,probabilidad_captura_pct,22.9349341
+abordaje-NPC-BSG Colonial,dos equipos en el defensor,potencia_defensa,6.04
+abordaje-NPC-BSG Colonial,control sin equipo del defensor,probabilidad_captura_pct,33.6100952
+abordaje-NPC-BSG Colonial,control sin equipo del defensor,potencia_defensa,4
+recuperacion-NPC-BSG Colonial,control,casco_recuperado_4s,6.48
+recuperacion-NPC-BSG Colonial,control,combustible_consumido_4s,-0.00384
+recuperacion-NPC-BSG Colonial,veterano,casco_recuperado_4s,79.28
+recuperacion-NPC-BSG Colonial,veterano,combustible_consumido_4s,20.29696
+IA-escaneo-BSG Cylon-150,control,carga_fotogramas_o_menos1,-1
+IA-escaneo-BSG Cylon-150,control,equipos_fotogramas_o_menos1,-1
+IA-escaneo-BSG Cylon-150,Aduana,carga_fotogramas_o_menos1,110
+IA-escaneo-BSG Cylon-150,Aduana,equipos_fotogramas_o_menos1,-1
+IA-escaneo-BSG Cylon-280,Aduana,carga_fotogramas_o_menos1,-1
+IA-escaneo-BSG Cylon-280,Aduana,equipos_fotogramas_o_menos1,-1
+IA-escaneo-BSG Cylon-280,DRADIS,carga_fotogramas_o_menos1,132
+IA-escaneo-BSG Cylon-280,DRADIS,equipos_fotogramas_o_menos1,299
+abordaje-NPC-BSG Cylon,dos equipos en el defensor,probabilidad_captura_pct,18.7798575
+abordaje-NPC-BSG Cylon,dos equipos en el defensor,potencia_defensa,4.9
+abordaje-NPC-BSG Cylon,control sin equipo del defensor,probabilidad_captura_pct,23.3252623
+abordaje-NPC-BSG Cylon,control sin equipo del defensor,potencia_defensa,4
+recuperacion-NPC-BSG Cylon,control,casco_recuperado_4s,6.48
+recuperacion-NPC-BSG Cylon,control,combustible_consumido_4s,-0.00384
+recuperacion-NPC-BSG Cylon,veterano,casco_recuperado_4s,51.48
+recuperacion-NPC-BSG Cylon,veterano,combustible_consumido_4s,-0.00384

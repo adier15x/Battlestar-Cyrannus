@@ -1048,6 +1048,7 @@
 		"remove" "fleet" "LV Colonial Food"
 		"remove" "fleet" "BC Servicios orbitales"
 		"remove" "fleet" "BC Guardia Colonial"
+		"remove" "fleet" "BC Guardia Colonial Reforzada"
 		"add" "fleet" "BSG Jano Assembly Services" "3400"
 		"add" "fleet" "BSG Jano Relief Traffic" "6500"
 	"planet" "Sagittaron Grain Exchange"
