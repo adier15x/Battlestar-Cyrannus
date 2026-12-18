@@ -59,7 +59,43 @@ class Mesh:
         self.prism(sides(n, r, r, math.pi/n), at, height, metal, r*.16, axis)
 
 
+
+def laser_chassis(spec):
+    """Cabezal óptico largo, peine de respaldo y un diafragma de salida."""
+    mesh = Mesh()
+    armor, rim, recess, accent = STEEL[spec['faction']]
+    name = spec['chassis']
+    dual = 'Dual' in name
+    large = name.startswith('R4')
+    if name.startswith('G2'):
+        accent = (100, 191, 130)
+    else:
+        accent = (204, 69, 65)
+    width = 1.22 if large else (.86 if spec['heavy'] else .72)
+    rear = .82 if large else .61
+    front = 2.16 + large*.14
+    r = .32 if large else .22
+
+    mesh.cyl((0., -.49, 0.), width*.91, .25, recess, 14)
+    mesh.box((0., -.47, .22), width, rear, .30, armor, .10, taper=.095)
+    mesh.box((0., -.71, .50), width*.70, rear*.62, .25, armor, .08)
+    for side in (-1, 1):
+        mesh.box((side*width*.70, -.38, .40), width*.28, rear*.66, .44, rim, .10)
+        mesh.box((side*width*.70, -.56, .88), width*.21, .26, .075, recess, .04)
+        for i in range(3):
+            mesh.box((side*width*.70, -.69+i*.13, .948), width*.12, .035, .022, rim, .014)
+        if dual:
+            mesh.cyl((side*r*.86, -.61, .63), r*.62, front+.10, armor, 10, 'y')
+            mesh.cyl((side*r*.86, .84, .63), r*.72, .28, recess, 10, 'y')
+    mesh.cyl((0., -.51, .68), r*.76, front+.35, rim, 14, 'y')
+    mesh.cyl((0., front-.35, .68), r*1.18, .27, armor, 14, 'y')
+    mesh.cyl((0., front-.078, .68), r*.76, .043, recess, 16, 'y')
+    mesh.cyl((0., front-.034, .68), r*.30, .023, accent, 12, 'y')
+    return mesh
+
 def chassis(spec, display=False):
+    if spec['kind'] == 'beam' and not spec['fixed']:
+        return laser_chassis(spec)
     mesh = Mesh()
     armor, rim, recess, accent = STEEL[spec['faction']]
     dark = (16, 22, 29)

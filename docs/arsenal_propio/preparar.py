@@ -215,11 +215,18 @@ class Plan:
         })
 
     def job(self, route, previous, spec, method, effect=''):
+        from montajes import LASER_SIZES
+
         if route in self.jobs:
             if self.jobs[route]['old'] != previous:
                 raise ValueError(f'Colisión entre recursos en {route}')
             return
         frames = self.res.frames(previous)
+        if method == 'mount' and previous in LASER_SIZES:
+            for frame in frames:
+                scale = 2 if frame['retina'] else 1
+                frame['previous_size'] = frame['size']
+                frame['size'] = tuple(scale*v for v in LASER_SIZES[previous])
         if method == 'store':
             frames = [{'retina': False, 'index': 0, 'suffix': '', 'size': (180, 180)},
                       {'retina': True, 'index': 0, 'suffix': '@2x', 'size': (360, 360)}]
@@ -377,6 +384,7 @@ def render(route, job, repo):
     from modelar import chassis, ordnance, raster
     from renderizar import draw
     from arte import tile, fit_mount, fit_store
+    from montajes import LASER_SIZES, laser
 
     method = job['method']
     generated = tile(repo, job['chassis']) if method in {'store', 'mount'} else None
@@ -384,7 +392,9 @@ def render(route, job, repo):
     for frame in reversed(job['output']):
         size = tuple(frame['size'])
         retina = 2 if frame['retina'] else 1
-        if generated and method == 'mount':
+        if method == 'mount' and job['old'] in LASER_SIZES:
+            img = laser(size, scaled_offset(job, retina), job)
+        elif generated and method == 'mount':
             img = fit_mount(generated, size, scaled_offset(job, retina), job)
         elif generated and method == 'store':
             if render_store is None:

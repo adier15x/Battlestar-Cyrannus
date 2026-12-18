@@ -5,8 +5,10 @@ import json
 from pathlib import Path
 import subprocess
 
+import numpy as np
 from PIL import Image, ImageChops
 
+from montajes import LASER_SIZES
 from preparar import CLONES, DOCUMENTED, GENERIC, Plan, REPO, NAMESPACES
 
 BASE = 'd80e31a9d809d1f9a4b54476cd6abd5cc9d78cef'
@@ -15,6 +17,49 @@ BASE = 'd80e31a9d809d1f9a4b54476cd6abd5cc9d78cef'
 def require(valid, message):
     if not valid:
         raise ValueError(message)
+
+
+
+def check_silhouettes(mounts):
+    signatures = {}
+    family_widths = {}
+    for job, image in mounts:
+        label = job['chassis']
+        pixels = np.asarray(image)
+        lit = pixels[:, :, 3] >= 128
+        height, width = lit.shape
+        signature = (lit.shape, lit.tobytes())
+        require(signature not in signatures, f'Contorno 1× duplicado: {label} y {signatures.get(signature)}')
+        signatures[signature] = label
+        if job['kind'] == 'ballistic':
+            columns = np.flatnonzero(lit.any(axis=0))
+            family_widths.setdefault((job['faction'], job['heavy']), []).append(columns[-1]-columns[0]+1)
+        if job['kind'] not in {'missile', 'tractor'} and not job['heavy'] and job['old'] not in LASER_SIZES:
+            continue
+        x, y = int(width/2+job['offset'][0]), int(height/2-job['offset'][1])
+        require(0 <= x < width and 0 <= y < height and lit[y, x],
+                f'Origen físico fuera del montaje dibujado: {label}')
+        if job['kind'] == 'missile' or job['kind'] == 'ballistic':
+            luma = pixels[y, x, :3].mean()
+            rim = pixels[max(0, y-2):y+3, max(0, x-2):x+3, :3].mean(axis=2).max()
+            require(luma < 70 and rim-luma >= 23, f'Boca sin contraste en el origen físico: {label}')
+        if job['old'] == 'hardpoint/quad blaster turret':
+            require(lit.sum() <= 180, f'Protección excesiva en el R4: {lit.sum()} píxeles')
+    for faction in {key[0] for key in family_widths}:
+        require(min(family_widths[faction, True]) > max(family_widths[faction, False]),
+                f'Las baterías pesadas y medias tienen anchuras solapadas: {faction}')
+
+
+def check_premium(stores):
+    parts = {}
+    for job, image in stores:
+        if job['kind'] == 'ballistic' and not job['fixed']:
+            parts.setdefault(job['chassis'], {})[job['premium']] = image
+    for chassis, pair in parts.items():
+        if True in pair:
+            diff = ImageChops.difference(pair[False].convert('RGB'), pair[True].convert('RGB'))
+            changed = np.asarray(diff).max(axis=2) >= 24
+            require(changed.sum() >= 650, f'Guías de retroceso -P poco legibles: {chassis}')
 
 
 def validate(base, game, repo):
@@ -43,6 +88,7 @@ def validate(base, game, repo):
     expected = json.loads(json.dumps(plan.jobs, ensure_ascii=False))
     require(manifest == expected, 'El manifiesto difiere del plan calculado a partir de la base.')
     rendered = set()
+    mounts, stores = [], []
     for route, job in plan.jobs.items():
         by_scale = {False: {}, True: {}}
         for frame in job['output']:
@@ -61,10 +107,15 @@ def validate(base, game, repo):
         if hi:
             require(lo.keys() == hi.keys() and all(hi[i][0] == tuple(x*2 for x in size) for i, (size, _) in lo.items()),
                     f'Par de resoluciones no coherente: {route}')
+        if job['method'] == 'mount':
+            mounts.append((job, lo[0][1]))
         if job['method'] == 'store':
+            stores.append((job, lo[0][1]))
             reduced = hi[0][1].resize(lo[0][0], Image.Resampling.LANCZOS)
             require(not ImageChops.difference(reduced, lo[0][1]).getbbox(alpha_only=False),
                     f'Miniaturas de resolución distinta: {route}')
+    check_silhouettes(mounts)
+    check_premium(stores)
     for namespace in NAMESPACES.values():
         path = repo/'images'/namespace
         for item in path.rglob('*'):
@@ -73,7 +124,8 @@ def validate(base, game, repo):
             'Dos recursos comparten archivo de salida.')
     plan.print_summary()
     print(f'{len(rendered)} PNG comprobados. {len(data)} archivos originales de datos cotejados. '
-          f'{len(plan.clones)} efectos clonados. 60/60 baterías sustituidas.')
+          f'{len(plan.clones)} efectos clonados. 60/60 baterías sustituidas. '
+          f'{len(mounts)} contornos distintos a 1×.')
 
 
 def main():

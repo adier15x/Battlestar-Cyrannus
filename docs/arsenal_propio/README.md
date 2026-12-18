@@ -27,8 +27,8 @@ python docs/arsenal_propio/preparar.py --base "$BASE_ES" --juego "$ES_0114"
 python docs/arsenal_propio/validar.py --base "$BASE_ES" --juego "$ES_0114"
 ```
 
-El validador comprueba todo el directorio de datos contra la base con las sustituciones autorizadas aplicadas, comprueba los efectos copiados y verifica el manifiesto, la cobertura por ID, sRGB, transparencia, tamaños y secuencias. Los modelos cenitales se exportan usando el centro de giro y la boca física original. En torretas dobles, los dos tubos enmarcan la salida del único disparo centrado. En las baterías de misiles la salida está alrededor del centro de giro. Se conserva la geometría de los puertos. El informe de pruebas detalla las limitaciones geométricas que ya tenía la base.
+El validador comprueba todo el directorio de datos contra la base con las sustituciones autorizadas aplicadas, comprueba los efectos copiados y verifica el manifiesto, la cobertura por ID, sRGB, transparencia, tamaños y secuencias. Los modelos cenitales se exportan usando el centro de giro y la boca física original. En torretas dobles, los dos tubos enmarcan la salida del único disparo centrado. En las baterías de misiles la salida está alrededor del centro de giro. Se conserva la geometría de los puertos. Seis láseres usan un lienzo centrado de 40 píxeles de alto para alcanzar su salida física original. Los perfiles de los 41 montajes son distintos a 1×. [Antes y después de la revisión visual](ajustes-visuales.jpg)
 
 ## Validación
 
-[Resultados y comandos](PRUEBAS.md) · [Comparación de la Talon](talon-en-vuelo.jpg) · [Lámina estática](montajes.jpg) · [Capturas de vuelo](vuelo.jpg)
+[Resultados y comandos](PRUEBAS.md) · [Antes y después](ajustes-visuales.jpg) · [Comparación inicial de la Talon](talon-en-vuelo.jpg) · [Lámina estática](montajes.jpg) · [Capturas de vuelo actualizadas](vuelo-revision.jpg)

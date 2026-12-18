@@ -3,25 +3,27 @@ from functools import lru_cache
 
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
+from montajes import fit_ballistic, fit_missile, fit_tractor
+
 SHEETS = {
-    'talon': ['Talon Heavy Cannon Battery'],
-    'pilotos': ['Saber Medium Cannon Battery', 'Eradicator Heavy Cannon Battery'],
+    'pilotos': ['Saber Medium Cannon Battery', None],
     'coloniales-medias': ['Claw Medium Cannon Battery', 'Hurricane Medium Cannon Battery',
                           'Falcon Medium Cannon Battery', None],
-    'coloniales-pesadas': [None, 'Tempest Heavy Cannon Battery',
+    'coloniales-pesadas': ['Talon Heavy Cannon Battery', 'Tempest Heavy Cannon Battery',
                            'Cyclone Heavy Cannon Battery', 'Eagle Heavy Cannon Battery'],
     'cylon-medias': ['Mauler Medium Cannon Battery', 'Biter Medium Cannon Battery',
                      'Shredder Medium Cannon Battery', 'Slicer Medium Cannon Battery'],
     'cylon-pesadas': ['Jugulator Heavy Cannon Battery', 'Blitzer Heavy Cannon Battery',
-                      'Crippler Heavy Cannon Battery', None],
+                      'Crippler Heavy Cannon Battery', 'Eradicator Heavy Cannon Battery'],
     'industriales': ['Mole Industrial Medium Cannon Battery', 'Gutter Industrial Medium Cannon Battery',
                      'Honey Badger Industrial Heavy Cannon Battery', 'Augur Industrial Heavy Cannon Battery'],
     'misiles-coloniales': ['Colonial HD-M50 Thunderbolt Battery', 'Colonial Mangonel Battery',
                            'Colonial Heavy Missile Battery', 'Colonial Trebuchet Battery'],
-    'misiles-coloniales-xl': ['Colonial HD-X40(M) Deluge Battery', 'Colonial Pegasus Battery', None, None],
+    'misiles-coloniales-xl': ['Colonial HD-X40(M) Deluge Battery', 'Colonial Pegasus Battery'],
     'misiles-cylon': ['Cylon Medium Support Battery', 'Cylon Punisher Battery',
                       'Cylon Heavy Missile Battery', 'Cylon Eviscerator Battery'],
-    'misiles-cylon-xl': [None, 'Cylon Basestar Battery', 'Cylon Saturation XL Battery', None],
+    'misiles-cylon-xl': ['Cylon Saturation XL Battery', 'Cylon Basestar Battery'],
+    'remos': ['BSG Industrial Torreta tractora de estiba Remos'],
 }
 LOOKUP = {name: (sheet, slot) for sheet, names in SHEETS.items()
           for slot, name in enumerate(names) if name}
@@ -60,48 +62,11 @@ def tile(repo, name, view=''):
 
 
 def fit_mount(source, size, offset, job):
-    """Proyección de cabeza y corona por separado para conservar boca y pivote."""
-    out = Image.new('RGBA', size)
-    w, h = size
-    large = w/26
-    target_w = w*(.94 if job['kind'] == 'missile' else .87)
-    center = w*.5
     if job['kind'] == 'missile':
-        scale = .93*min(w/source.width, h/source.height)
-        sprite = source.resize((round(source.width*scale), round(source.height*scale)), Image.Resampling.LANCZOS)
-        out.alpha_composite(sprite, (round((w-sprite.width)/2), round((h-sprite.height)/2)))
-        return out
-
-    # Centro de la corona inferido a partir de su diámetro máximo, fila a fila.
-    mask = source.getchannel('A').point(lambda a: 255 if a >= 128 else 0)
-    widths = []
-    for y in range(mask.height):
-        box = mask.crop((0, y, mask.width, y+1)).getbbox()
-        widths.append(box[2]-box[0] if box else 0)
-    max_width = max(widths)
-    central = [y for y, span in enumerate(widths) if span >= max_width*.986]
-    anchor = round(sum(central)/len(central))
-    span_below = source.height - anchor
-    target_below = min(span_below*target_w/source.width, 13.5*large)
-    target_mouth = h*.5 - offset[1]
-    split = target_mouth + max(.5, offset[1])
-    units = 6
-    canvas = Image.new('RGBA', (w*units, h*units))
-    px_width = round(target_w*units)
-    px_left = round((center-target_w*.5+offset[0])*units)
-    # Reserva la mayor parte del voladizo para que la boca se lea sobre el casco.
-    neck = next((y for y in range(1, anchor) if widths[y] >= max_width*.52), anchor//2)
-    barrel = target_mouth + offset[1]*.65
-    cut = round(barrel*units)
-    origin = round(target_mouth*units)
-    pivot = round(split*units)
-    rear = pivot + max(1, round(target_below*units))
-    for ya, yb, a, b in [(0, neck, origin, cut), (neck, anchor, cut, pivot),
-                         (anchor, source.height, pivot, rear)]:
-        part = source.crop((0, ya, source.width, yb))
-        part = part.resize((px_width, max(1, b-a)), Image.Resampling.LANCZOS)
-        canvas.alpha_composite(part, (px_left, a))
-    return canvas.resize(size, Image.Resampling.LANCZOS)
+        return fit_missile(source, size, job)
+    if job['kind'] == 'tractor':
+        return fit_tractor(source, size)
+    return fit_ballistic(source, size, offset, job)
 
 
 def relief(source):
@@ -120,17 +85,47 @@ def relief(source):
     return art.crop(art.getbbox())
 
 
+def recoil_braces(source, faction):
+    """Añade dos guías completas con ménsulas al original antes de proyectarlo."""
+    source = source.copy()
+    w, h = source.size
+    shade = (33, 37, 44, 255)
+    steel = (143, 156, 172, 255) if faction == 'Cylon' else (126, 126, 127, 255)
+    highlight = (194, 207, 219, 255) if faction == 'Cylon' else (188, 181, 166, 255)
+    ink = ImageDraw.Draw(source)
+    for left in (.255, .636):
+        x1, x2 = round(w*left), round(w*(left+.108))
+        y1, y2 = round(h*.436), round(h*.771)
+        width = x2-x1
+        bevel = max(2, round(width*.18))
+        inset = max(2, round(width*.21))
+        ink.polygon([(x1+bevel,y1),(x2-bevel,y1),(x2,y1+bevel),
+                     (x2,y2-bevel),(x2-bevel,y2),(x1+bevel,y2),
+                     (x1,y2-bevel),(x1,y1+bevel)], fill=shade)
+        ink.rounded_rectangle((x1+inset,y1+round(h*.047),x2-inset,y2-round(h*.056)),
+                              radius=bevel, fill=steel, outline=highlight, width=max(1,bevel//3))
+        for y in (y1+round(h*.018), y2-round(h*.044)):
+            ink.rounded_rectangle((x1+bevel,y,x2-bevel,y+round(h*.032)),
+                                  radius=bevel//2, fill=steel, outline=highlight, width=max(1,bevel//3))
+        for step in (.22, .47, .72):
+            y = round(y1+(y2-y1)*step)
+            ink.line((x1+inset,y,x2-inset,y), fill=shade, width=max(1,bevel//2))
+    return source
+
+
 def fit_store(source, size, job, oblique=None):
-    framed = oblique or relief(source)
+    if job['premium']:
+        source = recoil_braces(source, job['faction'])
+    framed = oblique if oblique and not job['premium'] else relief(source)
     canvas = Image.new('RGBA', size)
     fit = tuple(round(v*.85) for v in size)
     framed.thumbnail(fit, Image.Resampling.LANCZOS)
     canvas.alpha_composite(framed, ((size[0]-framed.width)//2, (size[1]-framed.height)//2))
-    if job['premium'] or job['warhead']:
+    if job['warhead']:
         # Inserto aislado sobre el panel superior. En Shield es redondo, en Hull angular.
         scale = size[0]/360
         cx = size[0]//2
-        cy = size[1]//2 + round(22*scale)
+        cy = size[1]//2 + round(54*scale)
         w = round(14*scale)
         h = round(8*scale)
         ink = ImageDraw.Draw(canvas)
@@ -140,9 +135,4 @@ def fit_store(source, size, job, oblique=None):
         elif job['warhead'] == 'hull':
             ink.polygon([(cx+w, cy), (cx-w//2, cy-h), (cx-w, cy), (cx-w//2, cy+h)],
                         fill=(80, 32, 27, 255), outline=(217, 118, 72, 255), width=2)
-        else:
-            for sign in (-1, 1):
-                dx = sign*round(16*scale)
-                ink.line((cx+dx-w//2, cy+h, cx+dx+w//2, cy-h), fill=(33, 44, 48, 255), width=6)
-                ink.line((cx+dx-w//2, cy+h-1, cx+dx+w//2, cy-h-1), fill=(169, 146, 108, 255), width=2)
     return canvas

@@ -30,7 +30,7 @@ void Check(bool good, const std::string &message)
 }
 
 using Case = std::pair<const char *, const char *>;
-const std::array<Case, 16> cases{{
+const std::array<Case, 22> cases{{
     {"Colonial Maul", "Saber Medium Cannon Battery"},
     {"Colonial Jotunn", "Talon Heavy Cannon Battery"},
     {"Cylon Wraith", "Mauler Medium Cannon Battery"},
@@ -44,6 +44,12 @@ const std::array<Case, 16> cases{{
     {"Colonial Jotunn", "Colonial HD-X40(M) Deluge Battery (Hull)"},
     {"Cylon Jormung", "Cylon Saturation XL Battery (Shield)"},
     {"Cylon Jormung", "Cylon Saturation XL Battery (Hull)"},
+    {"Cylon Freighter", "BC Cylon Dual Laser Turret"},
+    {"Colonial Freighter", "G2Dual Laser Turret"},
+    {"Colonial Freighter", "R2 Laser Turret"},
+    {"Colonial Freighter", "R2Dual Laser Turret"},
+    {"Colonial Freighter", "R2Heavy Laser Turret"},
+    {"Colonial Jotunn", "R4Dual Turbolaser Turret"},
     {"BSG Colonial Ore Miner", "BC col Mining Laser Turret"},
     {"BSG Colonial Ore Miner", "BSG Industrial Torreta tractora de estiba Remos"},
     {"BSG Prospecting Skiff", "BC cyl Mining Laser Turret"},

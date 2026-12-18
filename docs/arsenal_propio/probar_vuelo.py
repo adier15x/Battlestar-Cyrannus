@@ -17,6 +17,11 @@ HULLS = {
     'cylon-capital': ('Cylon Jormung', 'Eradicator Heavy Cannon Battery'),
     'industrial': ('Colonial Miner', 'Mole Industrial Medium Cannon Battery'),
     'mineria': ('BSG Colonial Ore Miner', 'BC col Mining Laser Turret'),
+    'laser-colonial': ('Colonial Freighter', 'R2Dual Laser Turret'),
+    'laser-cylon': ('Cylon Freighter', 'BC Cylon Dual Laser Turret'),
+    'thunderbolt': ('Arsenal Thunderbolt', 'Colonial HD-M50 Thunderbolt Battery (Shield)'),
+    'saturation': ('Cylon Basestar', 'Cylon Saturation XL Battery (Shield)'),
+    'remos': ('Arsenal Remos', 'BSG Industrial Torreta tractora de estiba Remos'),
 }
 
 
@@ -25,8 +30,43 @@ def controls(command, duration):
             else '\t\tinput\n')*duration
 
 
-def fixture(hull, gun):
-    return INTEGRATION['PORT'] + INTEGRATION['starting']([hull]) + f"""
+def test_loadout(repo, hull, gun):
+    """Coloca piezas de tienda en una copia del casco para el ensayo."""
+    if hull == 'Arsenal Remos':
+        path, model, original = 'industry_ships.txt', 'Colonial Miner', 'Mole Industrial Medium Cannon Battery'
+        old_count = 1
+    elif hull == 'Arsenal Thunderbolt':
+        path, model, original = 'flotas_bsgo.txt', 'Colonial Jotunn', 'Talon Heavy Cannon Battery'
+        old_count = 6
+    else:
+        return ''
+    lines = (repo/'data'/path).read_text().splitlines()
+    first = lines.index(f'"ship" "{model}"')+1
+    last = next(i for i in range(first, len(lines)) if lines[i] and not lines[i][0].isspace())
+    lines = lines[first:last]
+    port = next(i for i, line in enumerate(lines) if line.startswith('\t"turret"') and line.endswith(f'"{original}"'))
+    lines[port] = lines[port].replace(original, gun)
+    outfit = lines.index(f'\t\t"{original}" "{old_count}"')
+    slots = [f'\t\t"{gun}" 1']
+    if old_count > 1:
+        slots.extend([f'\t\t"{original}" {old_count-1}', '\t\t"BSG Medium Shield Warhead" 12'])
+    lines[outfit:outfit+1] = slots
+    return f'ship "{hull}"\n' + '\n'.join(lines) + '\n\n'
+
+
+def fixture(hull, gun, repo=REPO):
+    launched = ''
+    action = 'primary'
+    if 'Battery (Shield)' in gun:
+        action = 'secondary'
+        if hull == 'Arsenal Thunderbolt':
+            loaded = '"outfit (flagship installed): BSG Medium Shield Warhead" < 12'
+        else:
+            loaded = ('"outfit (flagship installed): BSG XL Shield Warhead" + '
+                      '"outfit (flagship installed): BSG XL Hull Warhead" < 24')
+        launched = f'\t\tassert\n\t\t\t{loaded}\n'
+    select = controls('select', 1) if action == 'secondary' else ''
+    return test_loadout(repo, hull, gun) + INTEGRATION['PORT'] + INTEGRATION['starting']([hull]) + f"""
 test "Arsenal vuelo"
 \tstatus active
 \tsequence
@@ -39,11 +79,11 @@ test "Arsenal vuelo"
 \t\tbranch "esperar despegue"
 \t\t\t"flagship landed" == 1
 \t\tdebug "ARSENAL_DESPEGUE {hull}"
-{controls('', 2)}\t\tdebug "ARSENAL_GIRO"
+{controls('', 2)}{select}\t\tdebug "ARSENAL_GIRO"
 {controls('left', 3)}\t\tdebug "ARSENAL_FUEGO_IZQUIERDA"
-{controls('primary', 3)}\t\tdebug "ARSENAL_GIRO_DERECHA"
+{controls(action, 3)}\t\tdebug "ARSENAL_GIRO_DERECHA"
 {controls('right', 3)}\t\tdebug "ARSENAL_FUEGO_DERECHA"
-{controls('primary', 3)}\t\tdebug "ARSENAL_VUELO_OK {hull}"
+{controls(action, 3)}{launched}\t\tdebug "ARSENAL_VUELO_OK {hull}"
 """
 
 
@@ -62,9 +102,10 @@ def main():
     (plugins/'Battlestar-Cyrannus').symlink_to(args.repo.resolve(), target_is_directory=True)
     test = plugins/'PruebaArsenal'/'data'
     test.mkdir(parents=True)
-    (test/'arsenal.txt').write_text(fixture(*HULLS[args.caso]))
+    (test/'arsenal.txt').write_text(fixture(*HULLS[args.caso], args.repo))
     preferences = (args.codigo_motor/'tests/integration/config/preferences.txt').read_text()
-    (cfg/'preferences.txt').write_text(preferences + '\n"window size" 960 672\n"view zoom" 6\n')
+    zoom = 4 if args.caso == 'saturation' else 6
+    (cfg/'preferences.txt').write_text(preferences + f'\n"window size" 960 672\n"view zoom" {zoom}\n')
     frames = cfg/'frames'
     frames.mkdir()
     lib = cfg/'capturar.so'
