@@ -327,10 +327,10 @@ outfit "BSG Industrial Torreta tractora de estiba Remos"
 	"weapon capacity" -20
 	"turret mounts" -1
 	weapon
-		"hardpoint sprite" "hardpoint/tractor beam"
+		"hardpoint sprite" "hardpoint/cyrannus/bsg_industrial_torreta_tractora_de_estiba_remos"
 		"hardpoint offset" 4
 		"sound" "tractor beam"
-		"hit effect" "tractor beam"
+		"hit effect" "Cyrannus arsenal Industrial tractor beam"
 		"tractor beam" 1.55
 		"velocity" 260
 		"lifetime" 1

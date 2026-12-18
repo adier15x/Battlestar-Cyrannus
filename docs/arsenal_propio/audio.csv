@@ -1,0 +1,209 @@
+id,uso,sonido,recurso,evidencia,fuente
+Aggressor Light Autocannon,arma,bsg_cylon_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:263
+Aggressor-P Light Autocannon,arma,bsg_cylon_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:290
+Anti-Missile Turret,efecto heredado small anti-missile,anti-missile,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:563
+Archive Lance,arma,heavy laser,Endless Sky 0.11.4,Efecto sonoro del juego base,data/palimpsest.txt:38
+Augur Industrial Heavy Cannon Battery,arma,bsg_cylon_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1620
+BC Cylon Dual Laser Turret,arma,bc_cyl_laser,complemento,Archivo existente. Origen sin verificar por pista,data/laseres_de_faccion.txt:14
+BC col Mining Laser Turret,arma,mining laser,Endless Sky 0.11.4,Efecto sonoro del juego base,data/laseres_de_faccion.txt:45
+BC cyl Mining Laser Turret,arma,mining laser,Endless Sky 0.11.4,Efecto sonoro del juego base,data/laseres_de_faccion.txt:77
+BSG Colonial Proyector de Impulsos,arma,ion,Endless Sky 0.11.4,Efecto sonoro del juego base,data/electronic_warfare02.txt:133
+BSG Colonial Proyector de Impulsos,efecto ion impact,ion impact,Endless Sky 0.11.4,Efecto sonoro del juego base,data/hai/hai outfits.txt:170
+BSG Cylon Emisor de Fase,arma,ion,Endless Sky 0.11.4,Efecto sonoro del juego base,data/electronic_warfare02.txt:280
+BSG Cylon Emisor de Fase,efecto ion impact,ion impact,Endless Sky 0.11.4,Efecto sonoro del juego base,data/hai/hai outfits.txt:170
+BSG Industrial Torreta tractora de estiba Remos,arma,tractor beam,Endless Sky 0.11.4,Efecto sonoro del juego base,data/zzzz_equipamiento_especializado.txt:332
+Biter Medium Cannon Battery,arma,bsg_cylon_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:861
+Biter-P Medium Cannon Battery,arma,bsg_cylon_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:892
+Blitzer Heavy Cannon Battery,arma,bsg_cylon_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1494
+Blitzer-P Heavy Cannon Battery,arma,bsg_cylon_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1525
+Claw Medium Cannon Battery,arma,bsg15_colonial_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:576
+Claw-P Medium Cannon Battery,arma,bsg15_colonial_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:607
+Colonial AC-M Nuclear Torpedo Launcher (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3540
+Colonial AC-M Nuclear Torpedo Launcher (Hull),efecto nuke explosion,explosion nuke,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:1722
+Colonial AC-M Nuclear Torpedo Launcher (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3497
+Colonial AC-M Nuclear Torpedo Launcher (Shield),efecto nuke explosion,explosion nuke,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:1722
+Colonial ASM-A9 Zephyr Launcher (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1042
+Colonial ASM-A9 Zephyr Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Colonial ASM-A9 Zephyr Launcher (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1003
+Colonial Crossbow Launcher (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:722
+Colonial Crossbow Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Colonial Crossbow Launcher (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:681
+Colonial DFSR-18 Hornet Launcher (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1196
+Colonial DFSR-18 Hornet Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Colonial DFSR-18 Hornet Launcher (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1161
+Colonial HD-70 Lightning Launcher (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:244
+Colonial HD-70 Lightning Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Colonial HD-70 Lightning Launcher (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:205
+Colonial HD-82 Longbow Launcher (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:402
+Colonial HD-82 Longbow Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Colonial HD-82 Longbow Launcher (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:363
+Colonial HD-96 Nova Launcher (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:560
+Colonial HD-96 Nova Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Colonial HD-96 Nova Launcher (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:521
+Colonial HD-M50 Thunderbolt Battery (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1394
+Colonial HD-M50 Thunderbolt Battery (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Colonial HD-M50 Thunderbolt Battery (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1305
+Colonial HD-M50 Thunderbolt Tube (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1441
+Colonial HD-M50 Thunderbolt Tube (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Colonial HD-M50 Thunderbolt Tube (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1351
+Colonial HD-X40(M) Deluge Battery (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2838
+Colonial HD-X40(M) Deluge Battery (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Colonial HD-X40(M) Deluge Battery (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2745
+Colonial HD-X40(M) Deluge Tube (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2887
+Colonial HD-X40(M) Deluge Tube (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Colonial HD-X40(M) Deluge Tube (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2793
+Colonial Heavy Missile Battery (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2114
+Colonial Heavy Missile Battery (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Colonial Heavy Missile Battery (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2025
+Colonial Heavy Missile Tube (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2161
+Colonial Heavy Missile Tube (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Colonial Heavy Missile Tube (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2071
+Colonial Mangonel Battery (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1754
+Colonial Mangonel Battery (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Colonial Mangonel Battery (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1665
+Colonial Mangonel Tube (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1801
+Colonial Mangonel Tube (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Colonial Mangonel Tube (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1711
+Colonial Pegasus Battery (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3214
+Colonial Pegasus Battery (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Colonial Pegasus Battery (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3121
+Colonial Pegasus Tube (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3263
+Colonial Pegasus Tube (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Colonial Pegasus Tube (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3169
+Colonial SIW-9M Wasp Launcher (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:884
+Colonial SIW-9M Wasp Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Colonial SIW-9M Wasp Launcher (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:845
+Colonial Trebuchet Battery (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2474
+Colonial Trebuchet Battery (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Colonial Trebuchet Battery (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2385
+Colonial Trebuchet Tube (Hull),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2521
+Colonial Trebuchet Tube (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Colonial Trebuchet Tube (Shield),arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2431
+Concussion Missile Launcher,arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/agffa_recursos.txt:116
+Concussion Missile Launcher,efecto heavy rocket hit,heavy rocket hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:1650
+Concussion Missile Launcher,efecto small explosion,explosion small,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:171
+Crippler Heavy Cannon Battery,arma,bsg_cylon_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1557
+Crippler-P Heavy Cannon Battery,arma,bsg_cylon_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1588
+Cyclone Heavy Cannon Battery,arma,bsg15_colonial_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1209
+Cyclone-P Heavy Cannon Battery,arma,bsg15_colonial_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1240
+Cylon Basestar Battery (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3402
+Cylon Basestar Battery (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Cylon Basestar Battery (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3309
+Cylon Basestar Tube (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3451
+Cylon Basestar Tube (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Cylon Basestar Tube (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3357
+Cylon Breach Light Launcher (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:639
+Cylon Breach Light Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Cylon Breach Light Launcher (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:600
+Cylon Eviscerator Battery (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2654
+Cylon Eviscerator Battery (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Cylon Eviscerator Battery (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2565
+Cylon Eviscerator Tube (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2701
+Cylon Eviscerator Tube (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Cylon Eviscerator Tube (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2611
+Cylon Heavy Missile Battery (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2294
+Cylon Heavy Missile Battery (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Cylon Heavy Missile Battery (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2205
+Cylon Heavy Missile Tube (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2341
+Cylon Heavy Missile Tube (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Cylon Heavy Missile Tube (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2251
+Cylon Long-Range Light Launcher (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:481
+Cylon Long-Range Light Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Cylon Long-Range Light Launcher (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:442
+Cylon Masher Launcher (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:805
+Cylon Masher Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Cylon Masher Launcher (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:764
+Cylon Medium Support Battery (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1574
+Cylon Medium Support Battery (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Cylon Medium Support Battery (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1485
+Cylon Medium Support Tube (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1621
+Cylon Medium Support Tube (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Cylon Medium Support Tube (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1531
+Cylon Nuclear Torpedo Launcher (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3627
+Cylon Nuclear Torpedo Launcher (Hull),efecto nuke explosion,explosion nuke,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:1722
+Cylon Nuclear Torpedo Launcher (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3584
+Cylon Nuclear Torpedo Launcher (Shield),efecto nuke explosion,explosion nuke,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:1722
+Cylon Punisher Battery (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1934
+Cylon Punisher Battery (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Cylon Punisher Battery (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1845
+Cylon Punisher Tube (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1981
+Cylon Punisher Tube (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Cylon Punisher Tube (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1891
+Cylon Saturation XL Battery (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3026
+Cylon Saturation XL Battery (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Cylon Saturation XL Battery (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2933
+Cylon Saturation XL Tube (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:3075
+Cylon Saturation XL Tube (Hull),efecto torpedo hit,torpedo hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:263
+Cylon Saturation XL Tube (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:2981
+Cylon Type 9RP-C Hydra Launcher (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1267
+Cylon Type 9RP-C Hydra Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Cylon Type 9RP-C Hydra Launcher (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1232
+Cylon Type B Bereaver Launcher (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:323
+Cylon Type B Bereaver Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Cylon Type B Bereaver Launcher (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:284
+Cylon Type-12B Wyvern Launcher (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:963
+Cylon Type-12B Wyvern Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Cylon Type-12B Wyvern Launcher (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:924
+Cylon Type-2B Azazel Launcher (Hull),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1121
+Cylon Type-2B Azazel Launcher (Hull),efecto missile hit,missile hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:250
+Cylon Type-2B Azazel Launcher (Shield),arma,bc_cyl_missile,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_missile_arsenal.txt:1082
+Disabler Light Autocannon,arma,bsg_cylon_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:428
+Disabler-P Light Autocannon,arma,bsg_cylon_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:455
+Eagle Heavy Cannon Battery,arma,bsg15_colonial_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1272
+Eagle-P Heavy Cannon Battery,arma,bsg15_colonial_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1303
+Eradicator Heavy Cannon Battery,arma,bsg_cylon_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1368
+Eradicator-P Heavy Cannon Battery,arma,bsg_cylon_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1399
+Falcon Medium Cannon Battery,arma,bsg15_colonial_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:702
+Falcon-P Medium Cannon Battery,arma,bsg15_colonial_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:733
+Fang Light Autocannon,arma,bsg15_colonial_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:14
+Fang-P Light Autocannon,arma,bsg15_colonial_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:41
+G2 Laser Cannon,arma,bc_col_laser,complemento,Archivo existente. Origen sin verificar por pista,data/agffa_recursos.txt:199
+G2Dual Laser Turret,arma,bc_col_laser,complemento,Archivo existente. Origen sin verificar por pista,data/agffa_recursos.txt:228
+GI1 Laser Cannon,arma,bc_cyl_laser,complemento,Archivo existente. Origen sin verificar por pista,data/agffa_recursos.txt:252
+Gopher Industrial Light Autocannon,arma,bsg15_colonial_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:234
+Gouger Industrial Light Autocannon,arma,bsg_cylon_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:483
+Gutter Industrial Medium Cannon Battery,arma,bsg_cylon_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1050
+Hawk Light Autocannon,arma,bsg15_colonial_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:179
+Hawk-P Light Autocannon,arma,bsg15_colonial_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:206
+Heavy Anti-Missile Turret,efecto heredado large anti-missile,heavy anti-missile,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:595
+Heavy Laser,arma heredada,heavy laser,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:331
+Heavy Laser Turret,arma heredada,heavy laser,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:359
+Honey Badger Industrial Heavy Cannon Battery,arma,bsg15_colonial_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1335
+Hurricane Medium Cannon Battery,arma,bsg15_colonial_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:639
+Hurricane-P Medium Cannon Battery,arma,bsg15_colonial_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:670
+Jugulator Heavy Cannon Battery,arma,bsg_cylon_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1431
+Jugulator-P Heavy Cannon Battery,arma,bsg_cylon_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1462
+Laser Turret,arma heredada,laser,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:295
+Lasher Light Autocannon,arma,bsg_cylon_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:318
+Lasher-P Light Autocannon,arma,bsg_cylon_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:345
+Mauler Medium Cannon Battery,arma,bsg_cylon_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:798
+Mauler-P Medium Cannon Battery,arma,bsg_cylon_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:829
+Mining Laser Turret,arma heredada,mining laser,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:427
+Mole Industrial Medium Cannon Battery,arma,bsg15_colonial_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:765
+Proton Torpedo Launcher,arma,bc_col_missile,complemento,Archivo existente. Origen sin verificar por pista,data/agffa_recursos.txt:433
+Proton Torpedo Launcher,efecto heavy rocket hit,heavy rocket hit,Endless Sky 0.11.4,Efecto sonoro del juego base,data/human/weapons.txt:1650
+Proton Torpedo Launcher,efecto small explosion,explosion small,Endless Sky 0.11.4,Efecto sonoro del juego base,data/effects.txt:171
+R1 Laser Cannon,arma,bc_col_laser,complemento,Archivo existente. Origen sin verificar por pista,data/agffa_recursos.txt:463
+R2 Laser Cannon,arma,bc_col_laser,complemento,Archivo existente. Origen sin verificar por pista,data/agffa_recursos.txt:490
+R2 Laser Turret,arma,bc_col_laser,complemento,Archivo existente. Origen sin verificar por pista,data/agffa_recursos.txt:519
+R2Dual Laser Turret,arma,bc_col_laser,complemento,Archivo existente. Origen sin verificar por pista,data/agffa_recursos.txt:546
+R2Heavy Laser Turret,arma,bc_col_laser,complemento,Archivo existente. Origen sin verificar por pista,data/agffa_recursos.txt:573
+R4Dual Turbolaser Turret,arma,bsg_colonial_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/agffa_recursos.txt:600
+Ravager Light Autocannon,arma,bsg_cylon_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:373
+Ravager-P Light Autocannon,arma,bsg_cylon_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:400
+Saber Medium Cannon Battery,arma,bsg15_colonial_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:513
+Saber-P Medium Cannon Battery,arma,bsg15_colonial_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:544
+Shredder Medium Cannon Battery,arma,bsg_cylon_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:924
+Shredder-P Medium Cannon Battery,arma,bsg_cylon_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:955
+Slicer Medium Cannon Battery,arma,bsg_cylon_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:987
+Slicer-P Medium Cannon Battery,arma,bsg_cylon_medium,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1018
+Storm Light Autocannon,arma,bsg15_colonial_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:124
+Storm-P Light Autocannon,arma,bsg15_colonial_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:151
+Talon Heavy Cannon Battery,arma,bsg15_colonial_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1083
+Talon-P Heavy Cannon Battery,arma,bsg15_colonial_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1114
+Tempest Heavy Cannon Battery,arma,bsg15_colonial_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1146
+Tempest-P Heavy Cannon Battery,arma,bsg15_colonial_heavy,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:1177
+Tornado Light Autocannon,arma,bsg15_colonial_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:69
+Tornado-P Light Autocannon,arma,bsg15_colonial_light,complemento,Archivo existente. Origen sin verificar por pista,data/bsgo_ballistic_arsenal.txt:96
+Undertow Extraction Turret,arma,heavy laser,Endless Sky 0.11.4,Efecto sonoro del juego base,data/undertow_prelude.txt:37
+Undertow Siphon,arma,heavy laser,Endless Sky 0.11.4,Efecto sonoro del juego base,data/undertow_prelude.txt:13
