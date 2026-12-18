@@ -58,9 +58,14 @@ def raster_beam(size, job, frame):
         length = np.exp(-y*y*2.6) * (1 - .23*np.cos(y*16+phase))
         x = x + np.sin(y*7+phase)*.065
     blend(img, np.exp(-x*x*5.6)*length*.73, color)
+    core = (211, 249, 245)
     if 'dual' in key:
         x = abs(x)-.20
-    blend(img, np.exp(-x*x*91)*length*.93, (211, 249, 245))
+        if job['faction'] == 'Cylon' and 'red' in key:
+            # Doble óptica con núcleo rubí claro y un borde discontinuo.
+            length = length * (.89 + .11*np.cos(12*y+phase))
+            core = (255, 205, 224)
+    blend(img, np.exp(-x*x*91)*length*.93, core)
     return img
 
 

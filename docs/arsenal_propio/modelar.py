@@ -93,7 +93,34 @@ def laser_chassis(spec):
     mesh.cyl((0., front-.034, .68), r*.30, .023, accent, 12, 'y')
     return mesh
 
+
+def mining_chassis(spec):
+    mesh = Mesh()
+    armor, rim, recess, accent = STEEL[spec['faction']]
+    cylon = spec['faction'] == 'Cylon'
+    cap = (220, 117, 120) if cylon else (112, 180, 201)
+    guard = (145, 60, 62) if cylon else (187, 145, 70)
+    mesh.cyl((0, -.27, 0), 1.06, .21, recess, 16)
+    mesh.box((0, -.63, .21), .40, .83, .31, recess)
+    mesh.cyl((.15, -.79, .55), .24, 2.42, armor, 12, 'y')
+    mesh.cyl((.15, 1.43, .55), .30, .24, rim, 12, 'y')
+    mesh.cyl((.15, 1.67, .55), .225, .075, recess, 12, 'y')
+    mesh.cyl((.15, 1.75, .55), .105, .012, cap, 10, 'y')
+    for sign in (-1, 1):
+        if cylon:
+            ring = sides(10, .31, .84, .17)
+            mesh.prism(ring, (sign*.84, -.30, .27), .52, armor, .22)
+            mesh.box((sign*.83, -.53, .80), .12, .24, .06, guard, .08)
+        else:
+            mesh.box((sign*.94, -.33, .25), .19, .86, .42, rim, .10)
+            mesh.box((sign*.66, .34, .26), .40, .20, .45, armor, .10)
+            mesh.box((sign*.94, -.27, .68), .12, .37, .046, guard, .048)
+        mesh.box((sign*.43, -.40, .29), .08, .48, .27, recess, .04)
+    return mesh
+
 def chassis(spec, display=False):
+    if spec['kind'] == 'mining':
+        return mining_chassis(spec)
     if spec['kind'] == 'beam' and not spec['fixed']:
         return laser_chassis(spec)
     mesh = Mesh()

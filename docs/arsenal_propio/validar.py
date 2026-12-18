@@ -34,12 +34,15 @@ def check_silhouettes(mounts):
         if job['kind'] == 'ballistic':
             columns = np.flatnonzero(lit.any(axis=0))
             family_widths.setdefault((job['faction'], job['heavy']), []).append(columns[-1]-columns[0]+1)
-        if job['kind'] not in {'missile', 'tractor'} and not job['heavy'] and job['old'] not in LASER_SIZES:
-            continue
-        x, y = int(width/2+job['offset'][0]), int(height/2-job['offset'][1])
-        require(0 <= x < width and 0 <= y < height and lit[y, x],
-                f'Origen físico fuera del montaje dibujado: {label}')
-        if job['kind'] == 'missile' or job['kind'] == 'ballistic':
+        origin_x, origin_y = width/2+job['offset'][0], height/2-job['offset'][1]
+        x, y = int(origin_x), int(origin_y)
+        require(0 <= x < width and 0 <= y < height, f'Origen físico fuera del lienzo: {label}')
+        # El origen está expresado en bordes de píxeles. Se mide contra
+        # centros de píxel con alfa suficiente para incluir el antialias.
+        yy, xx = np.nonzero(pixels[:, :, 3] >= 96)
+        distance = np.hypot(xx+.5-origin_x, yy+.5-origin_y).min()
+        require(distance <= 1.25, f'Origen físico a {distance:.2f} px de la pieza: {label}')
+        if job['kind'] == 'missile' or (job['kind'] == 'ballistic' and job['heavy']):
             luma = pixels[y, x, :3].mean()
             rim = pixels[max(0, y-2):y+3, max(0, x-2):x+3, :3].mean(axis=2).max()
             require(luma < 70 and rim-luma >= 23, f'Boca sin contraste en el origen físico: {label}')
@@ -89,6 +92,7 @@ def validate(base, game, repo):
     require(manifest == expected, 'El manifiesto difiere del plan calculado a partir de la base.')
     rendered = set()
     mounts, stores = [], []
+    opaque_full = []
     for route, job in plan.jobs.items():
         by_scale = {False: {}, True: {}}
         for frame in job['output']:
@@ -99,6 +103,12 @@ def validate(base, game, repo):
                 require(img.mode == 'RGBA' and img.size == tuple(frame['size'])
                         and 'srgb' in img.info and img.getbbox(),
                         f'PNG sin color/alpha válido o dimensiones incorrectas: {path}')
+                lo_alpha, hi_alpha = img.getchannel('A').getextrema()
+                if lo_alpha:
+                    opaque_full.append((route, lo_alpha))
+                require(hi_alpha > 0, f'PNG con alfa vacío: {path}')
+                if job['method'] in {'mount', 'store'}:
+                    require(lo_alpha == 0, f'Falta transparencia efectiva: {path}')
                 by_scale[frame['retina']][frame['index']] = (img.size, img.copy())
         for scale, frames in by_scale.items():
             require(not frames or sorted(frames) == list(range(len(frames))),
@@ -122,6 +132,7 @@ def validate(base, game, repo):
             require(not item.is_file() or item in rendered, f'Recurso adicional sin referencia: {item}')
     require(len(rendered) == sum(len(j['output']) for j in plan.jobs.values()),
             'Dos recursos comparten archivo de salida.')
+    print(f'Fotogramas sin alfa cero (efectos/proyectiles): {len(opaque_full)}')
     plan.print_summary()
     print(f'{len(rendered)} PNG comprobados. {len(data)} archivos originales de datos cotejados. '
           f'{len(plan.clones)} efectos clonados. 60/60 baterías sustituidas. '

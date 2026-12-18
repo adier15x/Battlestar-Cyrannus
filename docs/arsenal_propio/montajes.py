@@ -48,7 +48,7 @@ MISSILES = {
     'Colonial Pegasus Battery': (11, 15, 4.8),
     'Cylon Medium Support Battery': (12, 10, 4.5),
     'Cylon Punisher Battery': (12, 14, 4.8),
-    'Cylon Heavy Missile Battery': (14, 13, 5.3),
+    'Cylon Heavy Missile Battery': (12, 15, 5.3),
     'Cylon Eviscerator Battery': (14, 12, 5.3),
     'Cylon Saturation XL Battery': (15, 13, 5.7),
     'Cylon Basestar Battery': (13, 15, 5.7),
@@ -165,6 +165,43 @@ def fit_tractor(source, size):
     return out.resize(size, Image.Resampling.LANCZOS)
 
 
+
+def mining(size, offset, job):
+    """Herramienta cenital con un solo cabezal, dos tipos de bastidor."""
+    w, h = size
+    s = SUBPIXELS
+    out = Image.new('RGBA', (s*w, s*h))
+    x, y = w/2+offset[0], h/2-offset[1]
+    center = w/2
+    cylon = job['faction'] == 'Cylon'
+    steel = (157, 170, 186, 255) if cylon else (139, 149, 158, 255)
+    recess = (40, 47, 58, 255)
+    inset = (141, 60, 64, 255) if cylon else (197, 153, 68, 255)
+    light = (229, 126, 128, 255) if cylon else (144, 222, 234, 255)
+    draw = ImageDraw.Draw(out)
+
+    for sign in (-1, 1):
+        if cylon:
+            rail = [(2.15, 5), (3.42, 5.9), (4.9, 11), (4.7, 14.5),
+                    (2.5, 18.3), (1.9, 16.7), (3.18, 12.5), (2.89, 9.4)]
+        else:
+            rail = [(1.9, 6), (4.9, 6), (5.3, 8.0), (5.3, 17.5),
+                    (3.7, 18.4), (3.68, 9.2), (1.9, 8.3)]
+        polygon(out, [(center+sign*d, y+v) for d, v in rail], recess, s)
+        polygon(out, [(center+sign*d*.91, y+v-.45) for d, v in rail], steel, s)
+        foot = 3.75 if cylon else 4.45
+        draw.line(tuple(round(v*s) for v in (center+sign*foot, y+10.5, center+sign*foot, y+13.8)),
+                  fill=inset, width=round(s*.85))
+
+    polygon(out, [(x-1.14, y+2.1), (x+1.14, y+2.1), (center+1.6, y+11.2),
+                  (center+1.55, y+17.9), (center-1.7, y+17.9), (center-1.55, y+11.2)], recess, s)
+    draw.line(tuple(round(v*s) for v in (x, y+4.5, center, y+15.3)), fill=steel, width=round(s*.85))
+    aperture(out, (x, y+.9), 3.6, 2.9, s, not cylon, steel)
+    draw.line(tuple(round(v*s) for v in (x-.65, y+.8, x+.65, y+.8)),
+              fill=light, width=round(s*.5))
+    return out.resize(size, Image.Resampling.LANCZOS)
+
+
 def laser(size, offset, job):
     w, h = size
     s = SUBPIXELS
@@ -182,7 +219,9 @@ def laser(size, offset, job):
     # Cinco láseres de 7 px y el R4 de 14 px comparten el mismo eje físico.
     # El R4 conserva el ancho del lienzo, con laterales abiertos y un núcleo estrecho.
     half, rear, flank = LASER_HOUSINGS[name]
-    barrel = 1.12 if large else .87
+    barrel = .66 if dual else .87
+    driver = 2.55 if large else (1.82 if cylon else 1.76)
+    rail = .54 if large else .38
     polygon(out, [(center-1.4, pivot-6.4), (center+1.4, pivot-6.4), (center+half, pivot-flank),
                   (center+half*.91, pivot+rear-1.2), (center+1.4, pivot+rear),
                   (center-1.4, pivot+rear), (center-half*.91, pivot+rear-1.2),
@@ -193,9 +232,10 @@ def laser(size, offset, job):
         polygon(out, [(center+sign*x, pivot+d) for x, d in path], color, s)
         if dual:
             # Guías gemelas separadas que convergen en la misma óptica.
-            polygon(out, [(center+sign*(barrel-.12), y+1.1), (center+sign*(barrel+.72), y+4.4),
-                          (center+sign*(barrel+.75), pivot+1.5),
-                          (center+sign*(barrel+.20), pivot+2.8)], color, s)
+            polygon(out, [(center+sign*.92, y+1.75), (center+sign*(driver+rail), y+5.2),
+                          (center+sign*(driver+rail), pivot+2.5),
+                          (center+sign*(driver-rail), pivot+.75),
+                          (center+sign*(driver-rail), y+6.0)], color, s)
     polygon(out, [(center-barrel*.85, y+.6), (center+barrel*.85, y+.6),
                   (center+barrel, pivot+4.4), (center-barrel, pivot+4.4)], metal, s)
     ink = ImageDraw.Draw(out)

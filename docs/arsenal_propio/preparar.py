@@ -384,7 +384,7 @@ def render(route, job, repo):
     from modelar import chassis, ordnance, raster
     from renderizar import draw
     from arte import tile, fit_mount, fit_store
-    from montajes import LASER_SIZES, laser
+    from montajes import LASER_SIZES, laser, mining
 
     method = job['method']
     generated = tile(repo, job['chassis']) if method in {'store', 'mount'} else None
@@ -394,6 +394,8 @@ def render(route, job, repo):
         retina = 2 if frame['retina'] else 1
         if method == 'mount' and job['old'] in LASER_SIZES:
             img = laser(size, scaled_offset(job, retina), job)
+        elif method == 'mount' and job['kind'] == 'mining':
+            img = mining(size, scaled_offset(job, retina), job)
         elif generated and method == 'mount':
             img = fit_mount(generated, size, scaled_offset(job, retina), job)
         elif generated and method == 'store':
