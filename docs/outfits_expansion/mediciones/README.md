@@ -4,6 +4,8 @@ Se toman como referencia Endless Sky **0.11.4** y su commit `406661ebc4920816d02
 
 [Datos de campaña](campana-resultados.csv) · [Datos de los ensayos con el motor](motor-resultados.csv)
 
+[Progresión de compra y ensayos de las variantes de patrulla](PATRULLAS.md)
+
 ## Campaña
 
 Los inicios Colonial y Cylon pasaron en la base y en la expansión. Los cuatro perfiles conservaron 3.100.000 créditos y aceptaron el informe inicial correspondiente. Se completó «La veta y la factura» en la versión base y con el depósito intermodal en cada facción, tras comprobar que la misión vuelve a ofrecerse al rechazarla. El perfil equipado parte con el depósito ya instalado y su precio descontado.

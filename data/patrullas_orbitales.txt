@@ -9,7 +9,9 @@ ship "Colonial Viper" "Colonial Viper (Guardia orbital)"
 		"Small Radar Jammer" "1"
 
 ship "Colonial Raptor" "Colonial Raptor (Enlace de patrulla)"
+	"display name" "Raptor de reconocimiento"
 	outfits
+		"BSG Colonial DRADIS Pasivo"
 		"BSG Compact Reactor" "1"
 		"A120 Atomic Thruster" "1"
 		"A125 Atomic Steering" "1"
@@ -18,6 +20,62 @@ ship "Colonial Raptor" "Colonial Raptor (Enlace de patrulla)"
 		"Hawk Light Autocannon" "2"
 		"Anti-Missile Turret" "1"
 		"Fuel Pod" "1"
+
+ship "Colonial Viper" "Colonial Viper (Escolta orbital)"
+	"display name" "Viper de escolta"
+	add attributes
+		"bsg ew defense channel" 1
+	outfits
+		"BSG Compact Reactor"
+		"A120 Atomic Thruster"
+		"A125 Atomic Steering"
+		"Small Heat Shunt" 3
+		"Hyperdrive"
+		"Tornado Light Autocannon" 3
+		"BSG Colonial Supresor termico Brasa"
+
+ship "Colonial Raptor" "Colonial Raptor (Patrulla veterana)"
+	"display name" "Raptor veterano"
+	outfits
+		"BSG Compact Reactor"
+		"A120 Atomic Thruster"
+		"A125 Atomic Steering"
+		"Small Heat Shunt" 3
+		"Hyperdrive"
+		"Hawk Light Autocannon" 2
+		"Anti-Missile Turret"
+		"Fuel Pod"
+		"BSG Colonial Defensa Hermes"
+		"BSG Colonial Banco de condensadores Atlas"
+
+ship "Colonial Raptor" "Colonial Raptor (Puesto de inspeccion)"
+	"display name" "Raptor de inspección"
+	outfits
+		"BSG Compact Reactor"
+		"A120 Atomic Thruster"
+		"A125 Atomic Steering"
+		"Small Heat Shunt" 3
+		"Hyperdrive"
+		"Hawk Light Autocannon" 2
+		"Anti-Missile Turret"
+		"Fuel Pod"
+		"BSG Industrial Espectrometro de manifiestos Aduana"
+		"BSG Colonial Blindaje compuesto Cerbero"
+		"BSG Colonial Equipo de seguridad de la Infanteria Colonial" 2
+
+ship "Colonial Raptor" "Colonial Raptor (Recuperacion veterana)"
+	"display name" "Raptor de recuperación"
+	outfits
+		"BSG Compact Reactor"
+		"A120 Atomic Thruster"
+		"A125 Atomic Steering"
+		"Small Heat Shunt" 3
+		"Hyperdrive"
+		"Hawk Light Autocannon" 2
+		"Anti-Missile Turret"
+		"Fuel Pod"
+		"BSG Colonial Arranque de contingencia Fenix"
+		"BSG Colonial Navegacion Inercial"
 
 ship "BSG Colonial Bulk Freighter" "BSG Colonial Bulk Freighter (Abastecimiento local)"
 	outfits
@@ -33,14 +91,39 @@ fleet "BC Guardia Colonial"
 	government "BSG Colonial"
 	personality heroic
 	cargo 0
-	variant 5
+	variant 10
 		"Colonial Viper (Guardia orbital)"
-	variant 3
+	variant 4
 		"Colonial Viper (Guardia orbital)"
+		"Colonial Viper (Escolta orbital)"
+	variant 2
+		"Colonial Raptor (Puesto de inspeccion)"
+		"Colonial Viper (Guardia orbital)"
+	variant 4
+		"Colonial Raptor (Enlace de patrulla)"
+		"Colonial Viper (Guardia orbital)"
+
+fleet "BC Guardia Colonial Reforzada"
+	government "BSG Colonial"
+	personality heroic
+	cargo 0
+	variant 10
+		"Colonial Viper (Guardia orbital)"
+	variant 4
+		"Colonial Viper (Guardia orbital)"
+		"Colonial Viper (Escolta orbital)"
+	variant 2
+		"Colonial Raptor (Puesto de inspeccion)"
 		"Colonial Viper (Guardia orbital)"
 	variant 2
-		"Colonial Viper (Guardia orbital)"
 		"Colonial Raptor (Enlace de patrulla)"
+		"Colonial Viper (Guardia orbital)"
+	variant 1
+		"Colonial Viper (Guardia orbital)"
+		"Colonial Raptor (Patrulla veterana)"
+	variant 1
+		"Colonial Viper (Guardia orbital)"
+		"Colonial Raptor (Recuperacion veterana)"
 
 fleet "BC Suministros Colonial"
 	government "BSG Free Berths"
@@ -73,7 +156,9 @@ ship "Cylon Raider" "Cylon Raider (Guardia orbital)"
 		"Small Radar Jammer" "1"
 
 ship "Cylon Heavy Raider" "Cylon Heavy Raider (Enlace de patrulla)"
+	"display name" "Heavy Raider de reconocimiento"
 	outfits
+		"BSG Cylon DRADIS Integrado"
 		"BSG Compact Reactor" "1"
 		"A120 Atomic Thruster" "1"
 		"A125 Atomic Steering" "1"
@@ -82,6 +167,62 @@ ship "Cylon Heavy Raider" "Cylon Heavy Raider (Enlace de patrulla)"
 		"Disabler Light Autocannon" "2"
 		"Anti-Missile Turret" "1"
 		"Fuel Pod" "1"
+
+ship "Cylon Raider" "Cylon Raider (Escolta orbital)"
+	"display name" "Raider de escolta"
+	add attributes
+		"bsg ew defense channel" 1
+	outfits
+		"BSG Compact Reactor"
+		"A120 Atomic Thruster"
+		"A125 Atomic Steering"
+		"Small Heat Shunt" 3
+		"Hyperdrive"
+		"Lasher Light Autocannon" 3
+		"BSG Cylon Malla de contencion Itaca"
+
+ship "Cylon Heavy Raider" "Cylon Heavy Raider (Patrulla veterana)"
+	"display name" "Heavy Raider veterano"
+	outfits
+		"BSG Compact Reactor"
+		"A120 Atomic Thruster"
+		"A125 Atomic Steering"
+		"Small Heat Shunt" 3
+		"Hyperdrive"
+		"Disabler Light Autocannon" 2
+		"Anti-Missile Turret"
+		"Fuel Pod"
+		"BSG Cylon Recuperacion de Red"
+		"BSG Cylon Radiador hibrido Trama"
+
+ship "Cylon Heavy Raider" "Cylon Heavy Raider (Puesto de inspeccion)"
+	"display name" "Heavy Raider de inspección"
+	outfits
+		"BSG Compact Reactor"
+		"A120 Atomic Thruster"
+		"A125 Atomic Steering"
+		"Small Heat Shunt" 3
+		"Hyperdrive"
+		"Disabler Light Autocannon" 2
+		"Anti-Missile Turret"
+		"Fuel Pod"
+		"BSG Industrial Espectrometro de manifiestos Aduana"
+		"BSG Cylon Tejido estructural Silex"
+		"BSG Cylon Equipo de brecha Centurion" 2
+
+ship "Cylon Heavy Raider" "Cylon Heavy Raider (Recuperacion veterana)"
+	"display name" "Heavy Raider de recuperación"
+	outfits
+		"BSG Compact Reactor"
+		"A120 Atomic Thruster"
+		"A125 Atomic Steering"
+		"Small Heat Shunt" 3
+		"Hyperdrive"
+		"Disabler Light Autocannon" 2
+		"Anti-Missile Turret"
+		"Fuel Pod"
+		"BSG Cylon Mantenimiento Grav"
+		"BSG Cylon Modulador de fase Umbral"
 
 ship "BSG Cylon Logistics Carrier" "BSG Cylon Logistics Carrier (Abastecimiento local)"
 	outfits
@@ -97,14 +238,39 @@ fleet "BC Guardia Cylon"
 	government "BSG Cylon"
 	personality heroic
 	cargo 0
-	variant 5
+	variant 10
 		"Cylon Raider (Guardia orbital)"
-	variant 3
+	variant 4
 		"Cylon Raider (Guardia orbital)"
+		"Cylon Raider (Escolta orbital)"
+	variant 2
+		"Cylon Heavy Raider (Puesto de inspeccion)"
+		"Cylon Raider (Guardia orbital)"
+	variant 4
+		"Cylon Heavy Raider (Enlace de patrulla)"
+		"Cylon Raider (Guardia orbital)"
+
+fleet "BC Guardia Cylon Reforzada"
+	government "BSG Cylon"
+	personality heroic
+	cargo 0
+	variant 10
+		"Cylon Raider (Guardia orbital)"
+	variant 4
+		"Cylon Raider (Guardia orbital)"
+		"Cylon Raider (Escolta orbital)"
+	variant 2
+		"Cylon Heavy Raider (Puesto de inspeccion)"
 		"Cylon Raider (Guardia orbital)"
 	variant 2
-		"Cylon Raider (Guardia orbital)"
 		"Cylon Heavy Raider (Enlace de patrulla)"
+		"Cylon Raider (Guardia orbital)"
+	variant 1
+		"Cylon Raider (Guardia orbital)"
+		"Cylon Heavy Raider (Patrulla veterana)"
+	variant 1
+		"Cylon Raider (Guardia orbital)"
+		"Cylon Heavy Raider (Recuperacion veterana)"
 
 fleet "BC Suministros Cylon"
 	government "BSG Free Berths"
