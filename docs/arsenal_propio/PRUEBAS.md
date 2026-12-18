@@ -47,3 +47,11 @@ Los ensayos gráficos de la primera propuesta completaron las cinco clases exigi
 La [comparación de esta revisión](ajustes-visuales.jpg) enfrenta ocho ejemplos de la propuesta original `e94e22c6` y el arte corregido. La cruz verde marca el origen calculado con el desplazamiento del arma y el tamaño efectivo del PNG.
 
 En los perfiles de la revisión pasaron siete pruebas gráficas. Las dos baterías de misiles se probaron con consumo de ojivas, los dos láseres dobles dispararon sobre los fletadores de fábrica y las dos capitales probaron sus torretas pesadas. La Remos se montó en una minera y el ensayo de simulación confirmó su enganche en tres orientaciones. [Capturas de la revisión](vuelo-revision.jpg)
+
+## Auditoría independiente de la revisión `d67592b`
+
+Corrección gráfica `044e256`. La base `d80e31a`, la revisión recibida y la candidata se ejecutaron en árboles separados. El inventario de datos, los puertos de fábrica y las tablas del binario oficial coinciden. La frase previa sobre igualdad de los ensayos se refiere a la física. El banco imprime la ruta y las dimensiones del sprite. La auditoría los conserva en un CSV de arte separado.
+
+La candidata reprodujo las 36 extracciones de la base en silicio, hierro y platino, con semillas 42, 43 y 44. El motor registró la rotura, los bultos y las unidades en bodega. Las 315 corridas de combate y tractor coinciden con la base, con conteo de munición por ID y daño aplicado. En tienda se confirmaron 13 compras y ventas, traslado de la Remos y reapertura de partida seguida de despegue y daño a una veta.
+
+Los recorridos completos de vuelo y minería en el binario oficial siguen pendientes. La PR permanece en borrador. El informe incluye los comandos, A01–A11, T01–T10, resultados por caso y capturas crudas. [Auditoría y reproducción](auditoria/README.md) · [Matriz](auditoria/matriz.csv) · [Extracción](auditoria/mediciones/mineria.csv)

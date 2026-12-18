@@ -1,0 +1,190 @@
+estado,revision,equipo,nave,rumbo,disparos,consumidos,escudo,casco,mineral
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Saber Medium Cannon Battery,Colonial Maul,0,1,0,115.2,144,144
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Saber Medium Cannon Battery,Colonial Maul,75,1,0,115.2,144,144
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Saber Medium Cannon Battery,Colonial Maul,210,1,0,115.2,144,144
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Talon Heavy Cannon Battery,Colonial Jotunn,0,1,0,480,624,624
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Talon Heavy Cannon Battery,Colonial Jotunn,75,1,0,480,624,624
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Talon Heavy Cannon Battery,Colonial Jotunn,210,1,0,480,624,624
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Mauler Medium Cannon Battery,Cylon Wraith,0,1,0,110.592,149.76,149.76
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Mauler Medium Cannon Battery,Cylon Wraith,75,1,0,110.592,149.76,149.76
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Mauler Medium Cannon Battery,Cylon Wraith,210,1,0,110.592,149.76,149.76
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Eradicator Heavy Cannon Battery,Cylon Jormung,0,1,0,460.8,648.96,648.96
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Eradicator Heavy Cannon Battery,Cylon Jormung,75,1,0,460.8,648.96,648.96
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Eradicator Heavy Cannon Battery,Cylon Jormung,210,1,0,460.8,648.96,648.96
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Mole Industrial Medium Cannon Battery,Colonial Miner,0,1,0,1,1,200
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Mole Industrial Medium Cannon Battery,Colonial Miner,75,1,0,1,1,200
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Mole Industrial Medium Cannon Battery,Colonial Miner,210,1,0,1,1,200
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-M50 Thunderbolt Battery (Shield),Colonial Jotunn,0,1,1,2145,845,845
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-M50 Thunderbolt Battery (Shield),Colonial Jotunn,75,1,1,2145,845,845
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-M50 Thunderbolt Battery (Shield),Colonial Jotunn,210,1,1,2145,845,845
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-M50 Thunderbolt Battery (Hull),Colonial Jotunn,0,1,1,845,2145,2145
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-M50 Thunderbolt Battery (Hull),Colonial Jotunn,75,1,1,845,2145,2145
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-M50 Thunderbolt Battery (Hull),Colonial Jotunn,210,1,1,845,2145,2145
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Punisher Battery (Shield),Cylon Jormung,0,1,1,1815,715,715
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Punisher Battery (Shield),Cylon Jormung,75,1,1,1815,715,715
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Punisher Battery (Shield),Cylon Jormung,210,1,1,1815,715,715
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Punisher Battery (Hull),Cylon Jormung,0,1,1,715,1815,1815
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Punisher Battery (Hull),Cylon Jormung,75,1,1,715,1815,1815
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Punisher Battery (Hull),Cylon Jormung,210,1,1,715,1815,1815
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-X40(M) Deluge Battery (Shield),Colonial Jotunn,0,3,3,3630,1430,1430
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-X40(M) Deluge Battery (Shield),Colonial Jotunn,75,3,3,3630,1430,1430
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-X40(M) Deluge Battery (Shield),Colonial Jotunn,210,3,3,3630,1430,1430
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-X40(M) Deluge Battery (Hull),Colonial Jotunn,0,3,3,1430,3630,3630
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-X40(M) Deluge Battery (Hull),Colonial Jotunn,75,3,3,1430,3630,3630
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-X40(M) Deluge Battery (Hull),Colonial Jotunn,210,3,3,1430,3630,3630
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Saturation XL Battery (Shield),Cylon Jormung,0,4,4,3630,1430,1430
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Saturation XL Battery (Shield),Cylon Jormung,75,4,4,3630,1430,1430
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Saturation XL Battery (Shield),Cylon Jormung,210,4,4,3630,1430,1430
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Saturation XL Battery (Hull),Cylon Jormung,0,4,4,1430,3630,3630
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Saturation XL Battery (Hull),Cylon Jormung,75,4,4,1430,3630,3630
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Cylon Saturation XL Battery (Hull),Cylon Jormung,210,4,4,1430,3630,3630
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BC Cylon Dual Laser Turret,Cylon Freighter,0,1,0,116.5,116.5,116.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BC Cylon Dual Laser Turret,Cylon Freighter,75,1,0,116.5,116.5,116.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BC Cylon Dual Laser Turret,Cylon Freighter,210,1,0,116.5,116.5,116.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,G2Dual Laser Turret,Colonial Freighter,0,1,0,116.5,116.5,116.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,G2Dual Laser Turret,Colonial Freighter,75,1,0,116.5,116.5,116.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,G2Dual Laser Turret,Colonial Freighter,210,1,0,116.5,116.5,116.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R2 Laser Turret,Colonial Freighter,0,1,0,114,114,114
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R2 Laser Turret,Colonial Freighter,75,1,0,114,114,114
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R2 Laser Turret,Colonial Freighter,210,1,0,114,114,114
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R2Dual Laser Turret,Colonial Freighter,0,1,0,116.5,116.5,116.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R2Dual Laser Turret,Colonial Freighter,75,1,0,116.5,116.5,116.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R2Dual Laser Turret,Colonial Freighter,210,1,0,116.5,116.5,116.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R2Heavy Laser Turret,Colonial Freighter,0,1,0,115.5,115.5,115.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R2Heavy Laser Turret,Colonial Freighter,75,1,0,115.5,115.5,115.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R2Heavy Laser Turret,Colonial Freighter,210,1,0,115.5,115.5,115.5
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R4Dual Turbolaser Turret,Colonial Jotunn,0,1,0,400,400,400
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R4Dual Turbolaser Turret,Colonial Jotunn,75,1,0,400,400,400
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R4Dual Turbolaser Turret,Colonial Jotunn,210,1,0,400,400,400
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BC col Mining Laser Turret,BSG Colonial Ore Miner,0,1,0,0.8,1.4,1.9
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BC col Mining Laser Turret,BSG Colonial Ore Miner,75,1,0,0.8,1.4,1.9
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BC col Mining Laser Turret,BSG Colonial Ore Miner,210,1,0,0.8,1.4,1.9
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BC cyl Mining Laser Turret,BSG Prospecting Skiff,0,1,0,0.8,1.4,1.9
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BC cyl Mining Laser Turret,BSG Prospecting Skiff,75,1,0,0.8,1.4,1.9
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BC cyl Mining Laser Turret,BSG Prospecting Skiff,210,1,0,0.8,1.4,1.9
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Saber Medium Cannon Battery,Colonial Maul,0,1,0,115.2,144,144
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Saber Medium Cannon Battery,Colonial Maul,75,1,0,115.2,144,144
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Saber Medium Cannon Battery,Colonial Maul,210,1,0,115.2,144,144
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Talon Heavy Cannon Battery,Colonial Jotunn,0,1,0,480,624,624
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Talon Heavy Cannon Battery,Colonial Jotunn,75,1,0,480,624,624
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Talon Heavy Cannon Battery,Colonial Jotunn,210,1,0,480,624,624
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Mauler Medium Cannon Battery,Cylon Wraith,0,1,0,110.592,149.76,149.76
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Mauler Medium Cannon Battery,Cylon Wraith,75,1,0,110.592,149.76,149.76
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Mauler Medium Cannon Battery,Cylon Wraith,210,1,0,110.592,149.76,149.76
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Eradicator Heavy Cannon Battery,Cylon Jormung,0,1,0,460.8,648.96,648.96
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Eradicator Heavy Cannon Battery,Cylon Jormung,75,1,0,460.8,648.96,648.96
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Eradicator Heavy Cannon Battery,Cylon Jormung,210,1,0,460.8,648.96,648.96
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Mole Industrial Medium Cannon Battery,Colonial Miner,0,1,0,1,1,200
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Mole Industrial Medium Cannon Battery,Colonial Miner,75,1,0,1,1,200
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Mole Industrial Medium Cannon Battery,Colonial Miner,210,1,0,1,1,200
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-M50 Thunderbolt Battery (Shield),Colonial Jotunn,0,1,1,2145,845,845
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-M50 Thunderbolt Battery (Shield),Colonial Jotunn,75,1,1,2145,845,845
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-M50 Thunderbolt Battery (Shield),Colonial Jotunn,210,1,1,2145,845,845
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-M50 Thunderbolt Battery (Hull),Colonial Jotunn,0,1,1,845,2145,2145
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-M50 Thunderbolt Battery (Hull),Colonial Jotunn,75,1,1,845,2145,2145
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-M50 Thunderbolt Battery (Hull),Colonial Jotunn,210,1,1,845,2145,2145
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Punisher Battery (Shield),Cylon Jormung,0,1,1,1815,715,715
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Punisher Battery (Shield),Cylon Jormung,75,1,1,1815,715,715
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Punisher Battery (Shield),Cylon Jormung,210,1,1,1815,715,715
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Punisher Battery (Hull),Cylon Jormung,0,1,1,715,1815,1815
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Punisher Battery (Hull),Cylon Jormung,75,1,1,715,1815,1815
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Punisher Battery (Hull),Cylon Jormung,210,1,1,715,1815,1815
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-X40(M) Deluge Battery (Shield),Colonial Jotunn,0,3,3,3630,1430,1430
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-X40(M) Deluge Battery (Shield),Colonial Jotunn,75,3,3,3630,1430,1430
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-X40(M) Deluge Battery (Shield),Colonial Jotunn,210,3,3,3630,1430,1430
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-X40(M) Deluge Battery (Hull),Colonial Jotunn,0,3,3,1430,3630,3630
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-X40(M) Deluge Battery (Hull),Colonial Jotunn,75,3,3,1430,3630,3630
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Colonial HD-X40(M) Deluge Battery (Hull),Colonial Jotunn,210,3,3,1430,3630,3630
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Saturation XL Battery (Shield),Cylon Jormung,0,4,4,3630,1430,1430
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Saturation XL Battery (Shield),Cylon Jormung,75,4,4,3630,1430,1430
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Saturation XL Battery (Shield),Cylon Jormung,210,4,4,3630,1430,1430
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Saturation XL Battery (Hull),Cylon Jormung,0,4,4,1430,3630,3630
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Saturation XL Battery (Hull),Cylon Jormung,75,4,4,1430,3630,3630
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,Cylon Saturation XL Battery (Hull),Cylon Jormung,210,4,4,1430,3630,3630
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,BC Cylon Dual Laser Turret,Cylon Freighter,0,1,0,116.5,116.5,116.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,BC Cylon Dual Laser Turret,Cylon Freighter,75,1,0,116.5,116.5,116.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,BC Cylon Dual Laser Turret,Cylon Freighter,210,1,0,116.5,116.5,116.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,G2Dual Laser Turret,Colonial Freighter,0,1,0,116.5,116.5,116.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,G2Dual Laser Turret,Colonial Freighter,75,1,0,116.5,116.5,116.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,G2Dual Laser Turret,Colonial Freighter,210,1,0,116.5,116.5,116.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R2 Laser Turret,Colonial Freighter,0,1,0,114,114,114
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R2 Laser Turret,Colonial Freighter,75,1,0,114,114,114
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R2 Laser Turret,Colonial Freighter,210,1,0,114,114,114
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R2Dual Laser Turret,Colonial Freighter,0,1,0,116.5,116.5,116.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R2Dual Laser Turret,Colonial Freighter,75,1,0,116.5,116.5,116.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R2Dual Laser Turret,Colonial Freighter,210,1,0,116.5,116.5,116.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R2Heavy Laser Turret,Colonial Freighter,0,1,0,115.5,115.5,115.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R2Heavy Laser Turret,Colonial Freighter,75,1,0,115.5,115.5,115.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R2Heavy Laser Turret,Colonial Freighter,210,1,0,115.5,115.5,115.5
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R4Dual Turbolaser Turret,Colonial Jotunn,0,1,0,400,400,400
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R4Dual Turbolaser Turret,Colonial Jotunn,75,1,0,400,400,400
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,R4Dual Turbolaser Turret,Colonial Jotunn,210,1,0,400,400,400
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,BC col Mining Laser Turret,BSG Colonial Ore Miner,0,1,0,0.8,1.4,1.9
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,BC col Mining Laser Turret,BSG Colonial Ore Miner,75,1,0,0.8,1.4,1.9
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,BC col Mining Laser Turret,BSG Colonial Ore Miner,210,1,0,0.8,1.4,1.9
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,BC cyl Mining Laser Turret,BSG Prospecting Skiff,0,1,0,0.8,1.4,1.9
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,BC cyl Mining Laser Turret,BSG Prospecting Skiff,75,1,0,0.8,1.4,1.9
+revisado,d67592bdf39f2d5ef2272cc63f0ca715ffb95d78,BC cyl Mining Laser Turret,BSG Prospecting Skiff,210,1,0,0.8,1.4,1.9
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Saber Medium Cannon Battery,Colonial Maul,0,1,0,115.2,144,144
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Saber Medium Cannon Battery,Colonial Maul,75,1,0,115.2,144,144
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Saber Medium Cannon Battery,Colonial Maul,210,1,0,115.2,144,144
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Talon Heavy Cannon Battery,Colonial Jotunn,0,1,0,480,624,624
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Talon Heavy Cannon Battery,Colonial Jotunn,75,1,0,480,624,624
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Talon Heavy Cannon Battery,Colonial Jotunn,210,1,0,480,624,624
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Mauler Medium Cannon Battery,Cylon Wraith,0,1,0,110.592,149.76,149.76
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Mauler Medium Cannon Battery,Cylon Wraith,75,1,0,110.592,149.76,149.76
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Mauler Medium Cannon Battery,Cylon Wraith,210,1,0,110.592,149.76,149.76
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Eradicator Heavy Cannon Battery,Cylon Jormung,0,1,0,460.8,648.96,648.96
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Eradicator Heavy Cannon Battery,Cylon Jormung,75,1,0,460.8,648.96,648.96
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Eradicator Heavy Cannon Battery,Cylon Jormung,210,1,0,460.8,648.96,648.96
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Mole Industrial Medium Cannon Battery,Colonial Miner,0,1,0,1,1,200
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Mole Industrial Medium Cannon Battery,Colonial Miner,75,1,0,1,1,200
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Mole Industrial Medium Cannon Battery,Colonial Miner,210,1,0,1,1,200
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-M50 Thunderbolt Battery (Shield),Colonial Jotunn,0,1,1,2145,845,845
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-M50 Thunderbolt Battery (Shield),Colonial Jotunn,75,1,1,2145,845,845
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-M50 Thunderbolt Battery (Shield),Colonial Jotunn,210,1,1,2145,845,845
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-M50 Thunderbolt Battery (Hull),Colonial Jotunn,0,1,1,845,2145,2145
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-M50 Thunderbolt Battery (Hull),Colonial Jotunn,75,1,1,845,2145,2145
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-M50 Thunderbolt Battery (Hull),Colonial Jotunn,210,1,1,845,2145,2145
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Punisher Battery (Shield),Cylon Jormung,0,1,1,1815,715,715
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Punisher Battery (Shield),Cylon Jormung,75,1,1,1815,715,715
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Punisher Battery (Shield),Cylon Jormung,210,1,1,1815,715,715
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Punisher Battery (Hull),Cylon Jormung,0,1,1,715,1815,1815
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Punisher Battery (Hull),Cylon Jormung,75,1,1,715,1815,1815
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Punisher Battery (Hull),Cylon Jormung,210,1,1,715,1815,1815
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-X40(M) Deluge Battery (Shield),Colonial Jotunn,0,3,3,3630,1430,1430
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-X40(M) Deluge Battery (Shield),Colonial Jotunn,75,3,3,3630,1430,1430
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-X40(M) Deluge Battery (Shield),Colonial Jotunn,210,3,3,3630,1430,1430
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-X40(M) Deluge Battery (Hull),Colonial Jotunn,0,3,3,1430,3630,3630
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-X40(M) Deluge Battery (Hull),Colonial Jotunn,75,3,3,1430,3630,3630
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-X40(M) Deluge Battery (Hull),Colonial Jotunn,210,3,3,1430,3630,3630
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Saturation XL Battery (Shield),Cylon Jormung,0,4,4,3630,1430,1430
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Saturation XL Battery (Shield),Cylon Jormung,75,4,4,3630,1430,1430
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Saturation XL Battery (Shield),Cylon Jormung,210,4,4,3630,1430,1430
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Saturation XL Battery (Hull),Cylon Jormung,0,4,4,1430,3630,3630
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Saturation XL Battery (Hull),Cylon Jormung,75,4,4,1430,3630,3630
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Cylon Saturation XL Battery (Hull),Cylon Jormung,210,4,4,1430,3630,3630
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BC Cylon Dual Laser Turret,Cylon Freighter,0,1,0,116.5,116.5,116.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BC Cylon Dual Laser Turret,Cylon Freighter,75,1,0,116.5,116.5,116.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BC Cylon Dual Laser Turret,Cylon Freighter,210,1,0,116.5,116.5,116.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,G2Dual Laser Turret,Colonial Freighter,0,1,0,116.5,116.5,116.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,G2Dual Laser Turret,Colonial Freighter,75,1,0,116.5,116.5,116.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,G2Dual Laser Turret,Colonial Freighter,210,1,0,116.5,116.5,116.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R2 Laser Turret,Colonial Freighter,0,1,0,114,114,114
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R2 Laser Turret,Colonial Freighter,75,1,0,114,114,114
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R2 Laser Turret,Colonial Freighter,210,1,0,114,114,114
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R2Dual Laser Turret,Colonial Freighter,0,1,0,116.5,116.5,116.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R2Dual Laser Turret,Colonial Freighter,75,1,0,116.5,116.5,116.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R2Dual Laser Turret,Colonial Freighter,210,1,0,116.5,116.5,116.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R2Heavy Laser Turret,Colonial Freighter,0,1,0,115.5,115.5,115.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R2Heavy Laser Turret,Colonial Freighter,75,1,0,115.5,115.5,115.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R2Heavy Laser Turret,Colonial Freighter,210,1,0,115.5,115.5,115.5
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R4Dual Turbolaser Turret,Colonial Jotunn,0,1,0,400,400,400
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R4Dual Turbolaser Turret,Colonial Jotunn,75,1,0,400,400,400
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R4Dual Turbolaser Turret,Colonial Jotunn,210,1,0,400,400,400
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BC col Mining Laser Turret,BSG Colonial Ore Miner,0,1,0,0.8,1.4,1.9
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BC col Mining Laser Turret,BSG Colonial Ore Miner,75,1,0,0.8,1.4,1.9
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BC col Mining Laser Turret,BSG Colonial Ore Miner,210,1,0,0.8,1.4,1.9
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BC cyl Mining Laser Turret,BSG Prospecting Skiff,0,1,0,0.8,1.4,1.9
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BC cyl Mining Laser Turret,BSG Prospecting Skiff,75,1,0,0.8,1.4,1.9
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BC cyl Mining Laser Turret,BSG Prospecting Skiff,210,1,0,0.8,1.4,1.9

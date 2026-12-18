@@ -1,0 +1,12 @@
+id,prioridad,estado,criterio_comprobado_o_pendiente,evidencia
+A01,P0,APROBADO,CLI original y cotejo semántico,evidencias/candidata / mediciones/diff-visual.csv
+A02,P1,APROBADO,177 IDs; 41 montajes; 174 miniaturas nuevas; 3 conservadas; 6 heredadas; 23 alias,evidencias/candidata/regeneracion.log
+A03,P1,APROBADO,"Inspección de 41 montajes; 20 balísticos, 12 baterías y 9 ópticas/minería/tractora",laminas / mediciones/siluetas.csv
+A04,P0,APROBADO,41 orígenes; puertos efectivos; 315 casos de motor en 5 ángulos,mediciones/combate.csv
+A05,P1,BLOQUEADO,"Framebuffer real comparado a 1,0 y 1,7; falta completar serie del binario oficial",capturas / evidencias
+A06,P0,APROBADO,"24 baterías Shield/Hull; agotamiento, consumo por ID, daño aplicado y recarga",mediciones/combate.csv
+A07,P0,BLOQUEADO,Extracción y recogida idénticas en 36 vetas; contraste del recorrido completo en AppRun pendiente,mediciones/mineria.csv / capturas/mineria.png
+A08,P0,APROBADO,"Recogida de mineral auténtico, control en alcance, carga llena y reenganche",mediciones/mineria.csv
+A09,P0,APROBADO,"13 compras/ventas, bolsa de flota, cierre y nuevo proceso, despegue y daño real",mediciones/tienda.csv / evidencias/candidata/reapertura.log
+A10,P1,BLOQUEADO,Fuentes y salidas con SHA-256; faltan las fases del runner oficial y comprobación de pantalla de alta densidad,capturas / SHA256SUMS
+A11,P0,APROBADO,PR existente abierta y en borrador; rama base conservada,https://github.com/adier15x/Battlestar-Cyrannus/pull/29
