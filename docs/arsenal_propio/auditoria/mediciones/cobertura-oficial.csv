@@ -1,0 +1,42 @@
+estado,caso,resultado,motivo
+base,colonial-escolta,BLOQUEADO,Interrupción del runner gráfico antes de confirmar las fases
+base,colonial-capital,BLOQUEADO,Interrupción del runner gráfico antes de confirmar las fases
+base,cylon-escolta,NO EJECUTADO,Serie gráfica interrumpida
+base,cylon-capital,NO EJECUTADO,Serie gráfica interrumpida
+base,industrial,NO EJECUTADO,Serie gráfica interrumpida
+base,mineria,NO EJECUTADO,Serie gráfica interrumpida
+base,laser-colonial,NO EJECUTADO,Serie gráfica interrumpida
+base,laser-cylon,NO EJECUTADO,Serie gráfica interrumpida
+base,thunderbolt,NO EJECUTADO,Serie gráfica interrumpida
+base,saturation,NO EJECUTADO,Serie gráfica interrumpida
+base,remos,NO EJECUTADO,Serie gráfica interrumpida
+base,mineria-colonial,BLOQUEADO,Sin confirmación de recogida. Límite de tiempo del runner oficial (124)
+base,mineria-cylon,BLOQUEADO,Sin confirmación de recogida. Límite de tiempo del runner oficial (124)
+base,tienda-compra,APROBADO,Marcador confirmado por AppRun
+base,tienda-partida-anterior,APROBADO,Marcador confirmado por AppRun
+revisado,colonial-escolta,BLOQUEADO,Interrupción del runner gráfico antes de confirmar las fases
+revisado,colonial-capital,BLOQUEADO,Interrupción del runner gráfico antes de confirmar las fases
+revisado,cylon-escolta,NO EJECUTADO,Serie gráfica interrumpida
+revisado,cylon-capital,NO EJECUTADO,Serie gráfica interrumpida
+revisado,industrial,NO EJECUTADO,Serie gráfica interrumpida
+revisado,mineria,NO EJECUTADO,Serie gráfica interrumpida
+revisado,laser-colonial,NO EJECUTADO,Serie gráfica interrumpida
+revisado,laser-cylon,NO EJECUTADO,Serie gráfica interrumpida
+revisado,thunderbolt,NO EJECUTADO,Serie gráfica interrumpida
+revisado,saturation,NO EJECUTADO,Serie gráfica interrumpida
+revisado,remos,NO EJECUTADO,Serie gráfica interrumpida
+candidata,colonial-escolta,BLOQUEADO,Interrupción del runner gráfico antes de confirmar las fases
+candidata,colonial-capital,NO EJECUTADO,Serie gráfica interrumpida
+candidata,cylon-escolta,NO EJECUTADO,Serie gráfica interrumpida
+candidata,cylon-capital,NO EJECUTADO,Serie gráfica interrumpida
+candidata,industrial,NO EJECUTADO,Serie gráfica interrumpida
+candidata,mineria,NO EJECUTADO,Serie gráfica interrumpida
+candidata,laser-colonial,NO EJECUTADO,Serie gráfica interrumpida
+candidata,laser-cylon,NO EJECUTADO,Serie gráfica interrumpida
+candidata,thunderbolt,NO EJECUTADO,Serie gráfica interrumpida
+candidata,saturation,NO EJECUTADO,Serie gráfica interrumpida
+candidata,remos,NO EJECUTADO,Serie gráfica interrumpida
+candidata,mineria-colonial,BLOQUEADO,Sin confirmación de recogida. Límite de tiempo del runner oficial (124)
+candidata,mineria-cylon,BLOQUEADO,Sin confirmación de recogida. Límite de tiempo del runner oficial (124)
+candidata,tienda-compra,APROBADO,Marcador confirmado por AppRun
+candidata,tienda-partida-anterior,APROBADO,Marcador confirmado por AppRun

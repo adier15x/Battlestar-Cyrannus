@@ -1,0 +1,35 @@
+# Complemento temporal de prueba. Las vetas y el arsenal son los del juego cargado.
+system "Arsenal Campo de Ensayo"
+	pos 52800 51700
+	government Republic
+	habitable 0
+	belt 1000
+	object "Arsenal Puerto de Ensayo"
+		sprite "planet/rock17"
+		distance 40
+		period 100
+
+# El minero Colonial viene de fábrica; no aparece en los catálogos de campaña.
+planet "Arsenal Puerto de Ensayo"
+	landscape "land/desert0"
+	port
+		services all
+		recharges all
+	outfitter "Arsenal Stock de Ensayo"
+
+outfitter "Arsenal Stock de Ensayo"
+	"BC col Mining Laser Turret"
+	"BC cyl Mining Laser Turret"
+
+# Blanco inmóvil de ensayo, sin armamento, motor ni regeneración.
+ship "Arsenal Blanco de Ensayo"
+	sprite "ship/star barge"
+	attributes
+		category "Light Freighter"
+		mass 150
+		"hull" 20000000
+		"shields" 10000
+		"drag" 8
+		"heat dissipation" .5
+		"required crew" 1
+		bunks 1

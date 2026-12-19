@@ -1,0 +1,27 @@
+estado,revision,equipo,planeta,nave,precio_nominal,coste,reembolso,num_licencias,instalado_final
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Saber Medium Cannon Battery,Caprica (BSG),Colonial Jotunn,171000,171000,171000,0,0
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Talon Heavy Cannon Battery,Caprica (BSG),Colonial Jotunn,399000,399000,399000,0,0
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Saber-P Medium Cannon Battery,Caprica (BSG),Colonial Jotunn,209000,209000,209000,0,0
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-M50 Thunderbolt Battery (Shield),Baliza de Virgon,Colonial Jotunn,220000,220000,220000,1,1
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,Colonial HD-M50 Thunderbolt Battery (Hull),Baliza de Virgon,Colonial Jotunn,220000,220000,220000,1,0
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BSG Medium Shield Magazine,Armistice Customs Ring,Colonial Jotunn,66000,66000,66000,0,1
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BSG Medium Hull Magazine,Armistice Customs Ring,Colonial Jotunn,66000,66000,66000,0,1
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BSG Medium Shield Warhead,Armistice Customs Ring,Colonial Jotunn,2500,2500,2500,0,1
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BSG Medium Hull Warhead,Armistice Customs Ring,Colonial Jotunn,2500,2500,2500,0,1
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,R2Dual Laser Turret,Fleet Control,BSG Colonial Ore Miner,4500,4500,4500,0,0
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BC col Mining Laser Turret,Arsenal Puerto de Ensayo,BSG Colonial Ore Miner,66000,66000,66000,0,1
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BC cyl Mining Laser Turret,Arsenal Puerto de Ensayo,BSG Colonial Ore Miner,66000,66000,66000,0,0
+base,d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef,BSG Industrial Torreta tractora de estiba Remos,Ash Refinery Anchorage,BSG Colonial Ore Miner,105000,105000,105000,0,1
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Saber Medium Cannon Battery,Caprica (BSG),Colonial Jotunn,171000,171000,171000,0,0
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Talon Heavy Cannon Battery,Caprica (BSG),Colonial Jotunn,399000,399000,399000,0,0
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Saber-P Medium Cannon Battery,Caprica (BSG),Colonial Jotunn,209000,209000,209000,0,0
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-M50 Thunderbolt Battery (Shield),Baliza de Virgon,Colonial Jotunn,220000,220000,220000,1,1
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,Colonial HD-M50 Thunderbolt Battery (Hull),Baliza de Virgon,Colonial Jotunn,220000,220000,220000,1,0
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BSG Medium Shield Magazine,Armistice Customs Ring,Colonial Jotunn,66000,66000,66000,0,1
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BSG Medium Hull Magazine,Armistice Customs Ring,Colonial Jotunn,66000,66000,66000,0,1
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BSG Medium Shield Warhead,Armistice Customs Ring,Colonial Jotunn,2500,2500,2500,0,1
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BSG Medium Hull Warhead,Armistice Customs Ring,Colonial Jotunn,2500,2500,2500,0,1
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,R2Dual Laser Turret,Fleet Control,BSG Colonial Ore Miner,4500,4500,4500,0,0
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BC col Mining Laser Turret,Arsenal Puerto de Ensayo,BSG Colonial Ore Miner,66000,66000,66000,0,1
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BC cyl Mining Laser Turret,Arsenal Puerto de Ensayo,BSG Colonial Ore Miner,66000,66000,66000,0,0
+candidata,044e2565d3be5a908214b5510402c15bb06b5253,BSG Industrial Torreta tractora de estiba Remos,Ash Refinery Anchorage,BSG Colonial Ore Miner,105000,105000,105000,0,1

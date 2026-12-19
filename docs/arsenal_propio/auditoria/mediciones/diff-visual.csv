@@ -1,0 +1,688 @@
+id,campo visual,base,candidata,origen,destino
+Aggressor Light Autocannon,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:260,data/bsgo_ballistic_arsenal.txt:260
+Aggressor Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/aggressor_light_autocannon,data/bsgo_ballistic_arsenal.txt:254,data/bsgo_ballistic_arsenal.txt:254
+Aggressor-P Light Autocannon,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:287,data/bsgo_ballistic_arsenal.txt:287
+Aggressor-P Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/aggressor_p_light_autocannon,data/bsgo_ballistic_arsenal.txt:281,data/bsgo_ballistic_arsenal.txt:281
+Archive Lance,hit effect,blaster impact,Cyrannus arsenal Independiente blaster impact,data/palimpsest.txt:39,data/palimpsest.txt:39
+Archive Lance,sprite,projectile/heavy laser,projectile/cyrannus/independiente_heavy_laser_beam,data/palimpsest.txt:37,data/palimpsest.txt:37
+Archive Lance,thumbnail,outfit/heavy laser,outfit/cyrannus_arsenal/archive_lance,data/palimpsest.txt:31,data/palimpsest.txt:31
+Augur Industrial Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/augur_industrial_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1632,data/bsgo_ballistic_arsenal.txt:1632
+Augur Industrial Heavy Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/industrial_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:1617,data/bsgo_ballistic_arsenal.txt:1617
+Augur Industrial Heavy Cannon Battery,thumbnail,outfit/mining laser turret,outfit/cyrannus_arsenal/augur_industrial_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1610,data/bsgo_ballistic_arsenal.txt:1610
+BC Cylon Dual Laser Turret,hardpoint sprite,hardpoint/r2 laser turret,hardpoint/cyrannus/bc_cylon_dual_laser_turret,data/laseres_de_faccion.txt:12,data/laseres_de_faccion.txt:12
+BC Cylon Dual Laser Turret,hit effect,blaster impact,Cyrannus arsenal Cylon blaster impact,data/laseres_de_faccion.txt:15,data/laseres_de_faccion.txt:15
+BC Cylon Dual Laser Turret,sprite,projectile/bc_cyl_redlaser2dual,projectile/cyrannus/cylon_bc_cyl_redlaser2dual_beam,data/laseres_de_faccion.txt:11,data/laseres_de_faccion.txt:11
+BC Cylon Dual Laser Turret,thumbnail,outfit/t2 weaponry/r2dual laserturret,outfit/cyrannus_arsenal/bc_cylon_dual_laser_turret,data/laseres_de_faccion.txt:4,data/laseres_de_faccion.txt:4
+BC col Mining Laser Turret,hardpoint sprite,hardpoint/bc_mining_head,hardpoint/cyrannus/bc_col_mining_laser_turret,data/laseres_de_faccion.txt:43,data/laseres_de_faccion.txt:43
+BC col Mining Laser Turret,hit effect,beam laser impact,Cyrannus arsenal Colonial beam laser impact,data/laseres_de_faccion.txt:46,data/laseres_de_faccion.txt:46
+BC col Mining Laser Turret,sprite,projectile/mining laser,projectile/cyrannus/colonial_mining_laser_mining,data/laseres_de_faccion.txt:41,data/laseres_de_faccion.txt:41
+BC col Mining Laser Turret,thumbnail,outfit/mining laser turret,outfit/cyrannus_arsenal/bc_col_mining_laser_turret,data/laseres_de_faccion.txt:34,data/laseres_de_faccion.txt:34
+BC cyl Mining Laser Turret,hardpoint sprite,hardpoint/bc_mining_head,hardpoint/cyrannus/bc_cyl_mining_laser_turret,data/laseres_de_faccion.txt:75,data/laseres_de_faccion.txt:75
+BC cyl Mining Laser Turret,hit effect,beam laser impact,Cyrannus arsenal Cylon beam laser impact,data/laseres_de_faccion.txt:78,data/laseres_de_faccion.txt:78
+BC cyl Mining Laser Turret,sprite,projectile/mining laser,projectile/cyrannus/cylon_mining_laser_mining,data/laseres_de_faccion.txt:73,data/laseres_de_faccion.txt:73
+BC cyl Mining Laser Turret,thumbnail,outfit/mining laser turret,outfit/cyrannus_arsenal/bc_cyl_mining_laser_turret,data/laseres_de_faccion.txt:66,data/laseres_de_faccion.txt:66
+BSG Colonial Proyector de Impulsos,hit effect,ion impact,Cyrannus arsenal Colonial ion impact,data/electronic_warfare02.txt:134,data/electronic_warfare02.txt:134
+BSG Colonial Proyector de Impulsos,sprite,projectile/ion bolt,projectile/cyrannus/colonial_ion_bolt_ion,data/electronic_warfare02.txt:131,data/electronic_warfare02.txt:131
+BSG Cylon Emisor de Fase,hit effect,ion impact,Cyrannus arsenal Cylon ion impact,data/electronic_warfare02.txt:281,data/electronic_warfare02.txt:281
+BSG Cylon Emisor de Fase,sprite,projectile/ion bolt,projectile/cyrannus/cylon_ion_bolt_ion,data/electronic_warfare02.txt:278,data/electronic_warfare02.txt:278
+BSG Heavy Hull Magazine,thumbnail,outfit/torpedo storage,outfit/cyrannus_arsenal/bsg_heavy_hull_magazine,data/bsgo_missile_arsenal.txt:109,data/bsgo_missile_arsenal.txt:109
+BSG Heavy Hull Warhead,thumbnail,outfit/torpedo,outfit/cyrannus_arsenal/bsg_heavy_hull_warhead,data/bsgo_missile_arsenal.txt:100,data/bsgo_missile_arsenal.txt:100
+BSG Heavy Shield Magazine,thumbnail,outfit/torpedo storage,outfit/cyrannus_arsenal/bsg_heavy_shield_magazine,data/bsgo_missile_arsenal.txt:90,data/bsgo_missile_arsenal.txt:90
+BSG Heavy Shield Warhead,thumbnail,outfit/torpedo,outfit/cyrannus_arsenal/bsg_heavy_shield_warhead,data/bsgo_missile_arsenal.txt:81,data/bsgo_missile_arsenal.txt:81
+BSG Industrial Torreta tractora de estiba Remos,hardpoint sprite,hardpoint/tractor beam,hardpoint/cyrannus/bsg_industrial_torreta_tractora_de_estiba_remos,data/zzzz_equipamiento_especializado.txt:330,data/zzzz_equipamiento_especializado.txt:330
+BSG Industrial Torreta tractora de estiba Remos,hit effect,tractor beam,Cyrannus arsenal Industrial tractor beam,data/zzzz_equipamiento_especializado.txt:333,data/zzzz_equipamiento_especializado.txt:333
+BSG Light Hull Magazine,thumbnail,outfit/sidewinder storage,outfit/cyrannus_arsenal/bsg_light_hull_magazine,data/bsgo_missile_arsenal.txt:33,data/bsgo_missile_arsenal.txt:33
+BSG Light Hull Warhead,thumbnail,outfit/sidewinder,outfit/cyrannus_arsenal/bsg_light_hull_warhead,data/bsgo_missile_arsenal.txt:24,data/bsgo_missile_arsenal.txt:24
+BSG Light Shield Magazine,thumbnail,outfit/sidewinder storage,outfit/cyrannus_arsenal/bsg_light_shield_magazine,data/bsgo_missile_arsenal.txt:14,data/bsgo_missile_arsenal.txt:14
+BSG Light Shield Warhead,thumbnail,outfit/sidewinder,outfit/cyrannus_arsenal/bsg_light_shield_warhead,data/bsgo_missile_arsenal.txt:5,data/bsgo_missile_arsenal.txt:5
+BSG Medium Hull Magazine,thumbnail,outfit/sidewinder storage,outfit/cyrannus_arsenal/bsg_medium_hull_magazine,data/bsgo_missile_arsenal.txt:71,data/bsgo_missile_arsenal.txt:71
+BSG Medium Hull Warhead,thumbnail,outfit/sidewinder,outfit/cyrannus_arsenal/bsg_medium_hull_warhead,data/bsgo_missile_arsenal.txt:62,data/bsgo_missile_arsenal.txt:62
+BSG Medium Shield Magazine,thumbnail,outfit/sidewinder storage,outfit/cyrannus_arsenal/bsg_medium_shield_magazine,data/bsgo_missile_arsenal.txt:52,data/bsgo_missile_arsenal.txt:52
+BSG Medium Shield Warhead,thumbnail,outfit/sidewinder,outfit/cyrannus_arsenal/bsg_medium_shield_warhead,data/bsgo_missile_arsenal.txt:43,data/bsgo_missile_arsenal.txt:43
+BSG Nuclear Hull Magazine,thumbnail,outfit/torpedo storage,outfit/cyrannus_arsenal/bsg_nuclear_hull_magazine,data/bsgo_missile_arsenal.txt:185,data/bsgo_missile_arsenal.txt:185
+BSG Nuclear Hull Warhead,thumbnail,outfit/nuke,outfit/cyrannus_arsenal/bsg_nuclear_hull_warhead,data/bsgo_missile_arsenal.txt:176,data/bsgo_missile_arsenal.txt:176
+BSG Nuclear Shield Magazine,thumbnail,outfit/torpedo storage,outfit/cyrannus_arsenal/bsg_nuclear_shield_magazine,data/bsgo_missile_arsenal.txt:166,data/bsgo_missile_arsenal.txt:166
+BSG Nuclear Shield Warhead,thumbnail,outfit/nuke,outfit/cyrannus_arsenal/bsg_nuclear_shield_warhead,data/bsgo_missile_arsenal.txt:157,data/bsgo_missile_arsenal.txt:157
+BSG XL Hull Magazine,thumbnail,outfit/torpedo storage,outfit/cyrannus_arsenal/bsg_xl_hull_magazine,data/bsgo_missile_arsenal.txt:147,data/bsgo_missile_arsenal.txt:147
+BSG XL Hull Warhead,thumbnail,outfit/torpedo,outfit/cyrannus_arsenal/bsg_xl_hull_warhead,data/bsgo_missile_arsenal.txt:138,data/bsgo_missile_arsenal.txt:138
+BSG XL Shield Magazine,thumbnail,outfit/torpedo storage,outfit/cyrannus_arsenal/bsg_xl_shield_magazine,data/bsgo_missile_arsenal.txt:128,data/bsgo_missile_arsenal.txt:128
+BSG XL Shield Warhead,thumbnail,outfit/torpedo,outfit/cyrannus_arsenal/bsg_xl_shield_warhead,data/bsgo_missile_arsenal.txt:119,data/bsgo_missile_arsenal.txt:119
+BSG colonial cannon flash,sprite,projectile/bsg_colonial_round,effect/cyrannus/bsg_colonial_cannon_flash,data/bsgo_ballistic_effects.txt:2,data/bsgo_ballistic_effects.txt:2
+BSG colonial cannon impact,sprite,effect/bullet impact,effect/cyrannus/bsg_colonial_cannon_impact,data/bsgo_ballistic_effects.txt:9,data/bsgo_ballistic_effects.txt:9
+BSG cylon cannon flash,sprite,projectile/bsg_cylon_round,effect/cyrannus/bsg_cylon_cannon_flash,data/bsgo_ballistic_effects.txt:19,data/bsgo_ballistic_effects.txt:19
+BSG cylon cannon impact,sprite,effect/burning spark,effect/cyrannus/bsg_cylon_cannon_impact,data/bsgo_ballistic_effects.txt:26,data/bsgo_ballistic_effects.txt:26
+Biter Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/biter_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:873,data/bsgo_ballistic_arsenal.txt:873
+Biter Medium Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:858,data/bsgo_ballistic_arsenal.txt:858
+Biter Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/biter_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:851,data/bsgo_ballistic_arsenal.txt:851
+Biter-P Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/biter_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:904,data/bsgo_ballistic_arsenal.txt:904
+Biter-P Medium Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:889,data/bsgo_ballistic_arsenal.txt:889
+Biter-P Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/biter_p_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:882,data/bsgo_ballistic_arsenal.txt:882
+Blitzer Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/blitzer_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1506,data/bsgo_ballistic_arsenal.txt:1506
+Blitzer Heavy Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:1491,data/bsgo_ballistic_arsenal.txt:1491
+Blitzer Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/blitzer_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1484,data/bsgo_ballistic_arsenal.txt:1484
+Blitzer-P Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/blitzer_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1537,data/bsgo_ballistic_arsenal.txt:1537
+Blitzer-P Heavy Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:1522,data/bsgo_ballistic_arsenal.txt:1522
+Blitzer-P Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/blitzer_p_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1515,data/bsgo_ballistic_arsenal.txt:1515
+Claw Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/claw_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:588,data/bsgo_ballistic_arsenal.txt:588
+Claw Medium Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:573,data/bsgo_ballistic_arsenal.txt:573
+Claw Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/claw_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:566,data/bsgo_ballistic_arsenal.txt:566
+Claw-P Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/claw_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:619,data/bsgo_ballistic_arsenal.txt:619
+Claw-P Medium Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:604,data/bsgo_ballistic_arsenal.txt:604
+Claw-P Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/claw_p_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:597,data/bsgo_ballistic_arsenal.txt:597
+Colonial AC-M Nuclear Torpedo Launcher (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:3544,data/bsgo_missile_arsenal.txt:3544
+Colonial AC-M Nuclear Torpedo Launcher (Hull),hit effect,nuke explosion,Cyrannus arsenal Colonial nuke explosion,data/bsgo_missile_arsenal.txt:3543,data/bsgo_missile_arsenal.txt:3543
+Colonial AC-M Nuclear Torpedo Launcher (Hull),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_hull,data/bsgo_missile_arsenal.txt:3542,data/bsgo_missile_arsenal.txt:3542
+Colonial AC-M Nuclear Torpedo Launcher (Hull),sprite,projectile/bsg_col_nuc_hul,projectile/cyrannus/colonial_bsg_col_nuc_hul_hull_missile,data/bsgo_missile_arsenal.txt:3538,data/bsgo_missile_arsenal.txt:3538
+Colonial AC-M Nuclear Torpedo Launcher (Hull),thumbnail,outfit/nuke,outfit/cyrannus_arsenal/colonial_ac_m_nuclear_torpedo_launcher_hull,data/bsgo_missile_arsenal.txt:3528,data/bsgo_missile_arsenal.txt:3528
+Colonial AC-M Nuclear Torpedo Launcher (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:3501,data/bsgo_missile_arsenal.txt:3501
+Colonial AC-M Nuclear Torpedo Launcher (Shield),hit effect,nuke explosion,Cyrannus arsenal Colonial nuke explosion,data/bsgo_missile_arsenal.txt:3500,data/bsgo_missile_arsenal.txt:3500
+Colonial AC-M Nuclear Torpedo Launcher (Shield),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_shield,data/bsgo_missile_arsenal.txt:3499,data/bsgo_missile_arsenal.txt:3499
+Colonial AC-M Nuclear Torpedo Launcher (Shield),sprite,projectile/bsg_col_nuc_shd,projectile/cyrannus/colonial_bsg_col_nuc_shd_shield_missile,data/bsgo_missile_arsenal.txt:3495,data/bsgo_missile_arsenal.txt:3495
+Colonial AC-M Nuclear Torpedo Launcher (Shield),thumbnail,outfit/nuke,outfit/cyrannus_arsenal/colonial_ac_m_nuclear_torpedo_launcher_shield,data/bsgo_missile_arsenal.txt:3485,data/bsgo_missile_arsenal.txt:3485
+Colonial ASM-A9 Zephyr Launcher (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1046,data/bsgo_missile_arsenal.txt:1046
+Colonial ASM-A9 Zephyr Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Colonial missile hit,data/bsgo_missile_arsenal.txt:1045,data/bsgo_missile_arsenal.txt:1045
+Colonial ASM-A9 Zephyr Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_hull,data/bsgo_missile_arsenal.txt:1044,data/bsgo_missile_arsenal.txt:1044
+Colonial ASM-A9 Zephyr Launcher (Hull),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_hull_missile,data/bsgo_missile_arsenal.txt:1040,data/bsgo_missile_arsenal.txt:1040
+Colonial ASM-A9 Zephyr Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_asm_a9_zephyr_launcher_hull,data/bsgo_missile_arsenal.txt:1032,data/bsgo_missile_arsenal.txt:1032
+Colonial ASM-A9 Zephyr Launcher (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1007,data/bsgo_missile_arsenal.txt:1007
+Colonial ASM-A9 Zephyr Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:1006,data/bsgo_missile_arsenal.txt:1006
+Colonial ASM-A9 Zephyr Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_shield,data/bsgo_missile_arsenal.txt:1005,data/bsgo_missile_arsenal.txt:1005
+Colonial ASM-A9 Zephyr Launcher (Shield),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_shield_missile,data/bsgo_missile_arsenal.txt:1001,data/bsgo_missile_arsenal.txt:1001
+Colonial ASM-A9 Zephyr Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_asm_a9_zephyr_launcher_shield,data/bsgo_missile_arsenal.txt:993,data/bsgo_missile_arsenal.txt:993
+Colonial Crossbow Launcher (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:726,data/bsgo_missile_arsenal.txt:726
+Colonial Crossbow Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Colonial missile hit,data/bsgo_missile_arsenal.txt:725,data/bsgo_missile_arsenal.txt:725
+Colonial Crossbow Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_hull,data/bsgo_missile_arsenal.txt:724,data/bsgo_missile_arsenal.txt:724
+Colonial Crossbow Launcher (Hull),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_hull_missile,data/bsgo_missile_arsenal.txt:720,data/bsgo_missile_arsenal.txt:720
+Colonial Crossbow Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_crossbow_launcher_hull,data/bsgo_missile_arsenal.txt:710,data/bsgo_missile_arsenal.txt:710
+Colonial Crossbow Launcher (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:685,data/bsgo_missile_arsenal.txt:685
+Colonial Crossbow Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:684,data/bsgo_missile_arsenal.txt:684
+Colonial Crossbow Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_shield,data/bsgo_missile_arsenal.txt:683,data/bsgo_missile_arsenal.txt:683
+Colonial Crossbow Launcher (Shield),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_shield_missile,data/bsgo_missile_arsenal.txt:679,data/bsgo_missile_arsenal.txt:679
+Colonial Crossbow Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_crossbow_launcher_shield,data/bsgo_missile_arsenal.txt:669,data/bsgo_missile_arsenal.txt:669
+Colonial DFSR-18 Hornet Launcher (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1200,data/bsgo_missile_arsenal.txt:1200
+Colonial DFSR-18 Hornet Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Colonial missile hit,data/bsgo_missile_arsenal.txt:1199,data/bsgo_missile_arsenal.txt:1199
+Colonial DFSR-18 Hornet Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_hull,data/bsgo_missile_arsenal.txt:1198,data/bsgo_missile_arsenal.txt:1198
+Colonial DFSR-18 Hornet Launcher (Hull),sprite,projectile/bc_col_rocket,projectile/cyrannus/colonial_bc_col_rocket_hull_missile,data/bsgo_missile_arsenal.txt:1194,data/bsgo_missile_arsenal.txt:1194
+Colonial DFSR-18 Hornet Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_dfsr_18_hornet_launcher_hull,data/bsgo_missile_arsenal.txt:1186,data/bsgo_missile_arsenal.txt:1186
+Colonial DFSR-18 Hornet Launcher (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1165,data/bsgo_missile_arsenal.txt:1165
+Colonial DFSR-18 Hornet Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:1164,data/bsgo_missile_arsenal.txt:1164
+Colonial DFSR-18 Hornet Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_shield,data/bsgo_missile_arsenal.txt:1163,data/bsgo_missile_arsenal.txt:1163
+Colonial DFSR-18 Hornet Launcher (Shield),sprite,projectile/bc_col_rocket,projectile/cyrannus/colonial_bc_col_rocket_shield_missile,data/bsgo_missile_arsenal.txt:1159,data/bsgo_missile_arsenal.txt:1159
+Colonial DFSR-18 Hornet Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_dfsr_18_hornet_launcher_shield,data/bsgo_missile_arsenal.txt:1151,data/bsgo_missile_arsenal.txt:1151
+Colonial HD-70 Lightning Launcher (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:248,data/bsgo_missile_arsenal.txt:248
+Colonial HD-70 Lightning Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Colonial missile hit,data/bsgo_missile_arsenal.txt:247,data/bsgo_missile_arsenal.txt:247
+Colonial HD-70 Lightning Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_hull,data/bsgo_missile_arsenal.txt:246,data/bsgo_missile_arsenal.txt:246
+Colonial HD-70 Lightning Launcher (Hull),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_hull_missile,data/bsgo_missile_arsenal.txt:242,data/bsgo_missile_arsenal.txt:242
+Colonial HD-70 Lightning Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_hd_70_lightning_launcher_hull,data/bsgo_missile_arsenal.txt:234,data/bsgo_missile_arsenal.txt:234
+Colonial HD-70 Lightning Launcher (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:209,data/bsgo_missile_arsenal.txt:209
+Colonial HD-70 Lightning Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:208,data/bsgo_missile_arsenal.txt:208
+Colonial HD-70 Lightning Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_shield,data/bsgo_missile_arsenal.txt:207,data/bsgo_missile_arsenal.txt:207
+Colonial HD-70 Lightning Launcher (Shield),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_shield_missile,data/bsgo_missile_arsenal.txt:203,data/bsgo_missile_arsenal.txt:203
+Colonial HD-70 Lightning Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_hd_70_lightning_launcher_shield,data/bsgo_missile_arsenal.txt:195,data/bsgo_missile_arsenal.txt:195
+Colonial HD-82 Longbow Launcher (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:406,data/bsgo_missile_arsenal.txt:406
+Colonial HD-82 Longbow Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Colonial missile hit,data/bsgo_missile_arsenal.txt:405,data/bsgo_missile_arsenal.txt:405
+Colonial HD-82 Longbow Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_hull,data/bsgo_missile_arsenal.txt:404,data/bsgo_missile_arsenal.txt:404
+Colonial HD-82 Longbow Launcher (Hull),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_hull_missile,data/bsgo_missile_arsenal.txt:400,data/bsgo_missile_arsenal.txt:400
+Colonial HD-82 Longbow Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_hd_82_longbow_launcher_hull,data/bsgo_missile_arsenal.txt:392,data/bsgo_missile_arsenal.txt:392
+Colonial HD-82 Longbow Launcher (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:367,data/bsgo_missile_arsenal.txt:367
+Colonial HD-82 Longbow Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:366,data/bsgo_missile_arsenal.txt:366
+Colonial HD-82 Longbow Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_shield,data/bsgo_missile_arsenal.txt:365,data/bsgo_missile_arsenal.txt:365
+Colonial HD-82 Longbow Launcher (Shield),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_shield_missile,data/bsgo_missile_arsenal.txt:361,data/bsgo_missile_arsenal.txt:361
+Colonial HD-82 Longbow Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_hd_82_longbow_launcher_shield,data/bsgo_missile_arsenal.txt:353,data/bsgo_missile_arsenal.txt:353
+Colonial HD-96 Nova Launcher (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:564,data/bsgo_missile_arsenal.txt:564
+Colonial HD-96 Nova Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Colonial missile hit,data/bsgo_missile_arsenal.txt:563,data/bsgo_missile_arsenal.txt:563
+Colonial HD-96 Nova Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_hull,data/bsgo_missile_arsenal.txt:562,data/bsgo_missile_arsenal.txt:562
+Colonial HD-96 Nova Launcher (Hull),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_hull_missile,data/bsgo_missile_arsenal.txt:558,data/bsgo_missile_arsenal.txt:558
+Colonial HD-96 Nova Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_hd_96_nova_launcher_hull,data/bsgo_missile_arsenal.txt:550,data/bsgo_missile_arsenal.txt:550
+Colonial HD-96 Nova Launcher (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:525,data/bsgo_missile_arsenal.txt:525
+Colonial HD-96 Nova Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:524,data/bsgo_missile_arsenal.txt:524
+Colonial HD-96 Nova Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_shield,data/bsgo_missile_arsenal.txt:523,data/bsgo_missile_arsenal.txt:523
+Colonial HD-96 Nova Launcher (Shield),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_shield_missile,data/bsgo_missile_arsenal.txt:519,data/bsgo_missile_arsenal.txt:519
+Colonial HD-96 Nova Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_hd_96_nova_launcher_shield,data/bsgo_missile_arsenal.txt:511,data/bsgo_missile_arsenal.txt:511
+Colonial HD-M50 Thunderbolt Battery (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1398,data/bsgo_missile_arsenal.txt:1398
+Colonial HD-M50 Thunderbolt Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_hd_m50_thunderbolt_battery,data/bsgo_missile_arsenal.txt:1417,data/bsgo_missile_arsenal.txt:1417
+Colonial HD-M50 Thunderbolt Battery (Hull),hit effect,missile hit,Cyrannus arsenal Colonial missile hit,data/bsgo_missile_arsenal.txt:1397,data/bsgo_missile_arsenal.txt:1397
+Colonial HD-M50 Thunderbolt Battery (Hull),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_hull,data/bsgo_missile_arsenal.txt:1396,data/bsgo_missile_arsenal.txt:1396
+Colonial HD-M50 Thunderbolt Battery (Hull),sprite,projectile/bsg_col_med_hul,projectile/cyrannus/colonial_bsg_col_med_hul_hull_missile,data/bsgo_missile_arsenal.txt:1392,data/bsgo_missile_arsenal.txt:1392
+Colonial HD-M50 Thunderbolt Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_hd_m50_thunderbolt_battery_hull,data/bsgo_missile_arsenal.txt:1382,data/bsgo_missile_arsenal.txt:1382
+Colonial HD-M50 Thunderbolt Battery (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1309,data/bsgo_missile_arsenal.txt:1309
+Colonial HD-M50 Thunderbolt Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_hd_m50_thunderbolt_battery,data/bsgo_missile_arsenal.txt:1328,data/bsgo_missile_arsenal.txt:1328
+Colonial HD-M50 Thunderbolt Battery (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:1308,data/bsgo_missile_arsenal.txt:1308
+Colonial HD-M50 Thunderbolt Battery (Shield),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_shield,data/bsgo_missile_arsenal.txt:1307,data/bsgo_missile_arsenal.txt:1307
+Colonial HD-M50 Thunderbolt Battery (Shield),sprite,projectile/bsg_col_med_shd,projectile/cyrannus/colonial_bsg_col_med_shd_shield_missile,data/bsgo_missile_arsenal.txt:1303,data/bsgo_missile_arsenal.txt:1303
+Colonial HD-M50 Thunderbolt Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_hd_m50_thunderbolt_battery_shield,data/bsgo_missile_arsenal.txt:1293,data/bsgo_missile_arsenal.txt:1293
+Colonial HD-M50 Thunderbolt Tube (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1445,data/bsgo_missile_arsenal.txt:1445
+Colonial HD-M50 Thunderbolt Tube (Hull),hit effect,missile hit,Cyrannus arsenal Colonial missile hit,data/bsgo_missile_arsenal.txt:1444,data/bsgo_missile_arsenal.txt:1444
+Colonial HD-M50 Thunderbolt Tube (Hull),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_hull,data/bsgo_missile_arsenal.txt:1443,data/bsgo_missile_arsenal.txt:1443
+Colonial HD-M50 Thunderbolt Tube (Hull),sprite,projectile/bsg_col_med_hul,projectile/cyrannus/colonial_bsg_col_med_hul_hull_missile,data/bsgo_missile_arsenal.txt:1439,data/bsgo_missile_arsenal.txt:1439
+Colonial HD-M50 Thunderbolt Tube (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_hd_m50_thunderbolt_tube_hull,data/bsgo_missile_arsenal.txt:1429,data/bsgo_missile_arsenal.txt:1429
+Colonial HD-M50 Thunderbolt Tube (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1355,data/bsgo_missile_arsenal.txt:1355
+Colonial HD-M50 Thunderbolt Tube (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:1354,data/bsgo_missile_arsenal.txt:1354
+Colonial HD-M50 Thunderbolt Tube (Shield),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_shield,data/bsgo_missile_arsenal.txt:1353,data/bsgo_missile_arsenal.txt:1353
+Colonial HD-M50 Thunderbolt Tube (Shield),sprite,projectile/bsg_col_med_shd,projectile/cyrannus/colonial_bsg_col_med_shd_shield_missile,data/bsgo_missile_arsenal.txt:1349,data/bsgo_missile_arsenal.txt:1349
+Colonial HD-M50 Thunderbolt Tube (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_hd_m50_thunderbolt_tube_shield,data/bsgo_missile_arsenal.txt:1339,data/bsgo_missile_arsenal.txt:1339
+Colonial HD-X40(M) Deluge Battery (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2842,data/bsgo_missile_arsenal.txt:2842
+Colonial HD-X40(M) Deluge Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_hd_x40_m_deluge_battery,data/bsgo_missile_arsenal.txt:2863,data/bsgo_missile_arsenal.txt:2863
+Colonial HD-X40(M) Deluge Battery (Hull),hit effect,torpedo hit,Cyrannus arsenal Colonial torpedo hit,data/bsgo_missile_arsenal.txt:2841,data/bsgo_missile_arsenal.txt:2841
+Colonial HD-X40(M) Deluge Battery (Hull),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_hull,data/bsgo_missile_arsenal.txt:2840,data/bsgo_missile_arsenal.txt:2840
+Colonial HD-X40(M) Deluge Battery (Hull),sprite,projectile/bsg_col_xl_hul,projectile/cyrannus/colonial_bsg_col_xl_hul_hull_missile,data/bsgo_missile_arsenal.txt:2836,data/bsgo_missile_arsenal.txt:2836
+Colonial HD-X40(M) Deluge Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_hd_x40_m_deluge_battery_hull,data/bsgo_missile_arsenal.txt:2826,data/bsgo_missile_arsenal.txt:2826
+Colonial HD-X40(M) Deluge Battery (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2749,data/bsgo_missile_arsenal.txt:2749
+Colonial HD-X40(M) Deluge Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_hd_x40_m_deluge_battery,data/bsgo_missile_arsenal.txt:2770,data/bsgo_missile_arsenal.txt:2770
+Colonial HD-X40(M) Deluge Battery (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:2748,data/bsgo_missile_arsenal.txt:2748
+Colonial HD-X40(M) Deluge Battery (Shield),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_shield,data/bsgo_missile_arsenal.txt:2747,data/bsgo_missile_arsenal.txt:2747
+Colonial HD-X40(M) Deluge Battery (Shield),sprite,projectile/bsg_col_xl_shd,projectile/cyrannus/colonial_bsg_col_xl_shd_shield_missile,data/bsgo_missile_arsenal.txt:2743,data/bsgo_missile_arsenal.txt:2743
+Colonial HD-X40(M) Deluge Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_hd_x40_m_deluge_battery_shield,data/bsgo_missile_arsenal.txt:2733,data/bsgo_missile_arsenal.txt:2733
+Colonial HD-X40(M) Deluge Tube (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2891,data/bsgo_missile_arsenal.txt:2891
+Colonial HD-X40(M) Deluge Tube (Hull),hit effect,torpedo hit,Cyrannus arsenal Colonial torpedo hit,data/bsgo_missile_arsenal.txt:2890,data/bsgo_missile_arsenal.txt:2890
+Colonial HD-X40(M) Deluge Tube (Hull),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_hull,data/bsgo_missile_arsenal.txt:2889,data/bsgo_missile_arsenal.txt:2889
+Colonial HD-X40(M) Deluge Tube (Hull),sprite,projectile/bsg_col_xl_hul,projectile/cyrannus/colonial_bsg_col_xl_hul_hull_missile,data/bsgo_missile_arsenal.txt:2885,data/bsgo_missile_arsenal.txt:2885
+Colonial HD-X40(M) Deluge Tube (Hull),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/colonial_hd_x40_m_deluge_tube_hull,data/bsgo_missile_arsenal.txt:2875,data/bsgo_missile_arsenal.txt:2875
+Colonial HD-X40(M) Deluge Tube (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2797,data/bsgo_missile_arsenal.txt:2797
+Colonial HD-X40(M) Deluge Tube (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:2796,data/bsgo_missile_arsenal.txt:2796
+Colonial HD-X40(M) Deluge Tube (Shield),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_shield,data/bsgo_missile_arsenal.txt:2795,data/bsgo_missile_arsenal.txt:2795
+Colonial HD-X40(M) Deluge Tube (Shield),sprite,projectile/bsg_col_xl_shd,projectile/cyrannus/colonial_bsg_col_xl_shd_shield_missile,data/bsgo_missile_arsenal.txt:2791,data/bsgo_missile_arsenal.txt:2791
+Colonial HD-X40(M) Deluge Tube (Shield),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/colonial_hd_x40_m_deluge_tube_shield,data/bsgo_missile_arsenal.txt:2781,data/bsgo_missile_arsenal.txt:2781
+Colonial Heavy Missile Battery (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2118,data/bsgo_missile_arsenal.txt:2118
+Colonial Heavy Missile Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_heavy_missile_battery,data/bsgo_missile_arsenal.txt:2137,data/bsgo_missile_arsenal.txt:2137
+Colonial Heavy Missile Battery (Hull),hit effect,torpedo hit,Cyrannus arsenal Colonial torpedo hit,data/bsgo_missile_arsenal.txt:2117,data/bsgo_missile_arsenal.txt:2117
+Colonial Heavy Missile Battery (Hull),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_hull,data/bsgo_missile_arsenal.txt:2116,data/bsgo_missile_arsenal.txt:2116
+Colonial Heavy Missile Battery (Hull),sprite,projectile/bsg_col_hvy_hul,projectile/cyrannus/colonial_bsg_col_hvy_hul_hull_missile,data/bsgo_missile_arsenal.txt:2112,data/bsgo_missile_arsenal.txt:2112
+Colonial Heavy Missile Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_heavy_missile_battery_hull,data/bsgo_missile_arsenal.txt:2102,data/bsgo_missile_arsenal.txt:2102
+Colonial Heavy Missile Battery (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2029,data/bsgo_missile_arsenal.txt:2029
+Colonial Heavy Missile Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_heavy_missile_battery,data/bsgo_missile_arsenal.txt:2048,data/bsgo_missile_arsenal.txt:2048
+Colonial Heavy Missile Battery (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:2028,data/bsgo_missile_arsenal.txt:2028
+Colonial Heavy Missile Battery (Shield),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_shield,data/bsgo_missile_arsenal.txt:2027,data/bsgo_missile_arsenal.txt:2027
+Colonial Heavy Missile Battery (Shield),sprite,projectile/bsg_col_hvy_shd,projectile/cyrannus/colonial_bsg_col_hvy_shd_shield_missile,data/bsgo_missile_arsenal.txt:2023,data/bsgo_missile_arsenal.txt:2023
+Colonial Heavy Missile Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_heavy_missile_battery_shield,data/bsgo_missile_arsenal.txt:2013,data/bsgo_missile_arsenal.txt:2013
+Colonial Heavy Missile Tube (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2165,data/bsgo_missile_arsenal.txt:2165
+Colonial Heavy Missile Tube (Hull),hit effect,torpedo hit,Cyrannus arsenal Colonial torpedo hit,data/bsgo_missile_arsenal.txt:2164,data/bsgo_missile_arsenal.txt:2164
+Colonial Heavy Missile Tube (Hull),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_hull,data/bsgo_missile_arsenal.txt:2163,data/bsgo_missile_arsenal.txt:2163
+Colonial Heavy Missile Tube (Hull),sprite,projectile/bsg_col_hvy_hul,projectile/cyrannus/colonial_bsg_col_hvy_hul_hull_missile,data/bsgo_missile_arsenal.txt:2159,data/bsgo_missile_arsenal.txt:2159
+Colonial Heavy Missile Tube (Hull),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/colonial_heavy_missile_tube_hull,data/bsgo_missile_arsenal.txt:2149,data/bsgo_missile_arsenal.txt:2149
+Colonial Heavy Missile Tube (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2075,data/bsgo_missile_arsenal.txt:2075
+Colonial Heavy Missile Tube (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:2074,data/bsgo_missile_arsenal.txt:2074
+Colonial Heavy Missile Tube (Shield),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_shield,data/bsgo_missile_arsenal.txt:2073,data/bsgo_missile_arsenal.txt:2073
+Colonial Heavy Missile Tube (Shield),sprite,projectile/bsg_col_hvy_shd,projectile/cyrannus/colonial_bsg_col_hvy_shd_shield_missile,data/bsgo_missile_arsenal.txt:2069,data/bsgo_missile_arsenal.txt:2069
+Colonial Heavy Missile Tube (Shield),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/colonial_heavy_missile_tube_shield,data/bsgo_missile_arsenal.txt:2059,data/bsgo_missile_arsenal.txt:2059
+Colonial Mangonel Battery (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1758,data/bsgo_missile_arsenal.txt:1758
+Colonial Mangonel Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_mangonel_battery,data/bsgo_missile_arsenal.txt:1777,data/bsgo_missile_arsenal.txt:1777
+Colonial Mangonel Battery (Hull),hit effect,missile hit,Cyrannus arsenal Colonial missile hit,data/bsgo_missile_arsenal.txt:1757,data/bsgo_missile_arsenal.txt:1757
+Colonial Mangonel Battery (Hull),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_hull,data/bsgo_missile_arsenal.txt:1756,data/bsgo_missile_arsenal.txt:1756
+Colonial Mangonel Battery (Hull),sprite,projectile/bsg_col_med_hul,projectile/cyrannus/colonial_bsg_col_med_hul_hull_missile,data/bsgo_missile_arsenal.txt:1752,data/bsgo_missile_arsenal.txt:1752
+Colonial Mangonel Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_mangonel_battery_hull,data/bsgo_missile_arsenal.txt:1742,data/bsgo_missile_arsenal.txt:1742
+Colonial Mangonel Battery (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1669,data/bsgo_missile_arsenal.txt:1669
+Colonial Mangonel Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_mangonel_battery,data/bsgo_missile_arsenal.txt:1688,data/bsgo_missile_arsenal.txt:1688
+Colonial Mangonel Battery (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:1668,data/bsgo_missile_arsenal.txt:1668
+Colonial Mangonel Battery (Shield),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_shield,data/bsgo_missile_arsenal.txt:1667,data/bsgo_missile_arsenal.txt:1667
+Colonial Mangonel Battery (Shield),sprite,projectile/bsg_col_med_shd,projectile/cyrannus/colonial_bsg_col_med_shd_shield_missile,data/bsgo_missile_arsenal.txt:1663,data/bsgo_missile_arsenal.txt:1663
+Colonial Mangonel Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_mangonel_battery_shield,data/bsgo_missile_arsenal.txt:1653,data/bsgo_missile_arsenal.txt:1653
+Colonial Mangonel Tube (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1805,data/bsgo_missile_arsenal.txt:1805
+Colonial Mangonel Tube (Hull),hit effect,missile hit,Cyrannus arsenal Colonial missile hit,data/bsgo_missile_arsenal.txt:1804,data/bsgo_missile_arsenal.txt:1804
+Colonial Mangonel Tube (Hull),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_hull,data/bsgo_missile_arsenal.txt:1803,data/bsgo_missile_arsenal.txt:1803
+Colonial Mangonel Tube (Hull),sprite,projectile/bsg_col_med_hul,projectile/cyrannus/colonial_bsg_col_med_hul_hull_missile,data/bsgo_missile_arsenal.txt:1799,data/bsgo_missile_arsenal.txt:1799
+Colonial Mangonel Tube (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_mangonel_tube_hull,data/bsgo_missile_arsenal.txt:1789,data/bsgo_missile_arsenal.txt:1789
+Colonial Mangonel Tube (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:1715,data/bsgo_missile_arsenal.txt:1715
+Colonial Mangonel Tube (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:1714,data/bsgo_missile_arsenal.txt:1714
+Colonial Mangonel Tube (Shield),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_shield,data/bsgo_missile_arsenal.txt:1713,data/bsgo_missile_arsenal.txt:1713
+Colonial Mangonel Tube (Shield),sprite,projectile/bsg_col_med_shd,projectile/cyrannus/colonial_bsg_col_med_shd_shield_missile,data/bsgo_missile_arsenal.txt:1709,data/bsgo_missile_arsenal.txt:1709
+Colonial Mangonel Tube (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_mangonel_tube_shield,data/bsgo_missile_arsenal.txt:1699,data/bsgo_missile_arsenal.txt:1699
+Colonial Pegasus Battery (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:3218,data/bsgo_missile_arsenal.txt:3218
+Colonial Pegasus Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_pegasus_battery,data/bsgo_missile_arsenal.txt:3239,data/bsgo_missile_arsenal.txt:3239
+Colonial Pegasus Battery (Hull),hit effect,torpedo hit,Cyrannus arsenal Colonial torpedo hit,data/bsgo_missile_arsenal.txt:3217,data/bsgo_missile_arsenal.txt:3217
+Colonial Pegasus Battery (Hull),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_hull,data/bsgo_missile_arsenal.txt:3216,data/bsgo_missile_arsenal.txt:3216
+Colonial Pegasus Battery (Hull),sprite,projectile/bsg_col_xl_hul,projectile/cyrannus/colonial_bsg_col_xl_hul_hull_missile,data/bsgo_missile_arsenal.txt:3212,data/bsgo_missile_arsenal.txt:3212
+Colonial Pegasus Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_pegasus_battery_hull,data/bsgo_missile_arsenal.txt:3202,data/bsgo_missile_arsenal.txt:3202
+Colonial Pegasus Battery (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:3125,data/bsgo_missile_arsenal.txt:3125
+Colonial Pegasus Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_pegasus_battery,data/bsgo_missile_arsenal.txt:3146,data/bsgo_missile_arsenal.txt:3146
+Colonial Pegasus Battery (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:3124,data/bsgo_missile_arsenal.txt:3124
+Colonial Pegasus Battery (Shield),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_shield,data/bsgo_missile_arsenal.txt:3123,data/bsgo_missile_arsenal.txt:3123
+Colonial Pegasus Battery (Shield),sprite,projectile/bsg_col_xl_shd,projectile/cyrannus/colonial_bsg_col_xl_shd_shield_missile,data/bsgo_missile_arsenal.txt:3119,data/bsgo_missile_arsenal.txt:3119
+Colonial Pegasus Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_pegasus_battery_shield,data/bsgo_missile_arsenal.txt:3109,data/bsgo_missile_arsenal.txt:3109
+Colonial Pegasus Tube (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:3267,data/bsgo_missile_arsenal.txt:3267
+Colonial Pegasus Tube (Hull),hit effect,torpedo hit,Cyrannus arsenal Colonial torpedo hit,data/bsgo_missile_arsenal.txt:3266,data/bsgo_missile_arsenal.txt:3266
+Colonial Pegasus Tube (Hull),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_hull,data/bsgo_missile_arsenal.txt:3265,data/bsgo_missile_arsenal.txt:3265
+Colonial Pegasus Tube (Hull),sprite,projectile/bsg_col_xl_hul,projectile/cyrannus/colonial_bsg_col_xl_hul_hull_missile,data/bsgo_missile_arsenal.txt:3261,data/bsgo_missile_arsenal.txt:3261
+Colonial Pegasus Tube (Hull),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/colonial_pegasus_tube_hull,data/bsgo_missile_arsenal.txt:3251,data/bsgo_missile_arsenal.txt:3251
+Colonial Pegasus Tube (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:3173,data/bsgo_missile_arsenal.txt:3173
+Colonial Pegasus Tube (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:3172,data/bsgo_missile_arsenal.txt:3172
+Colonial Pegasus Tube (Shield),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_shield,data/bsgo_missile_arsenal.txt:3171,data/bsgo_missile_arsenal.txt:3171
+Colonial Pegasus Tube (Shield),sprite,projectile/bsg_col_xl_shd,projectile/cyrannus/colonial_bsg_col_xl_shd_shield_missile,data/bsgo_missile_arsenal.txt:3167,data/bsgo_missile_arsenal.txt:3167
+Colonial Pegasus Tube (Shield),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/colonial_pegasus_tube_shield,data/bsgo_missile_arsenal.txt:3157,data/bsgo_missile_arsenal.txt:3157
+Colonial SIW-9M Wasp Launcher (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:888,data/bsgo_missile_arsenal.txt:888
+Colonial SIW-9M Wasp Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Colonial missile hit,data/bsgo_missile_arsenal.txt:887,data/bsgo_missile_arsenal.txt:887
+Colonial SIW-9M Wasp Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_hull,data/bsgo_missile_arsenal.txt:886,data/bsgo_missile_arsenal.txt:886
+Colonial SIW-9M Wasp Launcher (Hull),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_hull_missile,data/bsgo_missile_arsenal.txt:882,data/bsgo_missile_arsenal.txt:882
+Colonial SIW-9M Wasp Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_siw_9m_wasp_launcher_hull,data/bsgo_missile_arsenal.txt:874,data/bsgo_missile_arsenal.txt:874
+Colonial SIW-9M Wasp Launcher (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:849,data/bsgo_missile_arsenal.txt:849
+Colonial SIW-9M Wasp Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:848,data/bsgo_missile_arsenal.txt:848
+Colonial SIW-9M Wasp Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/colonial_sidewinder_shield,data/bsgo_missile_arsenal.txt:847,data/bsgo_missile_arsenal.txt:847
+Colonial SIW-9M Wasp Launcher (Shield),sprite,projectile/bc_col_sidewinder,projectile/cyrannus/colonial_bc_col_sidewinder_shield_missile,data/bsgo_missile_arsenal.txt:843,data/bsgo_missile_arsenal.txt:843
+Colonial SIW-9M Wasp Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/colonial_siw_9m_wasp_launcher_shield,data/bsgo_missile_arsenal.txt:835,data/bsgo_missile_arsenal.txt:835
+Colonial Trebuchet Battery (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2478,data/bsgo_missile_arsenal.txt:2478
+Colonial Trebuchet Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_trebuchet_battery,data/bsgo_missile_arsenal.txt:2497,data/bsgo_missile_arsenal.txt:2497
+Colonial Trebuchet Battery (Hull),hit effect,torpedo hit,Cyrannus arsenal Colonial torpedo hit,data/bsgo_missile_arsenal.txt:2477,data/bsgo_missile_arsenal.txt:2477
+Colonial Trebuchet Battery (Hull),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_hull,data/bsgo_missile_arsenal.txt:2476,data/bsgo_missile_arsenal.txt:2476
+Colonial Trebuchet Battery (Hull),sprite,projectile/bsg_col_hvy_hul,projectile/cyrannus/colonial_bsg_col_hvy_hul_hull_missile,data/bsgo_missile_arsenal.txt:2472,data/bsgo_missile_arsenal.txt:2472
+Colonial Trebuchet Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_trebuchet_battery_hull,data/bsgo_missile_arsenal.txt:2462,data/bsgo_missile_arsenal.txt:2462
+Colonial Trebuchet Battery (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2389,data/bsgo_missile_arsenal.txt:2389
+Colonial Trebuchet Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/colonial_trebuchet_battery,data/bsgo_missile_arsenal.txt:2408,data/bsgo_missile_arsenal.txt:2408
+Colonial Trebuchet Battery (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:2388,data/bsgo_missile_arsenal.txt:2388
+Colonial Trebuchet Battery (Shield),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_shield,data/bsgo_missile_arsenal.txt:2387,data/bsgo_missile_arsenal.txt:2387
+Colonial Trebuchet Battery (Shield),sprite,projectile/bsg_col_hvy_shd,projectile/cyrannus/colonial_bsg_col_hvy_shd_shield_missile,data/bsgo_missile_arsenal.txt:2383,data/bsgo_missile_arsenal.txt:2383
+Colonial Trebuchet Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/colonial_trebuchet_battery_shield,data/bsgo_missile_arsenal.txt:2373,data/bsgo_missile_arsenal.txt:2373
+Colonial Trebuchet Tube (Hull),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2525,data/bsgo_missile_arsenal.txt:2525
+Colonial Trebuchet Tube (Hull),hit effect,torpedo hit,Cyrannus arsenal Colonial torpedo hit,data/bsgo_missile_arsenal.txt:2524,data/bsgo_missile_arsenal.txt:2524
+Colonial Trebuchet Tube (Hull),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_hull,data/bsgo_missile_arsenal.txt:2523,data/bsgo_missile_arsenal.txt:2523
+Colonial Trebuchet Tube (Hull),sprite,projectile/bsg_col_hvy_hul,projectile/cyrannus/colonial_bsg_col_hvy_hul_hull_missile,data/bsgo_missile_arsenal.txt:2519,data/bsgo_missile_arsenal.txt:2519
+Colonial Trebuchet Tube (Hull),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/colonial_trebuchet_tube_hull,data/bsgo_missile_arsenal.txt:2509,data/bsgo_missile_arsenal.txt:2509
+Colonial Trebuchet Tube (Shield),die effect,missile death,Cyrannus arsenal Colonial missile death,data/bsgo_missile_arsenal.txt:2435,data/bsgo_missile_arsenal.txt:2435
+Colonial Trebuchet Tube (Shield),hit effect,ion spark,Cyrannus arsenal Colonial ion spark,data/bsgo_missile_arsenal.txt:2434,data/bsgo_missile_arsenal.txt:2434
+Colonial Trebuchet Tube (Shield),icon,icon/torpedo,icon/cyrannus/colonial_torpedo_shield,data/bsgo_missile_arsenal.txt:2433,data/bsgo_missile_arsenal.txt:2433
+Colonial Trebuchet Tube (Shield),sprite,projectile/bsg_col_hvy_shd,projectile/cyrannus/colonial_bsg_col_hvy_shd_shield_missile,data/bsgo_missile_arsenal.txt:2429,data/bsgo_missile_arsenal.txt:2429
+Colonial Trebuchet Tube (Shield),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/colonial_trebuchet_tube_shield,data/bsgo_missile_arsenal.txt:2419,data/bsgo_missile_arsenal.txt:2419
+Concussion Missile,thumbnail,outfit/concussionmissile,outfit/cyrannus_arsenal/concussion_missile,data/agffa_recursos.txt:99,data/agffa_recursos.txt:99
+Concussion Missile Launcher,die effect,small explosion,Cyrannus arsenal Cylon small explosion,data/agffa_recursos.txt:120,data/agffa_recursos.txt:120
+Concussion Missile Launcher,hit effect,heavy rocket hit,Cyrannus arsenal Cylon heavy rocket hit,data/agffa_recursos.txt:119,data/agffa_recursos.txt:119
+Concussion Missile Launcher,icon,icon/meteor,icon/cyrannus/cylon_meteor,data/agffa_recursos.txt:118,data/agffa_recursos.txt:118
+Concussion Missile Launcher,sprite,projectile/bc_cyl_concussionmissile,projectile/cyrannus/cylon_bc_cyl_concussionmissile_missile,data/agffa_recursos.txt:114,data/agffa_recursos.txt:114
+Concussion Missile Launcher,thumbnail,outfit/concussionmissile,outfit/cyrannus_arsenal/concussion_missile_launcher,data/agffa_recursos.txt:107,data/agffa_recursos.txt:107
+Concussion Missile Storage Rack,thumbnail,outfit/concussionmissile,outfit/cyrannus_arsenal/concussion_missile_storage_rack,data/agffa_recursos.txt:139,data/agffa_recursos.txt:139
+Crippler Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/crippler_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1569,data/bsgo_ballistic_arsenal.txt:1569
+Crippler Heavy Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:1554,data/bsgo_ballistic_arsenal.txt:1554
+Crippler Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/crippler_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1547,data/bsgo_ballistic_arsenal.txt:1547
+Crippler-P Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/crippler_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1600,data/bsgo_ballistic_arsenal.txt:1600
+Crippler-P Heavy Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:1585,data/bsgo_ballistic_arsenal.txt:1585
+Crippler-P Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/crippler_p_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1578,data/bsgo_ballistic_arsenal.txt:1578
+Cyclone Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/cyclone_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1221,data/bsgo_ballistic_arsenal.txt:1221
+Cyclone Heavy Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:1206,data/bsgo_ballistic_arsenal.txt:1206
+Cyclone Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/cyclone_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1199,data/bsgo_ballistic_arsenal.txt:1199
+Cyclone-P Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/cyclone_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1252,data/bsgo_ballistic_arsenal.txt:1252
+Cyclone-P Heavy Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:1237,data/bsgo_ballistic_arsenal.txt:1237
+Cyclone-P Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/cyclone_p_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1230,data/bsgo_ballistic_arsenal.txt:1230
+Cylon Basestar Battery (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:3406,data/bsgo_missile_arsenal.txt:3406
+Cylon Basestar Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_basestar_battery,data/bsgo_missile_arsenal.txt:3427,data/bsgo_missile_arsenal.txt:3427
+Cylon Basestar Battery (Hull),hit effect,torpedo hit,Cyrannus arsenal Cylon torpedo hit,data/bsgo_missile_arsenal.txt:3405,data/bsgo_missile_arsenal.txt:3405
+Cylon Basestar Battery (Hull),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_hull,data/bsgo_missile_arsenal.txt:3404,data/bsgo_missile_arsenal.txt:3404
+Cylon Basestar Battery (Hull),sprite,projectile/bsg_cyl_xl_hul,projectile/cyrannus/cylon_bsg_cyl_xl_hul_hull_missile,data/bsgo_missile_arsenal.txt:3400,data/bsgo_missile_arsenal.txt:3400
+Cylon Basestar Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_basestar_battery_hull,data/bsgo_missile_arsenal.txt:3390,data/bsgo_missile_arsenal.txt:3390
+Cylon Basestar Battery (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:3313,data/bsgo_missile_arsenal.txt:3313
+Cylon Basestar Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_basestar_battery,data/bsgo_missile_arsenal.txt:3334,data/bsgo_missile_arsenal.txt:3334
+Cylon Basestar Battery (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:3312,data/bsgo_missile_arsenal.txt:3312
+Cylon Basestar Battery (Shield),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_shield,data/bsgo_missile_arsenal.txt:3311,data/bsgo_missile_arsenal.txt:3311
+Cylon Basestar Battery (Shield),sprite,projectile/bsg_cyl_xl_shd,projectile/cyrannus/cylon_bsg_cyl_xl_shd_shield_missile,data/bsgo_missile_arsenal.txt:3307,data/bsgo_missile_arsenal.txt:3307
+Cylon Basestar Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_basestar_battery_shield,data/bsgo_missile_arsenal.txt:3297,data/bsgo_missile_arsenal.txt:3297
+Cylon Basestar Tube (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:3455,data/bsgo_missile_arsenal.txt:3455
+Cylon Basestar Tube (Hull),hit effect,torpedo hit,Cyrannus arsenal Cylon torpedo hit,data/bsgo_missile_arsenal.txt:3454,data/bsgo_missile_arsenal.txt:3454
+Cylon Basestar Tube (Hull),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_hull,data/bsgo_missile_arsenal.txt:3453,data/bsgo_missile_arsenal.txt:3453
+Cylon Basestar Tube (Hull),sprite,projectile/bsg_cyl_xl_hul,projectile/cyrannus/cylon_bsg_cyl_xl_hul_hull_missile,data/bsgo_missile_arsenal.txt:3449,data/bsgo_missile_arsenal.txt:3449
+Cylon Basestar Tube (Hull),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/cylon_basestar_tube_hull,data/bsgo_missile_arsenal.txt:3439,data/bsgo_missile_arsenal.txt:3439
+Cylon Basestar Tube (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:3361,data/bsgo_missile_arsenal.txt:3361
+Cylon Basestar Tube (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:3360,data/bsgo_missile_arsenal.txt:3360
+Cylon Basestar Tube (Shield),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_shield,data/bsgo_missile_arsenal.txt:3359,data/bsgo_missile_arsenal.txt:3359
+Cylon Basestar Tube (Shield),sprite,projectile/bsg_cyl_xl_shd,projectile/cyrannus/cylon_bsg_cyl_xl_shd_shield_missile,data/bsgo_missile_arsenal.txt:3355,data/bsgo_missile_arsenal.txt:3355
+Cylon Basestar Tube (Shield),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/cylon_basestar_tube_shield,data/bsgo_missile_arsenal.txt:3345,data/bsgo_missile_arsenal.txt:3345
+Cylon Breach Light Launcher (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:643,data/bsgo_missile_arsenal.txt:643
+Cylon Breach Light Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Cylon missile hit,data/bsgo_missile_arsenal.txt:642,data/bsgo_missile_arsenal.txt:642
+Cylon Breach Light Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_hull,data/bsgo_missile_arsenal.txt:641,data/bsgo_missile_arsenal.txt:641
+Cylon Breach Light Launcher (Hull),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_hull_missile,data/bsgo_missile_arsenal.txt:637,data/bsgo_missile_arsenal.txt:637
+Cylon Breach Light Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_breach_light_launcher_hull,data/bsgo_missile_arsenal.txt:629,data/bsgo_missile_arsenal.txt:629
+Cylon Breach Light Launcher (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:604,data/bsgo_missile_arsenal.txt:604
+Cylon Breach Light Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:603,data/bsgo_missile_arsenal.txt:603
+Cylon Breach Light Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_shield,data/bsgo_missile_arsenal.txt:602,data/bsgo_missile_arsenal.txt:602
+Cylon Breach Light Launcher (Shield),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_shield_missile,data/bsgo_missile_arsenal.txt:598,data/bsgo_missile_arsenal.txt:598
+Cylon Breach Light Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_breach_light_launcher_shield,data/bsgo_missile_arsenal.txt:590,data/bsgo_missile_arsenal.txt:590
+Cylon Eviscerator Battery (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:2658,data/bsgo_missile_arsenal.txt:2658
+Cylon Eviscerator Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_eviscerator_battery,data/bsgo_missile_arsenal.txt:2677,data/bsgo_missile_arsenal.txt:2677
+Cylon Eviscerator Battery (Hull),hit effect,torpedo hit,Cyrannus arsenal Cylon torpedo hit,data/bsgo_missile_arsenal.txt:2657,data/bsgo_missile_arsenal.txt:2657
+Cylon Eviscerator Battery (Hull),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_hull,data/bsgo_missile_arsenal.txt:2656,data/bsgo_missile_arsenal.txt:2656
+Cylon Eviscerator Battery (Hull),sprite,projectile/bsg_cyl_hvy_hul,projectile/cyrannus/cylon_bsg_cyl_hvy_hul_hull_missile,data/bsgo_missile_arsenal.txt:2652,data/bsgo_missile_arsenal.txt:2652
+Cylon Eviscerator Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_eviscerator_battery_hull,data/bsgo_missile_arsenal.txt:2642,data/bsgo_missile_arsenal.txt:2642
+Cylon Eviscerator Battery (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:2569,data/bsgo_missile_arsenal.txt:2569
+Cylon Eviscerator Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_eviscerator_battery,data/bsgo_missile_arsenal.txt:2588,data/bsgo_missile_arsenal.txt:2588
+Cylon Eviscerator Battery (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:2568,data/bsgo_missile_arsenal.txt:2568
+Cylon Eviscerator Battery (Shield),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_shield,data/bsgo_missile_arsenal.txt:2567,data/bsgo_missile_arsenal.txt:2567
+Cylon Eviscerator Battery (Shield),sprite,projectile/bsg_cyl_hvy_shd,projectile/cyrannus/cylon_bsg_cyl_hvy_shd_shield_missile,data/bsgo_missile_arsenal.txt:2563,data/bsgo_missile_arsenal.txt:2563
+Cylon Eviscerator Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_eviscerator_battery_shield,data/bsgo_missile_arsenal.txt:2553,data/bsgo_missile_arsenal.txt:2553
+Cylon Eviscerator Tube (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:2705,data/bsgo_missile_arsenal.txt:2705
+Cylon Eviscerator Tube (Hull),hit effect,torpedo hit,Cyrannus arsenal Cylon torpedo hit,data/bsgo_missile_arsenal.txt:2704,data/bsgo_missile_arsenal.txt:2704
+Cylon Eviscerator Tube (Hull),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_hull,data/bsgo_missile_arsenal.txt:2703,data/bsgo_missile_arsenal.txt:2703
+Cylon Eviscerator Tube (Hull),sprite,projectile/bsg_cyl_hvy_hul,projectile/cyrannus/cylon_bsg_cyl_hvy_hul_hull_missile,data/bsgo_missile_arsenal.txt:2699,data/bsgo_missile_arsenal.txt:2699
+Cylon Eviscerator Tube (Hull),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/cylon_eviscerator_tube_hull,data/bsgo_missile_arsenal.txt:2689,data/bsgo_missile_arsenal.txt:2689
+Cylon Eviscerator Tube (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:2615,data/bsgo_missile_arsenal.txt:2615
+Cylon Eviscerator Tube (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:2614,data/bsgo_missile_arsenal.txt:2614
+Cylon Eviscerator Tube (Shield),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_shield,data/bsgo_missile_arsenal.txt:2613,data/bsgo_missile_arsenal.txt:2613
+Cylon Eviscerator Tube (Shield),sprite,projectile/bsg_cyl_hvy_shd,projectile/cyrannus/cylon_bsg_cyl_hvy_shd_shield_missile,data/bsgo_missile_arsenal.txt:2609,data/bsgo_missile_arsenal.txt:2609
+Cylon Eviscerator Tube (Shield),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/cylon_eviscerator_tube_shield,data/bsgo_missile_arsenal.txt:2599,data/bsgo_missile_arsenal.txt:2599
+Cylon Heavy Missile Battery (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:2298,data/bsgo_missile_arsenal.txt:2298
+Cylon Heavy Missile Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_heavy_missile_battery,data/bsgo_missile_arsenal.txt:2317,data/bsgo_missile_arsenal.txt:2317
+Cylon Heavy Missile Battery (Hull),hit effect,torpedo hit,Cyrannus arsenal Cylon torpedo hit,data/bsgo_missile_arsenal.txt:2297,data/bsgo_missile_arsenal.txt:2297
+Cylon Heavy Missile Battery (Hull),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_hull,data/bsgo_missile_arsenal.txt:2296,data/bsgo_missile_arsenal.txt:2296
+Cylon Heavy Missile Battery (Hull),sprite,projectile/bsg_cyl_hvy_hul,projectile/cyrannus/cylon_bsg_cyl_hvy_hul_hull_missile,data/bsgo_missile_arsenal.txt:2292,data/bsgo_missile_arsenal.txt:2292
+Cylon Heavy Missile Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_heavy_missile_battery_hull,data/bsgo_missile_arsenal.txt:2282,data/bsgo_missile_arsenal.txt:2282
+Cylon Heavy Missile Battery (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:2209,data/bsgo_missile_arsenal.txt:2209
+Cylon Heavy Missile Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_heavy_missile_battery,data/bsgo_missile_arsenal.txt:2228,data/bsgo_missile_arsenal.txt:2228
+Cylon Heavy Missile Battery (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:2208,data/bsgo_missile_arsenal.txt:2208
+Cylon Heavy Missile Battery (Shield),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_shield,data/bsgo_missile_arsenal.txt:2207,data/bsgo_missile_arsenal.txt:2207
+Cylon Heavy Missile Battery (Shield),sprite,projectile/bsg_cyl_hvy_shd,projectile/cyrannus/cylon_bsg_cyl_hvy_shd_shield_missile,data/bsgo_missile_arsenal.txt:2203,data/bsgo_missile_arsenal.txt:2203
+Cylon Heavy Missile Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_heavy_missile_battery_shield,data/bsgo_missile_arsenal.txt:2193,data/bsgo_missile_arsenal.txt:2193
+Cylon Heavy Missile Tube (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:2345,data/bsgo_missile_arsenal.txt:2345
+Cylon Heavy Missile Tube (Hull),hit effect,torpedo hit,Cyrannus arsenal Cylon torpedo hit,data/bsgo_missile_arsenal.txt:2344,data/bsgo_missile_arsenal.txt:2344
+Cylon Heavy Missile Tube (Hull),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_hull,data/bsgo_missile_arsenal.txt:2343,data/bsgo_missile_arsenal.txt:2343
+Cylon Heavy Missile Tube (Hull),sprite,projectile/bsg_cyl_hvy_hul,projectile/cyrannus/cylon_bsg_cyl_hvy_hul_hull_missile,data/bsgo_missile_arsenal.txt:2339,data/bsgo_missile_arsenal.txt:2339
+Cylon Heavy Missile Tube (Hull),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/cylon_heavy_missile_tube_hull,data/bsgo_missile_arsenal.txt:2329,data/bsgo_missile_arsenal.txt:2329
+Cylon Heavy Missile Tube (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:2255,data/bsgo_missile_arsenal.txt:2255
+Cylon Heavy Missile Tube (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:2254,data/bsgo_missile_arsenal.txt:2254
+Cylon Heavy Missile Tube (Shield),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_shield,data/bsgo_missile_arsenal.txt:2253,data/bsgo_missile_arsenal.txt:2253
+Cylon Heavy Missile Tube (Shield),sprite,projectile/bsg_cyl_hvy_shd,projectile/cyrannus/cylon_bsg_cyl_hvy_shd_shield_missile,data/bsgo_missile_arsenal.txt:2249,data/bsgo_missile_arsenal.txt:2249
+Cylon Heavy Missile Tube (Shield),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/cylon_heavy_missile_tube_shield,data/bsgo_missile_arsenal.txt:2239,data/bsgo_missile_arsenal.txt:2239
+Cylon Long-Range Light Launcher (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:485,data/bsgo_missile_arsenal.txt:485
+Cylon Long-Range Light Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Cylon missile hit,data/bsgo_missile_arsenal.txt:484,data/bsgo_missile_arsenal.txt:484
+Cylon Long-Range Light Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_hull,data/bsgo_missile_arsenal.txt:483,data/bsgo_missile_arsenal.txt:483
+Cylon Long-Range Light Launcher (Hull),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_hull_missile,data/bsgo_missile_arsenal.txt:479,data/bsgo_missile_arsenal.txt:479
+Cylon Long-Range Light Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_long_range_light_launcher_hull,data/bsgo_missile_arsenal.txt:471,data/bsgo_missile_arsenal.txt:471
+Cylon Long-Range Light Launcher (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:446,data/bsgo_missile_arsenal.txt:446
+Cylon Long-Range Light Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:445,data/bsgo_missile_arsenal.txt:445
+Cylon Long-Range Light Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_shield,data/bsgo_missile_arsenal.txt:444,data/bsgo_missile_arsenal.txt:444
+Cylon Long-Range Light Launcher (Shield),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_shield_missile,data/bsgo_missile_arsenal.txt:440,data/bsgo_missile_arsenal.txt:440
+Cylon Long-Range Light Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_long_range_light_launcher_shield,data/bsgo_missile_arsenal.txt:432,data/bsgo_missile_arsenal.txt:432
+Cylon Masher Launcher (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:809,data/bsgo_missile_arsenal.txt:809
+Cylon Masher Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Cylon missile hit,data/bsgo_missile_arsenal.txt:808,data/bsgo_missile_arsenal.txt:808
+Cylon Masher Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_hull,data/bsgo_missile_arsenal.txt:807,data/bsgo_missile_arsenal.txt:807
+Cylon Masher Launcher (Hull),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_hull_missile,data/bsgo_missile_arsenal.txt:803,data/bsgo_missile_arsenal.txt:803
+Cylon Masher Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_masher_launcher_hull,data/bsgo_missile_arsenal.txt:793,data/bsgo_missile_arsenal.txt:793
+Cylon Masher Launcher (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:768,data/bsgo_missile_arsenal.txt:768
+Cylon Masher Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:767,data/bsgo_missile_arsenal.txt:767
+Cylon Masher Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_shield,data/bsgo_missile_arsenal.txt:766,data/bsgo_missile_arsenal.txt:766
+Cylon Masher Launcher (Shield),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_shield_missile,data/bsgo_missile_arsenal.txt:762,data/bsgo_missile_arsenal.txt:762
+Cylon Masher Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_masher_launcher_shield,data/bsgo_missile_arsenal.txt:752,data/bsgo_missile_arsenal.txt:752
+Cylon Medium Support Battery (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1578,data/bsgo_missile_arsenal.txt:1578
+Cylon Medium Support Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_medium_support_battery,data/bsgo_missile_arsenal.txt:1597,data/bsgo_missile_arsenal.txt:1597
+Cylon Medium Support Battery (Hull),hit effect,missile hit,Cyrannus arsenal Cylon missile hit,data/bsgo_missile_arsenal.txt:1577,data/bsgo_missile_arsenal.txt:1577
+Cylon Medium Support Battery (Hull),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_hull,data/bsgo_missile_arsenal.txt:1576,data/bsgo_missile_arsenal.txt:1576
+Cylon Medium Support Battery (Hull),sprite,projectile/bsg_cyl_med_hul,projectile/cyrannus/cylon_bsg_cyl_med_hul_hull_missile,data/bsgo_missile_arsenal.txt:1572,data/bsgo_missile_arsenal.txt:1572
+Cylon Medium Support Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_medium_support_battery_hull,data/bsgo_missile_arsenal.txt:1562,data/bsgo_missile_arsenal.txt:1562
+Cylon Medium Support Battery (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1489,data/bsgo_missile_arsenal.txt:1489
+Cylon Medium Support Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_medium_support_battery,data/bsgo_missile_arsenal.txt:1508,data/bsgo_missile_arsenal.txt:1508
+Cylon Medium Support Battery (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:1488,data/bsgo_missile_arsenal.txt:1488
+Cylon Medium Support Battery (Shield),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_shield,data/bsgo_missile_arsenal.txt:1487,data/bsgo_missile_arsenal.txt:1487
+Cylon Medium Support Battery (Shield),sprite,projectile/bsg_cyl_med_shd,projectile/cyrannus/cylon_bsg_cyl_med_shd_shield_missile,data/bsgo_missile_arsenal.txt:1483,data/bsgo_missile_arsenal.txt:1483
+Cylon Medium Support Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_medium_support_battery_shield,data/bsgo_missile_arsenal.txt:1473,data/bsgo_missile_arsenal.txt:1473
+Cylon Medium Support Tube (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1625,data/bsgo_missile_arsenal.txt:1625
+Cylon Medium Support Tube (Hull),hit effect,missile hit,Cyrannus arsenal Cylon missile hit,data/bsgo_missile_arsenal.txt:1624,data/bsgo_missile_arsenal.txt:1624
+Cylon Medium Support Tube (Hull),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_hull,data/bsgo_missile_arsenal.txt:1623,data/bsgo_missile_arsenal.txt:1623
+Cylon Medium Support Tube (Hull),sprite,projectile/bsg_cyl_med_hul,projectile/cyrannus/cylon_bsg_cyl_med_hul_hull_missile,data/bsgo_missile_arsenal.txt:1619,data/bsgo_missile_arsenal.txt:1619
+Cylon Medium Support Tube (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_medium_support_tube_hull,data/bsgo_missile_arsenal.txt:1609,data/bsgo_missile_arsenal.txt:1609
+Cylon Medium Support Tube (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1535,data/bsgo_missile_arsenal.txt:1535
+Cylon Medium Support Tube (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:1534,data/bsgo_missile_arsenal.txt:1534
+Cylon Medium Support Tube (Shield),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_shield,data/bsgo_missile_arsenal.txt:1533,data/bsgo_missile_arsenal.txt:1533
+Cylon Medium Support Tube (Shield),sprite,projectile/bsg_cyl_med_shd,projectile/cyrannus/cylon_bsg_cyl_med_shd_shield_missile,data/bsgo_missile_arsenal.txt:1529,data/bsgo_missile_arsenal.txt:1529
+Cylon Medium Support Tube (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_medium_support_tube_shield,data/bsgo_missile_arsenal.txt:1519,data/bsgo_missile_arsenal.txt:1519
+Cylon Nuclear Torpedo Launcher (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:3631,data/bsgo_missile_arsenal.txt:3631
+Cylon Nuclear Torpedo Launcher (Hull),hit effect,nuke explosion,Cyrannus arsenal Cylon nuke explosion,data/bsgo_missile_arsenal.txt:3630,data/bsgo_missile_arsenal.txt:3630
+Cylon Nuclear Torpedo Launcher (Hull),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_hull,data/bsgo_missile_arsenal.txt:3629,data/bsgo_missile_arsenal.txt:3629
+Cylon Nuclear Torpedo Launcher (Hull),sprite,projectile/bsg_cyl_nuc_hul,projectile/cyrannus/cylon_bsg_cyl_nuc_hul_hull_missile,data/bsgo_missile_arsenal.txt:3625,data/bsgo_missile_arsenal.txt:3625
+Cylon Nuclear Torpedo Launcher (Hull),thumbnail,outfit/nuke,outfit/cyrannus_arsenal/cylon_nuclear_torpedo_launcher_hull,data/bsgo_missile_arsenal.txt:3615,data/bsgo_missile_arsenal.txt:3615
+Cylon Nuclear Torpedo Launcher (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:3588,data/bsgo_missile_arsenal.txt:3588
+Cylon Nuclear Torpedo Launcher (Shield),hit effect,nuke explosion,Cyrannus arsenal Cylon nuke explosion,data/bsgo_missile_arsenal.txt:3587,data/bsgo_missile_arsenal.txt:3587
+Cylon Nuclear Torpedo Launcher (Shield),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_shield,data/bsgo_missile_arsenal.txt:3586,data/bsgo_missile_arsenal.txt:3586
+Cylon Nuclear Torpedo Launcher (Shield),sprite,projectile/bsg_cyl_nuc_shd,projectile/cyrannus/cylon_bsg_cyl_nuc_shd_shield_missile,data/bsgo_missile_arsenal.txt:3582,data/bsgo_missile_arsenal.txt:3582
+Cylon Nuclear Torpedo Launcher (Shield),thumbnail,outfit/nuke,outfit/cyrannus_arsenal/cylon_nuclear_torpedo_launcher_shield,data/bsgo_missile_arsenal.txt:3572,data/bsgo_missile_arsenal.txt:3572
+Cylon Punisher Battery (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1938,data/bsgo_missile_arsenal.txt:1938
+Cylon Punisher Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_punisher_battery,data/bsgo_missile_arsenal.txt:1957,data/bsgo_missile_arsenal.txt:1957
+Cylon Punisher Battery (Hull),hit effect,missile hit,Cyrannus arsenal Cylon missile hit,data/bsgo_missile_arsenal.txt:1937,data/bsgo_missile_arsenal.txt:1937
+Cylon Punisher Battery (Hull),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_hull,data/bsgo_missile_arsenal.txt:1936,data/bsgo_missile_arsenal.txt:1936
+Cylon Punisher Battery (Hull),sprite,projectile/bsg_cyl_med_hul,projectile/cyrannus/cylon_bsg_cyl_med_hul_hull_missile,data/bsgo_missile_arsenal.txt:1932,data/bsgo_missile_arsenal.txt:1932
+Cylon Punisher Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_punisher_battery_hull,data/bsgo_missile_arsenal.txt:1922,data/bsgo_missile_arsenal.txt:1922
+Cylon Punisher Battery (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1849,data/bsgo_missile_arsenal.txt:1849
+Cylon Punisher Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_punisher_battery,data/bsgo_missile_arsenal.txt:1868,data/bsgo_missile_arsenal.txt:1868
+Cylon Punisher Battery (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:1848,data/bsgo_missile_arsenal.txt:1848
+Cylon Punisher Battery (Shield),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_shield,data/bsgo_missile_arsenal.txt:1847,data/bsgo_missile_arsenal.txt:1847
+Cylon Punisher Battery (Shield),sprite,projectile/bsg_cyl_med_shd,projectile/cyrannus/cylon_bsg_cyl_med_shd_shield_missile,data/bsgo_missile_arsenal.txt:1843,data/bsgo_missile_arsenal.txt:1843
+Cylon Punisher Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_punisher_battery_shield,data/bsgo_missile_arsenal.txt:1833,data/bsgo_missile_arsenal.txt:1833
+Cylon Punisher Tube (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1985,data/bsgo_missile_arsenal.txt:1985
+Cylon Punisher Tube (Hull),hit effect,missile hit,Cyrannus arsenal Cylon missile hit,data/bsgo_missile_arsenal.txt:1984,data/bsgo_missile_arsenal.txt:1984
+Cylon Punisher Tube (Hull),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_hull,data/bsgo_missile_arsenal.txt:1983,data/bsgo_missile_arsenal.txt:1983
+Cylon Punisher Tube (Hull),sprite,projectile/bsg_cyl_med_hul,projectile/cyrannus/cylon_bsg_cyl_med_hul_hull_missile,data/bsgo_missile_arsenal.txt:1979,data/bsgo_missile_arsenal.txt:1979
+Cylon Punisher Tube (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_punisher_tube_hull,data/bsgo_missile_arsenal.txt:1969,data/bsgo_missile_arsenal.txt:1969
+Cylon Punisher Tube (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1895,data/bsgo_missile_arsenal.txt:1895
+Cylon Punisher Tube (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:1894,data/bsgo_missile_arsenal.txt:1894
+Cylon Punisher Tube (Shield),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_shield,data/bsgo_missile_arsenal.txt:1893,data/bsgo_missile_arsenal.txt:1893
+Cylon Punisher Tube (Shield),sprite,projectile/bsg_cyl_med_shd,projectile/cyrannus/cylon_bsg_cyl_med_shd_shield_missile,data/bsgo_missile_arsenal.txt:1889,data/bsgo_missile_arsenal.txt:1889
+Cylon Punisher Tube (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_punisher_tube_shield,data/bsgo_missile_arsenal.txt:1879,data/bsgo_missile_arsenal.txt:1879
+Cylon Saturation XL Battery (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:3030,data/bsgo_missile_arsenal.txt:3030
+Cylon Saturation XL Battery (Hull),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_saturation_xl_battery,data/bsgo_missile_arsenal.txt:3051,data/bsgo_missile_arsenal.txt:3051
+Cylon Saturation XL Battery (Hull),hit effect,torpedo hit,Cyrannus arsenal Cylon torpedo hit,data/bsgo_missile_arsenal.txt:3029,data/bsgo_missile_arsenal.txt:3029
+Cylon Saturation XL Battery (Hull),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_hull,data/bsgo_missile_arsenal.txt:3028,data/bsgo_missile_arsenal.txt:3028
+Cylon Saturation XL Battery (Hull),sprite,projectile/bsg_cyl_xl_hul,projectile/cyrannus/cylon_bsg_cyl_xl_hul_hull_missile,data/bsgo_missile_arsenal.txt:3024,data/bsgo_missile_arsenal.txt:3024
+Cylon Saturation XL Battery (Hull),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_saturation_xl_battery_hull,data/bsgo_missile_arsenal.txt:3014,data/bsgo_missile_arsenal.txt:3014
+Cylon Saturation XL Battery (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:2937,data/bsgo_missile_arsenal.txt:2937
+Cylon Saturation XL Battery (Shield),hardpoint sprite,hardpoint/javelin turret,hardpoint/cyrannus/cylon_saturation_xl_battery,data/bsgo_missile_arsenal.txt:2958,data/bsgo_missile_arsenal.txt:2958
+Cylon Saturation XL Battery (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:2936,data/bsgo_missile_arsenal.txt:2936
+Cylon Saturation XL Battery (Shield),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_shield,data/bsgo_missile_arsenal.txt:2935,data/bsgo_missile_arsenal.txt:2935
+Cylon Saturation XL Battery (Shield),sprite,projectile/bsg_cyl_xl_shd,projectile/cyrannus/cylon_bsg_cyl_xl_shd_shield_missile,data/bsgo_missile_arsenal.txt:2931,data/bsgo_missile_arsenal.txt:2931
+Cylon Saturation XL Battery (Shield),thumbnail,outfit/javelin turret,outfit/cyrannus_arsenal/cylon_saturation_xl_battery_shield,data/bsgo_missile_arsenal.txt:2921,data/bsgo_missile_arsenal.txt:2921
+Cylon Saturation XL Tube (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:3079,data/bsgo_missile_arsenal.txt:3079
+Cylon Saturation XL Tube (Hull),hit effect,torpedo hit,Cyrannus arsenal Cylon torpedo hit,data/bsgo_missile_arsenal.txt:3078,data/bsgo_missile_arsenal.txt:3078
+Cylon Saturation XL Tube (Hull),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_hull,data/bsgo_missile_arsenal.txt:3077,data/bsgo_missile_arsenal.txt:3077
+Cylon Saturation XL Tube (Hull),sprite,projectile/bsg_cyl_xl_hul,projectile/cyrannus/cylon_bsg_cyl_xl_hul_hull_missile,data/bsgo_missile_arsenal.txt:3073,data/bsgo_missile_arsenal.txt:3073
+Cylon Saturation XL Tube (Hull),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/cylon_saturation_xl_tube_hull,data/bsgo_missile_arsenal.txt:3063,data/bsgo_missile_arsenal.txt:3063
+Cylon Saturation XL Tube (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:2985,data/bsgo_missile_arsenal.txt:2985
+Cylon Saturation XL Tube (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:2984,data/bsgo_missile_arsenal.txt:2984
+Cylon Saturation XL Tube (Shield),icon,icon/torpedo,icon/cyrannus/cylon_torpedo_shield,data/bsgo_missile_arsenal.txt:2983,data/bsgo_missile_arsenal.txt:2983
+Cylon Saturation XL Tube (Shield),sprite,projectile/bsg_cyl_xl_shd,projectile/cyrannus/cylon_bsg_cyl_xl_shd_shield_missile,data/bsgo_missile_arsenal.txt:2979,data/bsgo_missile_arsenal.txt:2979
+Cylon Saturation XL Tube (Shield),thumbnail,outfit/torpedo launcher,outfit/cyrannus_arsenal/cylon_saturation_xl_tube_shield,data/bsgo_missile_arsenal.txt:2969,data/bsgo_missile_arsenal.txt:2969
+Cylon Type 9RP-C Hydra Launcher (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1271,data/bsgo_missile_arsenal.txt:1271
+Cylon Type 9RP-C Hydra Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Cylon missile hit,data/bsgo_missile_arsenal.txt:1270,data/bsgo_missile_arsenal.txt:1270
+Cylon Type 9RP-C Hydra Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_hull,data/bsgo_missile_arsenal.txt:1269,data/bsgo_missile_arsenal.txt:1269
+Cylon Type 9RP-C Hydra Launcher (Hull),sprite,projectile/bc_cyl_rocket,projectile/cyrannus/cylon_bc_cyl_rocket_hull_missile,data/bsgo_missile_arsenal.txt:1265,data/bsgo_missile_arsenal.txt:1265
+Cylon Type 9RP-C Hydra Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_type_9rp_c_hydra_launcher_hull,data/bsgo_missile_arsenal.txt:1257,data/bsgo_missile_arsenal.txt:1257
+Cylon Type 9RP-C Hydra Launcher (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1236,data/bsgo_missile_arsenal.txt:1236
+Cylon Type 9RP-C Hydra Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:1235,data/bsgo_missile_arsenal.txt:1235
+Cylon Type 9RP-C Hydra Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_shield,data/bsgo_missile_arsenal.txt:1234,data/bsgo_missile_arsenal.txt:1234
+Cylon Type 9RP-C Hydra Launcher (Shield),sprite,projectile/bc_cyl_rocket,projectile/cyrannus/cylon_bc_cyl_rocket_shield_missile,data/bsgo_missile_arsenal.txt:1230,data/bsgo_missile_arsenal.txt:1230
+Cylon Type 9RP-C Hydra Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_type_9rp_c_hydra_launcher_shield,data/bsgo_missile_arsenal.txt:1222,data/bsgo_missile_arsenal.txt:1222
+Cylon Type B Bereaver Launcher (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:327,data/bsgo_missile_arsenal.txt:327
+Cylon Type B Bereaver Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Cylon missile hit,data/bsgo_missile_arsenal.txt:326,data/bsgo_missile_arsenal.txt:326
+Cylon Type B Bereaver Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_hull,data/bsgo_missile_arsenal.txt:325,data/bsgo_missile_arsenal.txt:325
+Cylon Type B Bereaver Launcher (Hull),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_hull_missile,data/bsgo_missile_arsenal.txt:321,data/bsgo_missile_arsenal.txt:321
+Cylon Type B Bereaver Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_type_b_bereaver_launcher_hull,data/bsgo_missile_arsenal.txt:313,data/bsgo_missile_arsenal.txt:313
+Cylon Type B Bereaver Launcher (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:288,data/bsgo_missile_arsenal.txt:288
+Cylon Type B Bereaver Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:287,data/bsgo_missile_arsenal.txt:287
+Cylon Type B Bereaver Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_shield,data/bsgo_missile_arsenal.txt:286,data/bsgo_missile_arsenal.txt:286
+Cylon Type B Bereaver Launcher (Shield),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_shield_missile,data/bsgo_missile_arsenal.txt:282,data/bsgo_missile_arsenal.txt:282
+Cylon Type B Bereaver Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_type_b_bereaver_launcher_shield,data/bsgo_missile_arsenal.txt:274,data/bsgo_missile_arsenal.txt:274
+Cylon Type-12B Wyvern Launcher (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:967,data/bsgo_missile_arsenal.txt:967
+Cylon Type-12B Wyvern Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Cylon missile hit,data/bsgo_missile_arsenal.txt:966,data/bsgo_missile_arsenal.txt:966
+Cylon Type-12B Wyvern Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_hull,data/bsgo_missile_arsenal.txt:965,data/bsgo_missile_arsenal.txt:965
+Cylon Type-12B Wyvern Launcher (Hull),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_hull_missile,data/bsgo_missile_arsenal.txt:961,data/bsgo_missile_arsenal.txt:961
+Cylon Type-12B Wyvern Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_type_12b_wyvern_launcher_hull,data/bsgo_missile_arsenal.txt:953,data/bsgo_missile_arsenal.txt:953
+Cylon Type-12B Wyvern Launcher (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:928,data/bsgo_missile_arsenal.txt:928
+Cylon Type-12B Wyvern Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:927,data/bsgo_missile_arsenal.txt:927
+Cylon Type-12B Wyvern Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_shield,data/bsgo_missile_arsenal.txt:926,data/bsgo_missile_arsenal.txt:926
+Cylon Type-12B Wyvern Launcher (Shield),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_shield_missile,data/bsgo_missile_arsenal.txt:922,data/bsgo_missile_arsenal.txt:922
+Cylon Type-12B Wyvern Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_type_12b_wyvern_launcher_shield,data/bsgo_missile_arsenal.txt:914,data/bsgo_missile_arsenal.txt:914
+Cylon Type-2B Azazel Launcher (Hull),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1125,data/bsgo_missile_arsenal.txt:1125
+Cylon Type-2B Azazel Launcher (Hull),hit effect,missile hit,Cyrannus arsenal Cylon missile hit,data/bsgo_missile_arsenal.txt:1124,data/bsgo_missile_arsenal.txt:1124
+Cylon Type-2B Azazel Launcher (Hull),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_hull,data/bsgo_missile_arsenal.txt:1123,data/bsgo_missile_arsenal.txt:1123
+Cylon Type-2B Azazel Launcher (Hull),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_hull_missile,data/bsgo_missile_arsenal.txt:1119,data/bsgo_missile_arsenal.txt:1119
+Cylon Type-2B Azazel Launcher (Hull),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_type_2b_azazel_launcher_hull,data/bsgo_missile_arsenal.txt:1111,data/bsgo_missile_arsenal.txt:1111
+Cylon Type-2B Azazel Launcher (Shield),die effect,missile death,Cyrannus arsenal Cylon missile death,data/bsgo_missile_arsenal.txt:1086,data/bsgo_missile_arsenal.txt:1086
+Cylon Type-2B Azazel Launcher (Shield),hit effect,ion spark,Cyrannus arsenal Cylon ion spark,data/bsgo_missile_arsenal.txt:1085,data/bsgo_missile_arsenal.txt:1085
+Cylon Type-2B Azazel Launcher (Shield),icon,icon/sidewinder,icon/cyrannus/cylon_sidewinder_shield,data/bsgo_missile_arsenal.txt:1084,data/bsgo_missile_arsenal.txt:1084
+Cylon Type-2B Azazel Launcher (Shield),sprite,projectile/bc_cyl_missile,projectile/cyrannus/cylon_bc_cyl_missile_shield_missile,data/bsgo_missile_arsenal.txt:1080,data/bsgo_missile_arsenal.txt:1080
+Cylon Type-2B Azazel Launcher (Shield),thumbnail,outfit/sidewinder launcher,outfit/cyrannus_arsenal/cylon_type_2b_azazel_launcher_shield,data/bsgo_missile_arsenal.txt:1072,data/bsgo_missile_arsenal.txt:1072
+Cyrannus arsenal Colonial beam laser impact,sprite,effect/laser impact,effect/cyrannus/colonial_beam_laser_impact,data/human/weapons.txt:309,data/arsenal_propio_efectos.txt:5
+Cyrannus arsenal Colonial blaster impact,sprite,effect/blaster impact,effect/cyrannus/colonial_blaster_impact,data/human/weapons.txt:132,data/arsenal_propio_efectos.txt:15
+Cyrannus arsenal Colonial heavy rocket hit,sprite,effect/explosion/huge,effect/cyrannus/colonial_heavy_rocket_hit,data/human/weapons.txt:1647,data/arsenal_propio_efectos.txt:24
+Cyrannus arsenal Colonial ion impact,sprite,effect/ion impact,effect/cyrannus/colonial_ion_impact,data/hai/hai outfits.txt:167,data/arsenal_propio_efectos.txt:37
+Cyrannus arsenal Colonial ion spark,sprite,effect/spark,effect/cyrannus/colonial_ion_spark,data/effects.txt:31,data/arsenal_propio_efectos.txt:49
+Cyrannus arsenal Colonial missile death,sprite,effect/missile death,effect/cyrannus/colonial_missile_death,data/effects.txt:273,data/arsenal_propio_efectos.txt:59
+Cyrannus arsenal Colonial missile hit,sprite,effect/explosion/medium,effect/cyrannus/colonial_missile_hit,data/effects.txt:247,data/arsenal_propio_efectos.txt:67
+Cyrannus arsenal Colonial nuke explosion,sprite,effect/explosion/nuke,effect/cyrannus/colonial_nuke_explosion,data/human/weapons.txt:1719,data/arsenal_propio_efectos.txt:80
+Cyrannus arsenal Colonial small explosion,sprite,effect/explosion/small,effect/cyrannus/colonial_small_explosion,data/effects.txt:168,data/arsenal_propio_efectos.txt:92
+Cyrannus arsenal Colonial torpedo hit,sprite,effect/explosion/large,effect/cyrannus/colonial_torpedo_hit,data/effects.txt:260,data/arsenal_propio_efectos.txt:105
+Cyrannus arsenal Cylon beam laser impact,sprite,effect/laser impact,effect/cyrannus/cylon_beam_laser_impact,data/human/weapons.txt:309,data/arsenal_propio_efectos.txt:118
+Cyrannus arsenal Cylon blaster impact,sprite,effect/blaster impact,effect/cyrannus/cylon_blaster_impact,data/human/weapons.txt:132,data/arsenal_propio_efectos.txt:128
+Cyrannus arsenal Cylon heavy rocket hit,sprite,effect/explosion/huge,effect/cyrannus/cylon_heavy_rocket_hit,data/human/weapons.txt:1647,data/arsenal_propio_efectos.txt:137
+Cyrannus arsenal Cylon ion impact,sprite,effect/ion impact,effect/cyrannus/cylon_ion_impact,data/hai/hai outfits.txt:167,data/arsenal_propio_efectos.txt:150
+Cyrannus arsenal Cylon ion spark,sprite,effect/spark,effect/cyrannus/cylon_ion_spark,data/effects.txt:31,data/arsenal_propio_efectos.txt:162
+Cyrannus arsenal Cylon missile death,sprite,effect/missile death,effect/cyrannus/cylon_missile_death,data/effects.txt:273,data/arsenal_propio_efectos.txt:172
+Cyrannus arsenal Cylon missile hit,sprite,effect/explosion/medium,effect/cyrannus/cylon_missile_hit,data/effects.txt:247,data/arsenal_propio_efectos.txt:180
+Cyrannus arsenal Cylon nuke explosion,sprite,effect/explosion/nuke,effect/cyrannus/cylon_nuke_explosion,data/human/weapons.txt:1719,data/arsenal_propio_efectos.txt:193
+Cyrannus arsenal Cylon small explosion,sprite,effect/explosion/small,effect/cyrannus/cylon_small_explosion,data/effects.txt:168,data/arsenal_propio_efectos.txt:205
+Cyrannus arsenal Cylon torpedo hit,sprite,effect/explosion/large,effect/cyrannus/cylon_torpedo_hit,data/effects.txt:260,data/arsenal_propio_efectos.txt:218
+Cyrannus arsenal Independiente blaster impact,sprite,effect/blaster impact,effect/cyrannus/independiente_blaster_impact,data/human/weapons.txt:132,data/arsenal_propio_efectos.txt:231
+Cyrannus arsenal Industrial blaster impact,sprite,effect/blaster impact,effect/cyrannus/industrial_blaster_impact,data/human/weapons.txt:132,data/arsenal_propio_efectos.txt:240
+Cyrannus arsenal Industrial tractor beam,sprite,effect/tractor beam,effect/cyrannus/industrial_tractor_beam,data/human/weapons.txt:468,data/arsenal_propio_efectos.txt:249
+Disabler Light Autocannon,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:425,data/bsgo_ballistic_arsenal.txt:425
+Disabler Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/disabler_light_autocannon,data/bsgo_ballistic_arsenal.txt:419,data/bsgo_ballistic_arsenal.txt:419
+Disabler-P Light Autocannon,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:452,data/bsgo_ballistic_arsenal.txt:452
+Disabler-P Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/disabler_p_light_autocannon,data/bsgo_ballistic_arsenal.txt:446,data/bsgo_ballistic_arsenal.txt:446
+Eagle Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/eagle_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1284,data/bsgo_ballistic_arsenal.txt:1284
+Eagle Heavy Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:1269,data/bsgo_ballistic_arsenal.txt:1269
+Eagle Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/eagle_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1262,data/bsgo_ballistic_arsenal.txt:1262
+Eagle-P Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/eagle_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1315,data/bsgo_ballistic_arsenal.txt:1315
+Eagle-P Heavy Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:1300,data/bsgo_ballistic_arsenal.txt:1300
+Eagle-P Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/eagle_p_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1293,data/bsgo_ballistic_arsenal.txt:1293
+Eradicator Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/eradicator_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1380,data/bsgo_ballistic_arsenal.txt:1380
+Eradicator Heavy Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:1365,data/bsgo_ballistic_arsenal.txt:1365
+Eradicator Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/eradicator_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1358,data/bsgo_ballistic_arsenal.txt:1358
+Eradicator-P Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/eradicator_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1411,data/bsgo_ballistic_arsenal.txt:1411
+Eradicator-P Heavy Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:1396,data/bsgo_ballistic_arsenal.txt:1396
+Eradicator-P Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/eradicator_p_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1389,data/bsgo_ballistic_arsenal.txt:1389
+Falcon Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/falcon_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:714,data/bsgo_ballistic_arsenal.txt:714
+Falcon Medium Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:699,data/bsgo_ballistic_arsenal.txt:699
+Falcon Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/falcon_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:692,data/bsgo_ballistic_arsenal.txt:692
+Falcon-P Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/falcon_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:745,data/bsgo_ballistic_arsenal.txt:745
+Falcon-P Medium Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:730,data/bsgo_ballistic_arsenal.txt:730
+Falcon-P Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/falcon_p_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:723,data/bsgo_ballistic_arsenal.txt:723
+Fang Light Autocannon,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:11,data/bsgo_ballistic_arsenal.txt:11
+Fang Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/fang_light_autocannon,data/bsgo_ballistic_arsenal.txt:5,data/bsgo_ballistic_arsenal.txt:5
+Fang-P Light Autocannon,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:38,data/bsgo_ballistic_arsenal.txt:38
+Fang-P Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/fang_p_light_autocannon,data/bsgo_ballistic_arsenal.txt:32,data/bsgo_ballistic_arsenal.txt:32
+G2 Laser Cannon,hit effect,blaster impact,Cyrannus arsenal Colonial blaster impact,data/agffa_recursos.txt:200,data/agffa_recursos.txt:200
+G2 Laser Cannon,sprite,projectile/bc_col_greenlaser2,projectile/cyrannus/colonial_bc_col_greenlaser2_beam,data/agffa_recursos.txt:198,data/agffa_recursos.txt:198
+G2 Laser Cannon,thumbnail,outfit/t2 weaponry/g2 lasercannon,outfit/cyrannus_arsenal/g2_laser_cannon,data/agffa_recursos.txt:192,data/agffa_recursos.txt:192
+G2Dual Laser Turret,hardpoint sprite,hardpoint/r2 laser turret,hardpoint/cyrannus/g2dual_laser_turret,data/agffa_recursos.txt:226,data/agffa_recursos.txt:226
+G2Dual Laser Turret,hit effect,blaster impact,Cyrannus arsenal Colonial blaster impact,data/agffa_recursos.txt:229,data/agffa_recursos.txt:229
+G2Dual Laser Turret,sprite,projectile/bc_col_greenlaser2dual,projectile/cyrannus/colonial_bc_col_greenlaser2dual_beam,data/agffa_recursos.txt:225,data/agffa_recursos.txt:225
+G2Dual Laser Turret,thumbnail,outfit/t2 weaponry/g2dual laserturret,outfit/cyrannus_arsenal/g2dual_laser_turret,data/agffa_recursos.txt:218,data/agffa_recursos.txt:218
+GI1 Laser Cannon,hit effect,blaster impact,Cyrannus arsenal Cylon blaster impact,data/agffa_recursos.txt:253,data/agffa_recursos.txt:253
+GI1 Laser Cannon,sprite,projectile/bc_cyl_greenlaser,projectile/cyrannus/cylon_bc_cyl_greenlaser_beam,data/agffa_recursos.txt:251,data/agffa_recursos.txt:251
+GI1 Laser Cannon,thumbnail,outfit/t1 weaponry/g1 lasercannon,outfit/cyrannus_arsenal/gi1_laser_cannon,data/agffa_recursos.txt:245,data/agffa_recursos.txt:245
+Gopher Industrial Light Autocannon,sprite,projectile/bsg_colonial_round,projectile/cyrannus/industrial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:231,data/bsgo_ballistic_arsenal.txt:231
+Gopher Industrial Light Autocannon,thumbnail,outfit/mining laser,outfit/cyrannus_arsenal/gopher_industrial_light_autocannon,data/bsgo_ballistic_arsenal.txt:225,data/bsgo_ballistic_arsenal.txt:225
+Gouger Industrial Light Autocannon,sprite,projectile/bsg_cylon_round,projectile/cyrannus/industrial_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:480,data/bsgo_ballistic_arsenal.txt:480
+Gouger Industrial Light Autocannon,thumbnail,outfit/mining laser,outfit/cyrannus_arsenal/gouger_industrial_light_autocannon,data/bsgo_ballistic_arsenal.txt:474,data/bsgo_ballistic_arsenal.txt:474
+Gutter Industrial Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/gutter_industrial_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:1062,data/bsgo_ballistic_arsenal.txt:1062
+Gutter Industrial Medium Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/industrial_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:1047,data/bsgo_ballistic_arsenal.txt:1047
+Gutter Industrial Medium Cannon Battery,thumbnail,outfit/mining laser turret,outfit/cyrannus_arsenal/gutter_industrial_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:1040,data/bsgo_ballistic_arsenal.txt:1040
+Hawk Light Autocannon,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:176,data/bsgo_ballistic_arsenal.txt:176
+Hawk Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/hawk_light_autocannon,data/bsgo_ballistic_arsenal.txt:170,data/bsgo_ballistic_arsenal.txt:170
+Hawk-P Light Autocannon,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:203,data/bsgo_ballistic_arsenal.txt:203
+Hawk-P Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/hawk_p_light_autocannon,data/bsgo_ballistic_arsenal.txt:197,data/bsgo_ballistic_arsenal.txt:197
+Honey Badger Industrial Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/honey_badger_industrial_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1347,data/bsgo_ballistic_arsenal.txt:1347
+Honey Badger Industrial Heavy Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/industrial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:1332,data/bsgo_ballistic_arsenal.txt:1332
+Honey Badger Industrial Heavy Cannon Battery,thumbnail,outfit/mining laser turret,outfit/cyrannus_arsenal/honey_badger_industrial_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1325,data/bsgo_ballistic_arsenal.txt:1325
+Hurricane Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/hurricane_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:651,data/bsgo_ballistic_arsenal.txt:651
+Hurricane Medium Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:636,data/bsgo_ballistic_arsenal.txt:636
+Hurricane Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/hurricane_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:629,data/bsgo_ballistic_arsenal.txt:629
+Hurricane-P Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/hurricane_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:682,data/bsgo_ballistic_arsenal.txt:682
+Hurricane-P Medium Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:667,data/bsgo_ballistic_arsenal.txt:667
+Hurricane-P Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/hurricane_p_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:660,data/bsgo_ballistic_arsenal.txt:660
+Jugulator Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/jugulator_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1443,data/bsgo_ballistic_arsenal.txt:1443
+Jugulator Heavy Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:1428,data/bsgo_ballistic_arsenal.txt:1428
+Jugulator Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/jugulator_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1421,data/bsgo_ballistic_arsenal.txt:1421
+Jugulator-P Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/jugulator_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1474,data/bsgo_ballistic_arsenal.txt:1474
+Jugulator-P Heavy Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:1459,data/bsgo_ballistic_arsenal.txt:1459
+Jugulator-P Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/jugulator_p_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1452,data/bsgo_ballistic_arsenal.txt:1452
+Lasher Light Autocannon,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:315,data/bsgo_ballistic_arsenal.txt:315
+Lasher Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/lasher_light_autocannon,data/bsgo_ballistic_arsenal.txt:309,data/bsgo_ballistic_arsenal.txt:309
+Lasher-P Light Autocannon,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:342,data/bsgo_ballistic_arsenal.txt:342
+Lasher-P Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/lasher_p_light_autocannon,data/bsgo_ballistic_arsenal.txt:336,data/bsgo_ballistic_arsenal.txt:336
+Mauler Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/mauler_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:810,data/bsgo_ballistic_arsenal.txt:810
+Mauler Medium Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:795,data/bsgo_ballistic_arsenal.txt:795
+Mauler Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/mauler_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:788,data/bsgo_ballistic_arsenal.txt:788
+Mauler-P Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/mauler_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:841,data/bsgo_ballistic_arsenal.txt:841
+Mauler-P Medium Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:826,data/bsgo_ballistic_arsenal.txt:826
+Mauler-P Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/mauler_p_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:819,data/bsgo_ballistic_arsenal.txt:819
+Mole Industrial Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/mole_industrial_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:777,data/bsgo_ballistic_arsenal.txt:777
+Mole Industrial Medium Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/industrial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:762,data/bsgo_ballistic_arsenal.txt:762
+Mole Industrial Medium Cannon Battery,thumbnail,outfit/mining laser turret,outfit/cyrannus_arsenal/mole_industrial_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:755,data/bsgo_ballistic_arsenal.txt:755
+Proton Torpedo,thumbnail,outfit/protontorpedo,outfit/cyrannus_arsenal/proton_torpedo,data/agffa_recursos.txt:416,data/agffa_recursos.txt:416
+Proton Torpedo Launcher,die effect,small explosion,Cyrannus arsenal Colonial small explosion,data/agffa_recursos.txt:437,data/agffa_recursos.txt:437
+Proton Torpedo Launcher,hit effect,heavy rocket hit,Cyrannus arsenal Colonial heavy rocket hit,data/agffa_recursos.txt:436,data/agffa_recursos.txt:436
+Proton Torpedo Launcher,icon,icon/torpedo,icon/cyrannus/colonial_torpedo,data/agffa_recursos.txt:435,data/agffa_recursos.txt:435
+Proton Torpedo Launcher,sprite,projectile/bc_col_protontorpedo,projectile/cyrannus/colonial_bc_col_protontorpedo_missile,data/agffa_recursos.txt:431,data/agffa_recursos.txt:431
+Proton Torpedo Launcher,thumbnail,outfit/protontorpedo,outfit/cyrannus_arsenal/proton_torpedo_launcher,data/agffa_recursos.txt:424,data/agffa_recursos.txt:424
+R1 Laser Cannon,hit effect,blaster impact,Cyrannus arsenal Colonial blaster impact,data/agffa_recursos.txt:464,data/agffa_recursos.txt:464
+R1 Laser Cannon,sprite,projectile/bc_col_redlaser,projectile/cyrannus/colonial_bc_col_redlaser_beam,data/agffa_recursos.txt:462,data/agffa_recursos.txt:462
+R1 Laser Cannon,thumbnail,outfit/t1 weaponry/r1 lasercannon,outfit/cyrannus_arsenal/r1_laser_cannon,data/agffa_recursos.txt:456,data/agffa_recursos.txt:456
+R2 Laser Cannon,hit effect,blaster impact,Cyrannus arsenal Colonial blaster impact,data/agffa_recursos.txt:491,data/agffa_recursos.txt:491
+R2 Laser Cannon,sprite,projectile/bc_col_redlaser2,projectile/cyrannus/colonial_bc_col_redlaser2_beam,data/agffa_recursos.txt:489,data/agffa_recursos.txt:489
+R2 Laser Cannon,thumbnail,outfit/t2 weaponry/r2 lasercannon,outfit/cyrannus_arsenal/r2_laser_cannon,data/agffa_recursos.txt:483,data/agffa_recursos.txt:483
+R2 Laser Turret,hardpoint sprite,hardpoint/r2 laser turret,hardpoint/cyrannus/r2_laser_turret,data/agffa_recursos.txt:517,data/agffa_recursos.txt:517
+R2 Laser Turret,hit effect,blaster impact,Cyrannus arsenal Colonial blaster impact,data/agffa_recursos.txt:520,data/agffa_recursos.txt:520
+R2 Laser Turret,sprite,projectile/bc_col_redlaser2,projectile/cyrannus/colonial_bc_col_redlaser2_beam,data/agffa_recursos.txt:516,data/agffa_recursos.txt:516
+R2 Laser Turret,thumbnail,outfit/t2 weaponry/r2 laserturret,outfit/cyrannus_arsenal/r2_laser_turret,data/agffa_recursos.txt:509,data/agffa_recursos.txt:509
+R2Dual Laser Turret,hardpoint sprite,hardpoint/r2 laser turret,hardpoint/cyrannus/r2dual_laser_turret,data/agffa_recursos.txt:544,data/agffa_recursos.txt:544
+R2Dual Laser Turret,hit effect,blaster impact,Cyrannus arsenal Colonial blaster impact,data/agffa_recursos.txt:547,data/agffa_recursos.txt:547
+R2Dual Laser Turret,sprite,projectile/bc_col_redlaser2dual,projectile/cyrannus/colonial_bc_col_redlaser2dual_beam,data/agffa_recursos.txt:543,data/agffa_recursos.txt:543
+R2Dual Laser Turret,thumbnail,outfit/t2 weaponry/r2dual laserturret,outfit/cyrannus_arsenal/r2dual_laser_turret,data/agffa_recursos.txt:536,data/agffa_recursos.txt:536
+R2Heavy Laser Turret,hardpoint sprite,hardpoint/r2 laser turret,hardpoint/cyrannus/r2heavy_laser_turret,data/agffa_recursos.txt:571,data/agffa_recursos.txt:571
+R2Heavy Laser Turret,hit effect,blaster impact,Cyrannus arsenal Colonial blaster impact,data/agffa_recursos.txt:574,data/agffa_recursos.txt:574
+R2Heavy Laser Turret,sprite,projectile/bc_col_redlaser2,projectile/cyrannus/colonial_bc_col_redlaser2_beam,data/agffa_recursos.txt:570,data/agffa_recursos.txt:570
+R2Heavy Laser Turret,thumbnail,outfit/t2 weaponry/r2heavy laserturret,outfit/cyrannus_arsenal/r2heavy_laser_turret,data/agffa_recursos.txt:563,data/agffa_recursos.txt:563
+R4Dual Turbolaser Turret,hardpoint sprite,hardpoint/quad blaster turret,hardpoint/cyrannus/r4dual_turbolaser_turret,data/agffa_recursos.txt:598,data/agffa_recursos.txt:598
+R4Dual Turbolaser Turret,hit effect,blaster impact,Cyrannus arsenal Colonial blaster impact,data/agffa_recursos.txt:601,data/agffa_recursos.txt:601
+R4Dual Turbolaser Turret,sprite,projectile/bc_col_redlaser3dual,projectile/cyrannus/colonial_bc_col_redlaser3dual_beam,data/agffa_recursos.txt:597,data/agffa_recursos.txt:597
+R4Dual Turbolaser Turret,thumbnail,outfit/turbolaser/r4dual turbolaserturret,outfit/cyrannus_arsenal/r4dual_turbolaser_turret,data/agffa_recursos.txt:590,data/agffa_recursos.txt:590
+Ravager Light Autocannon,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:370,data/bsgo_ballistic_arsenal.txt:370
+Ravager Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/ravager_light_autocannon,data/bsgo_ballistic_arsenal.txt:364,data/bsgo_ballistic_arsenal.txt:364
+Ravager-P Light Autocannon,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:397,data/bsgo_ballistic_arsenal.txt:397
+Ravager-P Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/ravager_p_light_autocannon,data/bsgo_ballistic_arsenal.txt:391,data/bsgo_ballistic_arsenal.txt:391
+Saber Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/saber_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:525,data/bsgo_ballistic_arsenal.txt:525
+Saber Medium Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:510,data/bsgo_ballistic_arsenal.txt:510
+Saber Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/saber_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:503,data/bsgo_ballistic_arsenal.txt:503
+Saber-P Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/saber_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:556,data/bsgo_ballistic_arsenal.txt:556
+Saber-P Medium Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:541,data/bsgo_ballistic_arsenal.txt:541
+Saber-P Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/saber_p_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:534,data/bsgo_ballistic_arsenal.txt:534
+Shredder Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/shredder_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:936,data/bsgo_ballistic_arsenal.txt:936
+Shredder Medium Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:921,data/bsgo_ballistic_arsenal.txt:921
+Shredder Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/shredder_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:914,data/bsgo_ballistic_arsenal.txt:914
+Shredder-P Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/shredder_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:967,data/bsgo_ballistic_arsenal.txt:967
+Shredder-P Medium Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:952,data/bsgo_ballistic_arsenal.txt:952
+Shredder-P Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/shredder_p_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:945,data/bsgo_ballistic_arsenal.txt:945
+Slicer Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/slicer_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:999,data/bsgo_ballistic_arsenal.txt:999
+Slicer Medium Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:984,data/bsgo_ballistic_arsenal.txt:984
+Slicer Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/slicer_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:977,data/bsgo_ballistic_arsenal.txt:977
+Slicer-P Medium Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/slicer_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:1030,data/bsgo_ballistic_arsenal.txt:1030
+Slicer-P Medium Cannon Battery,sprite,projectile/bsg_cylon_round,projectile/cyrannus/cylon_bsg_cylon_round_ballistic,data/bsgo_ballistic_arsenal.txt:1015,data/bsgo_ballistic_arsenal.txt:1015
+Slicer-P Medium Cannon Battery,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/slicer_p_medium_cannon_battery,data/bsgo_ballistic_arsenal.txt:1008,data/bsgo_ballistic_arsenal.txt:1008
+Storm Light Autocannon,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:121,data/bsgo_ballistic_arsenal.txt:121
+Storm Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/storm_light_autocannon,data/bsgo_ballistic_arsenal.txt:115,data/bsgo_ballistic_arsenal.txt:115
+Storm-P Light Autocannon,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:148,data/bsgo_ballistic_arsenal.txt:148
+Storm-P Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/storm_p_light_autocannon,data/bsgo_ballistic_arsenal.txt:142,data/bsgo_ballistic_arsenal.txt:142
+Talon Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/talon_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1095,data/bsgo_ballistic_arsenal.txt:1095
+Talon Heavy Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:1080,data/bsgo_ballistic_arsenal.txt:1080
+Talon Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/talon_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1073,data/bsgo_ballistic_arsenal.txt:1073
+Talon-P Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/talon_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1126,data/bsgo_ballistic_arsenal.txt:1126
+Talon-P Heavy Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:1111,data/bsgo_ballistic_arsenal.txt:1111
+Talon-P Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/talon_p_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1104,data/bsgo_ballistic_arsenal.txt:1104
+Tempest Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/tempest_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1158,data/bsgo_ballistic_arsenal.txt:1158
+Tempest Heavy Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:1143,data/bsgo_ballistic_arsenal.txt:1143
+Tempest Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/tempest_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1136,data/bsgo_ballistic_arsenal.txt:1136
+Tempest-P Heavy Cannon Battery,hardpoint sprite,hardpoint/ballistic,hardpoint/cyrannus/tempest_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1189,data/bsgo_ballistic_arsenal.txt:1189
+Tempest-P Heavy Cannon Battery,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:1174,data/bsgo_ballistic_arsenal.txt:1174
+Tempest-P Heavy Cannon Battery,thumbnail,outfit/railgun,outfit/cyrannus_arsenal/tempest_p_heavy_cannon_battery,data/bsgo_ballistic_arsenal.txt:1167,data/bsgo_ballistic_arsenal.txt:1167
+Tornado Light Autocannon,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:66,data/bsgo_ballistic_arsenal.txt:66
+Tornado Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/tornado_light_autocannon,data/bsgo_ballistic_arsenal.txt:60,data/bsgo_ballistic_arsenal.txt:60
+Tornado-P Light Autocannon,sprite,projectile/bsg_colonial_round,projectile/cyrannus/colonial_bsg_colonial_round_ballistic,data/bsgo_ballistic_arsenal.txt:93,data/bsgo_ballistic_arsenal.txt:93
+Tornado-P Light Autocannon,thumbnail,outfit/ballistic cannon,outfit/cyrannus_arsenal/tornado_p_light_autocannon,data/bsgo_ballistic_arsenal.txt:87,data/bsgo_ballistic_arsenal.txt:87
+Undertow Extraction Turret,hit effect,blaster impact,Cyrannus arsenal Industrial blaster impact,data/undertow_prelude.txt:38,data/undertow_prelude.txt:38
+Undertow Extraction Turret,sprite,projectile/heavy laser,projectile/cyrannus/industrial_heavy_laser_beam,data/undertow_prelude.txt:36,data/undertow_prelude.txt:36
+Undertow Extraction Turret,thumbnail,outfit/t2 weaponry/r2 laserturret,outfit/cyrannus_arsenal/undertow_extraction_turret,data/undertow_prelude.txt:29,data/undertow_prelude.txt:29
+Undertow Siphon,hit effect,blaster impact,Cyrannus arsenal Industrial blaster impact,data/undertow_prelude.txt:14,data/undertow_prelude.txt:14
+Undertow Siphon,sprite,projectile/heavy laser,projectile/cyrannus/industrial_heavy_laser_beam,data/undertow_prelude.txt:12,data/undertow_prelude.txt:12
+Undertow Siphon,thumbnail,outfit/heavy laser,outfit/cyrannus_arsenal/undertow_siphon,data/undertow_prelude.txt:5,data/undertow_prelude.txt:5

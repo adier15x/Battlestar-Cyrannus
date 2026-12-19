@@ -1,0 +1,325 @@
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/_deprecated/deprecated events.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/_deprecated/deprecated outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/_deprecated/deprecated ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/_ui/flight checks.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/_ui/help.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/_ui/interfaces.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/_ui/landing messages.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/_ui/messages.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/_ui/ratings.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/_ui/swizzles.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/_ui/tooltips.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi 0 first contact.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi culture conversations.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi events.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi fleets.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi hails.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi news.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi sales.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi side missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi weapons.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/avgi.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/avgi/windjammers.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/bunrodea/bunrodea missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/bunrodea/bunrodea outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/bunrodea/bunrodea ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/bunrodea/bunrodea weapons.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/bunrodea/bunrodea.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/categories.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/coalition/coalition culture conversations.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/coalition/coalition jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/coalition/coalition missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/coalition/coalition news.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/coalition/coalition outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/coalition/coalition ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/coalition/coalition weapons.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/coalition/coalition.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/coalition/heliarch intro.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/coalition/lunarium intro.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/commodities.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/confusions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/dialog phrases.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/drak/drak culture conversations.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/drak/drak missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/drak/drak outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/drak/drak ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/drak/indigenous.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/effects.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/formations.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/gamerules.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/gegno/gegno I corroboration.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/gegno/gegno events.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/gegno/gegno fleets.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/gegno/gegno intro missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/gegno/gegno jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/gegno/gegno outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/gegno/gegno sales.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/gegno/gegno ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/gegno/gegno.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/globals.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/governments.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hai/hai culture conversations.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hai/hai fleets.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hai/hai jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hai/hai missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hai/hai news.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hai/hai outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hai/hai ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hai/hai.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hai/unfettered 0 prologue.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hai/unfettered jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hai/unfettered side missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/harvesting.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/hazards.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/boarding missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/campaign events.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/culture conversations.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/deep jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/deep missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/derelicts.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/dirt belt jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/engines.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/far north jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/fleets.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/free worlds 0 prologue.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/free worlds 1 start.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/free worlds 2 middle.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/free worlds 3 checkmate.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/free worlds 3 reconciliation.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/free worlds 4 epilogue.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/free worlds side plots.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/free worlds war jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/frontier jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/hails.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/human missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/intro missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/kestrel.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/marauders.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/message buoys.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/names.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/near earth jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/news.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/paradise world jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/pirate jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/post-war reactions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/power.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/rim jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/sales.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/south jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/syndicate jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/variants.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/human/weapons.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/iije/iije.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/incipias/incipias first contact.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/incipias/incipias outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/incipias/incipias ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/incipias/incipias.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/incipias/tace mesa.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/kahet/aberrant missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/kahet/aberrant outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/kahet/aberrant ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/kahet/aberrant.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/kahet/beyond patir assets.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/kahet/kahet missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/kahet/kahet outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/kahet/kahet ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/kahet/kahet.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/korath/korath culture conversations.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/korath/korath hails.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/korath/korath jobs.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/korath/korath missions.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/korath/korath news.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/korath/korath outfits.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/korath/korath ships.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/korath/korath variants.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/korath/korath weapons.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/korath/korath.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/korath/nanobots.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/map beyond patir.txt
+2026-12-18 09:14:19 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/map planets.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/map systems.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/persons.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/pug/pug missions.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/pug/pug news.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/pug/pug outfits.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/pug/pug ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/pug/pug.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/quarg/quarg missions.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/quarg/quarg news.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/quarg/quarg outfits.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/quarg/quarg ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/quarg/quarg.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/remnant/remnant 1 introduction.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/remnant/remnant 2 cognizance.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/remnant/remnant 2 side missions.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/remnant/remnant commodities.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/remnant/remnant events.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/remnant/remnant jobs.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/remnant/remnant news.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/remnant/remnant outfits.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/remnant/remnant ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/remnant/remnant.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/rulei/rulei outfits.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/rulei/rulei ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/rulei/rulei.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/series.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/sheragi/archaeology missions.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/sheragi/sheragi outfits.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/sheragi/sheragi ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/stars.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/starts.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/substitutions.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/predecessors.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor 1 prologue.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor 2 ghosts aqrabe.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor 2 ghosts myurej.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor 2 ghosts.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor culture conversations.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor events.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor fleets.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor hails.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor jobs.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor news.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor outfits.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor sales.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor side missions.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor variants.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successor weapons.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/successors/successors.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/vyrmeid/vyrmeid.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/wanderer/wanderer jobs.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/wanderer/wanderer missions.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/wanderer/wanderer news.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/wanderer/wanderer outfits.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/wanderer/wanderer ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/wanderer/wanderers middle.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/wanderer/wanderers start.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/wayfarer/engine/squashfs-root/data/wanderer/wanderers.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/agffa_civilian36.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/agffa_recursos.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/arsenal_propio_efectos.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/bsgo_advanced_ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/bsgo_ballistic_arsenal.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/bsgo_ballistic_effects.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/bsgo_missile_arsenal.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/campaign_development.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/campaign_evolution_colonial.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/campaign_evolution_cylon.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/campaign_evolution_fleet.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/campaign_evolution_frontier.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/changing_front.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/civilian_expansion35.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/civilian_service_ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/colonial_bsg_agffa.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/custody_salvage.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/cylon_operations.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/cyrannus_dispatch.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/cyrannus_nebula_hazes.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/deadlock_reinforcements.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/deadlock_second_wave.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/electronic_warfare02.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/fleet_trials.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/flight_campaign33.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/flight_progression32.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/flight_roles33.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/flight_trials32.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/flotas_bsgo.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/free_berths.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/frente_colonial_cylon.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/frontier_colonial.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/frontier_cylon.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/frontier_discoveries.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/frontier_news.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/frontier_rivals.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/frontier_shared.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/ghost_convoy.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/glaive_advanced.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/halberd_advanced.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/industria_legends.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/industry_missions.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/industry_ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/jano_aftermath08.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/jano_campaign06.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/janus_uprising_colonial.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/janus_uprising_cylon.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/janus_uprising_news.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/janus_uprising_side_stories.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/janus_uprising_world.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/lantern_reach.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/laseres_de_faccion.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/legendary_battle_ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/living_ports_activity.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/living_ports_news.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/living_ports_states.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/living_ports_voices.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/living_spaceports31_chains.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/living_spaceports31_events.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/living_spaceports31_news.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/living_systems.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/living_universe.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/lost_routes.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/meridian_world.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/military_progression.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/narrative_service.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/naves_de_los_astilleros.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/nemesis.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/operaciones_cyrannus.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/operaciones_resurreccion.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/operation_lantern.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/operation_meridian.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/ordnance_legacy_refit.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/palimpsest.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/patrullas_orbitales.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/pilot_starts.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/player_artillery_sales.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/player_artillery_ships.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/puertos_de_cyrannus.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/recurring_squadrons.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/sector_campaign.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/sector_recovery.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/siege_of_ragnar.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/squadron_deployment.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/squadron_evolution34.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/squadron_recovery.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/squadron_survival.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/stability31_cartography.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/stability31_recovery.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/test_start.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/the_undertow.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/tylium_run.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/undertow_prelude.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/unidades_revived.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/vault_nine.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/war_logistics.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/wayfarer_expansion.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/wayfarer_operations.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/wayfarer_world.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zhakor_campaign.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zhakor_exploration.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zhakor_news.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zhakor_world.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_alas_embarcadas.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_colores_originales.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_cyrannus_ambient11.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_cyrannus_commissions14.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_cyrannus_continuity10.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_cyrannus_flagships12.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_cyrannus_licenses16.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_cyrannus_living_war063_ports.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_cyrannus_living_war06_news.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_cyrannus_resource_front09.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_cyrannus_ship_exchange13.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_draft_cyrannus01.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zz_dwu_trafico_civil.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zzzz_cyrannus_15_consejos.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zzzz_equipamiento_especializado.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/Battlestar-Cyrannus/data/zzzz_especialidades_de_puertos.txt
+2026-12-18 09:14:20 | I | Parsing: /workspace/work/auditoria-integral-pr29/tienda-candidata/compra-c9tcjaqw/plugins/PruebaArsenal/data/arsenal.txt
+ARSENAL_COMPRA_OK

@@ -1,0 +1,42 @@
+id,faccion,familia,pesado,lienzo_x,lienzo_y,huella_x,huella_y,px_opacos,px_alfa_0,px_alfa_bajo,origen_x,origen_y,distancia_alfa128,@2x,casco_fabrica,puerto_x,puerto_y,puerto_vecino_px
+Augur Industrial Heavy Cannon Battery,Industrial,ballistic,True,26,58,22,27,366,1006,99,13.0,21.0,0.707,False,,,,
+BC Cylon Dual Laser Turret,Cylon,beam,False,7,40,5,23,87,126,33,3.5,2.0,0.500,False,BSG Cylon Logistics Carrier,0.0,-9.0307,
+BC col Mining Laser Turret,Colonial,mining,False,12,26,10,19,120,115,36,7.0,3.0,0.707,False,BSG Prospecting Skiff,0.0,0.0,
+BC cyl Mining Laser Turret,Cylon,mining,False,12,26,10,18,107,119,55,7.0,3.0,0.707,False,BSG Cylon Extraction Ship,0.0,44.210526,
+BSG Industrial Torreta tractora de estiba Remos,Industrial,tractor,False,16,20,14,16,178,68,42,8.0,2.0,0.707,False,,,,
+Biter Medium Cannon Battery,Cylon,ballistic,False,26,58,18,20,223,1181,78,13.0,21.0,0.707,False,Cylon Spectre (Advanced),-19.73096,-19.73096,39.46
+Blitzer Heavy Cannon Battery,Cylon,ballistic,True,26,58,22,22,291,1093,86,13.0,21.0,0.707,False,Cylon Hel (Advanced),-0.2198,156.9515,76.72
+Claw Medium Cannon Battery,Colonial,ballistic,False,26,58,18,19,204,1202,80,13.0,21.0,0.707,False,Colonial Tiger,-14.5867,-122.52828,29.17
+Colonial HD-M50 Thunderbolt Battery (Hull),Colonial,missile,False,15,15,11,11,97,74,36,7.5,7.5,0.000,False,,,,
+Colonial HD-X40(M) Deluge Battery (Hull),Colonial,missile,True,15,15,15,15,158,30,20,7.5,7.5,0.000,False,Colonial Battlestar,55.3143,72.9143,73.92
+Colonial Heavy Missile Battery (Hull),Colonial,missile,True,15,15,15,13,142,37,36,7.5,7.5,0.000,False,,,,
+Colonial Mangonel Battery (Hull),Colonial,missile,False,15,15,14,11,116,54,38,7.5,7.5,0.000,False,,,,
+Colonial Pegasus Battery (Hull),Colonial,missile,True,15,15,11,15,123,46,42,7.5,7.5,0.000,False,Colonial Bastion Command Battleship,0.0,174.208506,186.65
+Colonial Trebuchet Battery (Hull),Colonial,missile,False,15,15,13,15,158,30,15,7.5,7.5,0.000,False,,,,
+Crippler Heavy Cannon Battery,Cylon,ballistic,True,26,58,22,27,349,1029,96,13.0,21.0,0.707,False,Cylon Nidhogg (Advanced),-6.594968,-93.38474,104.68
+Cyclone Heavy Cannon Battery,Colonial,ballistic,True,26,58,24,23,340,1062,85,13.0,21.0,0.707,False,Colonial Vanir (Advanced),-51.6301,-242.335,35.53
+Cylon Basestar Battery (Hull),Cylon,missile,True,15,15,13,14,126,47,36,7.5,7.5,0.000,False,Cylon Ananke Command Battleship,94.630282,38.512324,189.26
+Cylon Eviscerator Battery (Hull),Cylon,missile,False,15,15,14,11,124,47,35,7.5,7.5,0.000,False,,,,
+Cylon Heavy Missile Battery (Hull),Cylon,missile,True,15,15,11,15,137,34,38,7.5,7.5,0.000,False,,,,
+Cylon Medium Support Battery (Hull),Cylon,missile,False,15,15,11,9,85,74,46,7.5,7.5,0.000,False,,,,
+Cylon Punisher Battery (Hull),Cylon,missile,False,15,15,11,14,122,45,38,7.5,7.5,0.000,False,,,,
+Cylon Saturation XL Battery (Hull),Cylon,missile,True,15,15,15,13,131,51,36,7.5,7.5,0.000,False,Cylon Basestar,152.660819,257.573099,144.23
+Eagle Heavy Cannon Battery,Colonial,ballistic,True,26,58,22,27,365,1024,86,13.0,21.0,0.707,False,Colonial Gungnir (Advanced),-80.6971,-92.7865,90.66
+Eradicator Heavy Cannon Battery,Cylon,ballistic,True,26,58,24,25,369,1015,87,13.0,21.0,0.707,False,Cylon Jormung (Advanced),-28.5,-143.0,57.00
+Falcon Medium Cannon Battery,Colonial,ballistic,False,26,58,16,23,212,1199,77,13.0,21.0,0.707,False,BSG32 Trial Colonial 8,-28.0813,-32.8833,41.50
+G2Dual Laser Turret,Colonial,beam,False,7,40,5,25,92,143,13,3.5,2.0,0.500,False,,,,
+Gutter Industrial Medium Cannon Battery,Industrial,ballistic,False,26,58,18,21,229,1166,86,13.0,21.0,0.707,False,Cylon Miner,0.0,-10.4904,
+Honey Badger Industrial Heavy Cannon Battery,Industrial,ballistic,True,26,58,24,25,353,1039,85,13.0,21.0,0.707,False,,,,
+Hurricane Medium Cannon Battery,Colonial,ballistic,False,26,58,18,22,253,1146,84,13.0,21.0,0.707,False,Colonial Scythe (Advanced),0.0,-118.011388,47.56
+Jugulator Heavy Cannon Battery,Cylon,ballistic,True,26,58,24,23,327,1061,86,13.0,21.0,0.707,False,Cylon Fenrir (Advanced),-31.12542,-200.58604,62.25
+Mauler Medium Cannon Battery,Cylon,ballistic,False,26,58,18,18,199,1207,80,13.0,21.0,0.707,False,Cylon Wraith (Advanced),-11.4286,-62.0409,20.55
+Mole Industrial Medium Cannon Battery,Industrial,ballistic,False,26,58,18,18,190,1219,80,13.0,21.0,0.707,False,Colonial Miner,0.0,-10.4233,
+R2 Laser Turret,Colonial,beam,False,7,40,5,23,56,155,34,3.5,2.0,0.500,False,,,,
+R2Dual Laser Turret,Colonial,beam,False,7,40,5,24,94,136,23,3.5,2.0,0.500,False,BSG Evacuation Freighter,-5.174145,-150.050204,
+R2Heavy Laser Turret,Colonial,beam,True,7,40,5,25,78,122,34,3.5,2.0,0.500,False,,,,
+R4Dual Turbolaser Turret,Colonial,beam,False,14,40,10,25,160,291,71,7.0,2.0,0.707,False,,,,
+Saber Medium Cannon Battery,Colonial,ballistic,False,26,58,16,19,188,1223,79,13.0,21.0,0.707,False,Colonial Maul (Advanced),-38.2979,-111.3061,64.64
+Shredder Medium Cannon Battery,Cylon,ballistic,False,26,58,18,21,233,1173,79,13.0,21.0,0.707,False,Cylon Banshee (Advanced),-10.46,-48.55,20.92
+Slicer Medium Cannon Battery,Cylon,ballistic,False,26,58,16,22,213,1195,80,13.0,21.0,1.581,False,Cylon Liche (Advanced),-15.3,-31.32,30.60
+Talon Heavy Cannon Battery,Colonial,ballistic,True,26,58,24,25,364,1027,86,13.0,21.0,0.707,False,Colonial Jotunn (Advanced),-24.1597,-175.4671,33.58
+Tempest Heavy Cannon Battery,Colonial,ballistic,True,26,58,24,26,400,994,86,13.0,21.0,0.707,False,Colonial Aesir (Advanced),-31.6248,-141.077,58.84

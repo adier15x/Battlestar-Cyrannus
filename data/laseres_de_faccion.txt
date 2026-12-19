@@ -1,18 +1,18 @@
 "outfit" "BC Cylon Dual Laser Turret"
 	"category" "Turrets"
 	"cost" "4500"
-	"thumbnail" "outfit/t2 weaponry/r2dual laserturret"
+	"thumbnail" "outfit/cyrannus_arsenal/bc_cylon_dual_laser_turret"
 	"mass" "5"
 	"outfit space" "-5"
 	"weapon capacity" "-5"
 	"turret mounts" "-1"
 	"required crew" "1"
 	"weapon"
-		"sprite" "projectile/bc_cyl_redlaser2dual"
-		"hardpoint sprite" "hardpoint/r2 laser turret"
+		"sprite" "projectile/cyrannus/cylon_bc_cyl_redlaser2dual_beam"
+		"hardpoint sprite" "hardpoint/cyrannus/bc_cylon_dual_laser_turret"
 		"hardpoint offset" "9."
 		"sound" "bc_cyl_laser"
-		"hit effect" "blaster impact"
+		"hit effect" "Cyrannus arsenal Cylon blaster impact"
 		"inaccuracy" "10"
 		"turret turn" "2"
 		"velocity" "12"
@@ -31,19 +31,19 @@ outfit "BC col Mining Laser Turret"
 	series "Turrets"
 	index 01060
 	cost 66000
-	thumbnail "outfit/mining laser turret"
+	thumbnail "outfit/cyrannus_arsenal/bc_col_mining_laser_turret"
 	"mass" 18
 	"outfit space" -18
 	"weapon capacity" -18
 	"turret mounts" -1
 	"required crew" 1
 	weapon
-		sprite "projectile/mining laser"
+		sprite "projectile/cyrannus/colonial_mining_laser_mining"
 			"frame rate" 1
-		"hardpoint sprite" "hardpoint/bc_mining_head"
+		"hardpoint sprite" "hardpoint/cyrannus/bc_col_mining_laser_turret"
 		"hardpoint offset" 0.5 5.
 		sound "mining laser"
-		"hit effect" "beam laser impact"
+		"hit effect" "Cyrannus arsenal Colonial beam laser impact"
 		"inaccuracy" .35
 		"turret turn" 4.4
 		"velocity" 200
@@ -63,19 +63,19 @@ outfit "BC cyl Mining Laser Turret"
 	series "Turrets"
 	index 01060
 	cost 66000
-	thumbnail "outfit/mining laser turret"
+	thumbnail "outfit/cyrannus_arsenal/bc_cyl_mining_laser_turret"
 	"mass" 18
 	"outfit space" -18
 	"weapon capacity" -18
 	"turret mounts" -1
 	"required crew" 1
 	weapon
-		sprite "projectile/mining laser"
+		sprite "projectile/cyrannus/cylon_mining_laser_mining"
 			"frame rate" 1
-		"hardpoint sprite" "hardpoint/bc_mining_head"
+		"hardpoint sprite" "hardpoint/cyrannus/bc_cyl_mining_laser_turret"
 		"hardpoint offset" 0.5 5.
 		sound "mining laser"
-		"hit effect" "beam laser impact"
+		"hit effect" "Cyrannus arsenal Cylon beam laser impact"
 		"inaccuracy" .35
 		"turret turn" 4.4
 		"velocity" 200

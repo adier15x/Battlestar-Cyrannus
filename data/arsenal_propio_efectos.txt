@@ -1,0 +1,252 @@
+# Efectos visuales del arsenal de Cyrannus. Véase docs/arsenal_propio/.
+
+# beam laser impact · data/human/weapons.txt:308
+effect "Cyrannus arsenal Colonial beam laser impact"
+	sprite "effect/cyrannus/colonial_beam_laser_impact"
+		"no repeat"
+		"frame rate" 30
+	"lifetime" 5
+	"random angle" 2
+	"random spin" 1
+	"velocity scale" -.005
+
+# blaster impact · data/human/weapons.txt:131
+effect "Cyrannus arsenal Colonial blaster impact"
+	sprite "effect/cyrannus/colonial_blaster_impact"
+		"no repeat"
+		"frame rate" 30
+	"lifetime" 7
+	"random angle" 40
+	"velocity scale" -.05
+
+# heavy rocket hit · data/human/weapons.txt:1646
+effect "Cyrannus arsenal Colonial heavy rocket hit"
+	sprite "effect/cyrannus/colonial_heavy_rocket_hit"
+		"no repeat"
+		"frame rate" 15
+	sound "heavy rocket hit"
+	"lifetime" 36
+	"random angle" 360
+	"random frame rate" 5
+	"random spin" 5
+	"random velocity" 1
+	"velocity scale" .4
+
+# ion impact · data/hai/hai outfits.txt:166
+effect "Cyrannus arsenal Colonial ion impact"
+	sprite "effect/cyrannus/colonial_ion_impact"
+		"no repeat"
+		"frame rate" 30
+	sound "ion impact"
+	"lifetime" 9
+	"random angle" 360
+	"random spin" 30
+	"random velocity" 2
+	"velocity scale" -.05
+
+# ion spark · data/effects.txt:30
+effect "Cyrannus arsenal Colonial ion spark"
+	sprite "effect/cyrannus/colonial_ion_spark"
+		"no repeat"
+		"frame rate" 30
+	"lifetime" 9
+	"random angle" 360
+	"random spin" 10
+	"random velocity" 1
+
+# missile death · data/effects.txt:272
+effect "Cyrannus arsenal Colonial missile death"
+	sprite "effect/cyrannus/colonial_missile_death"
+		"no repeat"
+		"frame rate" 20
+	"lifetime" 10
+	"velocity scale" .8
+
+# missile hit · data/effects.txt:246
+effect "Cyrannus arsenal Colonial missile hit"
+	sprite "effect/cyrannus/colonial_missile_hit"
+		"no repeat"
+		"frame rate" 15
+	sound "missile hit"
+	"lifetime" 28
+	"random angle" 360
+	"random velocity" .6
+	"random spin" 3
+	"random frame rate" 5
+	"velocity scale" .4
+
+# nuke explosion · data/human/weapons.txt:1718
+effect "Cyrannus arsenal Colonial nuke explosion"
+	sprite "effect/cyrannus/colonial_nuke_explosion"
+		"no repeat"
+		"frame rate" 30
+	sound "explosion nuke"
+	"lifetime" 15
+	"random angle" 360
+	"random spin" 5
+	"random velocity" 1
+	"velocity scale" .4
+
+# small explosion · data/effects.txt:167
+effect "Cyrannus arsenal Colonial small explosion"
+	sprite "effect/cyrannus/colonial_small_explosion"
+		"no repeat"
+		"frame rate" 15
+	sound "explosion small"
+	"lifetime" 24
+	"random angle" 360
+	"random frame rate" 5
+	"random spin" 2
+	"random velocity" .4
+	"velocity scale" .4
+
+# torpedo hit · data/effects.txt:259
+effect "Cyrannus arsenal Colonial torpedo hit"
+	sprite "effect/cyrannus/colonial_torpedo_hit"
+		"no repeat"
+		"frame rate" 15
+	sound "torpedo hit"
+	"lifetime" 32
+	"random angle" 360
+	"random velocity" .8
+	"random spin" 4
+	"random frame rate" 5
+	"velocity scale" .4
+
+# beam laser impact · data/human/weapons.txt:308
+effect "Cyrannus arsenal Cylon beam laser impact"
+	sprite "effect/cyrannus/cylon_beam_laser_impact"
+		"no repeat"
+		"frame rate" 30
+	"lifetime" 5
+	"random angle" 2
+	"random spin" 1
+	"velocity scale" -.005
+
+# blaster impact · data/human/weapons.txt:131
+effect "Cyrannus arsenal Cylon blaster impact"
+	sprite "effect/cyrannus/cylon_blaster_impact"
+		"no repeat"
+		"frame rate" 30
+	"lifetime" 7
+	"random angle" 40
+	"velocity scale" -.05
+
+# heavy rocket hit · data/human/weapons.txt:1646
+effect "Cyrannus arsenal Cylon heavy rocket hit"
+	sprite "effect/cyrannus/cylon_heavy_rocket_hit"
+		"no repeat"
+		"frame rate" 15
+	sound "heavy rocket hit"
+	"lifetime" 36
+	"random angle" 360
+	"random frame rate" 5
+	"random spin" 5
+	"random velocity" 1
+	"velocity scale" .4
+
+# ion impact · data/hai/hai outfits.txt:166
+effect "Cyrannus arsenal Cylon ion impact"
+	sprite "effect/cyrannus/cylon_ion_impact"
+		"no repeat"
+		"frame rate" 30
+	sound "ion impact"
+	"lifetime" 9
+	"random angle" 360
+	"random spin" 30
+	"random velocity" 2
+	"velocity scale" -.05
+
+# ion spark · data/effects.txt:30
+effect "Cyrannus arsenal Cylon ion spark"
+	sprite "effect/cyrannus/cylon_ion_spark"
+		"no repeat"
+		"frame rate" 30
+	"lifetime" 9
+	"random angle" 360
+	"random spin" 10
+	"random velocity" 1
+
+# missile death · data/effects.txt:272
+effect "Cyrannus arsenal Cylon missile death"
+	sprite "effect/cyrannus/cylon_missile_death"
+		"no repeat"
+		"frame rate" 20
+	"lifetime" 10
+	"velocity scale" .8
+
+# missile hit · data/effects.txt:246
+effect "Cyrannus arsenal Cylon missile hit"
+	sprite "effect/cyrannus/cylon_missile_hit"
+		"no repeat"
+		"frame rate" 15
+	sound "missile hit"
+	"lifetime" 28
+	"random angle" 360
+	"random velocity" .6
+	"random spin" 3
+	"random frame rate" 5
+	"velocity scale" .4
+
+# nuke explosion · data/human/weapons.txt:1718
+effect "Cyrannus arsenal Cylon nuke explosion"
+	sprite "effect/cyrannus/cylon_nuke_explosion"
+		"no repeat"
+		"frame rate" 30
+	sound "explosion nuke"
+	"lifetime" 15
+	"random angle" 360
+	"random spin" 5
+	"random velocity" 1
+	"velocity scale" .4
+
+# small explosion · data/effects.txt:167
+effect "Cyrannus arsenal Cylon small explosion"
+	sprite "effect/cyrannus/cylon_small_explosion"
+		"no repeat"
+		"frame rate" 15
+	sound "explosion small"
+	"lifetime" 24
+	"random angle" 360
+	"random frame rate" 5
+	"random spin" 2
+	"random velocity" .4
+	"velocity scale" .4
+
+# torpedo hit · data/effects.txt:259
+effect "Cyrannus arsenal Cylon torpedo hit"
+	sprite "effect/cyrannus/cylon_torpedo_hit"
+		"no repeat"
+		"frame rate" 15
+	sound "torpedo hit"
+	"lifetime" 32
+	"random angle" 360
+	"random velocity" .8
+	"random spin" 4
+	"random frame rate" 5
+	"velocity scale" .4
+
+# blaster impact · data/human/weapons.txt:131
+effect "Cyrannus arsenal Independiente blaster impact"
+	sprite "effect/cyrannus/independiente_blaster_impact"
+		"no repeat"
+		"frame rate" 30
+	"lifetime" 7
+	"random angle" 40
+	"velocity scale" -.05
+
+# blaster impact · data/human/weapons.txt:131
+effect "Cyrannus arsenal Industrial blaster impact"
+	sprite "effect/cyrannus/industrial_blaster_impact"
+		"no repeat"
+		"frame rate" 30
+	"lifetime" 7
+	"random angle" 40
+	"velocity scale" -.05
+
+# tractor beam · data/human/weapons.txt:467
+effect "Cyrannus arsenal Industrial tractor beam"
+	sprite "effect/cyrannus/industrial_tractor_beam"
+		"frame rate" 3.5
+	"lifetime" 1
+	"velocity scale" 1
