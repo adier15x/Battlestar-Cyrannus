@@ -11,7 +11,87 @@ SEGUNDA = {'Claw Medium Cannon Battery': 'claw',
            'Biter Medium Cannon Battery': 'biter',
            'Crippler Heavy Cannon Battery': 'crippler',
            'Augur Industrial Heavy Cannon Battery': 'augur'}
-CHASIS = {**PILOTOS, **SEGUNDA}
+TERCERA = {'Hurricane Medium Cannon Battery': 'hurricane',
+           'Eagle Heavy Cannon Battery': 'eagle',
+           'Slicer Medium Cannon Battery': 'slicer',
+           'Blitzer Heavy Cannon Battery': 'blitzer',
+           'Mole Industrial Medium Cannon Battery': 'mole'}
+CHASIS = {**PILOTOS, **SEGUNDA, **TERCERA}
+
+
+def tercera(modelo, placa, rect):
+    # La simetría se aplica al contorno. Los reflejos son deliberadamente asimétricos.
+    ink, steel, pale = '#0b1018', '#5b6c86', '#fff4db'
+    red, silver, hot = '#b42421', '#f2f7ff', '#ff281b'
+    if modelo == 'hurricane':
+        # A media escala los seis tubos se leen como dos reflejos y una abrazadera.
+        rect(ink, 10,21,6,12)
+        for x in (10.6,13.6):
+            rect(silver, x,22,1.8,8)
+        rect(steel, 10,21,6,1.3)
+        rect(ink, 12,21,2,1.25)
+        rect(red, 10,23,6,1.35)
+        rect(pale, 10,27,6,1.5)
+        placa(ink, 0,29, 6,29, 8,30, 8,33, 10,35, 10,39, 7,42, 0,42)
+        placa(pale, 4,30, 7,30, 7,33, 9,35, 9,39, 7,41, 4,40)
+        placa(red, 6,33, 8,34, 8,40, 6,41)
+        rect(steel, 10,30,6,11)
+        rect(pale, 11,30,4,9)
+        rect(red, 11,32,4,2)
+        for y in (36,38):
+            rect(ink, 11,y,4,1)
+    elif modelo == 'eagle':
+        rect(ink, 10,21,6,4)
+        rect(silver, 11,21.8,4,2.2)
+        rect(ink, 12,21,2,1.25)
+        rect(ink, 11,22.4,1.3,1.5)
+        rect(ink, 11,29,4,4)
+        rect(silver, 11.6,29,2.2,4)
+        placa(ink, 0,32, 4,29, 12,37, 11,43, 4,42, 3,45, 0,45)
+        placa(pale, 3,33, 4,31, 11,37, 10,42, 3,41)
+        placa(red, 3,35, 11,38, 10,40, 3,37)
+        rect(steel, 10,32,6,12)
+        rect(pale, 11,32,4,9)
+        for y in (37,39,41):
+            rect(ink, 11,y,4,1.2)
+    elif modelo == 'slicer':
+        # Dos filos muy finos dejan a la vista el eje central.
+        rect(ink, 11,29,4,5)
+        rect(silver, 11.6,29,2.2,5)
+        placa(ink, 0,32, 4,32, 6,25, 9,34, 8,39, 3,44, 0,45)
+        placa(steel, 2,34, 5,32, 6,27, 8,34, 7,38, 1,43)
+        placa(silver, 4,34, 6,27, 7,36, 2,41)
+        placa(hot, 3,35, 5,35, 4,39, 2,41)
+        placa(silver, 0,30, 2,35, 0,42)
+    elif modelo == 'blitzer':
+        rect(ink, 10,21,6,6)
+        rect(steel, 10,22,6,4)
+        rect(silver, 11.4,22,2.5,4)
+        rect(hot, 10,26,6,1.3)
+        placa(ink, 0,29, 5,28, 9,27, 12,33, 12,39, 6,43, 0,45)
+        for y in (28,32,36):
+            placa(steel, 4,y+1, 9,y, 11,y+3, 6,y+6, 4,y+5)
+            placa(silver, 5,y+2, 9,y, 11,y+3, 9,y+2, 5,y+4)
+        for x in (8,15):
+            rect(hot, x,32,3,8)
+            rect('#ff9a83', x+.4,33,1,5)
+        placa(silver, 0,29, 1.45,34, 1,40, 0,43)
+    elif modelo == 'mole':
+        yellow = '#ffcb21'
+        rect(yellow, 10,22,6,2)
+        rect(ink, 10,25,6,1.3)
+        placa(ink, 0,28, 5,28, 5,30, 9,30, 10,33, 9,41, 0,42)
+        rect(yellow, 8,28,10,2)
+        for x in (4.5,17):
+            rect(yellow, x,31,4.5,8)
+            for y in (32,36):
+                rect(ink, x,y,4.5,1.5)
+        for x in (9,15):
+            rect(silver, x,30,2,10)
+        for y in (31,34,37,40):
+            rect('#ffae39', 11,y,4,1.6)
+    else:
+        raise ValueError(modelo)
 
 
 def segunda(modelo, placa, rect):
@@ -89,7 +169,7 @@ def vuelo(modelo):
 
     # Un alma clara flanqueada por dos sombras sobrevive al muestreo a media escala.
     falcon = modelo in ('A', 'B', 'falcon')
-    r = 2 if falcon or modelo in ('claw', 'biter', 'crippler') else 2.5
+    r = 2 if falcon or modelo in ('claw', 'biter', 'crippler', 'slicer', 'eagle') else 2.5
     rect(sombra, 13-r, 21, r*2, 12 if falcon else 8)
     rect(acero, 13-r+.6, 21, 2*r-1.2, 10 if falcon else 8)
     rect(luz, 12, 22, 1.8, 8 if falcon else 7)
@@ -103,7 +183,10 @@ def vuelo(modelo):
         rect('#f8fbff', 11.625, 22.8, 2.25, 6.2)
     # Los hombros de los chasis pesados arrancan en el eje de giro.
     dy = 0 if falcon else 2
-    if modelo in SEGUNDA.values():
+    if modelo in TERCERA.values():
+        dy = 0
+        tercera(modelo, placa, rect)
+    elif modelo in SEGUNDA.values():
         dy = 0
         segunda(modelo, placa, rect)
     elif falcon:
@@ -156,6 +239,8 @@ def exportar(repo, job, size):
     masters = repo/'docs/arsenal_propio/torretas'
     if job['chassis'] in SEGUNDA:
         masters /= 'segunda'
+    elif job['chassis'] in TERCERA:
+        masters /= 'tercera'
     with Image.open(masters/f'{stem}.png') as source:
         store = source.convert('RGBA').resize((360, 360), Image.Resampling.LANCZOS)
     return store if size == store.size else store.resize(size, Image.Resampling.LANCZOS)

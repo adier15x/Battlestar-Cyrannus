@@ -1,13 +1,22 @@
 """Compara miniaturas sin retoques y siluetas de vuelo sobre fondo uniforme."""
 from pathlib import Path
+import argparse
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 here = Path(__file__).resolve().parent
 sys.path.insert(0, str(here.parent))
-from cenital import SEGUNDA
+from cenital import SEGUNDA, TERCERA
 
-base = Path(sys.argv[1])
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('base', type=Path)
+parser.add_argument('--tercera', action='store_true')
+args = parser.parse_args()
+base = args.base
+models = TERCERA if args.tercera else SEGUNDA
+if args.tercera:
+    here = here.parent / 'tercera'
+industry = 'Industrial colonial' if args.tercera else 'Industrial Cylon'
 repo = here.parents[3]
 sheet = Image.new('RGB', (1184, 742), '#101923')
 draw = ImageDraw.Draw(sheet)
@@ -24,17 +33,17 @@ def put(art, x, y):
 
 
 label(32,41,'Torretas de Cyrannus',29,bold=True)
-label(1150,41,'SERIE  02     /     ENDLESS SKY  0.11.4',14,gray,True,'rm')
+label(1150,41,f'SERIE  0{3 if args.tercera else 2}     /     ENDLESS SKY  0.11.4',14,gray,True,'rm')
 draw.line((32,77,1150,77),'#465465')
 draw.rectangle((0,337,1183,536),'#1b2835')
 for y,title,info in [(236,'Antes','180 × 180'),(434,'Ahora','180 × 180'),(629,'Vuelo','1×  y  5×')]:
     label(32,y-10,title,17,bold=True)
     label(32,y+14,info,14,gray)
-for i, (model, slug) in enumerate(SEGUNDA.items()):
+for i, (model, slug) in enumerate(models.items()):
     x = 248 + i*203
     file = model.lower().replace(' ','_')+'.png'
     family, hue = [('Colonial','#ff9981'),('Colonial','#ff9981'),('Cylon','#8dd7f1'),
-                   ('Cylon','#8dd7f1'),('Industrial Cylon','#fec461')][i]
+                   ('Cylon','#8dd7f1'),(industry,'#fec461')][i]
     label(x,110,slug.title(),21,light,True,'mm')
     label(x,134,family,14,hue,False,'mm')
     for root,y in ((base,239),(repo,437)):
@@ -49,7 +58,7 @@ sheet.save(here/'muestra.png',optimize=True)
 
 # Prueba de reconocimiento por silueta sin el color de la facción ni los nombres.
 sheet = Image.new('RGB',(1014,212),'#172231')
-for i,model in enumerate(SEGUNDA):
+for i,model in enumerate(models):
     file = model.lower().replace(' ','_')+'.png'
     art = Image.open(repo/'images/outfit/cyrannus_arsenal'/file).convert('RGBA')
     gray = ImageOps.grayscale(art).convert('RGBA')

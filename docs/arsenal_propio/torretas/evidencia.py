@@ -7,10 +7,12 @@ from PIL import Image, ImageDraw, ImageFont
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('antes', type=Path)
 parser.add_argument('despues', type=Path)
-parser.add_argument('--segunda', action='store_true')
+series = parser.add_mutually_exclusive_group()
+series.add_argument('--segunda', dest='serie', action='store_const', const='segunda')
+series.add_argument('--tercera', dest='serie', action='store_const', const='tercera')
 args = parser.parse_args()
 HERE = Path(__file__).resolve().parent
-OUT = (HERE/'segunda' if args.segunda else HERE) / 'pruebas'
+OUT = (HERE / (args.serie or '')) / 'pruebas'
 OUT.mkdir(exist_ok=True)
 before, after = args.antes, args.despues
 blue, bright, gray = '#80d6ea', '#f1f3ef', '#b4c3d1'
@@ -18,8 +20,8 @@ F, J, H = 'Falcon Medium Cannon Battery', 'Jugulator Heavy Cannon Battery', 'Hon
 names = {F: 'Falcon', J: 'Jugulator', H: 'Honey Badger', F.replace('Falcon', 'Falcon-P'): 'Falcon-P',
          J.replace('Jugulator', 'Jugulator-P'): 'Jugulator-P'}
 cylons = [J]
-if args.segunda:
-    catalog = [row.split('\t') for row in (HERE/'segunda/catalogo.tsv').read_text().splitlines()]
+if args.serie:
+    catalog = [row.split('\t') for row in (HERE/args.serie/'catalogo.tsv').read_text().splitlines()]
     names = {model: model.split()[0] for family, model in catalog}
     cylons = [model for family, model in catalog if family in ('cylon', 'mineria')]
 angles = (0, 90, 180, 270, 45)
