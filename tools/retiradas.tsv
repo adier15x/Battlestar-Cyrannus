@@ -1,0 +1,221 @@
+familia	destinos_ya_activos	evidencia
+outfit/cyrannus_ew/dun1_device_01	outfit/cyrannus_ew/colonial_artemis_fire_control	BSG Colonial Direccion de Tiro Artemis · data/electronic_warfare02.txt:104
+outfit/cyrannus_ew/dun1_device_02	outfit/cyrannus_ew/cylon_network_recovery	BSG Cylon Recuperacion de Red · data/electronic_warfare02.txt:170
+outfit/cyrannus_ew/dun1_device_03	outfit/cyrannus_ew/colonial_deck_control	BSG Colonial Control de Cubierta · data/electronic_warfare02.txt:87
+outfit/cyrannus_ew/dun1_device_04	outfit/cyrannus_ew/colonial_hermes_defense	BSG Colonial Defensa Hermes · data/electronic_warfare02.txt:25
+outfit/cyrannus_ew/dun1_device_05	outfit/cyrannus_ew/cylon_dradis_integrated	BSG Cylon DRADIS Integrado · data/electronic_warfare02.txt:152
+outfit/cyrannus_ew/dun1_device_06	outfit/cyrannus_ew/cylon_thermal_manager	BSG Cylon Gestor Termico · data/electronic_warfare02.txt:235
+outfit/cyrannus_ew/dun1_device_07	outfit/cyrannus_ew/colonial_auxiliary_power	BSG Colonial Auxiliary Power Module · data/electronic_warfare02.txt:44
+outfit/cyrannus_ew/dun1_device_08	outfit/cyrannus_ew/cylon_node_reserve	BSG Cylon Reserva de Nodo · data/electronic_warfare02.txt:191
+outfit/cyrannus_ew/dun1_device_09	outfit/cyrannus_ew/colonial_dradis_passive	BSG Colonial DRADIS Pasivo · data/electronic_warfare02.txt:9
+outfit/cyrannus_ew/dun1_device_10	outfit/cyrannus_ew/colonial_inertial_navigation	BSG Colonial Navegacion Inercial · data/electronic_warfare02.txt:59
+outfit/cyrannus_ew/dun1_device_11	outfit/cyrannus_ew/cylon_vector_harpy	BSG Cylon Vector Harpy · data/electronic_warfare02.txt:206
+outfit/cyrannus_ew/dun1_device_12	outfit/cyrannus_ew/cylon_phase_emitter	BSG Cylon Emisor de Fase · data/electronic_warfare02.txt:268
+outfit/cyrannus_ew/dun1_device_13	outfit/cyrannus_ew/cylon_grav_maintenance	BSG Cylon Mantenimiento Grav · data/electronic_warfare02.txt:250
+outfit/cyrannus_visual/aggressor	outfit/cyrannus_arsenal/aggressor_light_autocannon	Aggressor Light Autocannon · data/bsgo_ballistic_arsenal.txt:254
+outfit/cyrannus_visual/aggressor_p	outfit/cyrannus_arsenal/aggressor_p_light_autocannon	Aggressor-P Light Autocannon · data/bsgo_ballistic_arsenal.txt:281
+outfit/cyrannus_visual/augur	outfit/cyrannus_arsenal/augur_industrial_heavy_cannon_battery	Augur Industrial Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1610
+outfit/cyrannus_visual/biter	outfit/cyrannus_arsenal/biter_medium_cannon_battery	Biter Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:851
+outfit/cyrannus_visual/biter_p	outfit/cyrannus_arsenal/biter_p_medium_cannon_battery	Biter-P Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:882
+outfit/cyrannus_visual/blitzer	outfit/cyrannus_arsenal/blitzer_heavy_cannon_battery	Blitzer Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1484
+outfit/cyrannus_visual/blitzer_p	outfit/cyrannus_arsenal/blitzer_p_heavy_cannon_battery	Blitzer-P Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1515
+outfit/cyrannus_visual/claw	outfit/cyrannus_arsenal/claw_medium_cannon_battery	Claw Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:566
+outfit/cyrannus_visual/claw_p	outfit/cyrannus_arsenal/claw_p_medium_cannon_battery	Claw-P Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:597
+outfit/cyrannus_visual/crippler	outfit/cyrannus_arsenal/crippler_heavy_cannon_battery	Crippler Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1547
+outfit/cyrannus_visual/crippler_p	outfit/cyrannus_arsenal/crippler_p_heavy_cannon_battery	Crippler-P Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1578
+outfit/cyrannus_visual/cyclone	outfit/cyrannus_arsenal/cyclone_heavy_cannon_battery	Cyclone Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1199
+outfit/cyrannus_visual/cyclone_p	outfit/cyrannus_arsenal/cyclone_p_heavy_cannon_battery	Cyclone-P Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1230
+outfit/cyrannus_visual/disabler	outfit/cyrannus_arsenal/disabler_light_autocannon	Disabler Light Autocannon · data/bsgo_ballistic_arsenal.txt:419
+outfit/cyrannus_visual/disabler_p	outfit/cyrannus_arsenal/disabler_p_light_autocannon	Disabler-P Light Autocannon · data/bsgo_ballistic_arsenal.txt:446
+outfit/cyrannus_visual/eagle	outfit/cyrannus_arsenal/eagle_heavy_cannon_battery	Eagle Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1262
+outfit/cyrannus_visual/eagle_p	outfit/cyrannus_arsenal/eagle_p_heavy_cannon_battery	Eagle-P Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1293
+outfit/cyrannus_visual/eradicator	outfit/cyrannus_arsenal/eradicator_heavy_cannon_battery	Eradicator Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1358
+outfit/cyrannus_visual/eradicator_p	outfit/cyrannus_arsenal/eradicator_p_heavy_cannon_battery	Eradicator-P Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1389
+outfit/cyrannus_visual/falcon	outfit/cyrannus_arsenal/falcon_medium_cannon_battery	Falcon Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:692
+outfit/cyrannus_visual/falcon_p	outfit/cyrannus_arsenal/falcon_p_medium_cannon_battery	Falcon-P Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:723
+outfit/cyrannus_visual/fang	outfit/cyrannus_arsenal/fang_light_autocannon	Fang Light Autocannon · data/bsgo_ballistic_arsenal.txt:5
+outfit/cyrannus_visual/fang_p	outfit/cyrannus_arsenal/fang_p_light_autocannon	Fang-P Light Autocannon · data/bsgo_ballistic_arsenal.txt:32
+outfit/cyrannus_visual/gopher	outfit/cyrannus_arsenal/gopher_industrial_light_autocannon	Gopher Industrial Light Autocannon · data/bsgo_ballistic_arsenal.txt:225
+outfit/cyrannus_visual/gouger	outfit/cyrannus_arsenal/gouger_industrial_light_autocannon	Gouger Industrial Light Autocannon · data/bsgo_ballistic_arsenal.txt:474
+outfit/cyrannus_visual/gutter	outfit/cyrannus_arsenal/gutter_industrial_medium_cannon_battery	Gutter Industrial Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:1040
+outfit/cyrannus_visual/hawk	outfit/cyrannus_arsenal/hawk_light_autocannon	Hawk Light Autocannon · data/bsgo_ballistic_arsenal.txt:170
+outfit/cyrannus_visual/hawk_p	outfit/cyrannus_arsenal/hawk_p_light_autocannon	Hawk-P Light Autocannon · data/bsgo_ballistic_arsenal.txt:197
+outfit/cyrannus_visual/honey_badger	outfit/cyrannus_arsenal/honey_badger_industrial_heavy_cannon_battery	Honey Badger Industrial Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1325
+outfit/cyrannus_visual/hurricane	outfit/cyrannus_arsenal/hurricane_medium_cannon_battery	Hurricane Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:629
+outfit/cyrannus_visual/hurricane_p	outfit/cyrannus_arsenal/hurricane_p_medium_cannon_battery	Hurricane-P Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:660
+outfit/cyrannus_visual/jugulator	outfit/cyrannus_arsenal/jugulator_heavy_cannon_battery	Jugulator Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1421
+outfit/cyrannus_visual/jugulator_p	outfit/cyrannus_arsenal/jugulator_p_heavy_cannon_battery	Jugulator-P Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1452
+outfit/cyrannus_visual/lasher	outfit/cyrannus_arsenal/lasher_light_autocannon	Lasher Light Autocannon · data/bsgo_ballistic_arsenal.txt:309
+outfit/cyrannus_visual/lasher_p	outfit/cyrannus_arsenal/lasher_p_light_autocannon	Lasher-P Light Autocannon · data/bsgo_ballistic_arsenal.txt:336
+outfit/cyrannus_visual/m_bsg_heavy_hull_magazine	outfit/cyrannus_arsenal/bsg_heavy_hull_magazine	BSG Heavy Hull Magazine · data/bsgo_missile_arsenal.txt:109
+outfit/cyrannus_visual/m_bsg_heavy_hull_warhead	outfit/cyrannus_arsenal/bsg_heavy_hull_warhead	BSG Heavy Hull Warhead · data/bsgo_missile_arsenal.txt:100
+outfit/cyrannus_visual/m_bsg_heavy_shield_magazine	outfit/cyrannus_arsenal/bsg_heavy_shield_magazine	BSG Heavy Shield Magazine · data/bsgo_missile_arsenal.txt:90
+outfit/cyrannus_visual/m_bsg_heavy_shield_warhead	outfit/cyrannus_arsenal/bsg_heavy_shield_warhead	BSG Heavy Shield Warhead · data/bsgo_missile_arsenal.txt:81
+outfit/cyrannus_visual/m_bsg_light_hull_magazine	outfit/cyrannus_arsenal/bsg_light_hull_magazine	BSG Light Hull Magazine · data/bsgo_missile_arsenal.txt:33
+outfit/cyrannus_visual/m_bsg_light_hull_warhead	outfit/cyrannus_arsenal/bsg_light_hull_warhead	BSG Light Hull Warhead · data/bsgo_missile_arsenal.txt:24
+outfit/cyrannus_visual/m_bsg_light_shield_magazine	outfit/cyrannus_arsenal/bsg_light_shield_magazine	BSG Light Shield Magazine · data/bsgo_missile_arsenal.txt:14
+outfit/cyrannus_visual/m_bsg_light_shield_warhead	outfit/cyrannus_arsenal/bsg_light_shield_warhead	BSG Light Shield Warhead · data/bsgo_missile_arsenal.txt:5
+outfit/cyrannus_visual/m_bsg_medium_hull_magazine	outfit/cyrannus_arsenal/bsg_medium_hull_magazine	BSG Medium Hull Magazine · data/bsgo_missile_arsenal.txt:71
+outfit/cyrannus_visual/m_bsg_medium_hull_warhead	outfit/cyrannus_arsenal/bsg_medium_hull_warhead	BSG Medium Hull Warhead · data/bsgo_missile_arsenal.txt:62
+outfit/cyrannus_visual/m_bsg_medium_shield_magazine	outfit/cyrannus_arsenal/bsg_medium_shield_magazine	BSG Medium Shield Magazine · data/bsgo_missile_arsenal.txt:52
+outfit/cyrannus_visual/m_bsg_medium_shield_warhead	outfit/cyrannus_arsenal/bsg_medium_shield_warhead	BSG Medium Shield Warhead · data/bsgo_missile_arsenal.txt:43
+outfit/cyrannus_visual/m_bsg_nuclear_hull_magazine	outfit/cyrannus_arsenal/bsg_nuclear_hull_magazine	BSG Nuclear Hull Magazine · data/bsgo_missile_arsenal.txt:185
+outfit/cyrannus_visual/m_bsg_nuclear_hull_warhead	outfit/cyrannus_arsenal/bsg_nuclear_hull_warhead	BSG Nuclear Hull Warhead · data/bsgo_missile_arsenal.txt:176
+outfit/cyrannus_visual/m_bsg_nuclear_shield_magazine	outfit/cyrannus_arsenal/bsg_nuclear_shield_magazine	BSG Nuclear Shield Magazine · data/bsgo_missile_arsenal.txt:166
+outfit/cyrannus_visual/m_bsg_nuclear_shield_warhead	outfit/cyrannus_arsenal/bsg_nuclear_shield_warhead	BSG Nuclear Shield Warhead · data/bsgo_missile_arsenal.txt:157
+outfit/cyrannus_visual/m_bsg_xl_hull_magazine	outfit/cyrannus_arsenal/bsg_xl_hull_magazine	BSG XL Hull Magazine · data/bsgo_missile_arsenal.txt:147
+outfit/cyrannus_visual/m_bsg_xl_hull_warhead	outfit/cyrannus_arsenal/bsg_xl_hull_warhead	BSG XL Hull Warhead · data/bsgo_missile_arsenal.txt:138
+outfit/cyrannus_visual/m_bsg_xl_shield_magazine	outfit/cyrannus_arsenal/bsg_xl_shield_magazine	BSG XL Shield Magazine · data/bsgo_missile_arsenal.txt:128
+outfit/cyrannus_visual/m_bsg_xl_shield_warhead	outfit/cyrannus_arsenal/bsg_xl_shield_warhead	BSG XL Shield Warhead · data/bsgo_missile_arsenal.txt:119
+outfit/cyrannus_visual/m_colonial_ac_m_nuclear_torpedo_launcher_hull	outfit/cyrannus_arsenal/colonial_ac_m_nuclear_torpedo_launcher_hull	Colonial AC-M Nuclear Torpedo Launcher (Hull) · data/bsgo_missile_arsenal.txt:3528
+outfit/cyrannus_visual/m_colonial_ac_m_nuclear_torpedo_launcher_shield	outfit/cyrannus_arsenal/colonial_ac_m_nuclear_torpedo_launcher_shield	Colonial AC-M Nuclear Torpedo Launcher (Shield) · data/bsgo_missile_arsenal.txt:3485
+outfit/cyrannus_visual/m_colonial_asm_a9_zephyr_launcher_hull	outfit/cyrannus_arsenal/colonial_asm_a9_zephyr_launcher_hull	Colonial ASM-A9 Zephyr Launcher (Hull) · data/bsgo_missile_arsenal.txt:1032
+outfit/cyrannus_visual/m_colonial_asm_a9_zephyr_launcher_shield	outfit/cyrannus_arsenal/colonial_asm_a9_zephyr_launcher_shield	Colonial ASM-A9 Zephyr Launcher (Shield) · data/bsgo_missile_arsenal.txt:993
+outfit/cyrannus_visual/m_colonial_crossbow_launcher_hull	outfit/cyrannus_arsenal/colonial_crossbow_launcher_hull	Colonial Crossbow Launcher (Hull) · data/bsgo_missile_arsenal.txt:710
+outfit/cyrannus_visual/m_colonial_crossbow_launcher_shield	outfit/cyrannus_arsenal/colonial_crossbow_launcher_shield	Colonial Crossbow Launcher (Shield) · data/bsgo_missile_arsenal.txt:669
+outfit/cyrannus_visual/m_colonial_dfsr_18_hornet_launcher_hull	outfit/cyrannus_arsenal/colonial_dfsr_18_hornet_launcher_hull	Colonial DFSR-18 Hornet Launcher (Hull) · data/bsgo_missile_arsenal.txt:1186
+outfit/cyrannus_visual/m_colonial_dfsr_18_hornet_launcher_shield	outfit/cyrannus_arsenal/colonial_dfsr_18_hornet_launcher_shield	Colonial DFSR-18 Hornet Launcher (Shield) · data/bsgo_missile_arsenal.txt:1151
+outfit/cyrannus_visual/m_colonial_hd_70_lightning_launcher_hull	outfit/cyrannus_arsenal/colonial_hd_70_lightning_launcher_hull	Colonial HD-70 Lightning Launcher (Hull) · data/bsgo_missile_arsenal.txt:234
+outfit/cyrannus_visual/m_colonial_hd_70_lightning_launcher_shield	outfit/cyrannus_arsenal/colonial_hd_70_lightning_launcher_shield	Colonial HD-70 Lightning Launcher (Shield) · data/bsgo_missile_arsenal.txt:195
+outfit/cyrannus_visual/m_colonial_hd_82_longbow_launcher_hull	outfit/cyrannus_arsenal/colonial_hd_82_longbow_launcher_hull	Colonial HD-82 Longbow Launcher (Hull) · data/bsgo_missile_arsenal.txt:392
+outfit/cyrannus_visual/m_colonial_hd_82_longbow_launcher_shield	outfit/cyrannus_arsenal/colonial_hd_82_longbow_launcher_shield	Colonial HD-82 Longbow Launcher (Shield) · data/bsgo_missile_arsenal.txt:353
+outfit/cyrannus_visual/m_colonial_hd_96_nova_launcher_hull	outfit/cyrannus_arsenal/colonial_hd_96_nova_launcher_hull	Colonial HD-96 Nova Launcher (Hull) · data/bsgo_missile_arsenal.txt:550
+outfit/cyrannus_visual/m_colonial_hd_96_nova_launcher_shield	outfit/cyrannus_arsenal/colonial_hd_96_nova_launcher_shield	Colonial HD-96 Nova Launcher (Shield) · data/bsgo_missile_arsenal.txt:511
+outfit/cyrannus_visual/m_colonial_hd_m50_thunderbolt_battery_hull	outfit/cyrannus_arsenal/colonial_hd_m50_thunderbolt_battery_hull	Colonial HD-M50 Thunderbolt Battery (Hull) · data/bsgo_missile_arsenal.txt:1382
+outfit/cyrannus_visual/m_colonial_hd_m50_thunderbolt_battery_shield	outfit/cyrannus_arsenal/colonial_hd_m50_thunderbolt_battery_shield	Colonial HD-M50 Thunderbolt Battery (Shield) · data/bsgo_missile_arsenal.txt:1293
+outfit/cyrannus_visual/m_colonial_hd_m50_thunderbolt_tube_hull	outfit/cyrannus_arsenal/colonial_hd_m50_thunderbolt_tube_hull	Colonial HD-M50 Thunderbolt Tube (Hull) · data/bsgo_missile_arsenal.txt:1429
+outfit/cyrannus_visual/m_colonial_hd_m50_thunderbolt_tube_shield	outfit/cyrannus_arsenal/colonial_hd_m50_thunderbolt_tube_shield	Colonial HD-M50 Thunderbolt Tube (Shield) · data/bsgo_missile_arsenal.txt:1339
+outfit/cyrannus_visual/m_colonial_hd_x40_m_deluge_battery_hull	outfit/cyrannus_arsenal/colonial_hd_x40_m_deluge_battery_hull	Colonial HD-X40(M) Deluge Battery (Hull) · data/bsgo_missile_arsenal.txt:2826
+outfit/cyrannus_visual/m_colonial_hd_x40_m_deluge_battery_shield	outfit/cyrannus_arsenal/colonial_hd_x40_m_deluge_battery_shield	Colonial HD-X40(M) Deluge Battery (Shield) · data/bsgo_missile_arsenal.txt:2733
+outfit/cyrannus_visual/m_colonial_hd_x40_m_deluge_tube_hull	outfit/cyrannus_arsenal/colonial_hd_x40_m_deluge_tube_hull	Colonial HD-X40(M) Deluge Tube (Hull) · data/bsgo_missile_arsenal.txt:2875
+outfit/cyrannus_visual/m_colonial_hd_x40_m_deluge_tube_shield	outfit/cyrannus_arsenal/colonial_hd_x40_m_deluge_tube_shield	Colonial HD-X40(M) Deluge Tube (Shield) · data/bsgo_missile_arsenal.txt:2781
+outfit/cyrannus_visual/m_colonial_heavy_missile_battery_hull	outfit/cyrannus_arsenal/colonial_heavy_missile_battery_hull	Colonial Heavy Missile Battery (Hull) · data/bsgo_missile_arsenal.txt:2102
+outfit/cyrannus_visual/m_colonial_heavy_missile_battery_shield	outfit/cyrannus_arsenal/colonial_heavy_missile_battery_shield	Colonial Heavy Missile Battery (Shield) · data/bsgo_missile_arsenal.txt:2013
+outfit/cyrannus_visual/m_colonial_heavy_missile_tube_hull	outfit/cyrannus_arsenal/colonial_heavy_missile_tube_hull	Colonial Heavy Missile Tube (Hull) · data/bsgo_missile_arsenal.txt:2149
+outfit/cyrannus_visual/m_colonial_heavy_missile_tube_shield	outfit/cyrannus_arsenal/colonial_heavy_missile_tube_shield	Colonial Heavy Missile Tube (Shield) · data/bsgo_missile_arsenal.txt:2059
+outfit/cyrannus_visual/m_colonial_mangonel_battery_hull	outfit/cyrannus_arsenal/colonial_mangonel_battery_hull	Colonial Mangonel Battery (Hull) · data/bsgo_missile_arsenal.txt:1742
+outfit/cyrannus_visual/m_colonial_mangonel_battery_shield	outfit/cyrannus_arsenal/colonial_mangonel_battery_shield	Colonial Mangonel Battery (Shield) · data/bsgo_missile_arsenal.txt:1653
+outfit/cyrannus_visual/m_colonial_mangonel_tube_hull	outfit/cyrannus_arsenal/colonial_mangonel_tube_hull	Colonial Mangonel Tube (Hull) · data/bsgo_missile_arsenal.txt:1789
+outfit/cyrannus_visual/m_colonial_mangonel_tube_shield	outfit/cyrannus_arsenal/colonial_mangonel_tube_shield	Colonial Mangonel Tube (Shield) · data/bsgo_missile_arsenal.txt:1699
+outfit/cyrannus_visual/m_colonial_pegasus_battery_hull	outfit/cyrannus_arsenal/colonial_pegasus_battery_hull	Colonial Pegasus Battery (Hull) · data/bsgo_missile_arsenal.txt:3202
+outfit/cyrannus_visual/m_colonial_pegasus_battery_shield	outfit/cyrannus_arsenal/colonial_pegasus_battery_shield	Colonial Pegasus Battery (Shield) · data/bsgo_missile_arsenal.txt:3109
+outfit/cyrannus_visual/m_colonial_pegasus_tube_hull	outfit/cyrannus_arsenal/colonial_pegasus_tube_hull	Colonial Pegasus Tube (Hull) · data/bsgo_missile_arsenal.txt:3251
+outfit/cyrannus_visual/m_colonial_pegasus_tube_shield	outfit/cyrannus_arsenal/colonial_pegasus_tube_shield	Colonial Pegasus Tube (Shield) · data/bsgo_missile_arsenal.txt:3157
+outfit/cyrannus_visual/m_colonial_siw_9m_wasp_launcher_hull	outfit/cyrannus_arsenal/colonial_siw_9m_wasp_launcher_hull	Colonial SIW-9M Wasp Launcher (Hull) · data/bsgo_missile_arsenal.txt:874
+outfit/cyrannus_visual/m_colonial_siw_9m_wasp_launcher_shield	outfit/cyrannus_arsenal/colonial_siw_9m_wasp_launcher_shield	Colonial SIW-9M Wasp Launcher (Shield) · data/bsgo_missile_arsenal.txt:835
+outfit/cyrannus_visual/m_colonial_trebuchet_battery_hull	outfit/cyrannus_arsenal/colonial_trebuchet_battery_hull	Colonial Trebuchet Battery (Hull) · data/bsgo_missile_arsenal.txt:2462
+outfit/cyrannus_visual/m_colonial_trebuchet_battery_shield	outfit/cyrannus_arsenal/colonial_trebuchet_battery_shield	Colonial Trebuchet Battery (Shield) · data/bsgo_missile_arsenal.txt:2373
+outfit/cyrannus_visual/m_colonial_trebuchet_tube_hull	outfit/cyrannus_arsenal/colonial_trebuchet_tube_hull	Colonial Trebuchet Tube (Hull) · data/bsgo_missile_arsenal.txt:2509
+outfit/cyrannus_visual/m_colonial_trebuchet_tube_shield	outfit/cyrannus_arsenal/colonial_trebuchet_tube_shield	Colonial Trebuchet Tube (Shield) · data/bsgo_missile_arsenal.txt:2419
+outfit/cyrannus_visual/m_cylon_basestar_battery_hull	outfit/cyrannus_arsenal/cylon_basestar_battery_hull	Cylon Basestar Battery (Hull) · data/bsgo_missile_arsenal.txt:3390
+outfit/cyrannus_visual/m_cylon_basestar_battery_shield	outfit/cyrannus_arsenal/cylon_basestar_battery_shield	Cylon Basestar Battery (Shield) · data/bsgo_missile_arsenal.txt:3297
+outfit/cyrannus_visual/m_cylon_basestar_tube_hull	outfit/cyrannus_arsenal/cylon_basestar_tube_hull	Cylon Basestar Tube (Hull) · data/bsgo_missile_arsenal.txt:3439
+outfit/cyrannus_visual/m_cylon_basestar_tube_shield	outfit/cyrannus_arsenal/cylon_basestar_tube_shield	Cylon Basestar Tube (Shield) · data/bsgo_missile_arsenal.txt:3345
+outfit/cyrannus_visual/m_cylon_breach_light_launcher_hull	outfit/cyrannus_arsenal/cylon_breach_light_launcher_hull	Cylon Breach Light Launcher (Hull) · data/bsgo_missile_arsenal.txt:629
+outfit/cyrannus_visual/m_cylon_breach_light_launcher_shield	outfit/cyrannus_arsenal/cylon_breach_light_launcher_shield	Cylon Breach Light Launcher (Shield) · data/bsgo_missile_arsenal.txt:590
+outfit/cyrannus_visual/m_cylon_eviscerator_battery_hull	outfit/cyrannus_arsenal/cylon_eviscerator_battery_hull	Cylon Eviscerator Battery (Hull) · data/bsgo_missile_arsenal.txt:2642
+outfit/cyrannus_visual/m_cylon_eviscerator_battery_shield	outfit/cyrannus_arsenal/cylon_eviscerator_battery_shield	Cylon Eviscerator Battery (Shield) · data/bsgo_missile_arsenal.txt:2553
+outfit/cyrannus_visual/m_cylon_eviscerator_tube_hull	outfit/cyrannus_arsenal/cylon_eviscerator_tube_hull	Cylon Eviscerator Tube (Hull) · data/bsgo_missile_arsenal.txt:2689
+outfit/cyrannus_visual/m_cylon_eviscerator_tube_shield	outfit/cyrannus_arsenal/cylon_eviscerator_tube_shield	Cylon Eviscerator Tube (Shield) · data/bsgo_missile_arsenal.txt:2599
+outfit/cyrannus_visual/m_cylon_heavy_missile_battery_hull	outfit/cyrannus_arsenal/cylon_heavy_missile_battery_hull	Cylon Heavy Missile Battery (Hull) · data/bsgo_missile_arsenal.txt:2282
+outfit/cyrannus_visual/m_cylon_heavy_missile_battery_shield	outfit/cyrannus_arsenal/cylon_heavy_missile_battery_shield	Cylon Heavy Missile Battery (Shield) · data/bsgo_missile_arsenal.txt:2193
+outfit/cyrannus_visual/m_cylon_heavy_missile_tube_hull	outfit/cyrannus_arsenal/cylon_heavy_missile_tube_hull	Cylon Heavy Missile Tube (Hull) · data/bsgo_missile_arsenal.txt:2329
+outfit/cyrannus_visual/m_cylon_heavy_missile_tube_shield	outfit/cyrannus_arsenal/cylon_heavy_missile_tube_shield	Cylon Heavy Missile Tube (Shield) · data/bsgo_missile_arsenal.txt:2239
+outfit/cyrannus_visual/m_cylon_long_range_light_launcher_hull	outfit/cyrannus_arsenal/cylon_long_range_light_launcher_hull	Cylon Long-Range Light Launcher (Hull) · data/bsgo_missile_arsenal.txt:471
+outfit/cyrannus_visual/m_cylon_long_range_light_launcher_shield	outfit/cyrannus_arsenal/cylon_long_range_light_launcher_shield	Cylon Long-Range Light Launcher (Shield) · data/bsgo_missile_arsenal.txt:432
+outfit/cyrannus_visual/m_cylon_masher_launcher_hull	outfit/cyrannus_arsenal/cylon_masher_launcher_hull	Cylon Masher Launcher (Hull) · data/bsgo_missile_arsenal.txt:793
+outfit/cyrannus_visual/m_cylon_masher_launcher_shield	outfit/cyrannus_arsenal/cylon_masher_launcher_shield	Cylon Masher Launcher (Shield) · data/bsgo_missile_arsenal.txt:752
+outfit/cyrannus_visual/m_cylon_medium_support_battery_hull	outfit/cyrannus_arsenal/cylon_medium_support_battery_hull	Cylon Medium Support Battery (Hull) · data/bsgo_missile_arsenal.txt:1562
+outfit/cyrannus_visual/m_cylon_medium_support_battery_shield	outfit/cyrannus_arsenal/cylon_medium_support_battery_shield	Cylon Medium Support Battery (Shield) · data/bsgo_missile_arsenal.txt:1473
+outfit/cyrannus_visual/m_cylon_medium_support_tube_hull	outfit/cyrannus_arsenal/cylon_medium_support_tube_hull	Cylon Medium Support Tube (Hull) · data/bsgo_missile_arsenal.txt:1609
+outfit/cyrannus_visual/m_cylon_medium_support_tube_shield	outfit/cyrannus_arsenal/cylon_medium_support_tube_shield	Cylon Medium Support Tube (Shield) · data/bsgo_missile_arsenal.txt:1519
+outfit/cyrannus_visual/m_cylon_nuclear_torpedo_launcher_hull	outfit/cyrannus_arsenal/cylon_nuclear_torpedo_launcher_hull	Cylon Nuclear Torpedo Launcher (Hull) · data/bsgo_missile_arsenal.txt:3615
+outfit/cyrannus_visual/m_cylon_nuclear_torpedo_launcher_shield	outfit/cyrannus_arsenal/cylon_nuclear_torpedo_launcher_shield	Cylon Nuclear Torpedo Launcher (Shield) · data/bsgo_missile_arsenal.txt:3572
+outfit/cyrannus_visual/m_cylon_punisher_battery_hull	outfit/cyrannus_arsenal/cylon_punisher_battery_hull	Cylon Punisher Battery (Hull) · data/bsgo_missile_arsenal.txt:1922
+outfit/cyrannus_visual/m_cylon_punisher_battery_shield	outfit/cyrannus_arsenal/cylon_punisher_battery_shield	Cylon Punisher Battery (Shield) · data/bsgo_missile_arsenal.txt:1833
+outfit/cyrannus_visual/m_cylon_punisher_tube_hull	outfit/cyrannus_arsenal/cylon_punisher_tube_hull	Cylon Punisher Tube (Hull) · data/bsgo_missile_arsenal.txt:1969
+outfit/cyrannus_visual/m_cylon_punisher_tube_shield	outfit/cyrannus_arsenal/cylon_punisher_tube_shield	Cylon Punisher Tube (Shield) · data/bsgo_missile_arsenal.txt:1879
+outfit/cyrannus_visual/m_cylon_saturation_xl_battery_hull	outfit/cyrannus_arsenal/cylon_saturation_xl_battery_hull	Cylon Saturation XL Battery (Hull) · data/bsgo_missile_arsenal.txt:3014
+outfit/cyrannus_visual/m_cylon_saturation_xl_battery_shield	outfit/cyrannus_arsenal/cylon_saturation_xl_battery_shield	Cylon Saturation XL Battery (Shield) · data/bsgo_missile_arsenal.txt:2921
+outfit/cyrannus_visual/m_cylon_saturation_xl_tube_hull	outfit/cyrannus_arsenal/cylon_saturation_xl_tube_hull	Cylon Saturation XL Tube (Hull) · data/bsgo_missile_arsenal.txt:3063
+outfit/cyrannus_visual/m_cylon_saturation_xl_tube_shield	outfit/cyrannus_arsenal/cylon_saturation_xl_tube_shield	Cylon Saturation XL Tube (Shield) · data/bsgo_missile_arsenal.txt:2969
+outfit/cyrannus_visual/m_cylon_type_12b_wyvern_launcher_hull	outfit/cyrannus_arsenal/cylon_type_12b_wyvern_launcher_hull	Cylon Type-12B Wyvern Launcher (Hull) · data/bsgo_missile_arsenal.txt:953
+outfit/cyrannus_visual/m_cylon_type_12b_wyvern_launcher_shield	outfit/cyrannus_arsenal/cylon_type_12b_wyvern_launcher_shield	Cylon Type-12B Wyvern Launcher (Shield) · data/bsgo_missile_arsenal.txt:914
+outfit/cyrannus_visual/m_cylon_type_2b_azazel_launcher_hull	outfit/cyrannus_arsenal/cylon_type_2b_azazel_launcher_hull	Cylon Type-2B Azazel Launcher (Hull) · data/bsgo_missile_arsenal.txt:1111
+outfit/cyrannus_visual/m_cylon_type_2b_azazel_launcher_shield	outfit/cyrannus_arsenal/cylon_type_2b_azazel_launcher_shield	Cylon Type-2B Azazel Launcher (Shield) · data/bsgo_missile_arsenal.txt:1072
+outfit/cyrannus_visual/m_cylon_type_9rp_c_hydra_launcher_hull	outfit/cyrannus_arsenal/cylon_type_9rp_c_hydra_launcher_hull	Cylon Type 9RP-C Hydra Launcher (Hull) · data/bsgo_missile_arsenal.txt:1257
+outfit/cyrannus_visual/m_cylon_type_9rp_c_hydra_launcher_shield	outfit/cyrannus_arsenal/cylon_type_9rp_c_hydra_launcher_shield	Cylon Type 9RP-C Hydra Launcher (Shield) · data/bsgo_missile_arsenal.txt:1222
+outfit/cyrannus_visual/m_cylon_type_b_bereaver_launcher_hull	outfit/cyrannus_arsenal/cylon_type_b_bereaver_launcher_hull	Cylon Type B Bereaver Launcher (Hull) · data/bsgo_missile_arsenal.txt:313
+outfit/cyrannus_visual/m_cylon_type_b_bereaver_launcher_shield	outfit/cyrannus_arsenal/cylon_type_b_bereaver_launcher_shield	Cylon Type B Bereaver Launcher (Shield) · data/bsgo_missile_arsenal.txt:274
+outfit/cyrannus_visual/mauler	outfit/cyrannus_arsenal/mauler_medium_cannon_battery	Mauler Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:788
+outfit/cyrannus_visual/mauler_p	outfit/cyrannus_arsenal/mauler_p_medium_cannon_battery	Mauler-P Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:819
+outfit/cyrannus_visual/mole	outfit/cyrannus_arsenal/mole_industrial_medium_cannon_battery	Mole Industrial Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:755
+outfit/cyrannus_visual/ravager	outfit/cyrannus_arsenal/ravager_light_autocannon	Ravager Light Autocannon · data/bsgo_ballistic_arsenal.txt:364
+outfit/cyrannus_visual/ravager_p	outfit/cyrannus_arsenal/ravager_p_light_autocannon	Ravager-P Light Autocannon · data/bsgo_ballistic_arsenal.txt:391
+outfit/cyrannus_visual/saber	outfit/cyrannus_arsenal/saber_medium_cannon_battery	Saber Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:503
+outfit/cyrannus_visual/saber_p	outfit/cyrannus_arsenal/saber_p_medium_cannon_battery	Saber-P Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:534
+outfit/cyrannus_visual/shredder	outfit/cyrannus_arsenal/shredder_medium_cannon_battery	Shredder Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:914
+outfit/cyrannus_visual/shredder_p	outfit/cyrannus_arsenal/shredder_p_medium_cannon_battery	Shredder-P Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:945
+outfit/cyrannus_visual/slicer	outfit/cyrannus_arsenal/slicer_medium_cannon_battery	Slicer Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:977
+outfit/cyrannus_visual/slicer_p	outfit/cyrannus_arsenal/slicer_p_medium_cannon_battery	Slicer-P Medium Cannon Battery · data/bsgo_ballistic_arsenal.txt:1008
+outfit/cyrannus_visual/storm	outfit/cyrannus_arsenal/storm_light_autocannon	Storm Light Autocannon · data/bsgo_ballistic_arsenal.txt:115
+outfit/cyrannus_visual/storm_p	outfit/cyrannus_arsenal/storm_p_light_autocannon	Storm-P Light Autocannon · data/bsgo_ballistic_arsenal.txt:142
+outfit/cyrannus_visual/talon	outfit/cyrannus_arsenal/talon_heavy_cannon_battery	Talon Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1073
+outfit/cyrannus_visual/talon_p	outfit/cyrannus_arsenal/talon_p_heavy_cannon_battery	Talon-P Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1104
+outfit/cyrannus_visual/tempest	outfit/cyrannus_arsenal/tempest_heavy_cannon_battery	Tempest Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1136
+outfit/cyrannus_visual/tempest_p	outfit/cyrannus_arsenal/tempest_p_heavy_cannon_battery	Tempest-P Heavy Cannon Battery · data/bsgo_ballistic_arsenal.txt:1167
+outfit/cyrannus_visual/tornado	outfit/cyrannus_arsenal/tornado_light_autocannon	Tornado Light Autocannon · data/bsgo_ballistic_arsenal.txt:60
+outfit/cyrannus_visual/tornado_p	outfit/cyrannus_arsenal/tornado_p_light_autocannon	Tornado-P Light Autocannon · data/bsgo_ballistic_arsenal.txt:87
+outfit/cyrannus_visual_special/archive_aegis	outfit/huge shield	Archive Aegis · data/palimpsest.txt:20
+outfit/cyrannus_visual_special/archive_gyro_matrix	outfit/huge atomic steering	Archive Gyro Matrix · data/palimpsest.txt:66
+outfit/cyrannus_visual_special/archive_pulse_booster	outfit/afterburner	Archive Pulse Booster · data/palimpsest.txt:79
+outfit/cyrannus_visual_special/archive_vector_drive	outfit/huge atomic thruster	Archive Vector Drive · data/palimpsest.txt:52
+outfit/cyrannus_visual_special/meridian_command_relay	outfit/small shield	Meridian Command Relay · data/meridian_world.txt:21
+outfit/cyrannus_visual_special/meridian_hull_sleeve	outfit/small shield	Meridian Hull Sleeve · data/meridian_world.txt:32
+outfit/cyrannus_visual_special/wayfarer_shield_lattice	outfit/small shield	Wayfarer Shield Lattice · data/wayfarer_world.txt:103
+outfit/cyrannus_visual_special/wayfarer_vector_steering	outfit/small atomic steering	Wayfarer Vector Steering · data/wayfarer_world.txt:115
+hardpoint/bc_mining_head	hardpoint/cyrannus/bc_col_mining_laser_turret | hardpoint/cyrannus/bc_cyl_mining_laser_turret	docs/arsenal_propio/inventario.csv · ruta_anterior
+hardpoint/r2 laser turret	hardpoint/cyrannus/bc_cylon_dual_laser_turret | hardpoint/cyrannus/g2dual_laser_turret | hardpoint/cyrannus/r2_laser_turret | hardpoint/cyrannus/r2dual_laser_turret | hardpoint/cyrannus/r2heavy_laser_turret	docs/arsenal_propio/inventario.csv · ruta_anterior
+outfit/concussionmissile	outfit/cyrannus_arsenal/concussion_missile | outfit/cyrannus_arsenal/concussion_missile_launcher | outfit/cyrannus_arsenal/concussion_missile_storage_rack	docs/arsenal_propio/inventario.csv · ruta_anterior
+outfit/protontorpedo	outfit/cyrannus_arsenal/proton_torpedo | outfit/cyrannus_arsenal/proton_torpedo_launcher	docs/arsenal_propio/inventario.csv · ruta_anterior
+outfit/t1 weaponry/g1 lasercannon	outfit/cyrannus_arsenal/gi1_laser_cannon	docs/arsenal_propio/inventario.csv · ruta_anterior
+outfit/t1 weaponry/r1 lasercannon	outfit/cyrannus_arsenal/r1_laser_cannon	docs/arsenal_propio/inventario.csv · ruta_anterior
+outfit/t2 weaponry/g2 lasercannon	outfit/cyrannus_arsenal/g2_laser_cannon	docs/arsenal_propio/inventario.csv · ruta_anterior
+outfit/t2 weaponry/g2dual laserturret	outfit/cyrannus_arsenal/g2dual_laser_turret	docs/arsenal_propio/inventario.csv · ruta_anterior
+outfit/t2 weaponry/r2 lasercannon	outfit/cyrannus_arsenal/r2_laser_cannon	docs/arsenal_propio/inventario.csv · ruta_anterior
+outfit/t2 weaponry/r2 laserturret	outfit/cyrannus_arsenal/r2_laser_turret | outfit/cyrannus_arsenal/undertow_extraction_turret	docs/arsenal_propio/inventario.csv · ruta_anterior
+outfit/t2 weaponry/r2dual laserturret	outfit/cyrannus_arsenal/bc_cylon_dual_laser_turret | outfit/cyrannus_arsenal/r2dual_laser_turret	docs/arsenal_propio/inventario.csv · ruta_anterior
+outfit/t2 weaponry/r2heavy laserturret	outfit/cyrannus_arsenal/r2heavy_laser_turret	docs/arsenal_propio/inventario.csv · ruta_anterior
+outfit/turbolaser/r4dual turbolaserturret	outfit/cyrannus_arsenal/r4dual_turbolaser_turret	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_col_greenlaser2	projectile/cyrannus/colonial_bc_col_greenlaser2_beam	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_col_greenlaser2dual	projectile/cyrannus/colonial_bc_col_greenlaser2dual_beam	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_col_protontorpedo	projectile/cyrannus/colonial_bc_col_protontorpedo_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_col_redlaser	projectile/cyrannus/colonial_bc_col_redlaser_beam	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_col_redlaser2	projectile/cyrannus/colonial_bc_col_redlaser2_beam	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_col_redlaser2dual	projectile/cyrannus/colonial_bc_col_redlaser2dual_beam	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_col_redlaser3dual	projectile/cyrannus/colonial_bc_col_redlaser3dual_beam	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_col_rocket	projectile/cyrannus/colonial_bc_col_rocket_hull_missile | projectile/cyrannus/colonial_bc_col_rocket_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_col_sidewinder	projectile/cyrannus/colonial_bc_col_sidewinder_hull_missile | projectile/cyrannus/colonial_bc_col_sidewinder_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_cyl_concussionmissile	projectile/cyrannus/cylon_bc_cyl_concussionmissile_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_cyl_greenlaser	projectile/cyrannus/cylon_bc_cyl_greenlaser_beam	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_cyl_missile	projectile/cyrannus/cylon_bc_cyl_missile_hull_missile | projectile/cyrannus/cylon_bc_cyl_missile_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_cyl_redlaser2dual	projectile/cyrannus/cylon_bc_cyl_redlaser2dual_beam	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bc_cyl_rocket	projectile/cyrannus/cylon_bc_cyl_rocket_hull_missile | projectile/cyrannus/cylon_bc_cyl_rocket_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_col_hvy_hul	projectile/cyrannus/colonial_bsg_col_hvy_hul_hull_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_col_hvy_shd	projectile/cyrannus/colonial_bsg_col_hvy_shd_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_col_med_hul	projectile/cyrannus/colonial_bsg_col_med_hul_hull_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_col_med_shd	projectile/cyrannus/colonial_bsg_col_med_shd_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_col_nuc_hul	projectile/cyrannus/colonial_bsg_col_nuc_hul_hull_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_col_nuc_shd	projectile/cyrannus/colonial_bsg_col_nuc_shd_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_col_xl_hul	projectile/cyrannus/colonial_bsg_col_xl_hul_hull_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_col_xl_shd	projectile/cyrannus/colonial_bsg_col_xl_shd_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_colonial_round	effect/cyrannus/bsg_colonial_cannon_flash | projectile/cyrannus/colonial_bsg_colonial_round_ballistic | projectile/cyrannus/industrial_bsg_colonial_round_ballistic	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_cyl_hvy_hul	projectile/cyrannus/cylon_bsg_cyl_hvy_hul_hull_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_cyl_hvy_shd	projectile/cyrannus/cylon_bsg_cyl_hvy_shd_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_cyl_med_hul	projectile/cyrannus/cylon_bsg_cyl_med_hul_hull_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_cyl_med_shd	projectile/cyrannus/cylon_bsg_cyl_med_shd_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_cyl_nuc_hul	projectile/cyrannus/cylon_bsg_cyl_nuc_hul_hull_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_cyl_nuc_shd	projectile/cyrannus/cylon_bsg_cyl_nuc_shd_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_cyl_xl_hul	projectile/cyrannus/cylon_bsg_cyl_xl_hul_hull_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_cyl_xl_shd	projectile/cyrannus/cylon_bsg_cyl_xl_shd_shield_missile	docs/arsenal_propio/inventario.csv · ruta_anterior
+projectile/bsg_cylon_round	effect/cyrannus/bsg_cylon_cannon_flash | projectile/cyrannus/cylon_bsg_cylon_round_ballistic | projectile/cyrannus/industrial_bsg_cylon_round_ballistic	docs/arsenal_propio/inventario.csv · ruta_anterior

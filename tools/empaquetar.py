@@ -1,0 +1,168 @@
+"""Crea y verifica la distribución española con los blobs de un commit de Git."""
+import argparse
+import csv
+import hashlib
+import io
+import re
+import subprocess
+import tempfile
+import unicodedata
+import zipfile
+from collections import Counter
+from pathlib import Path
+
+BASE = "dde6bbcd40f51d06a17e74864ae20a95c3ed72e7"
+ROOT = "Battlestar-Cyrannus"
+CREDITS = {
+    "docs/arsenal_propio/CREDITOS.md",
+    "docs/arsenal_propio/audio.csv",
+    "docs/electronic_warfare/01_auditoria/fuentes_historicas.md",
+    "docs/electronic_warfare/02_implementacion/CREDITOS_GRAFICOS.md",
+    "docs/outfits_expansion/CREDITOS_GRAFICOS.md",
+    "docs/zhakor/FUENTES.md",
+    "docs/expansion_visual/imagenes.csv",
+    "docs/expansion_visual/frontera_y_zhakor/imagenes.csv",
+    "docs/expansion_visual/CREDITOS.md",
+}
+DEV = {".gitattributes", ".gitignore", ".github/workflows/paquete.yml",
+       "tools/empaquetar.py", "tools/retiradas.tsv", "tools/pruebas.py",
+       "docs/DISTRIBUCION.md"}
+RETIREMENTS = "59ab055c6a4fac56402cd7fae5db147b14c7734942f7e997efd93e0d697d9bee"
+
+
+def git(*args):
+    return subprocess.check_output(["git", *args])
+
+
+def tree(rev):
+    result = {}
+    for item in git("ls-tree", "-rz", rev).split(b"\0"):
+        if not item:
+            continue
+        meta, raw = item.split(b"\t", 1)
+        mode, kind, oid = meta.split()
+        if mode not in {b"100644", b"100755"} or kind != b"blob":
+            raise ValueError(f"Entrada no regular: {raw!r}")
+        result[raw.decode()] = oid.decode()
+    return result
+
+
+def blobs(files):
+    # Un proceso para toda la revisión. No usar git archive aquí, aplica export-ignore.
+    with subprocess.Popen(["git", "cat-file", "--batch"], stdin=subprocess.PIPE,
+                          stdout=subprocess.PIPE) as proc:
+        for path in sorted(files):
+            oid = files[path]
+            proc.stdin.write(oid.encode() + b"\n")
+            proc.stdin.flush()
+            actual, kind, size = proc.stdout.readline().split()
+            data = proc.stdout.read(int(size))
+            if (actual.decode() != oid or kind != b"blob" or len(data) != int(size)
+                    or proc.stdout.read(1) != b"\n"):
+                raise ValueError(f"Blob incompleto: {path}")
+            yield path, data
+        proc.stdin.close()
+        if proc.wait():
+            raise RuntimeError("Falló git cat-file")
+
+
+def family(path):
+    # ImageFileData.cpp y BlendingMode.h, v0.11.4
+    stem = path.removeprefix("images/").rsplit(".", 1)[0]
+    stem = stem.removesuffix("@2x").removesuffix("@1x").removesuffix("@sw")
+    return re.sub(r"[-+=~^][0-9]*$", "", stem)
+
+
+def portable(paths):
+    seen = set()
+    for path in paths:
+        key = unicodedata.normalize("NFC", path).casefold()
+        if key in seen:
+            raise ValueError(f"Colisión: {path}")
+        seen.add(key)
+        for part in key.split("/"):
+            if (not part or part.startswith(".") or part.endswith((" ", "."))
+                    or re.search(r'[<>:"\\|?*\x00-\x1f]', part)
+                    or re.fullmatch(r"(con|prn|aux|nul|com[1-9]|lpt[1-9])", part.split(".")[0])):
+                raise ValueError(f"Ruta no portable: {path}")
+
+
+def select(files, base, retired):
+    # Inventario cerrado. Una ruta nueva exige una decisión incluso dentro de docs.
+    unknown = files.keys() - base.keys() - DEV - CREDITS
+    if unknown:
+        raise ValueError(f"Sin clasificar: {sorted(unknown)}")
+    expected = {p: oid for p, oid in base.items() if not p.startswith("docs/")}
+    families = {family(p) for p in expected if p.startswith("images/")}
+    if retired - families:
+        raise ValueError("Familia desconocida en las retiradas")
+    for path, oid in list(expected.items()):
+        if path.startswith("images/") and family(path) in retired:
+            if path in files:
+                raise ValueError(f"Residuo de familia retirada: {path}")
+            del expected[path]
+        elif path != "README.md" and files.get(path) != oid:
+            raise ValueError(f"Falta o cambió una dependencia protegida: {path}")
+    required = expected.keys() | CREDITS
+    if required - files.keys():
+        raise ValueError(f"Faltan avisos o instrucciones: {sorted(required - files.keys())}")
+    portable(required)
+    return {p: files[p] for p in sorted(required)}
+
+
+def category(p):
+    return "/".join(p.split("/")[:2]) if p.startswith("images/") else (
+        p.split("/")[0] if "/" in p else "raíz")
+
+
+def build(files, dest):
+    hashes = {}
+    with zipfile.ZipFile(dest, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for path, data in blobs(files):
+            entry = zipfile.ZipInfo(f"{ROOT}/{path}", date_time=(1980, 1, 1, 0, 0, 0))
+            entry.create_system = 3
+            entry.external_attr = 0o100644 << 16
+            z.writestr(entry, data, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
+            hashes[path] = hashlib.sha256(data).digest()
+    sizes = Counter()
+    with zipfile.ZipFile(dest) as z, tempfile.TemporaryDirectory() as clean:
+        if z.namelist() != [f"{ROOT}/{p}" for p in sorted(files)] or z.testzip():
+            raise ValueError("Estructura, orden o CRC incorrectos")
+        z.extractall(clean)
+        for path, digest in hashes.items():
+            if hashlib.sha256((Path(clean)/ROOT/path).read_bytes()).digest() != digest:
+                raise ValueError(f"Contenido alterado al extraer: {path}")
+            sizes[category(path)] += z.getinfo(f"{ROOT}/{path}").compress_size
+    return sizes
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("revision", help="Commit explícito del repositorio español")
+    parser.add_argument("--salida", type=Path, default=Path("dist"))
+    args = parser.parse_args()
+    commit = git("rev-parse", "--verify", "--end-of-options", args.revision+"^{commit}").decode().strip()
+    files = tree(commit)
+    manifest = git("show", commit+":tools/retiradas.tsv")
+    if hashlib.sha256(manifest).hexdigest() != RETIREMENTS:
+        raise ValueError("Cambió la lista de bajas auditada")
+    rows = csv.DictReader(io.StringIO(manifest.decode()), delimiter="\t")
+    selected = select(files, tree(BASE), {r["familia"] for r in rows})
+    version, = re.findall(r'^version[ \t]+"([0-9]+(?:\.[0-9]+)+)"[ \t]*$',
+                          git("show", commit+":plugin.txt").decode(), re.M)
+    args.salida.mkdir(parents=True, exist_ok=True)
+    archive = args.salida/f"{ROOT}-{version}-ES.zip"
+    with tempfile.TemporaryDirectory(dir=args.salida) as tmp:
+        dest = Path(tmp)/archive.name
+        sizes = build(selected, dest)
+        digest = hashlib.sha256(dest.read_bytes()).hexdigest()
+        dest.replace(archive)
+    checksum = f"{digest}  {archive.name}\n"
+    archive.with_suffix(".zip.sha256").write_bytes(checksum.encode())
+    print(commit, len(selected), archive.stat().st_size, checksum)
+    for cat, size in sorted(sizes.items()):
+        print(cat, size)
+
+
+if __name__ == "__main__":
+    main()
