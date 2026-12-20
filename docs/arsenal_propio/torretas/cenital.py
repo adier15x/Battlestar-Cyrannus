@@ -116,41 +116,31 @@ def cuarta(modelo, placa, rect):
 
 
 def lanzador(modelo):
-    # Eje de lanzamiento en el centro de un lienzo impar. Coordenadas nativas.
-    im = Image.new('RGBA', (15,15))
+    """Media silueta más el eje. El píxel central (7, 7) es la salida de los tres modelos."""
+    paleta = {'.': (0,0,0,0), 'x': '#090e19', 'g': '#41506a', 'm': '#97a6bf',
+              'b': '#fff1dc', 's': '#f5faff', 'r': '#c42a26', 'R': '#ff2317'}
+    trazos = {
+        # Misiles gemelos por delante de las abrazaderas, aletas rojas en la cola.
+        'thunderbolt': [
+            '....x...', '...xsx..', '...xbx..', '..xmbbx.', '..xgggx.',
+            '..xmbbx.', '..xsbbxg', '.xxsbbxx', '.xbbbbxg', 'xrrbbxxs',
+            'xbbbbxxb', 'xgbrrgxg', '.xxggxxg', '..xmmxxx', '..xxxx..'],
+        # Bocas frontales alternadas en dos contenedores articulados.
+        'mangonel': [
+            '........', '.xxxxx..', 'xbbbbbx.', 'xgxgxgxx', 'xbmbmbxs',
+            'xgxgxgxg', 'xsssssxm', 'xgggggxx', 'xbbbbbxg', 'xrrrrrxm',
+            'xbbbbbxg', 'xgggggxg', '.xxmxxxx', '...xxx..', '........'],
+        # Espina plateada entre dos pinzas curvas con una línea de luz interior.
+        'punisher': [
+            '.......x', '......xs', '..x...xs', '..mx.xms', '.xsx.xgs',
+            '.xsxxxms', 'xmsRxxss', 'xmsRxxgx', 'xmsRxxms', 'xmsRxxss',
+            'xgsRxxgg', '.xsxxmsg', '.xmx.gxx', '.xx..xx.', '.x......']
+    }
+    im = Image.new('RGBA',(15,15))
     draw = ImageDraw.Draw(im)
-    ink, pale, red = '#0b101b', '#fff0db', '#c12b24'
-    steel, silver = '#53617d', '#f1f8ff'
-    if modelo == 'thunderbolt':
-        draw.polygon([(2,1),(5,1),(6,3),(8,3),(9,1),(12,1),(14,6),(12,13),
-                      (9,13),(8,12),(6,12),(5,13),(2,13),(0,6)],ink)
-        for x in (2,10):
-            draw.rectangle((x,2,x+2,11),pale)
-            draw.rectangle((x,4,x+2,5),red)
-            draw.rectangle((x,10,x+2,11),steel)
-        draw.rectangle((6,3,8,4),silver)
-    elif modelo == 'mangonel':
-        draw.polygon([(4,0),(10,0),(10,3),(14,4),(14,12),(12,14),(2,14),(0,12),(0,4),(4,3)],ink)
-        for x in (5,9):
-            draw.line((x,1,x,5),pale)
-        for x in (1,11):
-            draw.rectangle((x,4,x+2,12),pale)
-            for y in (5,8,11):
-                draw.line((x,y,x+2,y),steel)
-        draw.rectangle((5,11,9,12),red)
-    elif modelo == 'punisher':
-        draw.polygon([(7,0),(10,3),(12,2),(14,7),(13,12),(10,14),(7,12),(4,14),
-                      (1,12),(0,7),(2,2),(4,3)],ink)
-        draw.polygon([(7,1),(9,4),(5,4)],silver)
-        for x in (2,12):
-            draw.ellipse((x-1,4,x+1,11),silver)
-            draw.line((x,6,x,9),red,1)
-        draw.polygon([(4,13),(7,10),(10,13),(7,12)],'#ff2215')
-    else:
-        raise ValueError(modelo)
-    draw.ellipse((4,4,10,10),ink)
-    draw.ellipse((5,5,9,9),silver)
-    draw.ellipse((6,6,8,8),ink)
+    for y, mitad in enumerate(trazos[modelo]):
+        for x, tono in enumerate(mitad + mitad[-2::-1]):
+            draw.point((x,y),paleta[tono])
     return im
 
 

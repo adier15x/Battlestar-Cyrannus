@@ -261,112 +261,204 @@ def gutter(_):
     bore(3.636,.471)
 
 
-def well(x,y,z,r):
-    # Un pozo vertical abierto con paredes, reborde y sombra interior.
-    for mat,inner,outer,h in [(steel,.69,1,.134),(chrome,.77,.92,.184),(black,.54,.77,.088)]:
-        verts,faces=[],[]
-        for i in range(48):
-            angle=i*math.pi/24
-            for radius,dz in ((inner,-.25),(outer,-.25),(outer,h),(inner,h)):
-                verts.append((x+r*radius*math.cos(angle),y+r*radius*math.sin(angle),z+dz))
-        for i in range(48):
-            for j in range(4):
-                k=(j+1)%4
-                a,b=4*i,4*((i+1)%48)
-                faces.append((a+j,b+j,b+k,a+k))
-        mesh=bpy.data.meshes.new('Pozo')
-        mesh.from_pydata(verts,[],faces)
-        ob=bpy.data.objects.new('Boca vertical',mesh)
-        bpy.context.scene.collection.objects.link(ob)
-        ob.data.materials.append(mat)
-        bevel=ob.modifiers.new('Labio','BEVEL')
-        bevel.width,bevel.segments=.018,3
-        ob.modifiers.new('Normales','WEIGHTED_NORMAL')
-    pin(x,y,z-.13,r*.72,.078,black)
+def missile_skin(x, z, sections, mat, facets=48):
+    """Perfil de revolución en coordenadas locales del carril inclinado."""
+    verts, faces = [], []
+    for y, radius in sections:
+        for j in range(facets):
+            a = math.tau*(j+.5)/facets
+            verts.append((radius*math.cos(a), y, radius*math.sin(a)))
+    for i in range(len(sections)-1):
+        for j in range(facets):
+            a, b = i*facets+j, i*facets+(j+1)%facets
+            faces.append((a, a+facets, b+facets, b))
+    faces += [tuple(range(facets)),tuple(reversed(range(len(verts)-facets,len(verts))))]
+    mesh = bpy.data.meshes.new('Perfil de la ojiva')
+    mesh.from_pydata(verts, [], faces)
+    ob = bpy.data.objects.new('Ojiva', mesh)
+    bpy.context.scene.collection.objects.link(ob)
+    ob.rotation_euler.x = m.angle
+    ob.location = (x,-z*math.sin(m.angle),m.height+z*math.cos(m.angle))
+    ob.data.materials.append(mat)
+    if facets > 12:
+        for poly in mesh.polygons[:-2]:
+            poly.use_smooth = True
 
 
-def payload(variant,x,y,z,r):
-    # Conector circular y junta azul para escudos. Cuña ámbar para casco.
-    pin(x,y,z,r,.122,graphite)
-    if variant=='shield':
-        pin(x,y,z+.061,r*.794,.087,cyan)
-        pin(x,y,z+.106,r*.468,.054,black)
-        pin(x,y,z+.134,r*.213,.028,chrome)
+def vane(x, z, profile, mat, azimuth=0):
+    """Aleta con espesor, girada alrededor del eje del misil."""
+    vertices = [(u,y,r) for u in (-.039,.039) for y,r in profile]
+    n = len(profile)
+    faces = [tuple(reversed(range(n))),tuple(range(n,2*n))]
+    for i in range(n):
+        j = (i+1)%n
+        faces.append((i,j,j+n,i+n))
+    mesh = bpy.data.meshes.new('Aleta')
+    mesh.from_pydata(vertices,[],faces)
+    ob = bpy.data.objects.new('Aleta',mesh)
+    bpy.context.scene.collection.objects.link(ob)
+    ob.location = (x,-z*math.sin(m.angle),m.height+z*math.cos(m.angle))
+    ob.rotation_mode = 'YXZ'
+    ob.rotation_euler = (m.angle,azimuth,0)
+    ob.data.materials.append(mat)
+    bevel = ob.modifiers.new('Arista','BEVEL')
+    bevel.width, bevel.segments = .025, 3
+    ob.modifiers.new('Normales','WEIGHTED_NORMAL')
+
+
+def bands(x, z, y, radius, version):
+    if version == 'shield':
+        tube(y,y+.262,radius,cyan,x,z)
+        tube(y+.312,y+.372,radius,chrome,x,z)
     else:
-        for i,mat in enumerate((amber,black)):
-            a=(1.112 if i==0 else .579)*r
-            box(x,y,z+.082+i*.047,a,a,.079,mat,.024).rotation_euler.z=math.pi/4
+        for start in (y,y+.23):
+            tube(start,start+.14,radius,amber,x,z)
 
 
 def thunderbolt(v):
-    # Batería de escolta. Dos casetes cilíndricos flanquean el pozo central.
-    box(0,-.153,1.066,3.078,2.701,.896,graphite,.246)
-    box(0,.174,1.384,1.619,2.786,.729,ivory,.127)
-    well(0,0,1.891,.768)
+    # Dos carriles abiertos con misiles de aletas plegadas sobre una cuna articulada.
+    m.angle, m.height = .266, 1.667
+    box(0,-.203,.973,2.59,1.96,.75,steel,.21)
+    jacket(-.115,2.642,3.13,.681,graphite,-.581,bevel=.159)
+    jacket(-.31,2.496,.63,1.23,ivory,.154,bevel=.124)
+    jacket(-.907,.506,.689,.382,dark,.72,bevel=.096)
+    jacket(-1.15,.068,.437,.153,cyan if v=='shield' else amber,.752)
+    for j in range(5):
+        jacket(-.428+.143*j,.068,.422,.068,steel,.775,bevel=.023)
     for s in (-1,1):
-        x=s*1.32
-        tube(-1.622,2.189,.487,graphite,x)
-        for y,w,r,mat in [(-1.558,.43,.538,steel),(-1.107,.854,.578,ivory),(-.216,.287,.581,red),
-                          (.112,1.362,.579,ivory),(1.487,.212,.554,red),(1.73,.409,.532,steel)]:
-            tube(y,y+w,r,mat,x)
-        lock(-1.633,1.121,x,.498,steel)
-        bearing(s,1.864,.018,1.261,.371,red)
-        payload(v,x,-.631,1.834,.331)
-        for y in (.327,.526,.725,.924):
-            jacket(y,.126,.697,.067,steel,.564,x,.027)
-        tube(2.193,2.255,.38,black,x)
-        tube(2.23,2.338,.328,nickel,x)
-    vent(0,1.174,1.743,4,.967)
-    box(0,-1.178,1.628,1.355,.731,.391,steel,.083)
-    payload(v,0,-1.214,1.852,.335)
+        x = s*.964
+        # Mordazas y guía inferior.
+        jacket(.403,4.093,1.117,.425,steel,-.407,x,.091)
+        jacket(1.231,2.748,.798,.262,ivory,-.418,x,.074)
+        for side in (-1,1):
+            tube(-1.443,2.481,.108,nickel,x+side*.501,-.169)
+            tube(1.831,2.073,.122,red,x+side*.501,-.169)
+        jacket(-.607,2.23,1.415,.903,ivory,-.136,x,.159)
+        jacket(-.032,.274,1.442,.925,red,-.133,x,.091)
+        jacket(.233,.082,1.437,.921,red,-.13,x,.033)
+        bearing(s,1.691,-.462,1.348,.425,steel)
+        jacket(-1.75,.279,1.203,.898,graphite,-.071,x,.124)
+        for j in range(4):
+            jacket(-1.509+.142*j,.08,.079,.38,black,-.157,1.668*s,.023)
+        # Una ojiva larga sobresale de cada guía. Anillos de identificación en el morro.
+        z=.335
+        tube(-1.647,2.443,.414,ivory,x,z)
+        tube(-1.696,-.779,.448,steel,x,z)
+        for y in (-1.54,-1.345,-1.15):
+            tube(y,y+.108,.457,nickel,x,z)
+        for y in (-.807,.451,1.799):
+            tube(y,y+.088,.422,graphite,x,z)
+        tube(2.212,2.827,.423,graphite,x,z)
+        bands(x,z,2.319,.431,v)
+        missile_skin(x,z,[(2.814,.416),(3.147,.39),(3.523,.284),(3.907,.105)],ivory)
+        missile_skin(x,z,[(3.897,.108),(4.104,.01)],nickel)
+        for a in (0,s*math.pi/2):
+            vane(x,z,[(-1.344,.399),(-1.691,.894),(-1.111,.868),(-.317,.394)],red,a)
+            vane(x,z,[(.98,.398),(.868,.674),(1.122,.667),(1.762,.4)],steel,a)
+        for y,w,r,mat in [(-1.86,.17,.475,graphite),(-2.012,.177,.428,nickel),
+                          (-2.05,.051,.353,black),(-2.083,.044,.229,steel),(-2.097,.022,.167,black)]:
+            tube(y,y+w,r,mat,x,z)
 
 
 def mangonel(v):
-    # Correderas paralelas y dos bandejas con tres celdas por lado.
-    box(0,-.136,.996,3.201,2.936,.927,steel,.19)
-    box(0,-.011,1.309,1.559,3.364,.757,dark,.124)
-    well(0,0,1.749,.727)
+    # Desde el cuarto delantero se ven ambas matrices de bocas y el soporte de giro.
+    from mathutils import Vector
+    m.angle, m.height = math.radians(44), 2.14
+    cam = m.scene.camera
+    cam.location = (-10,8.1,9.21)
+    cam.rotation_euler = (Vector((0,0,1.68))-cam.location).to_track_quat('-Z','Y').to_euler()
+    box(0,-.092,1.272,2.254,1.594,1.32,steel,.213)
+    box(0,.722,1.205,1.648,.342,.844,ivory,.105)
+    for j in range(4):
+        box(0,.903,.978+.139*j,1.08,.082,.078,graphite,.018)
+    pin(0,0,2.019,.534,3.791,black,'X')
+    jacket(.539,2.566,.682,.797,graphite,-.031,bevel=.129)
+    jacket(1.906,.561,.732,.563,nickel,.066,bevel=.113)
+    tube(2.181,2.234,.243,black,0,.066)
+    tube(2.233,2.259,.162,cyan if v=='shield' else amber,0,.066)
     for s in (-1,1):
-        x=s*1.281
-        box(x,-.347,1.283,1.006,3.036,.934,ivory,.183)
-        box(x,-.33,1.699,.815,2.716,.184,graphite,.089)
-        box(x,-1.421,1.217,1.036,.231,.962,red,.06)
-        for i in range(3):
-            y=.49-i*.821
-            payload(v,x,y,1.819,.354)
-        bearing(s,1.791,-.117,1.19,.368,nickel)
-        box(x,-1.862,1.293,.708,.086,.547,black,.044)
-        for i in range(3):
-            box(x,-1.922,1.151+i*.158,.592,.103,.081,chrome,.022,.29)
-        tube(.831,2.363,.235,graphite,s*.637,.173)
-        tube(1.186,2.21,.251,ivory,s*.637,.173)
-        tube(2.005,2.211,.264,red,s*.637,.173)
-    vent(0,1.135,1.696,4,.684)
-    box(0,-1.196,1.677,1.432,.752,.183,ivory,.062)
-    box(0,-1.196,1.774,.222,.653,.023,red,.009)
+        x=s*1.381
+        # Dos bloques de seis celdas con contramarcos hexagonales.
+        jacket(.489,3.186,2.135,1.668,dark,.013,x,.22)
+        jacket(-.644,.781,2.203,1.744,steel,.013,x,.163)
+        jacket(.811,1.973,2.232,1.783,ivory,.014,x,.164)
+        jacket(1.211,.336,2.257,1.807,red,.014,x,.087)
+        jacket(1.539,.092,2.247,1.794,red,.014,x,.043)
+        jacket(1.987,.438,2.28,1.854,nickel,.014,x,.161)
+        jacket(2.19,.182,2.106,1.656,black,.014,x,.087)
+        for j in range(5):
+            jacket(-.124+.157*j,.088,1.244,.053,graphite,.906,x,.022)
+        jacket(.768,.368,.816,.074,graphite,.908,x,.028)
+        for k in range(1 if v=='shield' else 2):
+            jacket(.768,.244,.62 if v=='shield' else .23,.036,
+                   cyan if v=='shield' else amber,.951,x+(.352*k-.176 if v=='hull' else 0),.012)
+        bearing(s,2.467,-.037,2.061,.497,red)
+        for i in range(4):
+            jacket(.354+i*.16,.084,.061,.784,steel,.032,s*2.491,.016)
+        for j in range(3):
+            for k in range(2):
+                dx, dz = x+(j-1)*.662,.015+(k-.5)*.739
+                missile_skin(dx,dz,[(2.251,.366),(2.354,.366),(2.384,.33)],steel,6)
+                tube(2.368,2.394,.302,chrome,dx,dz)
+                tube(2.392,2.406,.263,black,dx,dz)
+                if (j+k)%2 == 0:
+                    tube(2.405,2.414,.197,cyan if v=='shield' else amber,dx,dz)
+                    missile_skin(dx,dz,[(2.41,.171),(2.55,.136),(2.719,.017)],nickel)
+                else:
+                    tube(2.405,2.411,.191,graphite,dx,dz)
+                    tube(2.41,2.417,.148,black,dx,dz)
 
 
 def punisher(v):
-    # Nervios curvos, depósitos en media luna y espolón delantero.
-    shell(0,[(-1.89,1.097,.244,.211,0),(-1.314,1.092,1.683,.576,0),
-             (.192,1.142,1.641,.637,0),(2.641,1.428,.146,.133,0)],graphite)
-    well(0,0,1.826,.863)
+    # Un torpedo central con aletas de cuchillo entre dos caparazones abiertos.
+    m.angle, m.height = .279, 1.698
+    shell(0,[(-2.218,.988,.19,.212,0),(-1.462,1.074,1.354,.663,0),
+             (.335,1.201,1.666,.69,0),(1.829,1.442,.382,.272,0)],graphite)
     for s in (-1,1):
-        bearing(s,1.556,-.069,1.076,.401,steel)
-        blade=[(-1.957,1.231,.047,.061,.562),(-1.414,1.486,.52,.521,1.196),
-               (-.39,1.451,.637,.589,1.433),(.837,1.503,.421,.444,1.462),
-               (2.442,1.579,.034,.051,.476)]
-        pod(s,blade,chrome)
-        for x,y,z,r in ((1.244,-1.05,1.986,.317),(1.424,-.257,2.041,.366),(1.387,.557,1.98,.298)):
-            payload(v,s*x,y,z,r)
-        crescent(s,[(-1.994,1.172,.056,.062,.447),(-1.446,1.708,.167,.131,.765),
-                    (-.794,1.804,.076,.085,.948),(-.481,1.806,.017,.019,1.097)],ruby)
-    shell(0,[(.697,1.326,.421,.251,0),(1.127,1.596,.678,.466,0),
-             (1.979,1.517,.429,.32,0),(2.711,1.496,.052,.052,0)],nickel)
-    shell(0,[(.981,1.749,.131,.058,0),(1.363,1.969,.211,.14,0),
-             (2.338,1.711,.023,.021,0)],ruby)
-    for i in range(4):
-        box(0,-1.133-.181*i,1.681-i*.098,.973-i*.128,.122,.089,steel,.029,.403)
+        bearing(s,1.468,-.24,1.12,.407,steel)
+        outer=[(-2.577,1.511,.03,.047,1.677),(-1.935,1.634,.401,.451,1.35),
+               (-.804,1.663,.654,.727,1.282),(.292,1.814,.632,.676,1.479),
+               (1.366,1.955,.416,.392,1.393),(2.951,2.543,.028,.027,.788)]
+        pod(s,outer,chrome,.313)
+        crescent(s,[(-2.382,1.617,.047,.046,1.574),(-1.43,2.052,.25,.207,1.219),
+                    (-.313,2.296,.254,.207,1.278),(.949,2.294,.101,.09,1.451),
+                    (1.926,2.32,.022,.017,1.287)],graphite)
+        crescent(s,[(-2.091,1.882,.016,.017,1.421),(-1.334,2.214,.129,.146,1.265),
+                    (-.345,2.455,.138,.126,1.309),(1.286,2.37,.016,.016,1.408)],ruby)
+        crescent(s,[(-2.271,1.047,.052,.019,1.012),(-1.138,1.255,.564,.356,1.436),
+                    (.199,1.419,.527,.477,1.653),(1.699,1.994,.05,.037,1.592)],nickel)
+        tube(-1.236,2.013,.123,steel,s*.671,.186)
+    z=.603
+    tube(-1.869,2.566,.567,graphite,0,z)
+    for i in range(5):
+        tube(-1.573+i*.193,-1.465+i*.193,.619,nickel,0,z)
+    for y,w,r,mat in [(-1.943,.367,.618,steel),(-2.04,.126,.528,chrome),(-2.064,.045,.466,black),
+                      (-2.087,.039,.315,ruby),(-2.112,.038,.231,black),(-.651,1.731,.598,nickel),
+                      (1.186,.843,.578,steel),(2.085,.581,.566,black)]:
+        tube(y,y+w,r,mat,0,z)
+    bands(0,z,2.189,.576,v)
+    missile_skin(0,z,[(2.659,.566),(3.016,.535),(3.478,.414),(4.17,.172)],chrome)
+    missile_skin(0,z,[(4.168,.173),(4.571,.018)],graphite)
+    for a in (-.776,.776):
+        vane(0,z,[(-1.696,.543),(-2.032,1.002),(-1.083,.975),(.217,.556)],steel,a)
+        vane(0,z,[(.698,.525),(.313,1.073),(.844,1.023),(1.967,.549)],chrome,a)
+
+
+def encuadrar():
+    # Ajustar la cámara al volumen real en la vista ortográfica, sin recortar el PNG.
+    from mathutils import Vector
+    bpy.context.view_layer.update()
+    cam = m.scene.camera
+    view = cam.matrix_world.inverted()
+    points = []
+    for ob in m.scene.objects:
+        if ob.type == 'MESH':
+            transform = view @ ob.matrix_world
+            points.extend(transform @ v.co for v in ob.data.vertices)
+    lo = Vector((min(v.x for v in points),min(v.y for v in points)))
+    hi = Vector((max(v.x for v in points),max(v.y for v in points)))
+    cam.data.ortho_scale = max(hi-lo)/.88
+    cam.data.shift_x, cam.data.shift_y = (lo+hi)*(.5/cam.data.ortho_scale)
 
 
 if __name__ == '__main__':
@@ -390,11 +482,11 @@ if __name__ == '__main__':
         m.studio()
         m.angle, m.height = .155, 1.35
         m.scene.camera.data.ortho_scale = scale
-        # Centrar los volúmenes anchos sin mover el pivote del montaje.
-        m.scene.camera.data.shift_x = {thunderbolt:.076, mangonel:.13, punisher:.108,
-                                       eradicator:.053}.get(build,0.)
+        m.scene.camera.data.shift_x = .053 if build == eradicator else 0.
         m.scene.cycles.samples = 64
         m.turntable()
         build(variant)
+        if variant in ('shield', 'hull'):
+            encuadrar()
         m.scene.render.filepath = str(HERE / (key+'.png'))
         bpy.ops.render.render(write_still=True)

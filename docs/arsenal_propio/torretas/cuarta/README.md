@@ -10,7 +10,7 @@ Esta lámina combina texturas. La tienda y las maniobras de las tablas siguiente
 
 En la [base balística](../../../../data/bsgo_ballistic_arsenal.txt) quedaban tres cañones coloniales, tres Cylon y la minera Gutter. Los [lanzamisiles medianos](../../../../data/bsgo_missile_arsenal.txt) permiten ensayar el lanzamiento en los mismos puertos con ambas ojivas. El [catálogo](catalogo.tsv) enumera los 19 identificadores de esta serie.
 
-El relieve de [arte.py](../../arte.py) acentuaba el borde exterior de los dibujos planos. Las seis versiones -P superponían guías a esa superficie. En los lanzadores, un pequeño inserto de color distinguía Shield y Hull. Ahora el plato queda por debajo de la mecánica. Los refuerzos, los pozos y los conectores tienen espesor propio. La cámara ortográfica y las luces siguen la [guía de las torretas anteriores](../README.md#guía-para-el-siguiente-artista).
+El relieve de [arte.py](../../arte.py) acentuaba el borde exterior de los dibujos planos. Las seis versiones -P superponían guías a esa superficie. En los lanzadores, un pequeño inserto de color distinguía Shield y Hull. Ahora el plato queda por debajo de la mecánica. Los refuerzos, los raíles y las ojivas tienen espesor propio. La proyección ortográfica y las luces siguen la [guía de las torretas anteriores](../README.md#guía-para-el-siguiente-artista).
 
 | Modelo | Señal visual | Estándar | Variante -P |
 |---|---|---|---|
@@ -22,17 +22,25 @@ El relieve de [arte.py](../../arte.py) acentuaba el borde exterior de los dibujo
 | Eradicator | Dos cápsulas rojas y una boca ancha con anillos de acero. | [Antes](pruebas/antes-Eradicator.png) · [Ahora](pruebas/despues-Eradicator.png) | [Antes](pruebas/antes-Eradicator-P.png) · [Ahora](pruebas/despues-Eradicator-P.png) |
 | Gutter | Las defensas curvas amarillas protegen las tuberías de cobre y el cabezal estriado. | [Antes](pruebas/antes-Gutter.png) · [Ahora](pruebas/despues-Gutter.png) | Sin variante |
 
-| Lanzador | Señal visual | Shield · conectores azules redondos | Hull · conectores ámbar angulares |
+## Segunda versión de los lanzamisiles
+
+![Los tres lanzadores Shield rediseñados, las variantes Hull y la primera versión de Shield](lanzamisiles.png)
+
+En la [primera versión de la serie](https://github.com/adier15x/Battlestar-Cyrannus/commit/3d5c3c0a012c32b1feae719663c262ff0abcf12b) dominaba la misma abertura circular en los tres modelos. Esta revisión distingue cada uno por su perfil. Arriba está el nuevo diseño Shield. Debajo se ven la nueva versión Hull y la antigua Shield. Las tablas y las capturas de «Antes» siguen comparando con la base de la PR #33.
+
+Thunderbolt y Punisher llevan una banda celeste para Shield y dos ámbar para Hull. En Mangonel los aros de las celdas cargadas y la óptica central identifican la variante. La tienda muestra una configuración fija de cada modelo. La cantidad de misiles visibles en la ilustración es independiente del inventario.
+
+| Lanzador | Señal visual | Shield · celeste | Hull · ámbar |
 |---|---|---|---|
-| HD-M50 Thunderbolt | Dos depósitos cilíndricos rodean el pozo vertical. | [Antes](pruebas/antes-Thunderbolt-Shield.png) · [Ahora](pruebas/despues-Thunderbolt-Shield.png) | [Antes](pruebas/antes-Thunderbolt-Hull.png) · [Ahora](pruebas/despues-Thunderbolt-Hull.png) |
-| Mangonel | Dos bandejas de tres celdas con guías paralelas. | [Antes](pruebas/antes-Mangonel-Shield.png) · [Ahora](pruebas/despues-Mangonel-Shield.png) | [Antes](pruebas/antes-Mangonel-Hull.png) · [Ahora](pruebas/despues-Mangonel-Hull.png) |
-| Punisher | Dos depósitos curvos convergen en un espolón rojo. | [Antes](pruebas/antes-Punisher-Shield.png) · [Ahora](pruebas/despues-Punisher-Shield.png) | [Antes](pruebas/antes-Punisher-Hull.png) · [Ahora](pruebas/despues-Punisher-Hull.png) |
+| HD-M50 Thunderbolt | Dos misiles a la vista sobre raíles articulados, con aletas rojas. | [Antes](pruebas/antes-Thunderbolt-Shield.png) · [Ahora](pruebas/despues-Thunderbolt-Shield.png) | [Antes](pruebas/antes-Thunderbolt-Hull.png) · [Ahora](pruebas/despues-Thunderbolt-Hull.png) |
+| Mangonel | Dos bloques inclinados de seis celdas hexagonales con ojivas intercaladas. | [Antes](pruebas/antes-Mangonel-Shield.png) · [Ahora](pruebas/despues-Mangonel-Shield.png) | [Antes](pruebas/antes-Mangonel-Hull.png) · [Ahora](pruebas/despues-Mangonel-Hull.png) |
+| Punisher | Dos mandíbulas de cromo con luces rojas envuelven un torpedo Cylon. | [Antes](pruebas/antes-Punisher-Shield.png) · [Ahora](pruebas/despues-Punisher-Shield.png) | [Antes](pruebas/antes-Punisher-Hull.png) · [Ahora](pruebas/despues-Punisher-Hull.png) |
 
 ## Dos orígenes de disparo
 
 **Cañones.** En la base, `fit_ballistic` adaptaba el tubo y el cuerpo por franjas. En los siete dibujos quedaban entre seis y siete filas libres. Los nuevos montajes cenitales mantienen el lienzo de 26×58, el pivote (13, 29) y la boca (13, 21). A zoom 1 la media escala del motor convierte esos ocho píxeles en las cuatro unidades de `hardpoint offset` originales.
 
-**Misiles.** `fit_missile` reducía la pieza completa e insertaba una abertura centrada. Los tres montajes nuevos se dibujan sobre 15×15 con el pozo en el centro del píxel de índices (7, 7), a 7,5 píxeles de cada borde. El desplazamiento en los datos es cero. La nariz, los laterales y el extremo trasero indican hacia dónde apunta cada plataforma. Cada versión Hull conserva la planta de su pareja Shield. Las celdas son señales visuales y la capacidad la fijan exclusivamente los datos del juego.
+**Misiles.** `fit_missile` reducía la pieza completa e insertaba una abertura centrada. Los tres montajes nuevos se dibujan sobre 15×15 con el origen de lanzamiento en el centro del píxel de índices (7, 7), a 7,5 píxeles de cada borde. El desplazamiento en los datos es cero. La nariz, los laterales y el extremo trasero indican hacia dónde apunta cada plataforma. Cada versión Hull conserva la planta de su pareja Shield. Las celdas son señales visuales y la capacidad la fijan exclusivamente los datos del juego.
 
 [Medición de texturas](../medir.py) con alfa ≥128. Las filas libres van desde el primer píxel visible hasta antes de que la ocupación horizontal alcance el 60 % del máximo. El ancho es la mediana de píxeles ocupados en esas filas. Estas dos medidas solo describen tubos. El contraste mide la diferencia absoluta media de luminosidad (0–255) al componer sobre cada casco, antes del filtrado del motor. Los veinte pares mejoran. Véanse las [referencias de proporción y autoría](../REFERENCIAS.md) y el [análisis del dibujo en pantalla](../PRUEBAS.md#por-qué-la-captura-pierde-detalle).
 
@@ -45,9 +53,9 @@ El relieve de [arte.py](../../arte.py) acentuaba el borde exterior de los dibujo
 | Shredder | 18×21 → 20×23 | 6 → 9 | 3 → 6 | 58,8 → 90 | 44,8 → 94,3 | 7,83 |
 | Eradicator | 24×25 → 24×24 | 7 → 7 | 4 → 8 | 62,2 → 80,7 | 57,3 → 86,4 | 8,6 |
 | Gutter | 18×21 → 20×23 | 6 → 8 | 2 → 6 | 55,9 → 81,5 | 36,5 → 85,7 | 7,57 |
-| Thunderbolt | 11×11 → 15×13 | — | — | 54,6 → 97,7 | 31,6 → 84,4 | 4,26 |
-| Mangonel | 14×11 → 15×15 | — | — | 51,8 → 96 | 31,4 → 88,6 | 4,65 |
-| Punisher | 11×14 → 15×15 | — | — | 49,5 → 100,1 | 36,4 → 87,2 | 4,26 |
+| Thunderbolt | 11×11 → 15×15 | — | — | 54,6 → 89,1 | 31,6 → 88,1 | 4,65 |
+| Mangonel | 14×11 → 15×13 | — | — | 51,8 → 91,2 | 31,4 → 76,6 | 4,65 |
+| Punisher | 11×14 → 15×15 | — | — | 49,5 → 93,9 | 36,4 → 79,1 | 4,96 |
 
 ## Pruebas en Endless Sky 0.11.4
 
@@ -63,7 +71,9 @@ El banco lee el framebuffer con `glReadPixels`. La ventana de tienda de 1880×11
 
 **[245 casos de vuelo](pruebas/vuelo.csv).** Cada casco colonial probó los 19 equipos y la Proton Turret de referencia. Sus capturas de control se conservan solo en local. Jormung probó las seis variantes de cañones Cylon, Gutter y las dos versiones de Punisher. Se aísla un arma compatible en el mismo puerto. Para 0°, 90°, 180°, 270° y 45° se registran reposo, giro de al menos 10° sin proyectil nuevo, primer disparo posterior y paso siguiente. Las trazas coincidieron, la variación del centro fue inferior a 0,001 unidades y el error registrado en el origen del proyectil fue cero.
 
-**[70 lanzamientos](pruebas/cargas.csv).** El banco comprueba la capacidad, carga una ojiva compatible y selecciona el arma secundaria. Espera al giro antes de dar la orden de lanzamiento, ya que un misil guiado puede salir antes de que el montaje se oriente. Hubo 35 disparos con BSG Medium Shield Warhead y 35 con BSG Medium Hull Warhead por versión. En cada caso el inventario pasó de uno a cero. En las capturas el proyectil puede tapar el pozo durante la salida.
+**[70 lanzamientos](pruebas/cargas.csv).** El banco comprueba la capacidad, carga una ojiva compatible y selecciona el arma secundaria. Espera al giro antes de dar la orden de lanzamiento, ya que un misil guiado puede salir antes de que el montaje se oriente. Hubo 35 disparos con BSG Medium Shield Warhead y 35 con BSG Medium Hull Warhead por versión. En cada caso el inventario pasó de uno a cero. En las capturas el proyectil puede ocultar el centro del montaje durante la salida.
+
+**Comprobación frente a la primera versión de la serie.** Tras el rediseño se repitieron los 245 casos. Los registros de puertos, disparos, cargas y minería coincidieron con los de `3d5c3c0`. Esta revisión cambia 15 PNG de juego, las seis parejas de miniaturas y tres montajes. Las capturas de tienda se renovaron para los 19 artículos porque todos muestran la cuadrícula completa.
 
 **Separación.** El radio mide la distancia hasta la esquina más alejada de la silueta, convertida a unidades de juego. Las distancias mínimas al puerto vecino fueron 20,7509 en Halberd, 23,0712 en Glaive y 73,845 en Jormung. Dos copias de Cyclone, la mayor de esta serie, dejan unas 2,73 unidades libres incluso en el par más próximo. Esta cota excluye fogonazos y equipos ajenos a la muestra.
 
@@ -77,7 +87,7 @@ El banco lee el framebuffer con `glReadPixels`. La ventana de tienda de 1880×11
 
 Los cambios de arte del juego se limitan a 48 PNG. En `images/outfit/cyrannus_arsenal/` hay 19 miniaturas de 180×180 y sus pares `@2x` de 360×360. En `images/hardpoint/cyrannus/` hay diez montajes de 1×. Las rutas exactas están en [recursos.json](../../recursos.json) y las imprime el exportador de la serie. Se conservan los datos, IDs, munición, disponibilidad, efectos, sonidos y atributos.
 
-[modelos.py](modelos.py) construye la geometría con Blender 4.3.2 y Cycles CPU a 64 muestras. Usa la [iluminación y la cámara](../estudio.py), las [piezas comunes](../segunda/modelos.py) y el [soporte inclinado](../tercera/modelos.py). Al revisar los primeros renders se corrigió el encuadre de los lanzadores y la profundidad del pozo de Thunderbolt. Los 19 maestros transparentes de 540×540 están junto al script. [cenital.py](../cenital.py) define la vista de vuelo y el registro de chasis consultado por [preparar.py](../../preparar.py).
+[modelos.py](modelos.py) construye la geometría con Blender 4.3.2 y Cycles CPU a 64 muestras. Usa la [iluminación y la cámara](../estudio.py), las [piezas comunes](../segunda/modelos.py) y el [soporte inclinado](../tercera/modelos.py). La cámara de Mangonel mira desde delante para mostrar las doce celdas. El encuadre de cada lanzador se calcula al proyectar los vértices de las mallas y reservar un 6 % de margen a cada lado del eje mayor. Los 19 maestros transparentes de 540×540 están junto al script. [cenital.py](../cenital.py) define la vista de vuelo y el registro de chasis consultado por [preparar.py](../../preparar.py).
 
 Desde la raíz del complemento, seguir las [dependencias y rutas del protocolo común](../PRUEBAS.md#reproducción-desde-la-raíz-del-complemento). Usar rutas absolutas para `TMP` (directorio temporal vacío fuera del complemento), `ES` (motor v0.11.4) y `APP` (AppImage extraído). Para reproducir los bytes usar los maestros incluidos. Cycles puede variar entre plataformas.
 
@@ -92,6 +102,8 @@ git worktree add --detach "$TMP/historico" d80e31a9d809d1f9a4b54476cd6abd5cc9d78
 # blender -b -t 4 --python-exit-code 1 -P "$S/modelos.py"
 python "$T/exportar.py" --cuarta
 python "$S/lamina.py" "$TMP/serie3"
+# La lámina de revisión lee los tres maestros Shield de 3d5c3c0 desde el historial de Git.
+python "$S/lanzamisiles.py"
 python "$T/medir.py" --cuarta "$TMP/serie3" "$PWD"
 python "$D/validar.py" --base "$TMP/historico" --juego "$ES"
 ```
