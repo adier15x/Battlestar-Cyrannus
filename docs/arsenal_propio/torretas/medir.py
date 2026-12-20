@@ -5,13 +5,22 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-base, new, es, rum, zoura, pirate = map(Path, sys.argv[1:])
-cases = [(es, n+' turret') for n in ('proton','heavy laser','quad blaster','mining laser')]
-cases += [(rum,'gat turret single'),(rum,'gat turret triple'),(es,'gat turret hardpoint'),
-          (zoura,'covalent proton turret'), (pirate,'javelin turret'), (pirate,'barrage turret')]
+from cenital import PILOTOS, SEGUNDA
+
+if len(sys.argv) not in (3, 7):
+    sys.exit('Uso: medir.py BASE PROPUESTA [ES RUMSKIB ZOURA PIRATE]')
+base, new = map(Path, sys.argv[1:3])
+cases = []
+models = SEGUNDA
+if len(sys.argv) == 7:
+    models = PILOTOS
+    es, rum, zoura, pirate = map(Path, sys.argv[3:])
+    cases = [(es, n+' turret') for n in ('proton','heavy laser','quad blaster','mining laser')]
+    cases += [(rum,'gat turret single'),(rum,'gat turret triple'),(es,'gat turret hardpoint'),
+              (zoura,'covalent proton turret'), (pirate,'javelin turret'), (pirate,'barrage turret')]
 for root in [base, new]:
-    for slug in ['falcon','jugulator','honey']:
-        cases.append((root, 'cyrannus/'+next((root/'images/hardpoint/cyrannus').glob(slug+'*.png')).stem))
+    for model in models:
+        cases.append((root, 'cyrannus/'+model.lower().replace(' ', '_')))
 
 
 def luma(pic):

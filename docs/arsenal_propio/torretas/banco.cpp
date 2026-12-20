@@ -13,7 +13,41 @@ const std::string proton = "Proton Turret";
 const std::string halberd = "Colonial Halberd";
 const std::string glaive = "Colonial Glaive";
 
-void Tienda(const System &system)
+struct Catalogo {
+	std::vector<std::string> tienda;
+	std::vector<std::string> cylon;
+	std::string minera;
+	std::size_t indiceControl = 0;
+};
+
+Catalogo Seleccion()
+{
+	const auto *archivo = std::getenv("TORRETAS_TSV");
+	if(!archivo || !*archivo)
+		return {{falcon, jugulator, honey, "Falcon-P Medium Cannon Battery",
+			"Jugulator-P Heavy Cannon Battery"}, {jugulator}, honey, 3};
+
+	Catalogo serie;
+	std::ifstream entrada(archivo);
+	for(std::string linea; std::getline(entrada, linea); )
+	{
+		auto tab = linea.find('\t');
+		Require(tab != std::string::npos, "Fila sin familia");
+		auto grupo = linea.substr(0, tab);
+		auto id = linea.substr(tab + 1);
+		Require(GameData::Outfits().Find(id), "ID de prueba desconocido " + id);
+		serie.tienda.push_back(id);
+		if(grupo == "mineria")
+			serie.minera = id;
+		if(grupo == "cylon" || grupo == "mineria")
+			serie.cylon.push_back(id);
+	}
+	Require(!serie.minera.empty(), "Falta el equipo minero");
+	serie.indiceControl = serie.tienda.size();
+	return serie;
+}
+
+void Tienda(const System &system, const Catalogo &serie)
 {
 	PlayerInfo player;
 	player.New(GameData::StartOptions().front(), PilotProfile::GetProfile("Estudio"));
@@ -32,8 +66,7 @@ void Tienda(const System &system)
 	ui.StepAll();
 	shop->showInstalled = false;
 	int n = 0;
-	for(auto &id : {falcon, jugulator, honey, std::string("Falcon-P Medium Cannon Battery"),
-			std::string("Jugulator-P Heavy Cannon Battery")})
+	for(const auto &id : serie.tienda)
 	{
 		shop->selectedOutfit = GameData::Outfits().Find(id);
 		glClearColor(0, 0, 0, 1);
@@ -119,13 +152,13 @@ void Vuelo(const System &system, const std::string &hull, const std::string &id,
 	throw std::runtime_error("Sin giro o disparo " + label);
 }
 
-void Extraccion(const System &system)
+void Extraccion(const System &system, const std::string &minera)
 {
 	Random::Seed(42);
 	PlayerInfo player;
 	player.SetSystem(system);
 	auto ship = ShipOf(player, system, halberd);
-	Isolate(*ship, *GameData::Outfits().Find(honey));
+	Isolate(*ship, *GameData::Outfits().Find(minera));
 	Engine engine(player);
 	engine.zoom.base = 1.;
 	engine.zoom.modifier = 1.;
@@ -191,14 +224,15 @@ int main(int, char **argv)
 		const auto *system = GameData::Systems().Find("Arsenal Campo de Ensayo");
 		Require(system, "Falta campo.txt");
 		std::cout << std::unitbuf << "GL," << glGetString(GL_RENDERER) << ',' << glGetString(GL_VERSION) << '\n';
-		Tienda(*system);
+		auto serie = Seleccion();
+		Tienda(*system, serie);
+		// Se conserva el orden del registro de vuelo de la primera serie.
+		serie.tienda.insert(serie.tienda.begin() + serie.indiceControl, proton);
 		for(auto &hull : {halberd, glaive, std::string("Cylon Jormung")})
-			for(auto &id : {falcon, jugulator, honey, proton, std::string("Falcon-P Medium Cannon Battery"),
-					std::string("Jugulator-P Heavy Cannon Battery")})
-				if(hull != "Cylon Jormung" || id == jugulator)
-					for(int rumbo : {0, 90, 180, 270, 45})
-						Vuelo(*system, hull, id, rumbo);
-		Extraccion(*system);
+			for(const auto &id : hull == "Cylon Jormung" ? serie.cylon : serie.tienda)
+				for(int rumbo : {0, 90, 180, 270, 45})
+					Vuelo(*system, hull, id, rumbo);
+		Extraccion(*system, serie.minera);
 		GameWindow::Quit();
 	}
 	catch(const std::exception &e)

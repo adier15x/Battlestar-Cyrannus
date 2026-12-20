@@ -386,11 +386,11 @@ def render(route, job, repo):
     from arte import tile, fit_mount, fit_store
     from montajes import LASER_SIZES, laser, mining
 
-    from torretas.cenital import PILOTOS, exportar
+    from torretas.cenital import CHASIS, exportar
 
     method = job['method']
     equipment = method in {'store', 'mount'}
-    prototype = equipment and job['chassis'] in PILOTOS
+    prototype = equipment and job['chassis'] in CHASIS
     generated = tile(repo, job['chassis']) if equipment and not prototype else None
     render_store = None
     for frame in reversed(job['output']):

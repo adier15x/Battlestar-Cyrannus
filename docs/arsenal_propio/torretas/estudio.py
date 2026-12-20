@@ -296,7 +296,8 @@ def studio():
     scene.view_settings.look = 'AgX - Medium High Contrast'
 
 
-if __name__ == '__main__':
+def paleta():
+    global black, dark, steel, chrome, ivory, red, yellow, led
     black = metal('Interior', '18191d', .24)
     dark = metal('Acero pavonado', '343842')
     steel = metal('Titanio', '727578', .8)
@@ -305,6 +306,10 @@ if __name__ == '__main__':
     red = metal('Pintura', 'aa2420', .3, .39, True)
     yellow = metal('Protección', 'ffac18', .22, .44, True)
     led = metal('Diodo', 'ff1203')
+
+
+if __name__ == '__main__':
+    paleta()
     angle, height = .155, 1.16
     for model in ARGS or ['A', 'B']:
         bpy.ops.object.select_all(action='SELECT')

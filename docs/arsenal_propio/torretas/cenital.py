@@ -6,6 +6,73 @@ PILOTOS = {'Falcon Medium Cannon Battery': 'falcon',
            'Honey Badger Industrial Heavy Cannon Battery': 'honey'}
 
 
+SEGUNDA = {'Claw Medium Cannon Battery': 'claw',
+           'Tempest Heavy Cannon Battery': 'tempest',
+           'Biter Medium Cannon Battery': 'biter',
+           'Crippler Heavy Cannon Battery': 'crippler',
+           'Augur Industrial Heavy Cannon Battery': 'augur'}
+CHASIS = {**PILOTOS, **SEGUNDA}
+
+
+def segunda(modelo, placa, rect):
+    # Los offsets de estas placas están referidos directamente al lienzo de 26×58.
+    ink, pale, iron, steel = '#10151c', '#eee4cd', '#3d4754', '#8996aa'
+    silver, crimson, hot = '#eaf2ff', '#a82522', '#ff241b'
+    if modelo == 'claw':
+        placa(ink, 0,29, 4,29, 5,26, 8,30, 9,35, 7,40, 3,41, 0,42)
+        placa(pale, 3,31, 5,27, 7,31, 8,35, 6,39, 3,38)
+        placa(crimson, 3,33, 8,34, 8,36, 3,35)
+        rect(iron, 11,29,4,11)
+        rect(pale, 11,33,4,5)
+        rect(crimson, 12,33,2,5)
+        rect(steel, 10,39,6,1)
+    elif modelo == 'tempest':
+        placa(ink, 0,29, 5,29, 6,28, 10,28, 12,31, 12,42, 10,44, 0,44)
+        placa(crimson, 5,29, 10,29, 11,32, 11,42, 5,42)
+        placa(pale, 5,29, 10,29, 11,32, 11,36, 5,36)
+        placa(pale, 5,39, 11,39, 10,42, 5,42)
+        for x in (9,15):
+            rect(silver, x,27,2,8)
+            rect(iron, x,31,2,2)
+        rect(steel, 11,30,4,4)
+        rect(pale, 10,35,6,7)
+        for y in (37,40):
+            rect(iron, 11,y,4,1.5)
+    elif modelo == 'biter':
+        placa(ink, 0,29, 4,29, 5,25, 8,29, 9,35, 7,39, 2,43, 0,43)
+        placa(steel, 5,26, 8,30, 8,36, 4,40, 5,35, 4,31)
+        placa(silver, 5,26, 8,31, 8,35, 6,33)
+        placa(iron, 0,29, 3,30, 4,36, 0,42)
+        placa(hot, 0,31, 2,35, 1,39, 0,40)
+        placa(silver, 2,36, 5,35, 2,39)
+    elif modelo == 'crippler':
+        placa(ink, 0,30, 4,30, 9,34, 11,39, 10,45, 5,42, 2,46, 0,47)
+        placa(steel, 3,30, 9,35, 10,39, 10,44, 6,40)
+        placa(silver, 3,30, 8,34, 10,39, 7,37)
+        placa(hot, 3,35, 6,39, 6,42, 4,40)
+        placa(iron, 0,28, 2,30, 3,39, 0,46)
+        placa(silver, 0,28, 2,34, 1,40, 0,44)
+        for y in (34,37):
+            rect(iron, 11,y,4,1)
+    elif modelo == 'augur':
+        # La corona amarilla solo enmarca una boca, común a ambos lados de la cuna.
+        for x in (10,15):
+            rect('#ffc21f', x,22,1.25,2.5)
+        placa(ink, 0,29, 5,29, 7,27, 11,32, 12,37, 9,43, 3,45, 0,44)
+        placa('#ca790c', 7,28, 10,32, 11,37, 8,42, 5,43, 7,37)
+        placa('#ffcd24', 7,28, 10,32, 11,37, 8,39, 7,36)
+        placa(ink, 7,32, 11,34, 11,36, 7,34)
+        for x in (7,17):
+            rect(silver, x,28,2,13)
+            rect('#ffc02a', x,33,2,2)
+        rect(iron, 10,29,6,14)
+        for y in (30,34,38):
+            rect('#d39d59', 11,y,4,2)
+        rect(silver, 11,30,4,2)
+    else:
+        raise ValueError(modelo)
+
+
 def vuelo(modelo):
     s = 8
     canvas = Image.new('RGBA', (26*s, 58*s))
@@ -22,7 +89,7 @@ def vuelo(modelo):
 
     # Un alma clara flanqueada por dos sombras sobrevive al muestreo a media escala.
     falcon = modelo in ('A', 'B', 'falcon')
-    r = 2 if falcon else 2.5
+    r = 2 if falcon or modelo in ('claw', 'biter', 'crippler') else 2.5
     rect(sombra, 13-r, 21, r*2, 12 if falcon else 8)
     rect(acero, 13-r+.6, 21, 2*r-1.2, 10 if falcon else 8)
     rect(luz, 12, 22, 1.8, 8 if falcon else 7)
@@ -36,7 +103,10 @@ def vuelo(modelo):
         rect('#f8fbff', 11.625, 22.8, 2.25, 6.2)
     # Los hombros de los chasis pesados arrancan en el eje de giro.
     dy = 0 if falcon else 2
-    if falcon:
+    if modelo in SEGUNDA.values():
+        dy = 0
+        segunda(modelo, placa, rect)
+    elif falcon:
         y = {'A': 28, 'B': 26, 'falcon': 29}[modelo]
         placa(sombra, 0,y, 5,y, 8,y+2, 8,y+10, 5,y+13, 0,y+13)
         placa('#897c73', 0,y+1, 5,y+1, 7,y+3, 7,y+9, 4,y+12, 0,y+12)
@@ -77,12 +147,15 @@ def vuelo(modelo):
 
 def exportar(repo, job, size):
     """El mismo maestro en ambos tamaños de tienda. Sin recomponer la vista de vuelo."""
-    modelo = PILOTOS[job['chassis']]
+    modelo = CHASIS[job['chassis']]
     if job['method'] == 'mount':
         if size != (26, 58) or tuple(job['offset']) != (0, 8):
             raise ValueError('Revisar pivote y boca para ' + modelo)
         return vuelo(modelo)
     stem = modelo + ('-p' if job['premium'] else '')
-    with Image.open(repo/'docs/arsenal_propio/torretas'/f'{stem}.png') as source:
+    masters = repo/'docs/arsenal_propio/torretas'
+    if job['chassis'] in SEGUNDA:
+        masters /= 'segunda'
+    with Image.open(masters/f'{stem}.png') as source:
         store = source.convert('RGBA').resize((360, 360), Image.Resampling.LANCZOS)
     return store if size == store.size else store.resize(size, Image.Resampling.LANCZOS)
