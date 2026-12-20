@@ -4,6 +4,7 @@
 #include "../auditoria/motor.cpp"
 #undef main
 #include "image/MaskManager.h"
+#include <SDL2/SDL.h>
 
 namespace {
 const std::string falcon = "Falcon Medium Cannon Battery";
@@ -92,6 +93,15 @@ void Vuelo(const System &system, const std::string &hull, const std::string &id,
 	auto *outfit = GameData::Outfits().Find(id);
 	Isolate(*ship, *outfit);
 	const auto &weapon = *outfit->GetWeapon();
+	const Outfit *ammo = weapon.Ammo();
+	const int rounds = weapon.AmmoUsage();
+	if(ammo)
+	{
+		Require(rounds > 0 && ship->Attributes().CanAdd(*ammo, rounds) == rounds,
+			"Sin capacidad para " + ammo->TrueName());
+		Require(ship->AddOutfit(ammo, rounds) == rounds, "No se pudo cargar " + id);
+		player.ToggleAnySecondary(outfit);
+	}
 	auto &ports = ship->Weapons();
 	auto it = std::find_if(ports.begin(), ports.end(), [&](auto &p) { return p.GetOutfit() == outfit; });
 	auto anchor = it->GetPoint();
@@ -126,7 +136,8 @@ void Vuelo(const System &system, const std::string &hull, const std::string &id,
 	bool moved = false;
 	for(int i = 0; i < 160; ++i)
 	{
-		Tick(engine, Command::PRIMARY);
+		// El lanzador guiado puede disparar antes de girar. Esperar al giro real.
+		Tick(engine, ammo ? (moved ? Command::SECONDARY : Command{}) : Command::PRIMARY);
 		if(!moved && std::abs((ship->Facing()+it->GetAngle()-Angle(double(rumbo))).Degrees()) >= 10. && !NewShots(engine, weapon))
 		{
 			trace("giro");
@@ -143,6 +154,11 @@ void Vuelo(const System &system, const std::string &hull, const std::string &id,
 					std::cout << "BOCA," << label << ',' << error << '\n';
 					Require(error < .001, "Desfase de boca");
 				}
+			if(ammo)
+			{
+				Require(ship->OutfitCount(ammo) == 0, "Consumo inesperado en " + label);
+				std::cout << "CARGA," << label << ',' << ammo->TrueName() << ',' << rounds << ",0\n";
+			}
 			trace("disparo");
 			Tick(engine);
 			trace("salida");
@@ -225,7 +241,20 @@ int main(int, char **argv)
 		Require(system, "Falta campo.txt");
 		std::cout << std::unitbuf << "GL," << glGetString(GL_RENDERER) << ',' << glGetString(GL_VERSION) << '\n';
 		auto serie = Seleccion();
+		// Reservar espacio para las dos categorías de la tienda de la cuarta serie.
+		auto resize = [](int w, int h) {
+			SDL_SetWindowSize(SDL_GL_GetCurrentWindow(), w, h);
+			SDL_PumpEvents();
+			GameWindow::AdjustViewport();
+			GameWindow::Step();
+			Require(GameWindow::DrawWidth() == w && GameWindow::DrawHeight() == h,
+				"Resolución inesperada en el banco");
+		};
+		if(serie.tienda.size() > 10)
+			resize(1880, 1110);
 		Tienda(*system, serie);
+		if(serie.tienda.size() > 10)
+			resize(1320, 800);
 		// Se conserva el orden del registro de vuelo de la primera serie.
 		serie.tienda.insert(serie.tienda.begin() + serie.indiceControl, proton);
 		for(auto &hull : {halberd, glaive, std::string("Cylon Jormung")})

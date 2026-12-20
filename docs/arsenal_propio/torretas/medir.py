@@ -5,20 +5,22 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-from cenital import PILOTOS, SEGUNDA, TERCERA
+from cenital import PILOTOS, SEGUNDA, TERCERA, CUARTA
 
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument('--tercera', action='store_true')
+seleccion = parser.add_mutually_exclusive_group()
+seleccion.add_argument('--tercera', dest='serie', action='store_const', const=TERCERA)
+seleccion.add_argument('--cuarta', dest='serie', action='store_const', const=CUARTA)
 parser.add_argument('base', type=Path)
 parser.add_argument('propuesta', type=Path)
 parser.add_argument('referencias', nargs='*', type=Path)
 args = parser.parse_args()
 base, new = args.base, args.propuesta
 cases = []
-models = TERCERA if args.tercera else SEGUNDA
+models = args.serie or SEGUNDA
 if args.referencias:
-    if len(args.referencias) != 4 or args.tercera:
-        parser.error('La primera serie requiere ES RUMSKIB ZOURA PIRATE sin --tercera')
+    if len(args.referencias) != 4 or args.serie:
+        parser.error('La primera serie requiere ES RUMSKIB ZOURA PIRATE sin selector de serie')
     models = PILOTOS
     es, rum, zoura, pirate = args.referencias
     cases = [(es, n+' turret') for n in ('proton','heavy laser','quad blaster','mining laser')]
@@ -26,7 +28,7 @@ if args.referencias:
               (zoura,'covalent proton turret'), (pirate,'javelin turret'), (pirate,'barrage turret')]
 for root in [base, new]:
     for model in models:
-        cases.append((root, 'cyrannus/'+model.lower().replace(' ', '_')))
+        cases.append((root, 'cyrannus/'+model.lower().replace(' ', '_').replace('-', '_')))
 
 
 def luma(pic):
@@ -59,4 +61,4 @@ for root, stem in cases:
         delta.append(round(diff[a].mean(), 1))
     radius = np.hypot(abs(x+.5-w/2)+.5,abs(y+.5-h/2)+.5).max()/2
     print(','.join(map(str, [stem,w,h,np.ptp(x)+1,np.ptp(y)+1,front,shoulder-front,
-                            np.median(width[front:shoulder]),*delta,round(radius,2)])))
+                            np.median(width[front:shoulder]) if shoulder > front else '',*delta,round(radius,2)])))

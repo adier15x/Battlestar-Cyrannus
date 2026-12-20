@@ -7,13 +7,14 @@ import sys
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 from preparar import REPO, render
-from torretas.cenital import PILOTOS, SEGUNDA, TERCERA
+from torretas.cenital import PILOTOS, SEGUNDA, TERCERA, CUARTA
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     grupo = parser.add_mutually_exclusive_group()
     grupo.add_argument('--segunda', dest='modelos', action='store_const', const=SEGUNDA)
     grupo.add_argument('--tercera', dest='modelos', action='store_const', const=TERCERA)
+    grupo.add_argument('--cuarta', dest='modelos', action='store_const', const=CUARTA)
     modelos = parser.parse_args().modelos or PILOTOS
     jobs = json.loads((HERE.parent/'recursos.json').read_text())
     for route, job in jobs.items():
