@@ -386,13 +386,19 @@ def render(route, job, repo):
     from arte import tile, fit_mount, fit_store
     from montajes import LASER_SIZES, laser, mining
 
+    from torretas.cenital import PILOTOS, exportar
+
     method = job['method']
-    generated = tile(repo, job['chassis']) if method in {'store', 'mount'} else None
+    equipment = method in {'store', 'mount'}
+    prototype = equipment and job['chassis'] in PILOTOS
+    generated = tile(repo, job['chassis']) if equipment and not prototype else None
     render_store = None
     for frame in reversed(job['output']):
         size = tuple(frame['size'])
         retina = 2 if frame['retina'] else 1
-        if method == 'mount' and job['old'] in LASER_SIZES:
+        if prototype:
+            img = exportar(repo, job, size)
+        elif method == 'mount' and job['old'] in LASER_SIZES:
             img = laser(size, scaled_offset(job, retina), job)
         elif method == 'mount' and job['kind'] == 'mining':
             img = mining(size, scaled_offset(job, retina), job)

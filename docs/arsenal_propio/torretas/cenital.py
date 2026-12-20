@@ -1,0 +1,88 @@
+"""Dibujo cenital en coordenadas de la textura 1x, independiente de la cámara de tienda."""
+from PIL import Image, ImageDraw
+
+PILOTOS = {'Falcon Medium Cannon Battery': 'falcon',
+           'Jugulator Heavy Cannon Battery': 'jugulator',
+           'Honey Badger Industrial Heavy Cannon Battery': 'honey'}
+
+
+def vuelo(modelo):
+    s = 8
+    canvas = Image.new('RGBA', (26*s, 58*s))
+    d = ImageDraw.Draw(canvas)
+    dy = 0
+    sombra, acero, luz = '#14181f', '#59606b', '#e8edf2'
+
+    def placa(color, *pts):
+        for sign in [-1, 1]:
+            d.polygon([(round((13+x*sign)*s-.5), round((y+dy)*s-.5)) for x, y in zip(pts[::2], pts[1::2])], color)
+
+    def rect(color, x, y, w, h):
+        d.rectangle((int(x*s), int((y+dy)*s), int((x+w)*s)-1, int((y+dy+h)*s)-1), color)
+
+    # Un alma clara flanqueada por dos sombras sobrevive al muestreo a media escala.
+    falcon = modelo in ('A', 'B', 'falcon')
+    r = 2 if falcon else 2.5
+    rect(sombra, 13-r, 21, r*2, 12 if falcon else 8)
+    rect(acero, 13-r+.6, 21, 2*r-1.2, 10 if falcon else 8)
+    rect(luz, 12, 22, 1.8, 8 if falcon else 7)
+    rect(sombra, 13-r-.5, 21, 2*r+1, 1.95)
+    rect('#cdd3da', 13-r, 21.3, 2*r, 1.25)
+    rect('#080b10', 12, 21, 2, 1.05)
+
+    if modelo not in ('A', 'B'):
+        # En la Glaive el gris medio del tubo se fundía con los paneles.
+        rect('#090d16', 13-r, 22.8, 2*r, 6.2)
+        rect('#f8fbff', 11.625, 22.8, 2.25, 6.2)
+    # Los hombros de los chasis pesados arrancan en el eje de giro.
+    dy = 0 if falcon else 2
+    if falcon:
+        y = {'A': 28, 'B': 26, 'falcon': 29}[modelo]
+        placa(sombra, 0,y, 5,y, 8,y+2, 8,y+10, 5,y+13, 0,y+13)
+        placa('#897c73', 0,y+1, 5,y+1, 7,y+3, 7,y+9, 4,y+12, 0,y+12)
+        placa('#e8dfc8', 3,y+.5, 6,y+1, 7,y+3, 7,y+8, 4,y+9, 3,y+6)
+        placa('#af2420', 3.5,y+4, 7,y+3, 7,y+5, 3.5,y+6)
+        w = 2 if modelo == 'B' else 3
+        rect(sombra, 13-w, y-1, 2*w, 10)
+        rect(acero, 14-w, y, 2*w-2, 3)
+        rect('#efe1cb', 11, y+4, 4, 6)
+        rect('#94887f', 11, y+9, 4, 1.5)
+    elif modelo == 'jugulator':
+        placa(sombra, 0,27, 4,27, 8,29, 11,34, 10,39, 7,43, 3,45, 0,42)
+        placa('#8995a7', 3,27.5, 7,29, 10,34, 9,39, 5,43, 6,39, 6,35)
+        placa(luz, 3,27.5, 7,29.5, 9,33, 9,36, 7,33, 5,32)
+        placa('#364351', 0,28, 2,28, 5,35, 4,41, 0,43)
+        placa('#c4cddd', 0,28, 1,28, 3,34, 0,37)
+        placa('#ff3024', 0,38, 4,36.5, 3,39, 0,40)
+    elif modelo == 'honey':
+        placa(sombra, 0,27, 8,27, 11,30, 11,41, 9,44, 0,44)
+        placa('#c27b0e', 6,28, 8,28, 10,30, 10,41, 6,42)
+        placa('#ffca32', 6,28, 8,28, 10,30, 10,37, 6,35)
+        placa(sombra, 6,30, 10,32, 10,34, 6,32)
+        for x in (8, 16):
+            rect(acero, x, 28, 2, 13)
+            rect(luz, x, 29, 1.3, 9)
+        rect('#85673a', 11, 29, 4, 13)
+        rect('#ffc243', 11, 30, 4, 4)
+        for y in (35, 38, 41):
+            rect(sombra, 11, y, 4, 1.5)
+    else:
+        raise ValueError(modelo)
+    native = canvas.resize((26, 58), Image.Resampling.LANCZOS)
+    # Suprimir el rebote del filtro en los márgenes sin desplazar el pivote.
+    halo = native.getchannel('A').point(lambda a: 255 if a <= 4 else 0)
+    native.paste((0, 0, 0, 0), (0, 0, *native.size), halo)
+    return native
+
+
+def exportar(repo, job, size):
+    """El mismo maestro en ambos tamaños de tienda. Sin recomponer la vista de vuelo."""
+    modelo = PILOTOS[job['chassis']]
+    if job['method'] == 'mount':
+        if size != (26, 58) or tuple(job['offset']) != (0, 8):
+            raise ValueError('Revisar pivote y boca para ' + modelo)
+        return vuelo(modelo)
+    stem = modelo + ('-p' if job['premium'] else '')
+    with Image.open(repo/'docs/arsenal_propio/torretas'/f'{stem}.png') as source:
+        store = source.convert('RGBA').resize((360, 360), Image.Resampling.LANCZOS)
+    return store if size == store.size else store.resize(size, Image.Resampling.LANCZOS)
