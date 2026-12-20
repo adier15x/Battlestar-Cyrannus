@@ -43,7 +43,12 @@ Catalogo Seleccion()
 		if(grupo == "cylon" || grupo == "mineria")
 			serie.cylon.push_back(id);
 	}
-	Require(!serie.minera.empty(), "Falta el equipo minero");
+	Require(!serie.tienda.empty(), "Catálogo vacío");
+	if(serie.minera.empty())
+		for(const auto &id : serie.tienda)
+			Require(GameData::Outfits().Find(id)->Get("bsg heavy ordnance mounts") < 0.
+				|| GameData::Outfits().Find(id)->Get("bsg medium ordnance mounts") < 0.,
+				"Se esperaba un lanzador mediano o pesado");
 	serie.indiceControl = serie.tienda.size();
 	return serie;
 }
@@ -58,7 +63,7 @@ void Tienda(const System &system, const Catalogo &serie)
 	player.Accounts().AddCredits(1000000);
 	player.SetSystem(system);
 	player.SetPlanet(nullptr);
-	ShipOf(player, system, halberd);
+	ShipOf(player, system, serie.minera.empty() ? "Colonial Aesir" : halberd);
 	const auto &planet = *GameData::Planets().Find("Arsenal Puerto de Ensayo");
 	Dock(player, planet);
 	UI ui;
@@ -257,11 +262,21 @@ int main(int, char **argv)
 			resize(1320, 800);
 		// Se conserva el orden del registro de vuelo de la primera serie.
 		serie.tienda.insert(serie.tienda.begin() + serie.indiceControl, proton);
-		for(auto &hull : {halberd, glaive, std::string("Cylon Jormung")})
+		// Los dos cascos de escolta carecen de puertos de munición pesada.
+		std::vector<std::string> cascos = {halberd, glaive, "Cylon Jormung"};
+		if(serie.minera.empty())
+			cascos.insert(cascos.end(), {"Colonial Aesir", "Colonial Vanir"});
+		for(const auto &hull : cascos)
 			for(const auto &id : hull == "Cylon Jormung" ? serie.cylon : serie.tienda)
+			{
+				if((hull == halberd || hull == glaive)
+					&& GameData::Outfits().Find(id)->Get("bsg heavy ordnance mounts") < 0.)
+					continue;
 				for(int rumbo : {0, 90, 180, 270, 45})
 					Vuelo(*system, hull, id, rumbo);
-		Extraccion(*system, serie.minera);
+			}
+		if(!serie.minera.empty())
+			Extraccion(*system, serie.minera);
 		GameWindow::Quit();
 	}
 	catch(const std::exception &e)

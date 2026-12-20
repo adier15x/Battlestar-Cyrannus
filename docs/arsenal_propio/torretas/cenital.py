@@ -26,7 +26,12 @@ CUARTA = {'Saber Medium Cannon Battery': 'saber',
           'Colonial HD-M50 Thunderbolt Battery': 'thunderbolt',
           'Colonial Mangonel Battery': 'mangonel',
           'Cylon Punisher Battery': 'punisher'}
-CHASIS = {**PILOTOS, **SEGUNDA, **TERCERA, **CUARTA}
+QUINTA = {'Colonial Heavy Missile Battery': 'heavy-colonial',
+          'Colonial Trebuchet Battery': 'trebuchet',
+          'Cylon Medium Support Battery': 'support',
+          'Cylon Heavy Missile Battery': 'heavy-cylon',
+          'Cylon Eviscerator Battery': 'eviscerator'}
+CHASIS = {**PILOTOS, **SEGUNDA, **TERCERA, **CUARTA, **QUINTA}
 
 
 def cuarta(modelo, placa, rect):
@@ -134,7 +139,32 @@ def lanzador(modelo):
         'punisher': [
             '.......x', '......xs', '..x...xs', '..mx.xms', '.xsx.xgs',
             '.xsxxxms', 'xmsRxxss', 'xmsRxxgx', 'xmsRxxms', 'xmsRxxss',
-            'xgsRxxgg', '.xsxxmsg', '.xmx.gxx', '.xx..xx.', '.x......']
+            'xgsRxxgg', '.xsxxmsg', '.xmx.gxx', '.xx..xx.', '.x......'],
+        # Dos contenedores paralelos, morros anchos y una sola articulación.
+        'heavy-colonial': [
+            '...x....', '..xbx...', '.xbbbx..', '.xmbbx..', 'xgggggx.',
+            'xrrrrrxg', 'xbbbbbxm', 'xbmsmbxx', 'xbgggbxs', 'xbgggbxm',
+            'xbbbbbxg', 'xrrrrrxg', 'xmmmmmxm', '.xxxxxgx', '....xxxx'],
+        # Proa de asedio, brazos elevadores y estabilizadores de cola.
+        'trebuchet': [
+            '.......x', '......xr', '.....xbb', '.....xbb', '....xmbb',
+            '..xxxggg', '..xrbmbb', '..xbbmbx', '..xmbmbb', '..xgbmgg',
+            '..xgbmbb', '.xxrbmrr', 'xrrrxmmg', 'xxx.xggg', '.....xxx'],
+        # Tres puntas escalonadas sobre un ala delta.
+        'support': [
+            '.......x', '......xs', '......xs', '...x..xm', '...sx.xs',
+            '..xsxxms', '..xmgxms', '..xsgxmx', '.xmssxms', '.xRmmxmg',
+            'xsRsggxm', 'xRsmxxgg', 'xmx..xxx', 'xx......', '........'],
+        # Lanzadores superpuestos y dos cuernos que flanquean el misil superior.
+        'heavy-cylon': [
+            '.......x', '......xs', '......xm', '.x...xgm', '.sx..xgm',
+            '.msxxsss', '.xRsxRRR', '.xRmxggx', '.xRsxsss', '.xsmxggg',
+            'xsmgmsss', 'xsxmxggg', 'xmxxmsss', 'xx..xxxx', '........'],
+        # Nariz larga y hojas de cola barridas hacia atrás.
+        'eviscerator': [
+            '.......x', '.......s', '......xs', '......xs', '.....xms',
+            '.....xgg', '....xsss', '...xmsmx', '..xsmxms', '..xmxsmg',
+            '...xmsmg', '..xsRxgm', '.xsRx.xg', 'xsmx..xx', 'xx......']
     }
     im = Image.new('RGBA',(15,15))
     draw = ImageDraw.Draw(im)
@@ -375,8 +405,10 @@ def exportar(repo, job, size):
         masters /= 'tercera'
     elif job['chassis'] in CUARTA:
         masters /= 'cuarta'
-        if job['warhead']:
-            stem += '-' + job['warhead']
+    elif job['chassis'] in QUINTA:
+        masters /= 'quinta'
+    if job['warhead']:
+        stem += '-' + job['warhead']
     with Image.open(masters/f'{stem}.png') as source:
         store = source.convert('RGBA').resize((360, 360), Image.Resampling.LANCZOS)
     return store if size == store.size else store.resize(size, Image.Resampling.LANCZOS)

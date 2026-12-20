@@ -5,12 +5,13 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-from cenital import PILOTOS, SEGUNDA, TERCERA, CUARTA
+from cenital import PILOTOS, SEGUNDA, TERCERA, CUARTA, QUINTA
 
 parser = argparse.ArgumentParser(description=__doc__)
 seleccion = parser.add_mutually_exclusive_group()
 seleccion.add_argument('--tercera', dest='serie', action='store_const', const=TERCERA)
 seleccion.add_argument('--cuarta', dest='serie', action='store_const', const=CUARTA)
+seleccion.add_argument('--quinta', dest='serie', action='store_const', const=QUINTA)
 parser.add_argument('base', type=Path)
 parser.add_argument('propuesta', type=Path)
 parser.add_argument('referencias', nargs='*', type=Path)
@@ -44,7 +45,12 @@ def hull(stem, scale, port):
 
 hulls = [hull('cyrannus_halberd_new', 1.471861, (-28.0813, -32.8833)),
          hull('bsg_user_glaive', .84399, (0, -12.65985))]
-print('archivo,ancho,alto,silueta_x,silueta_y,fila,libre,ancho_mediano,halberd,glaive,radio_juego')
+labels = 'halberd,glaive'
+if args.serie is QUINTA:
+    hulls = [hull('bsg_aesir', .971524, (1.9017, -219.9543)),
+             hull('bsg_vanir_author', .940439, (-50.7837, -238.3622))]
+    labels = 'aesir,vanir'
+print(f'archivo,ancho,alto,silueta_x,silueta_y,fila,libre,ancho_mediano,{labels},radio_juego')
 for root, stem in cases:
     im = Image.open(root/'images'/f'hardpoint/{stem}.png').convert('RGBA')
     w, h = im.size

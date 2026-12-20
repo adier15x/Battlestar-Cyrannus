@@ -12,6 +12,7 @@ series = parser.add_mutually_exclusive_group()
 series.add_argument('--segunda', dest='serie', action='store_const', const='segunda')
 series.add_argument('--tercera', dest='serie', action='store_const', const='tercera')
 series.add_argument('--cuarta', dest='serie', action='store_const', const='cuarta')
+series.add_argument('--quinta', dest='serie', action='store_const', const='quinta')
 args = parser.parse_args()
 HERE = Path(__file__).resolve().parent
 OUT = (HERE / (args.serie or '')) / 'pruebas'
@@ -26,7 +27,10 @@ if args.serie:
     catalog = [row.split('\t') for row in (HERE/args.serie/'catalogo.tsv').read_text().splitlines()]
     def short_name(model):
         if model.endswith(('(Shield)', '(Hull)')):
-            return model.split()[-3] + '-' + model.split()[-1].strip('()')
+            name = model.split()[-3]
+            if name == 'Missile':
+                name = model.split()[0] + '-H'
+            return name + '-' + model.split()[-1].strip('()')
         return model.split()[0]
     names = {model: short_name(model) for family, model in catalog}
     assert len(set(names.values())) == len(catalog)
@@ -60,15 +64,25 @@ for row in trace:
     elif kind == 'CARGA':
         key, ammo, loaded, left = data
         assert key not in loads and (loaded, left) == ('1', '0')
-        assert ('(Shield)' in key and ammo == 'BSG Medium Shield Warhead') or (
-            '(Hull)' in key and ammo == 'BSG Medium Hull Warhead')
+        size = 'Heavy' if args.serie == 'quinta' and 'Medium Support' not in key else 'Medium'
+        variant = 'Shield' if '(Shield)' in key else 'Hull'
+        assert f'({variant})' in key and ammo == f'BSG {size} {variant} Warhead'
         loads[key] = ','.join(data)
     else:
         ores.append(','.join(data))
-assert len(origins) == (2*(len(names)+1)+len(cylons))*len(angles) and max(origins.values()) < .001
+hulls = [('Colonial Halberd','Halberd'), ('Colonial Glaive','Glaive'), ('Cylon Jormung','Jormung')]
+selection = {short: list(names) if short != 'Jormung' else cylons for _,short in hulls}
+if args.serie == 'quinta':
+    hulls.extend([('Colonial Aesir','Aesir'), ('Colonial Vanir','Vanir')])
+    selection['Aesir'] = selection['Vanir'] = list(names)
+    selection['Halberd'] = selection['Glaive'] = [m for m in names if 'Medium Support' in m]
+expected = {f'{hull}-{model}-{angle}' for hull,short in hulls
+            for model in selection[short] + ([] if short == 'Jormung' else ['Proton Turret'])
+            for angle in angles}
+assert set(origins) == expected and max(origins.values()) < .001
 assert len(mounts) == 4*len(origins)
-if args.serie == 'cuarta':
-    assert len(origins) == 245 and len(loads) == 70
+if args.serie in ('cuarta','quinta'):
+    assert (len(origins),len(loads)) == ((245,70) if args.serie == 'cuarta' else (170,150))
     assert set(loads) == {key for key in origins if '(Shield)' in key or '(Hull)' in key}
     (OUT/'cargas.csv').write_text('caso,ojiva,cargadas,restantes\n'+'\n'.join(loads.values())+'\n')
 table = ['caso,tick_reposo,tick_giro,tick_disparo,tick_salida,x,y,grados_reposo,grados_giro,grados_disparo,vecino,error_boca']
@@ -81,7 +95,8 @@ for key, error in origins.items():
     table.append(','.join(map(str, [key, *(s[0] for s in states), *states[0][1:3],
                                     *(s[3] for s in states[:3]), states[0][4], error])))
 (OUT/'vuelo.csv').write_text('\n'.join(table)+'\n')
-(OUT/'mina.csv').write_text('tick,casco_veta,bultos,unidades_fuera,bodega\n'+'\n'.join(ores)+'\n')
+if ores:
+    (OUT/'mina.csv').write_text('tick,casco_veta,bultos,unidades_fuera,bodega\n'+'\n'.join(ores)+'\n')
 
 
 def raw(path):
@@ -113,7 +128,7 @@ for i, name in enumerate(names.values(), 1):
             frame.save(OUT/f'{era}-{name.replace(" ", "-")}.png', optimize=True)
 
 def panels(hull, short, ids, category=''):
-    height = 376 if short == 'Jormung' else 212
+    height = 376 if short in ('Jormung','Aesir','Vanir') else 212
     if category:
         short += '-' + category
     panel = page(1110, 94+height*len(ids))
@@ -146,15 +161,15 @@ def panels(hull, short, ids, category=''):
                 turns.paste(close(after if k else before,key,phase),(442+153*k,y))
     turns.save(OUT/f'{short}-giros.png', optimize=True)
 
-for hull, short in [('Colonial Halberd','Halberd'), ('Colonial Glaive','Glaive'), ('Cylon Jormung','Jormung')]:
-    ids = cylons if short == 'Jormung' else names
+for hull, short in hulls:
+    ids = selection[short]
     if args.serie == 'cuarta':
         groups = {'baterias': [], 'premium': [], 'misiles': []}
         for model in ids:
             key = 'misiles' if model.endswith(')') else 'premium' if '-P ' in model else 'baterias'
             groups[key].append(model)
-        for group, selection in groups.items():
-            panels(hull, short, selection, group)
+        for group, members in groups.items():
+            panels(hull, short, members, group)
     else:
         panels(hull, short, ids)
 
@@ -166,4 +181,5 @@ for i, p in enumerate(files):
     with raw(p.with_name(stem)) as im:
         frames.append(im.crop((388,116,932,684)))
 assert len(frames) == len(ores)
-frames[0].save(OUT/'hierro.webp', save_all=True, append_images=frames[1:], lossless=True, duration=50, loop=0)
+if frames:
+    frames[0].save(OUT/'hierro.webp', save_all=True, append_images=frames[1:], lossless=True, duration=50, loop=0)
