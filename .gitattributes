@@ -1,0 +1,23 @@
+# Distribución de código sin material de desarrollo. Mantener los avisos.
+/.github export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/tools export-ignore
+/docs/** export-ignore
+/docs/arsenal_propio -export-ignore
+/docs/arsenal_propio/CREDITOS.md -export-ignore
+/docs/arsenal_propio/audio.csv -export-ignore
+/docs/electronic_warfare -export-ignore
+/docs/electronic_warfare/01_auditoria -export-ignore
+/docs/electronic_warfare/01_auditoria/fuentes_historicas.md -export-ignore
+/docs/electronic_warfare/02_implementacion -export-ignore
+/docs/electronic_warfare/02_implementacion/CREDITOS_GRAFICOS.md -export-ignore
+/docs/expansion_visual -export-ignore
+/docs/expansion_visual/CREDITOS.md -export-ignore
+/docs/expansion_visual/frontera_y_zhakor -export-ignore
+/docs/expansion_visual/frontera_y_zhakor/imagenes.csv -export-ignore
+/docs/expansion_visual/imagenes.csv -export-ignore
+/docs/outfits_expansion -export-ignore
+/docs/outfits_expansion/CREDITOS_GRAFICOS.md -export-ignore
+/docs/zhakor -export-ignore
+/docs/zhakor/FUENTES.md -export-ignore
