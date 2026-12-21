@@ -7,7 +7,7 @@ import sys
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 from preparar import REPO, render
-from torretas.cenital import PILOTOS, SEGUNDA, TERCERA, CUARTA, QUINTA
+from torretas.cenital import PILOTOS, SEGUNDA, TERCERA, CUARTA, QUINTA, SEXTA
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
@@ -16,6 +16,7 @@ if __name__ == '__main__':
     grupo.add_argument('--tercera', dest='modelos', action='store_const', const=TERCERA)
     grupo.add_argument('--cuarta', dest='modelos', action='store_const', const=CUARTA)
     grupo.add_argument('--quinta', dest='modelos', action='store_const', const=QUINTA)
+    grupo.add_argument('--sexta', dest='modelos', action='store_const', const=SEXTA)
     modelos = parser.parse_args().modelos or PILOTOS
     jobs = json.loads((HERE.parent/'recursos.json').read_text())
     for route, job in jobs.items():

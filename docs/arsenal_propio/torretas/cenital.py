@@ -31,7 +31,11 @@ QUINTA = {'Colonial Heavy Missile Battery': 'heavy-colonial',
           'Cylon Medium Support Battery': 'support',
           'Cylon Heavy Missile Battery': 'heavy-cylon',
           'Cylon Eviscerator Battery': 'eviscerator'}
-CHASIS = {**PILOTOS, **SEGUNDA, **TERCERA, **CUARTA, **QUINTA}
+SEXTA = {'Colonial HD-X40(M) Deluge Battery': 'deluge',
+         'Colonial Pegasus Battery': 'pegasus',
+         'Cylon Saturation XL Battery': 'saturation',
+         'Cylon Basestar Battery': 'basestar'}
+CHASIS = {**PILOTOS, **SEGUNDA, **TERCERA, **CUARTA, **QUINTA, **SEXTA}
 
 
 def cuarta(modelo, placa, rect):
@@ -164,7 +168,27 @@ def lanzador(modelo):
         'eviscerator': [
             '.......x', '.......s', '......xs', '......xs', '.....xms',
             '.....xgg', '....xsss', '...xmsmx', '..xsmxms', '..xmxsmg',
-            '...xmsmg', '..xsRxgm', '.xsRx.xg', 'xsmx..xx', 'xx......']
+            '...xmsmg', '..xsRxgm', '.xsRx.xg', 'xsmx..xx', 'xx......'],
+        # Triángulo de tres ojivas con la superior adelantada.
+        'deluge': [
+            '.......x', '......xr', '...x.xbb', '..xrxxbb', '.xbbxggg',
+            '.xbbxxrr', 'xgggxxbb', 'xrrrxbmx', 'xbbbxmbb', 'xbmbxggg',
+            'xbmbxbbb', 'xrrrxxrr', '.xgggmgg', '..xxxxxx', '.....xxx'],
+        # Raíles separados y timones exteriores en flecha.
+        'pegasus': [
+            '...x....', '...r....', '..xsx...', '..xsm...', '..xggx..',
+            '.xbbsx..', '.xbbbxgg', '.xrrbxrx', '.xbbbxrs', '.xmbbxrs',
+            '.xbbbxgg', 'xbbbrrxx', 'xrbggx.x', 'rx.xx...', 'x.......'],
+        # Dardos oscuros sobre dos bancos de tubos con contramarco plateado.
+        'saturation': [
+            '.......x', '......xs', '...x.xgm', '..xsxxgm', '.xmgxsss',
+            '.xggxggg', 'xsssmxRR', 'xmggxssx', 'xgsmsmss', 'xRgggmmm',
+            'xRsmsxgg', 'xsxxgsss', '.xmxxggg', '..xx.xxx', '...x....'],
+        # Espina roja entre torpedos gemelos y arcos de coraza.
+        'basestar': [
+            '....x...', '...xsx..', '...xsx..', 'x.xmsx..', 'x.xggx.x',
+            'msxmssxs', 'xsxmssxR', 'xRsmssxx', 'xRsmssxR', 'xRsmssxR',
+            'xmxgggxs', 'xsxmssxm', '.sxgggxx', '.x.xRx.x', '...xxx..']
     }
     im = Image.new('RGBA',(15,15))
     draw = ImageDraw.Draw(im)
@@ -407,6 +431,8 @@ def exportar(repo, job, size):
         masters /= 'cuarta'
     elif job['chassis'] in QUINTA:
         masters /= 'quinta'
+    elif job['chassis'] in SEXTA:
+        masters /= 'sexta'
     if job['warhead']:
         stem += '-' + job['warhead']
     with Image.open(masters/f'{stem}.png') as source:

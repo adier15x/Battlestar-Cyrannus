@@ -5,13 +5,14 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-from cenital import PILOTOS, SEGUNDA, TERCERA, CUARTA, QUINTA
+from cenital import PILOTOS, SEGUNDA, TERCERA, CUARTA, QUINTA, SEXTA
 
 parser = argparse.ArgumentParser(description=__doc__)
 seleccion = parser.add_mutually_exclusive_group()
 seleccion.add_argument('--tercera', dest='serie', action='store_const', const=TERCERA)
 seleccion.add_argument('--cuarta', dest='serie', action='store_const', const=CUARTA)
 seleccion.add_argument('--quinta', dest='serie', action='store_const', const=QUINTA)
+seleccion.add_argument('--sexta', dest='serie', action='store_const', const=SEXTA)
 parser.add_argument('base', type=Path)
 parser.add_argument('propuesta', type=Path)
 parser.add_argument('referencias', nargs='*', type=Path)
@@ -29,7 +30,8 @@ if args.referencias:
               (zoura,'covalent proton turret'), (pirate,'javelin turret'), (pirate,'barrage turret')]
 for root in [base, new]:
     for model in models:
-        cases.append((root, 'cyrannus/'+model.lower().replace(' ', '_').replace('-', '_')))
+        key = model.lower().replace(' ', '_').replace('-', '_').replace('(', '_').replace(')', '')
+        cases.append((root, 'cyrannus/'+key))
 
 
 def luma(pic):
@@ -50,6 +52,10 @@ if args.serie is QUINTA:
     hulls = [hull('bsg_aesir', .971524, (1.9017, -219.9543)),
              hull('bsg_vanir_author', .940439, (-50.7837, -238.3622))]
     labels = 'aesir,vanir'
+if args.serie is SEXTA:
+    hulls = [hull('bsg_battlestar', 1.257143, (-42.7429, -253.9429)),
+             hull('bsg36_agffa_providencecruiserdreadnought', .25570766, (-30.557065,415.908509))]
+    labels = 'battlestar,minerva'
 print(f'archivo,ancho,alto,silueta_x,silueta_y,fila,libre,ancho_mediano,{labels},radio_juego')
 for root, stem in cases:
     im = Image.open(root/'images'/f'hardpoint/{stem}.png').convert('RGBA')
