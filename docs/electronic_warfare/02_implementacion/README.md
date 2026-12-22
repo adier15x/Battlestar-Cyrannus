@@ -1,6 +1,6 @@
 # Instalar y reproducir EW02
 
-Desde una copia del complemento en `eeb27d3` o una revisión compatible que ya incluya la evolución de campaña y EW01, extrae el ZIP de parche dentro de la carpeta raíz del complemento. El ZIP incluye archivos nuevos o modificados con sus rutas relativas. Reemplaza los archivos indicados en el parche y conserva los demás archivos de la instalación. La rama del PR también contiene el complemento completo.
+EW02 ya forma parte del complemento. Instala el paquete completo en una carpeta limpia siguiendo el [README](../../../README.md). El parche incremental para `eeb27d3` quedó integrado en [43dbcd1](https://github.com/adier15x/Battlestar-Cyrannus/commit/43dbcd1). La copia de partidas que se describe abajo funciona desde el repositorio de desarrollo sin ese parche.
 
 ## Ejecutar la comparación
 

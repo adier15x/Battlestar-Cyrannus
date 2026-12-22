@@ -1,0 +1,35 @@
+name: Paquete ES
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  paquete:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Construir y verificar dos veces
+        run: |
+          commit=$(git rev-parse HEAD)
+          python tools/empaquetar.py "$commit"
+          python tools/empaquetar.py "$commit" --salida "$RUNNER_TEMP/repeticion"
+          cmp dist/*.zip "$RUNNER_TEMP"/repeticion/*.zip
+          (cd dist && sha256sum -c *.sha256)
+          git archive --format=zip --prefix=Battlestar-Cyrannus/ "$commit" -o "$RUNNER_TEMP/codigo.zip"
+          python tools/pruebas.py dist/*.zip "$RUNNER_TEMP/codigo.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jugadores-ES
+          path: |
+            dist/*.zip
+            dist/*.sha256
+          compression-level: 0
+          if-no-files-found: error
