@@ -1,4 +1,4 @@
-// Catálogo completo de la serie 07. Enlazar contra los objetos de Endless Sky 0.11.4.
+// Catálogos de las series 07 y 08. Enlazar contra los objetos de Endless Sky 0.11.4.
 #define main auditoria_anterior
 #include "../../auditoria/motor.cpp"
 #undef main
@@ -48,6 +48,45 @@ void TiendaGrupo(const System &system, const std::vector<const Outfit *> &lote, 
 		std::cout << "FICHA," << pagina << ',' << item->TrueName() << '\n';
 }
 
+// Vista de fábrica con todos los puertos, antes de aislar el primer ejemplar.
+void Flota(const System &system, const Outfit &item, const std::string &hull, int count)
+{
+	Random::Seed(42);
+	PlayerInfo player;
+	player.SetSystem(system);
+	auto ship = ShipOf(player, system, hull);
+	Engine engine(player);
+	engine.zoom.base = engine.zoom.modifier = 1.;
+	engine.ships.push_back(ship);
+	engine.camera.SnapTo(ship->Position(), true);
+	Tick(engine);
+	glClearColor(.027f,.045f,.07f,1);
+	glClear(GL_COLOR_BUFFER_BIT);
+	engine.draw[engine.currentCalcBuffer].Draw();
+	engine.batchDraw[engine.currentCalcBuffer].Draw();
+	int n=0;
+	for(const auto &port : ship->Weapons())
+		if(port.GetOutfit()==&item)
+		{
+			const Point p = ship->Position()+ship->Facing().Rotate(port.GetPoint())-engine.camera.Center();
+			std::cout<<"PUERTO,"<<hull<<','<<p.X()<<','<<p.Y()<<'\n';
+			++n;
+		}
+	Require(n==count, "Puertos de fábrica incorrectos en "+hull);
+	Captura("flota"+std::to_string(count),260,0,800,800);
+	const auto &weapon=*item.GetWeapon();
+	int shots=0;
+	double maxEnergy=0.;
+	for(int i=0; i<90; ++i)
+	{
+		Tick(engine,Command::PRIMARY);
+		shots+=NewShots(engine,weapon);
+		maxEnergy=std::max(maxEnergy,ship->levels.energy);
+	}
+	std::cout<<"FABRICA,"<<hull<<','<<shots<<','<<maxEnergy<<','<<weapon.FiringEnergy()<<'\n';
+
+}
+
 void Ensayo(const System &system, const Outfit &item, const std::string &hull, int angle, const std::string &key)
 {
 	Random::Seed(42);
@@ -55,6 +94,13 @@ void Ensayo(const System &system, const Outfit &item, const std::string &hull, i
 	player.SetSystem(system);
 	auto ship = ShipOf(player, system, hull);
 	Isolate(*ship,item);
+	// Solo el ejemplar aislado del banco recibe una batería de prueba.
+	if(key.starts_with("undertow-") && (hull=="Undertow Husk" || hull=="Undertow Maw"))
+	{
+		const Outfit *battery=GameData::Outfits().Find("LP036a Battery Pack");
+		Require(battery && ship->AddOutfit(battery,1)==1, "Batería de ensayo");
+		ship->Recharge();
+	}
 	auto &ports = ship->Weapons();
 	auto it = std::find_if(ports.begin(),ports.end(),[&](const auto &p){return p.GetOutfit()==&item;});
 	Require(it != ports.end(), "Puerto");
@@ -237,6 +283,12 @@ int main(int, char **argv)
 				ships={"Colonial Rhino"};
 			else if(key=="fase")
 				ships={"Cylon Marauder"};
+			else if(key=="undertow")
+			{
+				ships={"Colonial Halberd","Colonial Glaive","Undertow Husk","Undertow Maw","Undertow Eclipse"};
+				for(int i=2; i<=4; ++i)
+					Flota(*system, *item, ships[i], 2*(i-1));
+			}
 			else if(turret)
 			{
 				ships={"Colonial Halberd","Colonial Glaive"};

@@ -1,5 +1,7 @@
 # Tres torretas para revisión visual
 
+**[Serie 08 · Carabina de abordaje y Undertow](octava/README.md)** · [Miniatura y giro en vuelo](octava/muestra.png). La nueva torre eleva el total a 42 montajes y la carabina suma una ficha de abordaje a las 177 del arsenal de naves.
+
 Este informe describe la primera serie de la PR #30. La [segunda serie](segunda/README.md) añade Claw, Tempest, Biter, Crippler y Augur. La [tercera serie](tercera/README.md) incorpora Hurricane, Eagle, Slicer, Blitzer y Mole. La [cuarta serie](cuarta/README.md) completa las siete baterías balísticas restantes e incorpora tres lanzamisiles. La [quinta serie](quinta/README.md) completa los lanzamisiles medianos y pesados. La [sexta serie](sexta/README.md) añade los cuatro XL y completa [las doce torretas de misiles](sexta/arsenal.png). Las seis series reúnen 32 chasis y 60 artículos de tienda.
 
 La [séptima serie](septima/README.md) completa el arsenal local con 114 miniaturas y nueve montajes más. El catálogo suma **41 siluetas de vuelo y 177 fichas de tienda**, incluidas las tres ilustraciones conservadas. [Selección de la serie](septima/muestra.png) · [Comparativa de montajes](septima/montajes.png)
