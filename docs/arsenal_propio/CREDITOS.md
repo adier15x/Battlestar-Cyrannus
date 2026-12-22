@@ -1,5 +1,11 @@
 # Dirección artística y créditos
 
+## Arsenal distribuido · series 01 a 08
+
+Las 175 miniaturas de tienda de estas series proceden de escenas originales de Blender. Los 42 montajes de vuelo tienen dibujo cenital propio. La última serie incorpora la carabina del Archivo y la torre de extracción Undertow. La miniatura de Remos y las dos de EW02 conservan sus créditos originales. Las [fuentes de las ocho series](https://github.com/adier15x/Battlestar-Cyrannus/tree/4fc5e5934e7ffc3a0c573cb53dbde15c3d81720c/docs/arsenal_propio/torretas) incluyen escenas por código, iluminación y comparaciones.
+
+## Proceso artístico de la primera entrega
+
 La dirección parte de la lámina aportada por el mantenedor y de los dos pilotos aprobados, Saber y Eradicator. Se generaron láminas originales con OpenAI para los 32 chasis de la primera entrega. La revisión posterior conserva el metal trabajado, las marcas granate y las luces ámbar de las coloniales, la aleación pulida y el rojo de las Cylon y las estructuras ocres industriales. El arte de las pesadas deja visibles dos guías o alimentadores alrededor de una sola boca. Las baterías de misiles usan celdas de almacenamiento y un pozo de lanzamiento centrado. Remos conserva su miniatura aprobada e incorpora un montaje cenital basado en el mismo aro tractor.
 
 | Fuente | Chasis |
