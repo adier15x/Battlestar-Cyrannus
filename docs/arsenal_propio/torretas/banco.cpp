@@ -1,0 +1,209 @@
+// Compilar como unidad de prueba en lugar de main.cpp, con -fno-access-control.
+// Reutiliza las operaciones de la auditoría sin alterar su punto de entrada.
+#define main auditoria_anterior
+#include "../auditoria/motor.cpp"
+#undef main
+#include "image/MaskManager.h"
+
+namespace {
+const std::string falcon = "Falcon Medium Cannon Battery";
+const std::string honey = "Honey Badger Industrial Heavy Cannon Battery";
+const std::string jugulator = "Jugulator Heavy Cannon Battery";
+const std::string proton = "Proton Turret";
+const std::string halberd = "Colonial Halberd";
+const std::string glaive = "Colonial Glaive";
+
+void Tienda(const System &system)
+{
+	PlayerInfo player;
+	player.New(GameData::StartOptions().front(), PilotProfile::GetProfile("Estudio"));
+	player.SetName("Prueba", "Visual");
+	player.ships.clear();
+	player.flagship.reset();
+	player.Accounts().AddCredits(1000000);
+	player.SetSystem(system);
+	player.SetPlanet(nullptr);
+	ShipOf(player, system, halberd);
+	const auto &planet = *GameData::Planets().Find("Arsenal Puerto de Ensayo");
+	Dock(player, planet);
+	UI ui;
+	auto *shop = new OutfitterPanel(player, planet.OutfitterStock());
+	ui.Push(shop);
+	ui.StepAll();
+	shop->showInstalled = false;
+	int n = 0;
+	for(auto &id : {falcon, jugulator, honey, std::string("Falcon-P Medium Cannon Battery"),
+			std::string("Jugulator-P Heavy Cannon Battery")})
+	{
+		shop->selectedOutfit = GameData::Outfits().Find(id);
+		glClearColor(0, 0, 0, 1);
+		ui.DrawAll();
+		const int w = GameWindow::DrawWidth(), h = GameWindow::DrawHeight();
+		std::vector<unsigned char> pixels(3 * w * h);
+		glPixelStorei(GL_PACK_ALIGNMENT, 1);
+		glReadPixels(0, 0, w, h, GL_RGB, GL_UNSIGNED_BYTE, pixels.data());
+		std::ofstream image(frames / ("tienda" + std::to_string(++n) + ".ppm"), std::ios::binary);
+		image << "P6\n" << w << ' ' << h << "\n255\n";
+		for(int y = h; y-- > 0;)
+			image.write(reinterpret_cast<const char *>(pixels.data() + 3ULL * w * y), 3LL*w);
+		Require(image.good(), "Error en captura de tienda");
+	}
+}
+
+void Vuelo(const System &system, const std::string &hull, const std::string &id, int rumbo)
+{
+	Random::Seed(42);
+	PlayerInfo player;
+	player.SetSystem(system);
+	auto ship = ShipOf(player, system, hull);
+	auto *outfit = GameData::Outfits().Find(id);
+	Isolate(*ship, *outfit);
+	const auto &weapon = *outfit->GetWeapon();
+	auto &ports = ship->Weapons();
+	auto it = std::find_if(ports.begin(), ports.end(), [&](auto &p) { return p.GetOutfit() == outfit; });
+	auto anchor = it->GetPoint();
+	double separation = 10000.;
+	for(auto &p : ports)
+		if(&p != &*it && p.IsTurret())
+			separation = std::min(separation, anchor.Distance(p.GetPoint()));
+	const Angle heading = Angle(double(rumbo)) - it->GetAngle();
+	ship->Place({}, {}, heading, false);
+	Engine engine(player);
+	engine.zoom.base = 1.;
+	engine.zoom.modifier = 1.;
+	engine.ships.push_back(ship);
+	engine.camera.SnapTo(ship->Position(), true);
+	const auto label = hull + "-" + id + "-" + std::to_string(rumbo);
+	auto trace = [&](const std::string &phase) {
+		const Point center = ship->Position() + ship->Facing().Rotate(anchor) - engine.camera.Center();
+		std::cout << "PUERTO," << label << ',' << phase << ',' << engine.step << ',' << center.X()
+			<< ',' << center.Y() << ',' << (ship->Facing()+it->GetAngle()).Degrees() << ',' << separation << '\n';
+		Frame(engine, label + "-" + phase);
+	};
+	Tick(engine);
+	trace("reposo");
+	auto target = std::make_shared<Ship>(*GameData::Ships().Find("Arsenal Blanco de Ensayo"));
+	target->SetGovernment(GameData::Governments().Find("Pirate"));
+	target->SetSystem(&system);
+	target->SetIsSpecial();
+	target->Place(heading.Rotate(anchor) + Angle(rumbo + 38.).Unit()*130., {}, Angle(), false);
+	target->Recharge();
+	engine.ships.push_back(target);
+	ship->SetTargetShip(target);
+	bool moved = false;
+	for(int i = 0; i < 160; ++i)
+	{
+		Tick(engine, Command::PRIMARY);
+		if(!moved && std::abs((ship->Facing()+it->GetAngle()-Angle(double(rumbo))).Degrees()) >= 10. && !NewShots(engine, weapon))
+		{
+			trace("giro");
+			moved = true;
+		}
+		if(moved && NewShots(engine, weapon))
+		{
+			const Point muzzle = ship->Position() + ship->Facing().Rotate(anchor)
+				+ (ship->Facing()+it->GetAngle()).Rotate(weapon.HardpointOffset());
+			for(auto &p : engine.projectiles)
+				if(&p.GetWeapon() == &weapon && p.distanceTraveled == 0.)
+				{
+					double error = muzzle.Distance(p.Position() + .5 * ship->Velocity());
+					std::cout << "BOCA," << label << ',' << error << '\n';
+					Require(error < .001, "Desfase de boca");
+				}
+			trace("disparo");
+			Tick(engine);
+			trace("salida");
+			return;
+		}
+	}
+	throw std::runtime_error("Sin giro o disparo " + label);
+}
+
+void Extraccion(const System &system)
+{
+	Random::Seed(42);
+	PlayerInfo player;
+	player.SetSystem(system);
+	auto ship = ShipOf(player, system, halberd);
+	Isolate(*ship, *GameData::Outfits().Find(honey));
+	Engine engine(player);
+	engine.zoom.base = 1.;
+	engine.zoom.modifier = 1.;
+	engine.ships.push_back(ship);
+	WeightedList<double> belt;
+	belt.emplace_back(1, 1000.);
+	const auto *ore = GameData::Outfits().Find("Iron");
+	engine.asteroids.Add(GameData::Minables().Find("iron"), 1, 0., belt);
+	auto rock = engine.asteroids.Minables().front();
+	StartNear(engine, *ship, rock->Position(), Point(0., 190.));
+	ship->SetTargetAsteroid(rock);
+	int generated = 0;
+	for(int i = 0; i < 1100; ++i)
+	{
+		Command input;
+		if(!engine.asteroids.Minables().empty())
+			input = Command::PRIMARY;
+		else if(auto target = Nearest(engine, *ship, ore))
+			input = Approach(engine, *ship, *target);
+		Tick(engine, input);
+		const auto cargo = ship->Cargo().Get(ore);
+		const auto piles = Floating(engine, ore);
+		generated = std::max(generated, piles.remaining + cargo);
+		std::cout << "MINA," << engine.step << ',' << rock->levels.hull << ',' << piles.piles
+			<< ',' << piles.remaining << ',' << cargo << '\n';
+		Frame(engine, "mina" + std::to_string(10000 + i));
+		if(cargo)
+		{
+			Require(cargo + piles.remaining == generated, "Balance de mineral");
+			return;
+		}
+	}
+	throw std::runtime_error("No se completó la extracción");
+}
+}
+
+int main(int, char **argv)
+{
+	try
+	{
+		Files::Init(argv);
+		Preferences::Load();
+		PluginManager::LoadSettings();
+		graphics = true;
+		frames = std::getenv("ARSENAL_CAPTURAS");
+		std::filesystem::create_directories(frames);
+		TaskQueue::SetWorkerThreadCount(2);
+		TaskQueue queue;
+		PlayerInfo loader;
+		auto future = GameData::BeginLoad(queue, loader, false, false, false);
+		Require(GameWindow::Init(false), "OpenGL");
+		GameData::LoadSettings();
+		GameData::LoadShaders();
+		future.get();
+		while(SpriteLoadManager::Progress() < 1.)
+		{
+			queue.ProcessSyncTasks();
+			std::this_thread::yield();
+		}
+		queue.ProcessSyncTasks();
+		GameData::FinishLoading();
+		GameData::GetMaskManager().ScaleMasks();
+		const auto *system = GameData::Systems().Find("Arsenal Campo de Ensayo");
+		Require(system, "Falta campo.txt");
+		std::cout << std::unitbuf << "GL," << glGetString(GL_RENDERER) << ',' << glGetString(GL_VERSION) << '\n';
+		Tienda(*system);
+		for(auto &hull : {halberd, glaive, std::string("Cylon Jormung")})
+			for(auto &id : {falcon, jugulator, honey, proton, std::string("Falcon-P Medium Cannon Battery"),
+					std::string("Jugulator-P Heavy Cannon Battery")})
+				if(hull != "Cylon Jormung" || id == jugulator)
+					for(int rumbo : {0, 90, 180, 270, 45})
+						Vuelo(*system, hull, id, rumbo);
+		Extraccion(*system);
+		GameWindow::Quit();
+	}
+	catch(const std::exception &e)
+	{
+		std::cerr << e.what() << '\n';
+		return 1;
+	}
+}

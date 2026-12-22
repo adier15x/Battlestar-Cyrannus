@@ -1,0 +1,66 @@
+caso,tick_reposo,tick_giro,tick_disparo,tick_salida,x,y,grados_reposo,grados_giro,grados_disparo,vecino,error_boca
+Colonial Halberd-Falcon Medium Cannon Battery-0,1,6,26,27,-14.3347,-16.1859,0.0,12.8101,36.7657,20.7509,0.0
+Colonial Halberd-Falcon Medium Cannon Battery-90,1,6,26,27,16.1859,-14.3347,90.0,102.81,126.766,20.7509,0.0
+Colonial Halberd-Falcon Medium Cannon Battery-180,1,6,26,27,14.3347,16.1859,-180.0,-167.19,-143.234,20.7509,0.0
+Colonial Halberd-Falcon Medium Cannon Battery-270,1,6,26,27,-16.1859,14.3347,-90.0,-77.1899,-53.2123,20.7509,0.0
+Colonial Halberd-Falcon Medium Cannon Battery-45,1,6,26,27,1.30901,-21.5813,45.0,57.8101,81.7657,20.7509,0.0
+Colonial Halberd-Jugulator Heavy Cannon Battery-0,1,16,62,63,-14.5154,-16.0241,0.0,10.5359,36.2933,20.7509,0.0
+Colonial Halberd-Jugulator Heavy Cannon Battery-90,1,16,62,63,16.0241,-14.5154,90.0,100.536,126.332,20.7509,0.0
+Colonial Halberd-Jugulator Heavy Cannon Battery-180,1,16,62,63,14.5154,16.0241,-180.0,-169.464,-143.668,20.7509,0.0
+Colonial Halberd-Jugulator Heavy Cannon Battery-270,1,16,62,63,-16.0241,14.5154,-90.0,-79.4641,-53.6572,20.7509,0.0
+Colonial Halberd-Jugulator Heavy Cannon Battery-45,1,16,62,63,1.06685,-21.5947,45.0,55.5359,81.3428,20.7509,0.0
+Colonial Halberd-Honey Badger Industrial Heavy Cannon Battery-0,1,16,22,23,-14.5154,-16.0241,0.0,10.5359,15.0513,20.7509,0.0
+Colonial Halberd-Honey Badger Industrial Heavy Cannon Battery-90,1,16,22,23,16.0241,-14.5154,90.0,100.536,105.051,20.7509,0.0
+Colonial Halberd-Honey Badger Industrial Heavy Cannon Battery-180,1,16,22,23,14.5154,16.0241,-180.0,-169.464,-164.949,20.7509,0.0
+Colonial Halberd-Honey Badger Industrial Heavy Cannon Battery-270,1,16,22,23,-16.0241,14.5154,-90.0,-79.4641,-74.9487,20.7509,0.0
+Colonial Halberd-Honey Badger Industrial Heavy Cannon Battery-45,1,16,22,23,1.06685,-21.5947,45.0,55.5359,60.0513,20.7509,0.0
+Colonial Halberd-Proton Turret-0,1,7,10,11,-14.4075,-16.1212,0.0,12.0026,19.2041,20.7509,0.0
+Colonial Halberd-Proton Turret-90,1,7,10,11,16.1212,-14.4075,90.0,102.003,109.204,20.7509,0.0
+Colonial Halberd-Proton Turret-180,1,7,10,11,14.4075,16.1212,-180.0,-167.997,-160.796,20.7509,0.0
+Colonial Halberd-Proton Turret-270,1,7,10,11,-16.1212,14.4075,-90.0,-77.9974,-70.7959,20.7509,0.0
+Colonial Halberd-Proton Turret-45,1,7,10,11,1.21175,-21.587,45.0,57.0026,64.2041,20.7509,0.0
+Colonial Halberd-Falcon-P Medium Cannon Battery-0,1,6,26,27,-14.3347,-16.1859,0.0,12.8101,36.7657,20.7509,0.0
+Colonial Halberd-Falcon-P Medium Cannon Battery-90,1,6,26,27,16.1859,-14.3347,90.0,102.81,126.766,20.7509,0.0
+Colonial Halberd-Falcon-P Medium Cannon Battery-180,1,6,26,27,14.3347,16.1859,-180.0,-167.19,-143.234,20.7509,0.0
+Colonial Halberd-Falcon-P Medium Cannon Battery-270,1,6,26,27,-16.1859,14.3347,-90.0,-77.1899,-53.2123,20.7509,0.0
+Colonial Halberd-Falcon-P Medium Cannon Battery-45,1,6,26,27,1.30901,-21.5813,45.0,57.8101,81.7657,20.7509,0.0
+Colonial Halberd-Jugulator-P Heavy Cannon Battery-0,1,16,62,63,-14.5154,-16.0241,0.0,10.5359,36.2933,20.7509,0.0
+Colonial Halberd-Jugulator-P Heavy Cannon Battery-90,1,16,62,63,16.0241,-14.5154,90.0,100.536,126.332,20.7509,0.0
+Colonial Halberd-Jugulator-P Heavy Cannon Battery-180,1,16,62,63,14.5154,16.0241,-180.0,-169.464,-143.668,20.7509,0.0
+Colonial Halberd-Jugulator-P Heavy Cannon Battery-270,1,16,62,63,-16.0241,14.5154,-90.0,-79.4641,-53.6572,20.7509,0.0
+Colonial Halberd-Jugulator-P Heavy Cannon Battery-45,1,16,62,63,1.06685,-21.5947,45.0,55.5359,81.3428,20.7509,0.0
+Colonial Glaive-Falcon Medium Cannon Battery-0,1,6,26,27,0.0,-6.32993,0.0,12.8101,36.7657,23.0712,0.0
+Colonial Glaive-Falcon Medium Cannon Battery-90,1,6,26,27,6.32993,-3.87596e-16,90.0,102.81,126.766,23.0712,0.0
+Colonial Glaive-Falcon Medium Cannon Battery-180,1,6,26,27,7.75192e-16,6.32993,-180.0,-167.19,-143.234,23.0712,0.0
+Colonial Glaive-Falcon Medium Cannon Battery-270,1,6,26,27,-6.32993,1.16279e-15,-90.0,-77.1899,-53.2123,23.0712,0.0
+Colonial Glaive-Falcon Medium Cannon Battery-45,1,6,26,27,4.47593,-4.47593,45.0,57.8101,81.7657,23.0712,0.0
+Colonial Glaive-Jugulator Heavy Cannon Battery-0,1,16,62,63,0.0,-6.32993,0.0,10.5359,36.2933,23.0712,0.0
+Colonial Glaive-Jugulator Heavy Cannon Battery-90,1,16,62,63,6.32993,-3.87596e-16,90.0,100.536,126.332,23.0712,0.0
+Colonial Glaive-Jugulator Heavy Cannon Battery-180,1,16,62,63,7.75192e-16,6.32993,-180.0,-169.464,-143.668,23.0712,0.0
+Colonial Glaive-Jugulator Heavy Cannon Battery-270,1,16,62,63,-6.32993,1.16279e-15,-90.0,-79.4641,-53.6572,23.0712,0.0
+Colonial Glaive-Jugulator Heavy Cannon Battery-45,1,16,62,63,4.47593,-4.47593,45.0,55.5359,81.3428,23.0712,0.0
+Colonial Glaive-Honey Badger Industrial Heavy Cannon Battery-0,1,16,22,23,0.0,-6.32993,0.0,10.5359,15.0513,23.0712,0.0
+Colonial Glaive-Honey Badger Industrial Heavy Cannon Battery-90,1,16,22,23,6.32993,-3.87596e-16,90.0,100.536,105.051,23.0712,0.0
+Colonial Glaive-Honey Badger Industrial Heavy Cannon Battery-180,1,16,22,23,7.75192e-16,6.32993,-180.0,-169.464,-164.949,23.0712,0.0
+Colonial Glaive-Honey Badger Industrial Heavy Cannon Battery-270,1,16,22,23,-6.32993,1.16279e-15,-90.0,-79.4641,-74.9487,23.0712,0.0
+Colonial Glaive-Honey Badger Industrial Heavy Cannon Battery-45,1,16,22,23,4.47593,-4.47593,45.0,55.5359,60.0513,23.0712,0.0
+Colonial Glaive-Proton Turret-0,1,7,10,11,0.0,-6.32993,0.0,12.0026,19.2041,23.0712,0.0
+Colonial Glaive-Proton Turret-90,1,7,10,11,6.32993,-3.87596e-16,90.0,102.003,109.204,23.0712,0.0
+Colonial Glaive-Proton Turret-180,1,7,10,11,7.75192e-16,6.32993,-180.0,-167.997,-160.796,23.0712,0.0
+Colonial Glaive-Proton Turret-270,1,7,10,11,-6.32993,1.16279e-15,-90.0,-77.9974,-70.7959,23.0712,0.0
+Colonial Glaive-Proton Turret-45,1,7,10,11,4.47593,-4.47593,45.0,57.0026,64.2041,23.0712,0.0
+Colonial Glaive-Falcon-P Medium Cannon Battery-0,1,6,26,27,0.0,-6.32993,0.0,12.8101,36.7657,23.0712,0.0
+Colonial Glaive-Falcon-P Medium Cannon Battery-90,1,6,26,27,6.32993,-3.87596e-16,90.0,102.81,126.766,23.0712,0.0
+Colonial Glaive-Falcon-P Medium Cannon Battery-180,1,6,26,27,7.75192e-16,6.32993,-180.0,-167.19,-143.234,23.0712,0.0
+Colonial Glaive-Falcon-P Medium Cannon Battery-270,1,6,26,27,-6.32993,1.16279e-15,-90.0,-77.1899,-53.2123,23.0712,0.0
+Colonial Glaive-Falcon-P Medium Cannon Battery-45,1,6,26,27,4.47593,-4.47593,45.0,57.8101,81.7657,23.0712,0.0
+Colonial Glaive-Jugulator-P Heavy Cannon Battery-0,1,16,62,63,0.0,-6.32993,0.0,10.5359,36.2933,23.0712,0.0
+Colonial Glaive-Jugulator-P Heavy Cannon Battery-90,1,16,62,63,6.32993,-3.87596e-16,90.0,100.536,126.332,23.0712,0.0
+Colonial Glaive-Jugulator-P Heavy Cannon Battery-180,1,16,62,63,7.75192e-16,6.32993,-180.0,-169.464,-143.668,23.0712,0.0
+Colonial Glaive-Jugulator-P Heavy Cannon Battery-270,1,16,62,63,-6.32993,1.16279e-15,-90.0,-79.4641,-53.6572,23.0712,0.0
+Colonial Glaive-Jugulator-P Heavy Cannon Battery-45,1,16,62,63,4.47593,-4.47593,45.0,55.5359,81.3428,23.0712,0.0
+Cylon Jormung-Jugulator Heavy Cannon Battery-0,1,16,62,63,0.0,-124.55,0.0,10.5359,36.2933,73.845,0.0
+Cylon Jormung-Jugulator Heavy Cannon Battery-90,1,16,62,63,124.55,-7.62649e-15,90.0,100.536,126.332,73.845,0.0
+Cylon Jormung-Jugulator Heavy Cannon Battery-180,1,16,62,63,1.5253e-14,124.55,-180.0,-169.464,-143.668,73.845,0.0
+Cylon Jormung-Jugulator Heavy Cannon Battery-270,1,16,62,63,-124.55,2.28795e-14,-90.0,-79.4641,-53.6572,73.845,0.0
+Cylon Jormung-Jugulator Heavy Cannon Battery-45,1,16,62,63,88.0701,-88.0701,45.0,55.5359,81.3428,73.845,0.0
