@@ -420,6 +420,12 @@ def exportar(repo, job, size):
     """El mismo maestro en ambos tamaños de tienda. Sin recomponer la vista de vuelo."""
     modelo = CHASIS[job['chassis']]
     if job['method'] == 'mount':
+        if __package__:
+            from .vuelo3d import MODELOS, planta
+        else:
+            from vuelo3d import MODELOS, planta
+        if job['chassis'] in MODELOS:
+            return planta(job['chassis'], size, job['offset'])
         if job['id'] == TORRE:
             return undertow(size, job['offset'])
         if job['chassis'] in SEPTIMA:

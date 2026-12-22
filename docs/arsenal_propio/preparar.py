@@ -9,6 +9,7 @@ import runpy
 import unicodedata
 
 from PIL import Image, PngImagePlugin
+from torretas.vuelo3d import MODELOS, fotogramas
 from torretas.octava.piezas import CARABINA, TORRE, SIZE as UNDERTOW_SIZE
 
 HERE = Path(__file__).resolve().parent
@@ -234,6 +235,8 @@ class Plan:
                 scale = 2 if frame['retina'] else 1
                 frame['previous_size'] = frame['size']
                 frame['size'] = tuple(scale*v for v in LASER_SIZES[previous])
+        if method == 'mount' and spec['chassis'] in MODELOS:
+            frames = fotogramas(spec['chassis'])
         if method == 'store':
             frames = [{'retina': False, 'index': 0, 'suffix': '', 'size': (180, 180)},
                       {'retina': True, 'index': 0, 'suffix': '@2x', 'size': (360, 360)}]

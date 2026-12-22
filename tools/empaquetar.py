@@ -9,6 +9,7 @@ import tempfile
 import unicodedata
 import zipfile
 from collections import Counter
+from functools import cache
 from pathlib import Path
 
 BASE = "4fc5e5934e7ffc3a0c573cb53dbde15c3d81720c"
@@ -27,6 +28,16 @@ CREDITS = {
 DEV = {".gitattributes", ".gitignore", ".github/workflows/paquete.yml",
        "tools/empaquetar.py", "tools/retiradas.tsv", "tools/pruebas.py",
        "docs/DISTRIBUCION.md"}
+FLIGHT_INDEX = "tools/vuelo3d.tsv"
+FLIGHT_BLOB = "acd67f6fbef388d139b014faf571d1bc2b7c88b8"
+FLIGHT_DOCS = "docs/arsenal_propio/torretas/vuelo3d/"
+FLIGHT_DIR = "images/hardpoint/cyrannus/"
+DEV.add(FLIGHT_INDEX)
+DEV.update(FLIGHT_DOCS + name for name in (
+    "README.md", "PILOTO.md", "__init__.py", "banco42.py", "catalogo.tsv",
+    "cañones.tsv", "comparar.py", "ensayo.py", "exportar42.py", "galeria.html",
+    "misiles.tsv", "taller.py",
+))
 RETIREMENTS = "59ab055c6a4fac56402cd7fae5db147b14c7734942f7e997efd93e0d697d9bee"
 
 
@@ -87,12 +98,35 @@ def portable(paths):
                 raise ValueError(f"Ruta no portable: {path}")
 
 
+@cache
+def flight_assets():
+    # Leer el índice auditado de Git, incluso al compilar desde otro checkout.
+    manifest = git("cat-file", "blob", FLIGHT_BLOB).decode("utf-8")
+    images, masters = {}, set()
+    for row in csv.DictReader(io.StringIO(manifest), delimiter="\t"):
+        stem = FLIGHT_DIR + row["modelo"]
+        images[stem + ".png"] = row["normal"]
+        images[stem + "@2x.png"] = row["doble"]
+        masters.add(FLIGHT_DOCS + "plantas/" + row["maestro"] + ".png")
+    if len(images) != 84 or len(masters) != 42:
+        raise ValueError("Índice de montajes incompleto")
+    return images, masters
+
+
 def select(files, base, retired):
+    if files.get(FLIGHT_INDEX) != FLIGHT_BLOB:
+        raise ValueError("Falta o cambió el índice auditado de montajes")
+    images, masters = flight_assets()
+    if masters - files.keys():
+        raise ValueError("Falta un maestro de vuelo")
+    if {p for p in base if p.startswith(FLIGHT_DIR)} != {p for p in images if not p.endswith("@2x.png")}:
+        raise ValueError("Los montajes no corresponden a las 42 familias originales")
     # Inventario cerrado. Una ruta nueva exige una decisión incluso dentro de docs.
-    unknown = files.keys() - base.keys() - DEV - CREDITS
+    unknown = files.keys() - base.keys() - DEV - CREDITS - images.keys() - masters
     if unknown:
         raise ValueError(f"Sin clasificar: {sorted(unknown)}")
     expected = {p: oid for p, oid in base.items() if not p.startswith("docs/")}
+    expected.update(images)
     families = {family(p) for p in expected if p.startswith("images/")}
     if retired - families:
         raise ValueError("Familia desconocida en las retiradas")
