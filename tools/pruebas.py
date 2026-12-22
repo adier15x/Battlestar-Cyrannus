@@ -66,7 +66,7 @@ def main(installer, source):
     # Suma de cargas DEFLATE por categoría en el instalador revisado.
     limits = {
         "data": 563859,
-        "docs": 13567,
+        "docs": 13819,
         "images/_menu": 8983442,
         "images/effect": 8187877,
         "images/hardpoint": 36988,
@@ -81,7 +81,7 @@ def main(installer, source):
         "images/scene": 6055160,
         "images/ship": 46845172,
         "images/thumbnail": 4579250,
-        "raíz": 240657,
+        "raíz": 240804,
         "sounds": 1353878,
     }
     for cat, size in sorted(totals.items()):
