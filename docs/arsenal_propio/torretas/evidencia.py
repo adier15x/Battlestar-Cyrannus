@@ -13,6 +13,7 @@ series.add_argument('--segunda', dest='serie', action='store_const', const='segu
 series.add_argument('--tercera', dest='serie', action='store_const', const='tercera')
 series.add_argument('--cuarta', dest='serie', action='store_const', const='cuarta')
 series.add_argument('--quinta', dest='serie', action='store_const', const='quinta')
+series.add_argument('--sexta', dest='serie', action='store_const', const='sexta')
 args = parser.parse_args()
 HERE = Path(__file__).resolve().parent
 OUT = (HERE / (args.serie or '')) / 'pruebas'
@@ -28,6 +29,8 @@ if args.serie:
     def short_name(model):
         if model.endswith(('(Shield)', '(Hull)')):
             name = model.split()[-3]
+            if name == 'XL':
+                name = 'Saturation'
             if name == 'Missile':
                 name = model.split()[0] + '-H'
             return name + '-' + model.split()[-1].strip('()')
@@ -48,9 +51,20 @@ def label(im, x, y, text, color=gray, size=15, bold=False):
 
 
 def rows(folder):
-    return [line for line in (folder/'log').read_text().splitlines() if line.startswith(('PUERTO,','MINA,','BOCA,','CARGA,'))]
+    return [line for line in (folder/'log').read_text().splitlines() if line.startswith(('PUERTO,','MINA,','BOCA,','CARGA,','SALVA,'))]
 
 
+def burst_length(key):
+    if args.serie != 'sexta':
+        return 1
+    if 'Deluge Battery' in key:
+        return 3
+    if 'Saturation XL Battery' in key:
+        return 4
+    return 2
+
+
+bursts = {}
 trace = rows(after)
 assert trace == rows(before), 'Diferencia en la traza del motor'
 mounts, ores, origins, loads = {}, [], {}, {}
@@ -61,10 +75,18 @@ for row in trace:
         mounts[key, phase] = int(tick), float(x), float(y), float(angle), float(near)
     elif kind == 'BOCA':
         origins[data[0]] = float(data[1])
+    elif kind == 'SALVA':
+        key, index, tick, left, error = data
+        shots = bursts.setdefault(key, [])
+        assert int(index) == len(shots)+1 and int(left) == burst_length(key)-int(index)
+        assert float(error) < .001 and (not shots or int(tick)-int(shots[-1][2]) == 12)
+        shots.append(data)
     elif kind == 'CARGA':
         key, ammo, loaded, left = data
-        assert key not in loads and (loaded, left) == ('1', '0')
+        assert key not in loads and (loaded, left) == (str(burst_length(key)), '0')
         size = 'Heavy' if args.serie == 'quinta' and 'Medium Support' not in key else 'Medium'
+        if args.serie == 'sexta':
+            size = 'XL'
         variant = 'Shield' if '(Shield)' in key else 'Hull'
         assert f'({variant})' in key and ammo == f'BSG {size} {variant} Warhead'
         loads[key] = ','.join(data)
@@ -76,13 +98,24 @@ if args.serie == 'quinta':
     hulls.extend([('Colonial Aesir','Aesir'), ('Colonial Vanir','Vanir')])
     selection['Aesir'] = selection['Vanir'] = list(names)
     selection['Halberd'] = selection['Glaive'] = [m for m in names if 'Medium Support' in m]
+if args.serie == 'sexta':
+    hulls = [('Colonial Battlestar','Battlestar'), ('Colonial Minerva','Minerva'), ('Cylon Basestar','Basestar')]
+    selection = {'Battlestar':list(names), 'Minerva':list(names), 'Basestar':cylons}
 expected = {f'{hull}-{model}-{angle}' for hull,short in hulls
-            for model in selection[short] + ([] if short == 'Jormung' else ['Proton Turret'])
+            for model in selection[short] + ([] if short in ('Jormung','Basestar') else ['Proton Turret'])
             for angle in angles}
 assert set(origins) == expected and max(origins.values()) < .001
 assert len(mounts) == 4*len(origins)
-if args.serie in ('cuarta','quinta'):
-    assert (len(origins),len(loads)) == ((245,70) if args.serie == 'cuarta' else (170,150))
+if args.serie == 'sexta':
+    assert set(bursts) == set(loads) and sum(map(len, bursts.values())) == 280
+    table = ['caso,misil,tick,restantes,error_boca']
+    for key, shots in bursts.items():
+        assert len(shots) == burst_length(key) and int(shots[0][2]) == mounts[key,'disparo'][0]
+        table.extend(','.join(shot) for shot in shots)
+    (OUT/'salvas.csv').write_text('\n'.join(table)+'\n')
+counts = {'cuarta':(245,70), 'quinta':(170,150), 'sexta':(110,100)}
+if args.serie in counts:
+    assert (len(origins),len(loads)) == counts[args.serie]
     assert set(loads) == {key for key in origins if '(Shield)' in key or '(Hull)' in key}
     (OUT/'cargas.csv').write_text('caso,ojiva,cargadas,restantes\n'+'\n'.join(loads.values())+'\n')
 table = ['caso,tick_reposo,tick_giro,tick_disparo,tick_salida,x,y,grados_reposo,grados_giro,grados_disparo,vecino,error_boca']
@@ -129,6 +162,8 @@ for i, name in enumerate(names.values(), 1):
 
 def panels(hull, short, ids, category=''):
     height = 376 if short in ('Jormung','Aesir','Vanir') else 212
+    if args.serie == 'sexta':
+        height = 510
     if category:
         short += '-' + category
     panel = page(1110, 94+height*len(ids))

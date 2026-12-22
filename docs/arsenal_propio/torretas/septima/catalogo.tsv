@@ -1,0 +1,117 @@
+autocanones	Aggressor Light Autocannon	aggressor_light_autocannon
+autocanones	Aggressor-P Light Autocannon	aggressor_p_light_autocannon
+autocanones	Disabler Light Autocannon	disabler_light_autocannon
+autocanones	Disabler-P Light Autocannon	disabler_p_light_autocannon
+autocanones	Fang Light Autocannon	fang_light_autocannon
+autocanones	Fang-P Light Autocannon	fang_p_light_autocannon
+autocanones	Gopher Industrial Light Autocannon	gopher_industrial_light_autocannon
+autocanones	Gouger Industrial Light Autocannon	gouger_industrial_light_autocannon
+autocanones	Hawk Light Autocannon	hawk_light_autocannon
+autocanones	Hawk-P Light Autocannon	hawk_p_light_autocannon
+autocanones	Lasher Light Autocannon	lasher_light_autocannon
+autocanones	Lasher-P Light Autocannon	lasher_p_light_autocannon
+autocanones	Ravager Light Autocannon	ravager_light_autocannon
+autocanones	Ravager-P Light Autocannon	ravager_p_light_autocannon
+autocanones	Storm Light Autocannon	storm_light_autocannon
+autocanones	Storm-P Light Autocannon	storm_p_light_autocannon
+autocanones	Tornado Light Autocannon	tornado_light_autocannon
+autocanones	Tornado-P Light Autocannon	tornado_p_light_autocannon
+cargadores	BSG Heavy Hull Magazine	bsg_heavy_hull_magazine
+cargadores	BSG Heavy Shield Magazine	bsg_heavy_shield_magazine
+cargadores	BSG Light Hull Magazine	bsg_light_hull_magazine
+cargadores	BSG Light Shield Magazine	bsg_light_shield_magazine
+cargadores	BSG Medium Hull Magazine	bsg_medium_hull_magazine
+cargadores	BSG Medium Shield Magazine	bsg_medium_shield_magazine
+cargadores	BSG Nuclear Hull Magazine	bsg_nuclear_hull_magazine
+cargadores	BSG Nuclear Shield Magazine	bsg_nuclear_shield_magazine
+cargadores	BSG XL Hull Magazine	bsg_xl_hull_magazine
+cargadores	BSG XL Shield Magazine	bsg_xl_shield_magazine
+cargadores	Concussion Missile Storage Rack	concussion_missile_storage_rack
+lanzadores	Colonial AC-M Nuclear Torpedo Launcher (Hull)	colonial_ac_m_nuclear_torpedo_launcher_hull
+lanzadores	Colonial AC-M Nuclear Torpedo Launcher (Shield)	colonial_ac_m_nuclear_torpedo_launcher_shield
+lanzadores	Colonial ASM-A9 Zephyr Launcher (Hull)	colonial_asm_a9_zephyr_launcher_hull
+lanzadores	Colonial ASM-A9 Zephyr Launcher (Shield)	colonial_asm_a9_zephyr_launcher_shield
+lanzadores	Colonial Crossbow Launcher (Hull)	colonial_crossbow_launcher_hull
+lanzadores	Colonial Crossbow Launcher (Shield)	colonial_crossbow_launcher_shield
+lanzadores	Colonial DFSR-18 Hornet Launcher (Hull)	colonial_dfsr_18_hornet_launcher_hull
+lanzadores	Colonial DFSR-18 Hornet Launcher (Shield)	colonial_dfsr_18_hornet_launcher_shield
+lanzadores	Colonial HD-70 Lightning Launcher (Hull)	colonial_hd_70_lightning_launcher_hull
+lanzadores	Colonial HD-70 Lightning Launcher (Shield)	colonial_hd_70_lightning_launcher_shield
+lanzadores	Colonial HD-82 Longbow Launcher (Hull)	colonial_hd_82_longbow_launcher_hull
+lanzadores	Colonial HD-82 Longbow Launcher (Shield)	colonial_hd_82_longbow_launcher_shield
+lanzadores	Colonial HD-96 Nova Launcher (Hull)	colonial_hd_96_nova_launcher_hull
+lanzadores	Colonial HD-96 Nova Launcher (Shield)	colonial_hd_96_nova_launcher_shield
+lanzadores	Colonial SIW-9M Wasp Launcher (Hull)	colonial_siw_9m_wasp_launcher_hull
+lanzadores	Colonial SIW-9M Wasp Launcher (Shield)	colonial_siw_9m_wasp_launcher_shield
+lanzadores	Concussion Missile Launcher	concussion_missile_launcher
+lanzadores	Cylon Breach Light Launcher (Hull)	cylon_breach_light_launcher_hull
+lanzadores	Cylon Breach Light Launcher (Shield)	cylon_breach_light_launcher_shield
+lanzadores	Cylon Long-Range Light Launcher (Hull)	cylon_long_range_light_launcher_hull
+lanzadores	Cylon Long-Range Light Launcher (Shield)	cylon_long_range_light_launcher_shield
+lanzadores	Cylon Masher Launcher (Hull)	cylon_masher_launcher_hull
+lanzadores	Cylon Masher Launcher (Shield)	cylon_masher_launcher_shield
+lanzadores	Cylon Nuclear Torpedo Launcher (Hull)	cylon_nuclear_torpedo_launcher_hull
+lanzadores	Cylon Nuclear Torpedo Launcher (Shield)	cylon_nuclear_torpedo_launcher_shield
+lanzadores	Cylon Type 9RP-C Hydra Launcher (Hull)	cylon_type_9rp_c_hydra_launcher_hull
+lanzadores	Cylon Type 9RP-C Hydra Launcher (Shield)	cylon_type_9rp_c_hydra_launcher_shield
+lanzadores	Cylon Type B Bereaver Launcher (Hull)	cylon_type_b_bereaver_launcher_hull
+lanzadores	Cylon Type B Bereaver Launcher (Shield)	cylon_type_b_bereaver_launcher_shield
+lanzadores	Cylon Type-12B Wyvern Launcher (Hull)	cylon_type_12b_wyvern_launcher_hull
+lanzadores	Cylon Type-12B Wyvern Launcher (Shield)	cylon_type_12b_wyvern_launcher_shield
+lanzadores	Cylon Type-2B Azazel Launcher (Hull)	cylon_type_2b_azazel_launcher_hull
+lanzadores	Cylon Type-2B Azazel Launcher (Shield)	cylon_type_2b_azazel_launcher_shield
+lanzadores	Proton Torpedo Launcher	proton_torpedo_launcher
+laseres	Archive Lance	archive_lance
+laseres	BC Cylon Dual Laser Turret	bc_cylon_dual_laser_turret
+laseres	G2 Laser Cannon	g2_laser_cannon
+laseres	G2Dual Laser Turret	g2dual_laser_turret
+laseres	GI1 Laser Cannon	gi1_laser_cannon
+laseres	R1 Laser Cannon	r1_laser_cannon
+laseres	R2 Laser Cannon	r2_laser_cannon
+laseres	R2 Laser Turret	r2_laser_turret
+laseres	R2Dual Laser Turret	r2dual_laser_turret
+laseres	R2Heavy Laser Turret	r2heavy_laser_turret
+laseres	R4Dual Turbolaser Turret	r4dual_turbolaser_turret
+laseres	Undertow Extraction Turret	undertow_extraction_turret
+laseres	Undertow Siphon	undertow_siphon
+mineria	BC col Mining Laser Turret	bc_col_mining_laser_turret
+mineria	BC cyl Mining Laser Turret	bc_cyl_mining_laser_turret
+ojivas	BSG Heavy Hull Warhead	bsg_heavy_hull_warhead
+ojivas	BSG Heavy Shield Warhead	bsg_heavy_shield_warhead
+ojivas	BSG Light Hull Warhead	bsg_light_hull_warhead
+ojivas	BSG Light Shield Warhead	bsg_light_shield_warhead
+ojivas	BSG Medium Hull Warhead	bsg_medium_hull_warhead
+ojivas	BSG Medium Shield Warhead	bsg_medium_shield_warhead
+ojivas	BSG Nuclear Hull Warhead	bsg_nuclear_hull_warhead
+ojivas	BSG Nuclear Shield Warhead	bsg_nuclear_shield_warhead
+ojivas	BSG XL Hull Warhead	bsg_xl_hull_warhead
+ojivas	BSG XL Shield Warhead	bsg_xl_shield_warhead
+ojivas	Concussion Missile	concussion_missile
+ojivas	Proton Torpedo	proton_torpedo
+tubos	Colonial HD-M50 Thunderbolt Tube (Hull)	colonial_hd_m50_thunderbolt_tube_hull
+tubos	Colonial HD-M50 Thunderbolt Tube (Shield)	colonial_hd_m50_thunderbolt_tube_shield
+tubos	Colonial HD-X40(M) Deluge Tube (Hull)	colonial_hd_x40_m_deluge_tube_hull
+tubos	Colonial HD-X40(M) Deluge Tube (Shield)	colonial_hd_x40_m_deluge_tube_shield
+tubos	Colonial Heavy Missile Tube (Hull)	colonial_heavy_missile_tube_hull
+tubos	Colonial Heavy Missile Tube (Shield)	colonial_heavy_missile_tube_shield
+tubos	Colonial Mangonel Tube (Hull)	colonial_mangonel_tube_hull
+tubos	Colonial Mangonel Tube (Shield)	colonial_mangonel_tube_shield
+tubos	Colonial Pegasus Tube (Hull)	colonial_pegasus_tube_hull
+tubos	Colonial Pegasus Tube (Shield)	colonial_pegasus_tube_shield
+tubos	Colonial Trebuchet Tube (Hull)	colonial_trebuchet_tube_hull
+tubos	Colonial Trebuchet Tube (Shield)	colonial_trebuchet_tube_shield
+tubos	Cylon Basestar Tube (Hull)	cylon_basestar_tube_hull
+tubos	Cylon Basestar Tube (Shield)	cylon_basestar_tube_shield
+tubos	Cylon Eviscerator Tube (Hull)	cylon_eviscerator_tube_hull
+tubos	Cylon Eviscerator Tube (Shield)	cylon_eviscerator_tube_shield
+tubos	Cylon Heavy Missile Tube (Hull)	cylon_heavy_missile_tube_hull
+tubos	Cylon Heavy Missile Tube (Shield)	cylon_heavy_missile_tube_shield
+tubos	Cylon Medium Support Tube (Hull)	cylon_medium_support_tube_hull
+tubos	Cylon Medium Support Tube (Shield)	cylon_medium_support_tube_shield
+tubos	Cylon Punisher Tube (Hull)	cylon_punisher_tube_hull
+tubos	Cylon Punisher Tube (Shield)	cylon_punisher_tube_shield
+tubos	Cylon Saturation XL Tube (Hull)	cylon_saturation_xl_tube_hull
+tubos	Cylon Saturation XL Tube (Shield)	cylon_saturation_xl_tube_shield
+especiales	BSG Industrial Torreta tractora de estiba Remos	remos
+especiales	BSG Colonial Proyector de Impulsos	impulsos
+especiales	BSG Cylon Emisor de Fase	fase
