@@ -1,8 +1,10 @@
 """Dibujo cenital en coordenadas de la textura 1x, independiente de la cámara de tienda."""
 from PIL import Image, ImageDraw
 if __package__:
+    from .octava.piezas import CARABINA, TORRE, undertow
     from .septima.piezas import SEPTIMA, FICHAS, vuelo as vuelo_final
 else:  # Láminas de las primeras series ejecutadas como scripts.
+    from octava.piezas import CARABINA, TORRE, undertow
     from septima.piezas import SEPTIMA, FICHAS, vuelo as vuelo_final
 
 PILOTOS = {'Falcon Medium Cannon Battery': 'falcon',
@@ -39,7 +41,7 @@ SEXTA = {'Colonial HD-X40(M) Deluge Battery': 'deluge',
          'Colonial Pegasus Battery': 'pegasus',
          'Cylon Saturation XL Battery': 'saturation',
          'Cylon Basestar Battery': 'basestar'}
-CHASIS = {**PILOTOS, **SEGUNDA, **TERCERA, **CUARTA, **QUINTA, **SEXTA, **SEPTIMA}
+CHASIS = {**PILOTOS, **SEGUNDA, **TERCERA, **CUARTA, **QUINTA, **SEXTA, **SEPTIMA, CARABINA: 'carabina'}
 
 
 def cuarta(modelo, placa, rect):
@@ -418,6 +420,8 @@ def exportar(repo, job, size):
     """El mismo maestro en ambos tamaños de tienda. Sin recomponer la vista de vuelo."""
     modelo = CHASIS[job['chassis']]
     if job['method'] == 'mount':
+        if job['id'] == TORRE:
+            return undertow(size, job['offset'])
         if job['chassis'] in SEPTIMA:
             return vuelo_final(job['chassis'], size, job['offset'])
         if job['kind'] == 'missile':
@@ -429,7 +433,9 @@ def exportar(repo, job, size):
         return vuelo(modelo)
     stem = modelo + ('-p' if job['premium'] else '')
     masters = repo/'docs/arsenal_propio/torretas'
-    if job['chassis'] in SEGUNDA:
+    if job['id'] == CARABINA:
+        masters /= 'octava'
+    elif job['chassis'] in SEGUNDA:
         masters /= 'segunda'
     elif job['chassis'] in TERCERA:
         masters /= 'tercera'

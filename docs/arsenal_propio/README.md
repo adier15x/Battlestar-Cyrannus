@@ -1,6 +1,8 @@
 # Arsenal propio de Cyrannus
 
-**[Arsenal completo · séptima serie](torretas/septima/README.md)** · Las siete series cubren las 177 fichas y los 41 montajes locales. Consulta la [selección visual](torretas/septima/muestra.png), los [últimos nueve montajes](torretas/septima/montajes.png) y las comparativas de cada familia.
+**[Serie 08 · Carabina de abordaje y Undertow](torretas/octava/README.md)** · El inventario incluye ahora la carabina del Archivo y un montaje propio para la torre de extracción. [Ver la muestra](torretas/octava/muestra.png).
+
+**[Arsenal de naves · séptima serie](torretas/septima/README.md)** · Las siete series cubren las 177 fichas y los 41 montajes locales. Consulta la [selección visual](torretas/septima/muestra.png), los [últimos nueve montajes](torretas/septima/montajes.png) y las comparativas de cada familia.
 
 **[Piloto visual de torretas](torretas/README.md)** · Falcon, Jugulator y Honey Badger usan modelos de Blender en tienda y dibujos cenitales propios en vuelo. La guía incluye las variantes mejoradas, el exportador y pruebas en Endless Sky 0.11.4.
 
@@ -13,10 +15,11 @@ Edición ES. Base `d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef`. Motor Endless Sky 
 | Cañones balísticos fijos | 18 | Sus puertos y separaciones originales, miniaturas y proyectiles nuevos |
 | Lanzadores y tubos, incluidos los dos de AGFFA | 58 | Miniaturas, proyectiles, iconos y efectos donde los usa el motor |
 | Municiones y cargadores | 23 | Miniaturas diferentes por ID |
-| Láseres, minería, EW02 y Remos | 18 | Nueve montajes adicionales, efectos y proyectiles en las referencias activas |
-| **Total** | **177** | **41 diseños de montaje, 174 miniaturas nuevas y 3 conservadas** |
+| Láseres, minería, EW02 y Remos | 18 | Diez montajes adicionales, efectos y proyectiles en las referencias activas |
+| Carabina de abordaje | 1 | Miniatura de Archive Breach Carbine, sin montaje exterior |
+| **Total** | **178** | **42 diseños de montaje, 175 miniaturas nuevas y 3 conservadas** |
 
-El [inventario CSV](inventario.csv) contiene 792 referencias por ID con ruta, procedencia, evidencia, estado y destino. Los mapas históricos sugerían ubicaciones en `outfit/cyrannus_visual/` o recursos de boss.loot. Las rutas de la definición activa y los archivos efectivos determinan el origen de cada fila. El primer commit del repositorio, `77c4796`, incorporó esos mapas y varias rutas locales con prefijo `bc_` sin atribución por imagen. [Fuentes propuestas](../../Visual_Equipment_02_sources.txt) · [Mapa histórico](../../visual_equipment_mapping.txt) · [Créditos históricos de boss.loot](../../credits_boss_loot.txt)
+El [inventario CSV](inventario.csv) contiene 794 referencias por ID con ruta, procedencia, evidencia, estado y destino. Los mapas históricos sugerían ubicaciones en `outfit/cyrannus_visual/` o recursos de boss.loot. Las rutas de la definición activa y los archivos efectivos determinan el origen de cada fila. El primer commit del repositorio, `77c4796`, incorporó esos mapas y varias rutas locales con prefijo `bc_` sin atribución por imagen. [Fuentes propuestas](../../Visual_Equipment_02_sources.txt) · [Mapa histórico](../../visual_equipment_mapping.txt) · [Créditos históricos de boss.loot](../../credits_boss_loot.txt)
 
 Seis armas de Endless Sky aparecen en instalaciones de fábrica y conservan sus identificadores y gráficos globales. El inventario las marca como heredadas. La revisión de las definiciones efectivas tampoco encontró submuniciones en el conjunto local ni en las seis armas heredadas. Los 23 efectos copiados conservan el comportamiento completo de sus originales. Los dos fogonazos BSG usan dibujos separados de los proyectiles. [Inventario](inventario.csv) · [Audio](audio.csv)
 

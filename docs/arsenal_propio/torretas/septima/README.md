@@ -1,5 +1,7 @@
 # Serie 07 · Torretas y armamento de Cyrannus
 
+Las cifras y capturas de este informe corresponden a [cf4b312](https://github.com/adier15x/Battlestar-Cyrannus/commit/cf4b3123bde9a8cc72ac1c3e0d21cedd6643034c). Para reproducir sus controles de vuelo, usar ese commit. La [serie 08](../octava/README.md) incorpora después la imagen de Undertow que aquí aún estaba ausente.
+
 Esta serie completa el catálogo local. Las seis anteriores aportaron 60 miniaturas y 32 montajes. Aquí se suman **114 miniaturas y nueve montajes**. De los [177 artículos locales](../../README.md), 174 tienen ilustraciones de estas siete series y tres conservan su arte documentado. Hay 41 siluetas de vuelo. Las seis armas heredadas del juego base mantienen sus gráficos globales.
 
 Partí de [`arte/torretas-sexta-serie` en 13b2024](https://github.com/adier15x/Battlestar-Cyrannus/commit/13b20241e2eb26c846b02cb6756f38549295f655) en la edición española. La rama de entrega es `arte/arsenal-final`.

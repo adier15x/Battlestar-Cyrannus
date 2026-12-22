@@ -430,6 +430,49 @@
     ],
     "frames": 1
   },
+  "outfit/cyrannus_arsenal/archive_breach_carbine": {
+    "id": "Archive Breach Carbine",
+    "faction": "Independiente",
+    "kind": "boarding",
+    "chassis": "Archive Breach Carbine",
+    "premium": false,
+    "warhead": "",
+    "fixed": true,
+    "offset": [
+      0,
+      0
+    ],
+    "mouth": [
+      0,
+      0
+    ],
+    "heavy": false,
+    "source": "data/palimpsest.txt",
+    "method": "store",
+    "old": "outfit/laser rifle",
+    "effect": "",
+    "output": [
+      {
+        "retina": false,
+        "index": 0,
+        "suffix": "",
+        "size": [
+          180,
+          180
+        ]
+      },
+      {
+        "retina": true,
+        "index": 0,
+        "suffix": "@2x",
+        "size": [
+          360,
+          360
+        ]
+      }
+    ],
+    "frames": 1
+  },
   "outfit/cyrannus_arsenal/archive_lance": {
     "id": "Archive Lance",
     "faction": "Independiente",
@@ -16139,6 +16182,40 @@
     ],
     "frames": 1
   },
+  "hardpoint/cyrannus/undertow_extraction_turret": {
+    "id": "Undertow Extraction Turret",
+    "faction": "Industrial",
+    "kind": "beam",
+    "chassis": "Undertow Extraction Turret",
+    "premium": false,
+    "warhead": "",
+    "fixed": false,
+    "offset": [
+      0,
+      0
+    ],
+    "mouth": [
+      0,
+      0
+    ],
+    "heavy": false,
+    "source": "data/undertow_prelude.txt",
+    "method": "mount",
+    "old": "",
+    "effect": "",
+    "output": [
+      {
+        "retina": false,
+        "index": 0,
+        "suffix": "",
+        "size": [
+          26,
+          30
+        ]
+      }
+    ],
+    "frames": 1
+  },
   "outfit/cyrannus_arsenal/undertow_extraction_turret": {
     "id": "Undertow Extraction Turret",
     "faction": "Industrial",
@@ -16146,7 +16223,7 @@
     "chassis": "Undertow Extraction Turret",
     "premium": false,
     "warhead": "",
-    "fixed": true,
+    "fixed": false,
     "offset": [
       0,
       0
@@ -16189,7 +16266,7 @@
     "chassis": "Undertow Extraction Turret",
     "premium": false,
     "warhead": "",
-    "fixed": true,
+    "fixed": false,
     "offset": [
       0,
       0
@@ -16244,7 +16321,7 @@
     "chassis": "Undertow Extraction Turret",
     "premium": false,
     "warhead": "",
-    "fixed": true,
+    "fixed": false,
     "offset": [
       0,
       0

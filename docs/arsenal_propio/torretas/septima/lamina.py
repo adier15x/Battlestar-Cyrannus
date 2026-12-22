@@ -80,7 +80,7 @@ def montajes():
     img = Image.new('RGB', (1120, 737), BG)
     label(img, (24, 33), 'Montajes en vuelo', 25, style='Sans-Bold')
     label(img, (1092, 33), 'ANTES    /    AHORA      ·      1× Y 6×', 16, GOLD, 'rm', 'SansMono')
-    rows = [(k, j) for k,j in jobs.items() if j['method']=='mount' and j['chassis'] in SEPTIMA]
+    rows = [(k, j) for k,j in jobs.items() if j['method']=='mount' and j['chassis'] in SEPTIMA and j['old']]
     assert len(rows) == 9
     for i, (path, job) in enumerate(rows):
         x, y = 12 + 219*(i%5), 73 + 329*(i//5)
