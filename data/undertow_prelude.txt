@@ -33,6 +33,7 @@
 	"turret mounts" "-1"
 	"unplunderable" "1"
 	"weapon"
+		"hardpoint sprite" "hardpoint/cyrannus/undertow_extraction_turret"
 		"sprite" "projectile/cyrannus/industrial_heavy_laser_beam"
 		"sound" "heavy laser"
 		"hit effect" "Cyrannus arsenal Industrial blaster impact"
