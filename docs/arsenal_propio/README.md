@@ -1,5 +1,7 @@
 # Arsenal propio de Cyrannus
 
+**[Arsenal completo · séptima serie](torretas/septima/README.md)** · Las siete series cubren las 177 fichas y los 41 montajes locales. Consulta la [selección visual](torretas/septima/muestra.png), los [últimos nueve montajes](torretas/septima/montajes.png) y las comparativas de cada familia.
+
 **[Piloto visual de torretas](torretas/README.md)** · Falcon, Jugulator y Honey Badger usan modelos de Blender en tienda y dibujos cenitales propios en vuelo. La guía incluye las variantes mejoradas, el exportador y pruebas en Endless Sky 0.11.4.
 
 Edición ES. Base `d80e31a9d809d1f9a4b54476cd6abd5cc9d78cef`. Motor Endless Sky 0.11.4, fuente `406661ebc4920816d02ac66e7e89e18554cfe0c8`.

@@ -1,0 +1,541 @@
+caso,nave,equipo,grados,x,y,giro,paso_uso,paso_fin,vecino_torreta,error_boca,carga,unidades,hierro
+aggressor_light_autocannon-0-0,Colonial Minerva,Aggressor Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+aggressor_light_autocannon-0-90,Colonial Minerva,Aggressor Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+aggressor_light_autocannon-0-180,Colonial Minerva,Aggressor Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+aggressor_light_autocannon-0-270,Colonial Minerva,Aggressor Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+aggressor_light_autocannon-0-45,Colonial Minerva,Aggressor Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+aggressor_p_light_autocannon-0-0,Colonial Minerva,Aggressor-P Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+aggressor_p_light_autocannon-0-90,Colonial Minerva,Aggressor-P Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+aggressor_p_light_autocannon-0-180,Colonial Minerva,Aggressor-P Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+aggressor_p_light_autocannon-0-270,Colonial Minerva,Aggressor-P Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+aggressor_p_light_autocannon-0-45,Colonial Minerva,Aggressor-P Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+disabler_light_autocannon-0-0,Colonial Minerva,Disabler Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+disabler_light_autocannon-0-90,Colonial Minerva,Disabler Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+disabler_light_autocannon-0-180,Colonial Minerva,Disabler Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+disabler_light_autocannon-0-270,Colonial Minerva,Disabler Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+disabler_light_autocannon-0-45,Colonial Minerva,Disabler Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+disabler_p_light_autocannon-0-0,Colonial Minerva,Disabler-P Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+disabler_p_light_autocannon-0-90,Colonial Minerva,Disabler-P Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+disabler_p_light_autocannon-0-180,Colonial Minerva,Disabler-P Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+disabler_p_light_autocannon-0-270,Colonial Minerva,Disabler-P Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+disabler_p_light_autocannon-0-45,Colonial Minerva,Disabler-P Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+fang_light_autocannon-0-0,Colonial Minerva,Fang Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+fang_light_autocannon-0-90,Colonial Minerva,Fang Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+fang_light_autocannon-0-180,Colonial Minerva,Fang Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+fang_light_autocannon-0-270,Colonial Minerva,Fang Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+fang_light_autocannon-0-45,Colonial Minerva,Fang Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+fang_p_light_autocannon-0-0,Colonial Minerva,Fang-P Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+fang_p_light_autocannon-0-90,Colonial Minerva,Fang-P Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+fang_p_light_autocannon-0-180,Colonial Minerva,Fang-P Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+fang_p_light_autocannon-0-270,Colonial Minerva,Fang-P Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+fang_p_light_autocannon-0-45,Colonial Minerva,Fang-P Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+gopher_industrial_light_autocannon-0-0,Colonial Minerva,Gopher Industrial Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+gopher_industrial_light_autocannon-0-90,Colonial Minerva,Gopher Industrial Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+gopher_industrial_light_autocannon-0-180,Colonial Minerva,Gopher Industrial Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+gopher_industrial_light_autocannon-0-270,Colonial Minerva,Gopher Industrial Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+gopher_industrial_light_autocannon-0-45,Colonial Minerva,Gopher Industrial Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+gouger_industrial_light_autocannon-0-0,Colonial Minerva,Gouger Industrial Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+gouger_industrial_light_autocannon-0-90,Colonial Minerva,Gouger Industrial Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+gouger_industrial_light_autocannon-0-180,Colonial Minerva,Gouger Industrial Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+gouger_industrial_light_autocannon-0-270,Colonial Minerva,Gouger Industrial Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+gouger_industrial_light_autocannon-0-45,Colonial Minerva,Gouger Industrial Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+hawk_light_autocannon-0-0,Colonial Minerva,Hawk Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+hawk_light_autocannon-0-90,Colonial Minerva,Hawk Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+hawk_light_autocannon-0-180,Colonial Minerva,Hawk Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+hawk_light_autocannon-0-270,Colonial Minerva,Hawk Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+hawk_light_autocannon-0-45,Colonial Minerva,Hawk Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+hawk_p_light_autocannon-0-0,Colonial Minerva,Hawk-P Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+hawk_p_light_autocannon-0-90,Colonial Minerva,Hawk-P Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+hawk_p_light_autocannon-0-180,Colonial Minerva,Hawk-P Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+hawk_p_light_autocannon-0-270,Colonial Minerva,Hawk-P Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+hawk_p_light_autocannon-0-45,Colonial Minerva,Hawk-P Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+lasher_light_autocannon-0-0,Colonial Minerva,Lasher Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+lasher_light_autocannon-0-90,Colonial Minerva,Lasher Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+lasher_light_autocannon-0-180,Colonial Minerva,Lasher Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+lasher_light_autocannon-0-270,Colonial Minerva,Lasher Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+lasher_light_autocannon-0-45,Colonial Minerva,Lasher Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+lasher_p_light_autocannon-0-0,Colonial Minerva,Lasher-P Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+lasher_p_light_autocannon-0-90,Colonial Minerva,Lasher-P Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+lasher_p_light_autocannon-0-180,Colonial Minerva,Lasher-P Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+lasher_p_light_autocannon-0-270,Colonial Minerva,Lasher-P Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+lasher_p_light_autocannon-0-45,Colonial Minerva,Lasher-P Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+ravager_light_autocannon-0-0,Colonial Minerva,Ravager Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+ravager_light_autocannon-0-90,Colonial Minerva,Ravager Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+ravager_light_autocannon-0-180,Colonial Minerva,Ravager Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+ravager_light_autocannon-0-270,Colonial Minerva,Ravager Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+ravager_light_autocannon-0-45,Colonial Minerva,Ravager Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+ravager_p_light_autocannon-0-0,Colonial Minerva,Ravager-P Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+ravager_p_light_autocannon-0-90,Colonial Minerva,Ravager-P Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+ravager_p_light_autocannon-0-180,Colonial Minerva,Ravager-P Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+ravager_p_light_autocannon-0-270,Colonial Minerva,Ravager-P Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+ravager_p_light_autocannon-0-45,Colonial Minerva,Ravager-P Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+storm_light_autocannon-0-0,Colonial Minerva,Storm Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+storm_light_autocannon-0-90,Colonial Minerva,Storm Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+storm_light_autocannon-0-180,Colonial Minerva,Storm Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+storm_light_autocannon-0-270,Colonial Minerva,Storm Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+storm_light_autocannon-0-45,Colonial Minerva,Storm Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+storm_p_light_autocannon-0-0,Colonial Minerva,Storm-P Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+storm_p_light_autocannon-0-90,Colonial Minerva,Storm-P Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+storm_p_light_autocannon-0-180,Colonial Minerva,Storm-P Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+storm_p_light_autocannon-0-270,Colonial Minerva,Storm-P Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+storm_p_light_autocannon-0-45,Colonial Minerva,Storm-P Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+tornado_light_autocannon-0-0,Colonial Minerva,Tornado Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+tornado_light_autocannon-0-90,Colonial Minerva,Tornado Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+tornado_light_autocannon-0-180,Colonial Minerva,Tornado Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+tornado_light_autocannon-0-270,Colonial Minerva,Tornado Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+tornado_light_autocannon-0-45,Colonial Minerva,Tornado Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+tornado_p_light_autocannon-0-0,Colonial Minerva,Tornado-P Light Autocannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+tornado_p_light_autocannon-0-90,Colonial Minerva,Tornado-P Light Autocannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+tornado_p_light_autocannon-0-180,Colonial Minerva,Tornado-P Light Autocannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+tornado_p_light_autocannon-0-270,Colonial Minerva,Tornado-P Light Autocannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+tornado_p_light_autocannon-0-45,Colonial Minerva,Tornado-P Light Autocannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+colonial_ac_m_nuclear_torpedo_launcher_hull-0-0,Colonial Minerva,Colonial AC-M Nuclear Torpedo Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Nuclear Hull Warhead,1,0
+colonial_ac_m_nuclear_torpedo_launcher_hull-0-90,Colonial Minerva,Colonial AC-M Nuclear Torpedo Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Nuclear Hull Warhead,1,0
+colonial_ac_m_nuclear_torpedo_launcher_hull-0-180,Colonial Minerva,Colonial AC-M Nuclear Torpedo Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Nuclear Hull Warhead,1,0
+colonial_ac_m_nuclear_torpedo_launcher_hull-0-270,Colonial Minerva,Colonial AC-M Nuclear Torpedo Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Nuclear Hull Warhead,1,0
+colonial_ac_m_nuclear_torpedo_launcher_hull-0-45,Colonial Minerva,Colonial AC-M Nuclear Torpedo Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Nuclear Hull Warhead,1,0
+colonial_ac_m_nuclear_torpedo_launcher_shield-0-0,Colonial Minerva,Colonial AC-M Nuclear Torpedo Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Nuclear Shield Warhead,1,0
+colonial_ac_m_nuclear_torpedo_launcher_shield-0-90,Colonial Minerva,Colonial AC-M Nuclear Torpedo Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Nuclear Shield Warhead,1,0
+colonial_ac_m_nuclear_torpedo_launcher_shield-0-180,Colonial Minerva,Colonial AC-M Nuclear Torpedo Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Nuclear Shield Warhead,1,0
+colonial_ac_m_nuclear_torpedo_launcher_shield-0-270,Colonial Minerva,Colonial AC-M Nuclear Torpedo Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Nuclear Shield Warhead,1,0
+colonial_ac_m_nuclear_torpedo_launcher_shield-0-45,Colonial Minerva,Colonial AC-M Nuclear Torpedo Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Nuclear Shield Warhead,1,0
+colonial_asm_a9_zephyr_launcher_hull-0-0,Colonial Minerva,Colonial ASM-A9 Zephyr Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_asm_a9_zephyr_launcher_hull-0-90,Colonial Minerva,Colonial ASM-A9 Zephyr Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_asm_a9_zephyr_launcher_hull-0-180,Colonial Minerva,Colonial ASM-A9 Zephyr Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_asm_a9_zephyr_launcher_hull-0-270,Colonial Minerva,Colonial ASM-A9 Zephyr Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_asm_a9_zephyr_launcher_hull-0-45,Colonial Minerva,Colonial ASM-A9 Zephyr Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_asm_a9_zephyr_launcher_shield-0-0,Colonial Minerva,Colonial ASM-A9 Zephyr Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_asm_a9_zephyr_launcher_shield-0-90,Colonial Minerva,Colonial ASM-A9 Zephyr Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_asm_a9_zephyr_launcher_shield-0-180,Colonial Minerva,Colonial ASM-A9 Zephyr Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_asm_a9_zephyr_launcher_shield-0-270,Colonial Minerva,Colonial ASM-A9 Zephyr Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_asm_a9_zephyr_launcher_shield-0-45,Colonial Minerva,Colonial ASM-A9 Zephyr Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_crossbow_launcher_hull-0-0,Colonial Minerva,Colonial Crossbow Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_crossbow_launcher_hull-0-90,Colonial Minerva,Colonial Crossbow Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_crossbow_launcher_hull-0-180,Colonial Minerva,Colonial Crossbow Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_crossbow_launcher_hull-0-270,Colonial Minerva,Colonial Crossbow Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_crossbow_launcher_hull-0-45,Colonial Minerva,Colonial Crossbow Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_crossbow_launcher_shield-0-0,Colonial Minerva,Colonial Crossbow Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_crossbow_launcher_shield-0-90,Colonial Minerva,Colonial Crossbow Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_crossbow_launcher_shield-0-180,Colonial Minerva,Colonial Crossbow Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_crossbow_launcher_shield-0-270,Colonial Minerva,Colonial Crossbow Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_crossbow_launcher_shield-0-45,Colonial Minerva,Colonial Crossbow Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_dfsr_18_hornet_launcher_hull-0-0,Colonial Minerva,Colonial DFSR-18 Hornet Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_dfsr_18_hornet_launcher_hull-0-90,Colonial Minerva,Colonial DFSR-18 Hornet Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_dfsr_18_hornet_launcher_hull-0-180,Colonial Minerva,Colonial DFSR-18 Hornet Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_dfsr_18_hornet_launcher_hull-0-270,Colonial Minerva,Colonial DFSR-18 Hornet Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_dfsr_18_hornet_launcher_hull-0-45,Colonial Minerva,Colonial DFSR-18 Hornet Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_dfsr_18_hornet_launcher_shield-0-0,Colonial Minerva,Colonial DFSR-18 Hornet Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_dfsr_18_hornet_launcher_shield-0-90,Colonial Minerva,Colonial DFSR-18 Hornet Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_dfsr_18_hornet_launcher_shield-0-180,Colonial Minerva,Colonial DFSR-18 Hornet Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_dfsr_18_hornet_launcher_shield-0-270,Colonial Minerva,Colonial DFSR-18 Hornet Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_dfsr_18_hornet_launcher_shield-0-45,Colonial Minerva,Colonial DFSR-18 Hornet Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_70_lightning_launcher_hull-0-0,Colonial Minerva,Colonial HD-70 Lightning Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_70_lightning_launcher_hull-0-90,Colonial Minerva,Colonial HD-70 Lightning Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_70_lightning_launcher_hull-0-180,Colonial Minerva,Colonial HD-70 Lightning Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_70_lightning_launcher_hull-0-270,Colonial Minerva,Colonial HD-70 Lightning Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_70_lightning_launcher_hull-0-45,Colonial Minerva,Colonial HD-70 Lightning Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_70_lightning_launcher_shield-0-0,Colonial Minerva,Colonial HD-70 Lightning Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_70_lightning_launcher_shield-0-90,Colonial Minerva,Colonial HD-70 Lightning Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_70_lightning_launcher_shield-0-180,Colonial Minerva,Colonial HD-70 Lightning Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_70_lightning_launcher_shield-0-270,Colonial Minerva,Colonial HD-70 Lightning Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_70_lightning_launcher_shield-0-45,Colonial Minerva,Colonial HD-70 Lightning Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_82_longbow_launcher_hull-0-0,Colonial Minerva,Colonial HD-82 Longbow Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_82_longbow_launcher_hull-0-90,Colonial Minerva,Colonial HD-82 Longbow Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_82_longbow_launcher_hull-0-180,Colonial Minerva,Colonial HD-82 Longbow Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_82_longbow_launcher_hull-0-270,Colonial Minerva,Colonial HD-82 Longbow Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_82_longbow_launcher_hull-0-45,Colonial Minerva,Colonial HD-82 Longbow Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_82_longbow_launcher_shield-0-0,Colonial Minerva,Colonial HD-82 Longbow Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_82_longbow_launcher_shield-0-90,Colonial Minerva,Colonial HD-82 Longbow Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_82_longbow_launcher_shield-0-180,Colonial Minerva,Colonial HD-82 Longbow Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_82_longbow_launcher_shield-0-270,Colonial Minerva,Colonial HD-82 Longbow Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_82_longbow_launcher_shield-0-45,Colonial Minerva,Colonial HD-82 Longbow Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_96_nova_launcher_hull-0-0,Colonial Minerva,Colonial HD-96 Nova Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_96_nova_launcher_hull-0-90,Colonial Minerva,Colonial HD-96 Nova Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_96_nova_launcher_hull-0-180,Colonial Minerva,Colonial HD-96 Nova Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_96_nova_launcher_hull-0-270,Colonial Minerva,Colonial HD-96 Nova Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_96_nova_launcher_hull-0-45,Colonial Minerva,Colonial HD-96 Nova Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_hd_96_nova_launcher_shield-0-0,Colonial Minerva,Colonial HD-96 Nova Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_96_nova_launcher_shield-0-90,Colonial Minerva,Colonial HD-96 Nova Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_96_nova_launcher_shield-0-180,Colonial Minerva,Colonial HD-96 Nova Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_96_nova_launcher_shield-0-270,Colonial Minerva,Colonial HD-96 Nova Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_hd_96_nova_launcher_shield-0-45,Colonial Minerva,Colonial HD-96 Nova Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_siw_9m_wasp_launcher_hull-0-0,Colonial Minerva,Colonial SIW-9M Wasp Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_siw_9m_wasp_launcher_hull-0-90,Colonial Minerva,Colonial SIW-9M Wasp Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_siw_9m_wasp_launcher_hull-0-180,Colonial Minerva,Colonial SIW-9M Wasp Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_siw_9m_wasp_launcher_hull-0-270,Colonial Minerva,Colonial SIW-9M Wasp Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_siw_9m_wasp_launcher_hull-0-45,Colonial Minerva,Colonial SIW-9M Wasp Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+colonial_siw_9m_wasp_launcher_shield-0-0,Colonial Minerva,Colonial SIW-9M Wasp Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_siw_9m_wasp_launcher_shield-0-90,Colonial Minerva,Colonial SIW-9M Wasp Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_siw_9m_wasp_launcher_shield-0-180,Colonial Minerva,Colonial SIW-9M Wasp Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_siw_9m_wasp_launcher_shield-0-270,Colonial Minerva,Colonial SIW-9M Wasp Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+colonial_siw_9m_wasp_launcher_shield-0-45,Colonial Minerva,Colonial SIW-9M Wasp Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+concussion_missile_launcher-0-0,Colonial Minerva,Concussion Missile Launcher,0,-1.34247,-241.836,0,1,3,41.5354,0,Concussion Missile,1,0
+concussion_missile_launcher-0-90,Colonial Minerva,Concussion Missile Launcher,90,241.836,-1.34247,0,1,3,41.5354,0,Concussion Missile,1,0
+concussion_missile_launcher-0-180,Colonial Minerva,Concussion Missile Launcher,180,1.34247,241.836,0,1,3,41.5354,0,Concussion Missile,1,0
+concussion_missile_launcher-0-270,Colonial Minerva,Concussion Missile Launcher,270,-241.836,1.34247,0,1,3,41.5354,0,Concussion Missile,1,0
+concussion_missile_launcher-0-45,Colonial Minerva,Concussion Missile Launcher,45,170.054,-171.953,0,1,3,41.5354,0,Concussion Missile,1,0
+cylon_breach_light_launcher_hull-0-0,Colonial Minerva,Cylon Breach Light Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_breach_light_launcher_hull-0-90,Colonial Minerva,Cylon Breach Light Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_breach_light_launcher_hull-0-180,Colonial Minerva,Cylon Breach Light Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_breach_light_launcher_hull-0-270,Colonial Minerva,Cylon Breach Light Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_breach_light_launcher_hull-0-45,Colonial Minerva,Cylon Breach Light Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_breach_light_launcher_shield-0-0,Colonial Minerva,Cylon Breach Light Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_breach_light_launcher_shield-0-90,Colonial Minerva,Cylon Breach Light Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_breach_light_launcher_shield-0-180,Colonial Minerva,Cylon Breach Light Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_breach_light_launcher_shield-0-270,Colonial Minerva,Cylon Breach Light Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_breach_light_launcher_shield-0-45,Colonial Minerva,Cylon Breach Light Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_long_range_light_launcher_hull-0-0,Colonial Minerva,Cylon Long-Range Light Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_long_range_light_launcher_hull-0-90,Colonial Minerva,Cylon Long-Range Light Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_long_range_light_launcher_hull-0-180,Colonial Minerva,Cylon Long-Range Light Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_long_range_light_launcher_hull-0-270,Colonial Minerva,Cylon Long-Range Light Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_long_range_light_launcher_hull-0-45,Colonial Minerva,Cylon Long-Range Light Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_long_range_light_launcher_shield-0-0,Colonial Minerva,Cylon Long-Range Light Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_long_range_light_launcher_shield-0-90,Colonial Minerva,Cylon Long-Range Light Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_long_range_light_launcher_shield-0-180,Colonial Minerva,Cylon Long-Range Light Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_long_range_light_launcher_shield-0-270,Colonial Minerva,Cylon Long-Range Light Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_long_range_light_launcher_shield-0-45,Colonial Minerva,Cylon Long-Range Light Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_masher_launcher_hull-0-0,Colonial Minerva,Cylon Masher Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_masher_launcher_hull-0-90,Colonial Minerva,Cylon Masher Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_masher_launcher_hull-0-180,Colonial Minerva,Cylon Masher Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_masher_launcher_hull-0-270,Colonial Minerva,Cylon Masher Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_masher_launcher_hull-0-45,Colonial Minerva,Cylon Masher Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_masher_launcher_shield-0-0,Colonial Minerva,Cylon Masher Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_masher_launcher_shield-0-90,Colonial Minerva,Cylon Masher Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_masher_launcher_shield-0-180,Colonial Minerva,Cylon Masher Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_masher_launcher_shield-0-270,Colonial Minerva,Cylon Masher Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_masher_launcher_shield-0-45,Colonial Minerva,Cylon Masher Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_nuclear_torpedo_launcher_hull-0-0,Colonial Minerva,Cylon Nuclear Torpedo Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Nuclear Hull Warhead,1,0
+cylon_nuclear_torpedo_launcher_hull-0-90,Colonial Minerva,Cylon Nuclear Torpedo Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Nuclear Hull Warhead,1,0
+cylon_nuclear_torpedo_launcher_hull-0-180,Colonial Minerva,Cylon Nuclear Torpedo Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Nuclear Hull Warhead,1,0
+cylon_nuclear_torpedo_launcher_hull-0-270,Colonial Minerva,Cylon Nuclear Torpedo Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Nuclear Hull Warhead,1,0
+cylon_nuclear_torpedo_launcher_hull-0-45,Colonial Minerva,Cylon Nuclear Torpedo Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Nuclear Hull Warhead,1,0
+cylon_nuclear_torpedo_launcher_shield-0-0,Colonial Minerva,Cylon Nuclear Torpedo Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Nuclear Shield Warhead,1,0
+cylon_nuclear_torpedo_launcher_shield-0-90,Colonial Minerva,Cylon Nuclear Torpedo Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Nuclear Shield Warhead,1,0
+cylon_nuclear_torpedo_launcher_shield-0-180,Colonial Minerva,Cylon Nuclear Torpedo Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Nuclear Shield Warhead,1,0
+cylon_nuclear_torpedo_launcher_shield-0-270,Colonial Minerva,Cylon Nuclear Torpedo Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Nuclear Shield Warhead,1,0
+cylon_nuclear_torpedo_launcher_shield-0-45,Colonial Minerva,Cylon Nuclear Torpedo Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Nuclear Shield Warhead,1,0
+cylon_type_9rp_c_hydra_launcher_hull-0-0,Colonial Minerva,Cylon Type 9RP-C Hydra Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_9rp_c_hydra_launcher_hull-0-90,Colonial Minerva,Cylon Type 9RP-C Hydra Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_9rp_c_hydra_launcher_hull-0-180,Colonial Minerva,Cylon Type 9RP-C Hydra Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_9rp_c_hydra_launcher_hull-0-270,Colonial Minerva,Cylon Type 9RP-C Hydra Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_9rp_c_hydra_launcher_hull-0-45,Colonial Minerva,Cylon Type 9RP-C Hydra Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_9rp_c_hydra_launcher_shield-0-0,Colonial Minerva,Cylon Type 9RP-C Hydra Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_9rp_c_hydra_launcher_shield-0-90,Colonial Minerva,Cylon Type 9RP-C Hydra Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_9rp_c_hydra_launcher_shield-0-180,Colonial Minerva,Cylon Type 9RP-C Hydra Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_9rp_c_hydra_launcher_shield-0-270,Colonial Minerva,Cylon Type 9RP-C Hydra Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_9rp_c_hydra_launcher_shield-0-45,Colonial Minerva,Cylon Type 9RP-C Hydra Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_b_bereaver_launcher_hull-0-0,Colonial Minerva,Cylon Type B Bereaver Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_b_bereaver_launcher_hull-0-90,Colonial Minerva,Cylon Type B Bereaver Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_b_bereaver_launcher_hull-0-180,Colonial Minerva,Cylon Type B Bereaver Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_b_bereaver_launcher_hull-0-270,Colonial Minerva,Cylon Type B Bereaver Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_b_bereaver_launcher_hull-0-45,Colonial Minerva,Cylon Type B Bereaver Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_b_bereaver_launcher_shield-0-0,Colonial Minerva,Cylon Type B Bereaver Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_b_bereaver_launcher_shield-0-90,Colonial Minerva,Cylon Type B Bereaver Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_b_bereaver_launcher_shield-0-180,Colonial Minerva,Cylon Type B Bereaver Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_b_bereaver_launcher_shield-0-270,Colonial Minerva,Cylon Type B Bereaver Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_b_bereaver_launcher_shield-0-45,Colonial Minerva,Cylon Type B Bereaver Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_12b_wyvern_launcher_hull-0-0,Colonial Minerva,Cylon Type-12B Wyvern Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_12b_wyvern_launcher_hull-0-90,Colonial Minerva,Cylon Type-12B Wyvern Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_12b_wyvern_launcher_hull-0-180,Colonial Minerva,Cylon Type-12B Wyvern Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_12b_wyvern_launcher_hull-0-270,Colonial Minerva,Cylon Type-12B Wyvern Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_12b_wyvern_launcher_hull-0-45,Colonial Minerva,Cylon Type-12B Wyvern Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_12b_wyvern_launcher_shield-0-0,Colonial Minerva,Cylon Type-12B Wyvern Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_12b_wyvern_launcher_shield-0-90,Colonial Minerva,Cylon Type-12B Wyvern Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_12b_wyvern_launcher_shield-0-180,Colonial Minerva,Cylon Type-12B Wyvern Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_12b_wyvern_launcher_shield-0-270,Colonial Minerva,Cylon Type-12B Wyvern Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_12b_wyvern_launcher_shield-0-45,Colonial Minerva,Cylon Type-12B Wyvern Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_2b_azazel_launcher_hull-0-0,Colonial Minerva,Cylon Type-2B Azazel Launcher (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_2b_azazel_launcher_hull-0-90,Colonial Minerva,Cylon Type-2B Azazel Launcher (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_2b_azazel_launcher_hull-0-180,Colonial Minerva,Cylon Type-2B Azazel Launcher (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_2b_azazel_launcher_hull-0-270,Colonial Minerva,Cylon Type-2B Azazel Launcher (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_2b_azazel_launcher_hull-0-45,Colonial Minerva,Cylon Type-2B Azazel Launcher (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Hull Warhead,1,0
+cylon_type_2b_azazel_launcher_shield-0-0,Colonial Minerva,Cylon Type-2B Azazel Launcher (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_2b_azazel_launcher_shield-0-90,Colonial Minerva,Cylon Type-2B Azazel Launcher (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_2b_azazel_launcher_shield-0-180,Colonial Minerva,Cylon Type-2B Azazel Launcher (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_2b_azazel_launcher_shield-0-270,Colonial Minerva,Cylon Type-2B Azazel Launcher (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+cylon_type_2b_azazel_launcher_shield-0-45,Colonial Minerva,Cylon Type-2B Azazel Launcher (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Light Shield Warhead,1,0
+proton_torpedo_launcher-0-0,Colonial Minerva,Proton Torpedo Launcher,0,-1.34247,-241.836,0,1,3,41.5354,0,Proton Torpedo,1,0
+proton_torpedo_launcher-0-90,Colonial Minerva,Proton Torpedo Launcher,90,241.836,-1.34247,0,1,3,41.5354,0,Proton Torpedo,1,0
+proton_torpedo_launcher-0-180,Colonial Minerva,Proton Torpedo Launcher,180,1.34247,241.836,0,1,3,41.5354,0,Proton Torpedo,1,0
+proton_torpedo_launcher-0-270,Colonial Minerva,Proton Torpedo Launcher,270,-241.836,1.34247,0,1,3,41.5354,0,Proton Torpedo,1,0
+proton_torpedo_launcher-0-45,Colonial Minerva,Proton Torpedo Launcher,45,170.054,-171.953,0,1,3,41.5354,0,Proton Torpedo,1,0
+archive_lance-0-0,Colonial Minerva,Archive Lance,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+archive_lance-0-90,Colonial Minerva,Archive Lance,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+archive_lance-0-180,Colonial Minerva,Archive Lance,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+archive_lance-0-270,Colonial Minerva,Archive Lance,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+archive_lance-0-45,Colonial Minerva,Archive Lance,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+bc_cylon_dual_laser_turret-0-0,Colonial Halberd,BC Cylon Dual Laser Turret,0,-14.2538,-16.2572,9.99756,7,9,20.7509,0,,0,0
+bc_cylon_dual_laser_turret-0-90,Colonial Halberd,BC Cylon Dual Laser Turret,90,16.2572,-14.2538,9.99756,7,9,20.7509,0,,0,0
+bc_cylon_dual_laser_turret-0-180,Colonial Halberd,BC Cylon Dual Laser Turret,180,14.2538,16.2572,9.99756,7,9,20.7509,0,,0,0
+bc_cylon_dual_laser_turret-0-270,Colonial Halberd,BC Cylon Dual Laser Turret,270,-16.2572,14.2538,9.99756,7,9,20.7509,0,,0,0
+bc_cylon_dual_laser_turret-0-45,Colonial Halberd,BC Cylon Dual Laser Turret,45,1.41658,-21.5745,9.99756,7,9,20.7509,0,,0,0
+bc_cylon_dual_laser_turret-1-0,Colonial Glaive,BC Cylon Dual Laser Turret,0,0,-6.32993,9.99756,7,9,23.0712,0,,0,0
+bc_cylon_dual_laser_turret-1-90,Colonial Glaive,BC Cylon Dual Laser Turret,90,6.32993,-3.87596e-16,9.99756,7,9,23.0712,0,,0,0
+bc_cylon_dual_laser_turret-1-180,Colonial Glaive,BC Cylon Dual Laser Turret,180,7.75192e-16,6.32993,9.99756,7,9,23.0712,0,,0,0
+bc_cylon_dual_laser_turret-1-270,Colonial Glaive,BC Cylon Dual Laser Turret,270,-6.32993,1.16279e-15,9.99756,7,9,23.0712,0,,0,0
+bc_cylon_dual_laser_turret-1-45,Colonial Glaive,BC Cylon Dual Laser Turret,45,4.47593,-4.47593,9.99756,7,9,23.0712,0,,0,0
+bc_cylon_dual_laser_turret-2-0,Cylon Jormung,BC Cylon Dual Laser Turret,0,0,-124.55,9.99756,7,9,73.845,0,,0,0
+bc_cylon_dual_laser_turret-2-90,Cylon Jormung,BC Cylon Dual Laser Turret,90,124.55,-7.62649e-15,9.99756,7,9,73.845,0,,0,0
+bc_cylon_dual_laser_turret-2-180,Cylon Jormung,BC Cylon Dual Laser Turret,180,1.5253e-14,124.55,9.99756,7,9,73.845,0,,0,0
+bc_cylon_dual_laser_turret-2-270,Cylon Jormung,BC Cylon Dual Laser Turret,270,-124.55,2.28795e-14,9.99756,7,9,73.845,0,,0,0
+bc_cylon_dual_laser_turret-2-45,Cylon Jormung,BC Cylon Dual Laser Turret,45,88.0701,-88.0701,9.99756,7,9,73.845,0,,0,0
+g2_laser_cannon-0-0,Colonial Minerva,G2 Laser Cannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+g2_laser_cannon-0-90,Colonial Minerva,G2 Laser Cannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+g2_laser_cannon-0-180,Colonial Minerva,G2 Laser Cannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+g2_laser_cannon-0-270,Colonial Minerva,G2 Laser Cannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+g2_laser_cannon-0-45,Colonial Minerva,G2 Laser Cannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+g2dual_laser_turret-0-0,Colonial Halberd,G2Dual Laser Turret,0,-14.2538,-16.2572,9.99756,7,9,20.7509,0,,0,0
+g2dual_laser_turret-0-90,Colonial Halberd,G2Dual Laser Turret,90,16.2572,-14.2538,9.99756,7,9,20.7509,0,,0,0
+g2dual_laser_turret-0-180,Colonial Halberd,G2Dual Laser Turret,180,14.2538,16.2572,9.99756,7,9,20.7509,0,,0,0
+g2dual_laser_turret-0-270,Colonial Halberd,G2Dual Laser Turret,270,-16.2572,14.2538,9.99756,7,9,20.7509,0,,0,0
+g2dual_laser_turret-0-45,Colonial Halberd,G2Dual Laser Turret,45,1.41658,-21.5745,9.99756,7,9,20.7509,0,,0,0
+g2dual_laser_turret-1-0,Colonial Glaive,G2Dual Laser Turret,0,0,-6.32993,9.99756,7,9,23.0712,0,,0,0
+g2dual_laser_turret-1-90,Colonial Glaive,G2Dual Laser Turret,90,6.32993,-3.87596e-16,9.99756,7,9,23.0712,0,,0,0
+g2dual_laser_turret-1-180,Colonial Glaive,G2Dual Laser Turret,180,7.75192e-16,6.32993,9.99756,7,9,23.0712,0,,0,0
+g2dual_laser_turret-1-270,Colonial Glaive,G2Dual Laser Turret,270,-6.32993,1.16279e-15,9.99756,7,9,23.0712,0,,0,0
+g2dual_laser_turret-1-45,Colonial Glaive,G2Dual Laser Turret,45,4.47593,-4.47593,9.99756,7,9,23.0712,0,,0,0
+gi1_laser_cannon-0-0,Colonial Minerva,GI1 Laser Cannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+gi1_laser_cannon-0-90,Colonial Minerva,GI1 Laser Cannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+gi1_laser_cannon-0-180,Colonial Minerva,GI1 Laser Cannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+gi1_laser_cannon-0-270,Colonial Minerva,GI1 Laser Cannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+gi1_laser_cannon-0-45,Colonial Minerva,GI1 Laser Cannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+r1_laser_cannon-0-0,Colonial Minerva,R1 Laser Cannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+r1_laser_cannon-0-90,Colonial Minerva,R1 Laser Cannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+r1_laser_cannon-0-180,Colonial Minerva,R1 Laser Cannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+r1_laser_cannon-0-270,Colonial Minerva,R1 Laser Cannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+r1_laser_cannon-0-45,Colonial Minerva,R1 Laser Cannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+r2_laser_cannon-0-0,Colonial Minerva,R2 Laser Cannon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+r2_laser_cannon-0-90,Colonial Minerva,R2 Laser Cannon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+r2_laser_cannon-0-180,Colonial Minerva,R2 Laser Cannon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+r2_laser_cannon-0-270,Colonial Minerva,R2 Laser Cannon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+r2_laser_cannon-0-45,Colonial Minerva,R2 Laser Cannon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+r2_laser_turret-0-0,Colonial Halberd,R2 Laser Turret,0,-14.4214,-16.1087,8.9978,5,7,20.7509,0,,0,0
+r2_laser_turret-0-90,Colonial Halberd,R2 Laser Turret,90,16.1087,-14.4214,8.9978,5,7,20.7509,0,,0,0
+r2_laser_turret-0-180,Colonial Halberd,R2 Laser Turret,180,14.4214,16.1087,8.9978,5,7,20.7509,0,,0,0
+r2_laser_turret-0-270,Colonial Halberd,R2 Laser Turret,270,-16.1087,14.4214,8.9978,5,7,20.7509,0,,0,0
+r2_laser_turret-0-45,Colonial Halberd,R2 Laser Turret,45,1.19312,-21.5881,8.9978,5,7,20.7509,0,,0,0
+r2_laser_turret-1-0,Colonial Glaive,R2 Laser Turret,0,0,-6.32993,8.9978,5,7,23.0712,0,,0,0
+r2_laser_turret-1-90,Colonial Glaive,R2 Laser Turret,90,6.32993,-3.87596e-16,8.9978,5,7,23.0712,0,,0,0
+r2_laser_turret-1-180,Colonial Glaive,R2 Laser Turret,180,7.75192e-16,6.32993,8.9978,5,7,23.0712,0,,0,0
+r2_laser_turret-1-270,Colonial Glaive,R2 Laser Turret,270,-6.32993,1.16279e-15,8.9978,5,7,23.0712,0,,0,0
+r2_laser_turret-1-45,Colonial Glaive,R2 Laser Turret,45,4.47593,-4.47593,8.9978,5,7,23.0712,0,,0,0
+r2dual_laser_turret-0-0,Colonial Halberd,R2Dual Laser Turret,0,-14.2538,-16.2572,9.99756,7,9,20.7509,0,,0,0
+r2dual_laser_turret-0-90,Colonial Halberd,R2Dual Laser Turret,90,16.2572,-14.2538,9.99756,7,9,20.7509,0,,0,0
+r2dual_laser_turret-0-180,Colonial Halberd,R2Dual Laser Turret,180,14.2538,16.2572,9.99756,7,9,20.7509,0,,0,0
+r2dual_laser_turret-0-270,Colonial Halberd,R2Dual Laser Turret,270,-16.2572,14.2538,9.99756,7,9,20.7509,0,,0,0
+r2dual_laser_turret-0-45,Colonial Halberd,R2Dual Laser Turret,45,1.41658,-21.5745,9.99756,7,9,20.7509,0,,0,0
+r2dual_laser_turret-1-0,Colonial Glaive,R2Dual Laser Turret,0,0,-6.32993,9.99756,7,9,23.0712,0,,0,0
+r2dual_laser_turret-1-90,Colonial Glaive,R2Dual Laser Turret,90,6.32993,-3.87596e-16,9.99756,7,9,23.0712,0,,0,0
+r2dual_laser_turret-1-180,Colonial Glaive,R2Dual Laser Turret,180,7.75192e-16,6.32993,9.99756,7,9,23.0712,0,,0,0
+r2dual_laser_turret-1-270,Colonial Glaive,R2Dual Laser Turret,270,-6.32993,1.16279e-15,9.99756,7,9,23.0712,0,,0,0
+r2dual_laser_turret-1-45,Colonial Glaive,R2Dual Laser Turret,45,4.47593,-4.47593,9.99756,7,9,23.0712,0,,0,0
+r2heavy_laser_turret-0-0,Colonial Halberd,R2Heavy Laser Turret,0,-14.4214,-16.1087,9.99756,6,8,20.7509,0,,0,0
+r2heavy_laser_turret-0-90,Colonial Halberd,R2Heavy Laser Turret,90,16.1087,-14.4214,9.99756,6,8,20.7509,0,,0,0
+r2heavy_laser_turret-0-180,Colonial Halberd,R2Heavy Laser Turret,180,14.4214,16.1087,9.99756,6,8,20.7509,0,,0,0
+r2heavy_laser_turret-0-270,Colonial Halberd,R2Heavy Laser Turret,270,-16.1087,14.4214,9.99756,6,8,20.7509,0,,0,0
+r2heavy_laser_turret-0-45,Colonial Halberd,R2Heavy Laser Turret,45,1.19312,-21.5881,9.99756,6,8,20.7509,0,,0,0
+r2heavy_laser_turret-1-0,Colonial Glaive,R2Heavy Laser Turret,0,0,-6.32993,9.99756,6,8,23.0712,0,,0,0
+r2heavy_laser_turret-1-90,Colonial Glaive,R2Heavy Laser Turret,90,6.32993,-3.87596e-16,9.99756,6,8,23.0712,0,,0,0
+r2heavy_laser_turret-1-180,Colonial Glaive,R2Heavy Laser Turret,180,7.75192e-16,6.32993,9.99756,6,8,23.0712,0,,0,0
+r2heavy_laser_turret-1-270,Colonial Glaive,R2Heavy Laser Turret,270,-6.32993,1.16279e-15,9.99756,6,8,23.0712,0,,0,0
+r2heavy_laser_turret-1-45,Colonial Glaive,R2Heavy Laser Turret,45,4.47593,-4.47593,9.99756,6,8,23.0712,0,,0,0
+r4dual_turbolaser_turret-0-0,Colonial Halberd,R4Dual Turbolaser Turret,0,-14.1538,-16.3443,8.49792,19,21,20.7509,0,,0,0
+r4dual_turbolaser_turret-0-90,Colonial Halberd,R4Dual Turbolaser Turret,90,16.3443,-14.1538,8.49792,19,21,20.7509,0,,0,0
+r4dual_turbolaser_turret-0-180,Colonial Halberd,R4Dual Turbolaser Turret,180,14.1538,16.3443,8.49792,19,21,20.7509,0,,0,0
+r4dual_turbolaser_turret-0-270,Colonial Halberd,R4Dual Turbolaser Turret,270,-16.3443,14.1538,8.49792,19,21,20.7509,0,,0,0
+r4dual_turbolaser_turret-0-45,Colonial Halberd,R4Dual Turbolaser Turret,45,1.54894,-21.5654,8.49792,19,21,20.7509,0,,0,0
+r4dual_turbolaser_turret-1-0,Colonial Glaive,R4Dual Turbolaser Turret,0,0,-6.32993,8.49792,19,21,23.0712,0,,0,0
+r4dual_turbolaser_turret-1-90,Colonial Glaive,R4Dual Turbolaser Turret,90,6.32993,-3.87596e-16,8.49792,19,21,23.0712,0,,0,0
+r4dual_turbolaser_turret-1-180,Colonial Glaive,R4Dual Turbolaser Turret,180,7.75192e-16,6.32993,8.49792,19,21,23.0712,0,,0,0
+r4dual_turbolaser_turret-1-270,Colonial Glaive,R4Dual Turbolaser Turret,270,-6.32993,1.16279e-15,8.49792,19,21,23.0712,0,,0,0
+r4dual_turbolaser_turret-1-45,Colonial Glaive,R4Dual Turbolaser Turret,45,4.47593,-4.47593,8.49792,19,21,23.0712,0,,0,0
+undertow_extraction_turret-0-0,Colonial Halberd,Undertow Extraction Turret,0,-14.3456,-16.1763,9.60205,6,8,20.7509,0,,0,0
+undertow_extraction_turret-0-90,Colonial Halberd,Undertow Extraction Turret,90,16.1763,-14.3456,9.60205,6,8,20.7509,0,,0,0
+undertow_extraction_turret-0-180,Colonial Halberd,Undertow Extraction Turret,180,14.3456,16.1763,9.60205,6,8,20.7509,0,,0,0
+undertow_extraction_turret-0-270,Colonial Halberd,Undertow Extraction Turret,270,-16.1763,14.3456,9.60205,6,8,20.7509,0,,0,0
+undertow_extraction_turret-0-45,Colonial Halberd,Undertow Extraction Turret,45,1.29453,-21.5822,9.60205,6,8,20.7509,0,,0,0
+undertow_extraction_turret-1-0,Colonial Glaive,Undertow Extraction Turret,0,0,-6.32993,9.60205,6,8,23.0712,0,,0,0
+undertow_extraction_turret-1-90,Colonial Glaive,Undertow Extraction Turret,90,6.32993,-3.87596e-16,9.60205,6,8,23.0712,0,,0,0
+undertow_extraction_turret-1-180,Colonial Glaive,Undertow Extraction Turret,180,7.75192e-16,6.32993,9.60205,6,8,23.0712,0,,0,0
+undertow_extraction_turret-1-270,Colonial Glaive,Undertow Extraction Turret,270,-6.32993,1.16279e-15,9.60205,6,8,23.0712,0,,0,0
+undertow_extraction_turret-1-45,Colonial Glaive,Undertow Extraction Turret,45,4.47593,-4.47593,9.60205,6,8,23.0712,0,,0,0
+undertow_siphon-0-0,Colonial Minerva,Undertow Siphon,0,-1.34247,-241.836,0,1,3,41.5354,0,,0,0
+undertow_siphon-0-90,Colonial Minerva,Undertow Siphon,90,241.836,-1.34247,0,1,3,41.5354,0,,0,0
+undertow_siphon-0-180,Colonial Minerva,Undertow Siphon,180,1.34247,241.836,0,1,3,41.5354,0,,0,0
+undertow_siphon-0-270,Colonial Minerva,Undertow Siphon,270,-241.836,1.34247,0,1,3,41.5354,0,,0,0
+undertow_siphon-0-45,Colonial Minerva,Undertow Siphon,45,170.054,-171.953,0,1,3,41.5354,0,,0,0
+bc_col_mining_laser_turret-0-0,Colonial Halberd,BC col Mining Laser Turret,0,-15.1605,-15.4152,8.80005,4,6,20.7509,0,,0,0
+bc_col_mining_laser_turret-0-90,Colonial Halberd,BC col Mining Laser Turret,90,15.4152,-15.1605,8.80005,4,6,20.7509,0,,0,0
+bc_col_mining_laser_turret-0-180,Colonial Halberd,BC col Mining Laser Turret,180,15.1605,15.4152,8.80005,4,6,20.7509,0,,0,0
+bc_col_mining_laser_turret-0-270,Colonial Halberd,BC col Mining Laser Turret,270,-15.4152,15.1605,8.80005,4,6,20.7509,0,,0,0
+bc_col_mining_laser_turret-0-45,Colonial Halberd,BC col Mining Laser Turret,45,0.180084,-21.6203,8.80005,4,6,20.7509,0,,0,0
+bc_col_mining_laser_turret-1-0,Colonial Glaive,BC col Mining Laser Turret,0,0,-6.32993,8.80005,4,6,23.0712,0,,0,0
+bc_col_mining_laser_turret-1-90,Colonial Glaive,BC col Mining Laser Turret,90,6.32993,-3.87596e-16,8.80005,4,6,23.0712,0,,0,0
+bc_col_mining_laser_turret-1-180,Colonial Glaive,BC col Mining Laser Turret,180,7.75192e-16,6.32993,8.80005,4,6,23.0712,0,,0,0
+bc_col_mining_laser_turret-1-270,Colonial Glaive,BC col Mining Laser Turret,270,-6.32993,1.16279e-15,8.80005,4,6,23.0712,0,,0,0
+bc_col_mining_laser_turret-1-45,Colonial Glaive,BC col Mining Laser Turret,45,4.47593,-4.47593,8.80005,4,6,23.0712,0,,0,0
+bc_cyl_mining_laser_turret-0-0,Colonial Halberd,BC cyl Mining Laser Turret,0,-15.1605,-15.4152,8.80005,4,6,20.7509,0,,0,0
+bc_cyl_mining_laser_turret-0-90,Colonial Halberd,BC cyl Mining Laser Turret,90,15.4152,-15.1605,8.80005,4,6,20.7509,0,,0,0
+bc_cyl_mining_laser_turret-0-180,Colonial Halberd,BC cyl Mining Laser Turret,180,15.1605,15.4152,8.80005,4,6,20.7509,0,,0,0
+bc_cyl_mining_laser_turret-0-270,Colonial Halberd,BC cyl Mining Laser Turret,270,-15.4152,15.1605,8.80005,4,6,20.7509,0,,0,0
+bc_cyl_mining_laser_turret-0-45,Colonial Halberd,BC cyl Mining Laser Turret,45,0.180084,-21.6203,8.80005,4,6,20.7509,0,,0,0
+bc_cyl_mining_laser_turret-1-0,Colonial Glaive,BC cyl Mining Laser Turret,0,0,-6.32993,8.80005,4,6,23.0712,0,,0,0
+bc_cyl_mining_laser_turret-1-90,Colonial Glaive,BC cyl Mining Laser Turret,90,6.32993,-3.87596e-16,8.80005,4,6,23.0712,0,,0,0
+bc_cyl_mining_laser_turret-1-180,Colonial Glaive,BC cyl Mining Laser Turret,180,7.75192e-16,6.32993,8.80005,4,6,23.0712,0,,0,0
+bc_cyl_mining_laser_turret-1-270,Colonial Glaive,BC cyl Mining Laser Turret,270,-6.32993,1.16279e-15,8.80005,4,6,23.0712,0,,0,0
+bc_cyl_mining_laser_turret-1-45,Colonial Glaive,BC cyl Mining Laser Turret,45,4.47593,-4.47593,8.80005,4,6,23.0712,0,,0,0
+bc_cyl_mining_laser_turret-2-0,Cylon Jormung,BC cyl Mining Laser Turret,0,0,-124.55,8.80005,4,6,73.845,0,,0,0
+bc_cyl_mining_laser_turret-2-90,Cylon Jormung,BC cyl Mining Laser Turret,90,124.55,-7.62649e-15,8.80005,4,6,73.845,0,,0,0
+bc_cyl_mining_laser_turret-2-180,Cylon Jormung,BC cyl Mining Laser Turret,180,1.5253e-14,124.55,8.80005,4,6,73.845,0,,0,0
+bc_cyl_mining_laser_turret-2-270,Cylon Jormung,BC cyl Mining Laser Turret,270,-124.55,2.28795e-14,8.80005,4,6,73.845,0,,0,0
+bc_cyl_mining_laser_turret-2-45,Cylon Jormung,BC cyl Mining Laser Turret,45,88.0701,-88.0701,8.80005,4,6,73.845,0,,0,0
+colonial_hd_m50_thunderbolt_tube_hull-0-0,Colonial Minerva,Colonial HD-M50 Thunderbolt Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+colonial_hd_m50_thunderbolt_tube_hull-0-90,Colonial Minerva,Colonial HD-M50 Thunderbolt Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+colonial_hd_m50_thunderbolt_tube_hull-0-180,Colonial Minerva,Colonial HD-M50 Thunderbolt Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+colonial_hd_m50_thunderbolt_tube_hull-0-270,Colonial Minerva,Colonial HD-M50 Thunderbolt Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+colonial_hd_m50_thunderbolt_tube_hull-0-45,Colonial Minerva,Colonial HD-M50 Thunderbolt Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+colonial_hd_m50_thunderbolt_tube_shield-0-0,Colonial Minerva,Colonial HD-M50 Thunderbolt Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+colonial_hd_m50_thunderbolt_tube_shield-0-90,Colonial Minerva,Colonial HD-M50 Thunderbolt Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+colonial_hd_m50_thunderbolt_tube_shield-0-180,Colonial Minerva,Colonial HD-M50 Thunderbolt Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+colonial_hd_m50_thunderbolt_tube_shield-0-270,Colonial Minerva,Colonial HD-M50 Thunderbolt Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+colonial_hd_m50_thunderbolt_tube_shield-0-45,Colonial Minerva,Colonial HD-M50 Thunderbolt Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+colonial_hd_x40_m_deluge_tube_hull-0-0,Colonial Minerva,Colonial HD-X40(M) Deluge Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+colonial_hd_x40_m_deluge_tube_hull-0-90,Colonial Minerva,Colonial HD-X40(M) Deluge Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+colonial_hd_x40_m_deluge_tube_hull-0-180,Colonial Minerva,Colonial HD-X40(M) Deluge Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+colonial_hd_x40_m_deluge_tube_hull-0-270,Colonial Minerva,Colonial HD-X40(M) Deluge Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+colonial_hd_x40_m_deluge_tube_hull-0-45,Colonial Minerva,Colonial HD-X40(M) Deluge Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+colonial_hd_x40_m_deluge_tube_shield-0-0,Colonial Minerva,Colonial HD-X40(M) Deluge Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+colonial_hd_x40_m_deluge_tube_shield-0-90,Colonial Minerva,Colonial HD-X40(M) Deluge Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+colonial_hd_x40_m_deluge_tube_shield-0-180,Colonial Minerva,Colonial HD-X40(M) Deluge Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+colonial_hd_x40_m_deluge_tube_shield-0-270,Colonial Minerva,Colonial HD-X40(M) Deluge Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+colonial_hd_x40_m_deluge_tube_shield-0-45,Colonial Minerva,Colonial HD-X40(M) Deluge Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+colonial_heavy_missile_tube_hull-0-0,Colonial Minerva,Colonial Heavy Missile Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+colonial_heavy_missile_tube_hull-0-90,Colonial Minerva,Colonial Heavy Missile Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+colonial_heavy_missile_tube_hull-0-180,Colonial Minerva,Colonial Heavy Missile Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+colonial_heavy_missile_tube_hull-0-270,Colonial Minerva,Colonial Heavy Missile Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+colonial_heavy_missile_tube_hull-0-45,Colonial Minerva,Colonial Heavy Missile Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+colonial_heavy_missile_tube_shield-0-0,Colonial Minerva,Colonial Heavy Missile Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+colonial_heavy_missile_tube_shield-0-90,Colonial Minerva,Colonial Heavy Missile Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+colonial_heavy_missile_tube_shield-0-180,Colonial Minerva,Colonial Heavy Missile Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+colonial_heavy_missile_tube_shield-0-270,Colonial Minerva,Colonial Heavy Missile Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+colonial_heavy_missile_tube_shield-0-45,Colonial Minerva,Colonial Heavy Missile Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+colonial_mangonel_tube_hull-0-0,Colonial Minerva,Colonial Mangonel Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+colonial_mangonel_tube_hull-0-90,Colonial Minerva,Colonial Mangonel Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+colonial_mangonel_tube_hull-0-180,Colonial Minerva,Colonial Mangonel Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+colonial_mangonel_tube_hull-0-270,Colonial Minerva,Colonial Mangonel Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+colonial_mangonel_tube_hull-0-45,Colonial Minerva,Colonial Mangonel Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+colonial_mangonel_tube_shield-0-0,Colonial Minerva,Colonial Mangonel Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+colonial_mangonel_tube_shield-0-90,Colonial Minerva,Colonial Mangonel Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+colonial_mangonel_tube_shield-0-180,Colonial Minerva,Colonial Mangonel Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+colonial_mangonel_tube_shield-0-270,Colonial Minerva,Colonial Mangonel Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+colonial_mangonel_tube_shield-0-45,Colonial Minerva,Colonial Mangonel Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+colonial_pegasus_tube_hull-0-0,Colonial Minerva,Colonial Pegasus Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+colonial_pegasus_tube_hull-0-90,Colonial Minerva,Colonial Pegasus Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+colonial_pegasus_tube_hull-0-180,Colonial Minerva,Colonial Pegasus Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+colonial_pegasus_tube_hull-0-270,Colonial Minerva,Colonial Pegasus Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+colonial_pegasus_tube_hull-0-45,Colonial Minerva,Colonial Pegasus Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+colonial_pegasus_tube_shield-0-0,Colonial Minerva,Colonial Pegasus Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+colonial_pegasus_tube_shield-0-90,Colonial Minerva,Colonial Pegasus Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+colonial_pegasus_tube_shield-0-180,Colonial Minerva,Colonial Pegasus Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+colonial_pegasus_tube_shield-0-270,Colonial Minerva,Colonial Pegasus Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+colonial_pegasus_tube_shield-0-45,Colonial Minerva,Colonial Pegasus Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+colonial_trebuchet_tube_hull-0-0,Colonial Minerva,Colonial Trebuchet Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+colonial_trebuchet_tube_hull-0-90,Colonial Minerva,Colonial Trebuchet Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+colonial_trebuchet_tube_hull-0-180,Colonial Minerva,Colonial Trebuchet Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+colonial_trebuchet_tube_hull-0-270,Colonial Minerva,Colonial Trebuchet Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+colonial_trebuchet_tube_hull-0-45,Colonial Minerva,Colonial Trebuchet Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+colonial_trebuchet_tube_shield-0-0,Colonial Minerva,Colonial Trebuchet Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+colonial_trebuchet_tube_shield-0-90,Colonial Minerva,Colonial Trebuchet Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+colonial_trebuchet_tube_shield-0-180,Colonial Minerva,Colonial Trebuchet Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+colonial_trebuchet_tube_shield-0-270,Colonial Minerva,Colonial Trebuchet Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+colonial_trebuchet_tube_shield-0-45,Colonial Minerva,Colonial Trebuchet Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+cylon_basestar_tube_hull-0-0,Colonial Minerva,Cylon Basestar Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+cylon_basestar_tube_hull-0-90,Colonial Minerva,Cylon Basestar Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+cylon_basestar_tube_hull-0-180,Colonial Minerva,Cylon Basestar Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+cylon_basestar_tube_hull-0-270,Colonial Minerva,Cylon Basestar Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+cylon_basestar_tube_hull-0-45,Colonial Minerva,Cylon Basestar Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+cylon_basestar_tube_shield-0-0,Colonial Minerva,Cylon Basestar Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+cylon_basestar_tube_shield-0-90,Colonial Minerva,Cylon Basestar Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+cylon_basestar_tube_shield-0-180,Colonial Minerva,Cylon Basestar Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+cylon_basestar_tube_shield-0-270,Colonial Minerva,Cylon Basestar Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+cylon_basestar_tube_shield-0-45,Colonial Minerva,Cylon Basestar Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+cylon_eviscerator_tube_hull-0-0,Colonial Minerva,Cylon Eviscerator Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+cylon_eviscerator_tube_hull-0-90,Colonial Minerva,Cylon Eviscerator Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+cylon_eviscerator_tube_hull-0-180,Colonial Minerva,Cylon Eviscerator Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+cylon_eviscerator_tube_hull-0-270,Colonial Minerva,Cylon Eviscerator Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+cylon_eviscerator_tube_hull-0-45,Colonial Minerva,Cylon Eviscerator Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+cylon_eviscerator_tube_shield-0-0,Colonial Minerva,Cylon Eviscerator Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+cylon_eviscerator_tube_shield-0-90,Colonial Minerva,Cylon Eviscerator Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+cylon_eviscerator_tube_shield-0-180,Colonial Minerva,Cylon Eviscerator Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+cylon_eviscerator_tube_shield-0-270,Colonial Minerva,Cylon Eviscerator Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+cylon_eviscerator_tube_shield-0-45,Colonial Minerva,Cylon Eviscerator Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+cylon_heavy_missile_tube_hull-0-0,Colonial Minerva,Cylon Heavy Missile Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+cylon_heavy_missile_tube_hull-0-90,Colonial Minerva,Cylon Heavy Missile Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+cylon_heavy_missile_tube_hull-0-180,Colonial Minerva,Cylon Heavy Missile Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+cylon_heavy_missile_tube_hull-0-270,Colonial Minerva,Cylon Heavy Missile Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+cylon_heavy_missile_tube_hull-0-45,Colonial Minerva,Cylon Heavy Missile Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Heavy Hull Warhead,1,0
+cylon_heavy_missile_tube_shield-0-0,Colonial Minerva,Cylon Heavy Missile Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+cylon_heavy_missile_tube_shield-0-90,Colonial Minerva,Cylon Heavy Missile Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+cylon_heavy_missile_tube_shield-0-180,Colonial Minerva,Cylon Heavy Missile Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+cylon_heavy_missile_tube_shield-0-270,Colonial Minerva,Cylon Heavy Missile Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+cylon_heavy_missile_tube_shield-0-45,Colonial Minerva,Cylon Heavy Missile Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Heavy Shield Warhead,1,0
+cylon_medium_support_tube_hull-0-0,Colonial Minerva,Cylon Medium Support Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+cylon_medium_support_tube_hull-0-90,Colonial Minerva,Cylon Medium Support Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+cylon_medium_support_tube_hull-0-180,Colonial Minerva,Cylon Medium Support Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+cylon_medium_support_tube_hull-0-270,Colonial Minerva,Cylon Medium Support Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+cylon_medium_support_tube_hull-0-45,Colonial Minerva,Cylon Medium Support Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+cylon_medium_support_tube_shield-0-0,Colonial Minerva,Cylon Medium Support Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+cylon_medium_support_tube_shield-0-90,Colonial Minerva,Cylon Medium Support Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+cylon_medium_support_tube_shield-0-180,Colonial Minerva,Cylon Medium Support Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+cylon_medium_support_tube_shield-0-270,Colonial Minerva,Cylon Medium Support Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+cylon_medium_support_tube_shield-0-45,Colonial Minerva,Cylon Medium Support Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+cylon_punisher_tube_hull-0-0,Colonial Minerva,Cylon Punisher Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+cylon_punisher_tube_hull-0-90,Colonial Minerva,Cylon Punisher Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+cylon_punisher_tube_hull-0-180,Colonial Minerva,Cylon Punisher Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+cylon_punisher_tube_hull-0-270,Colonial Minerva,Cylon Punisher Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+cylon_punisher_tube_hull-0-45,Colonial Minerva,Cylon Punisher Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG Medium Hull Warhead,1,0
+cylon_punisher_tube_shield-0-0,Colonial Minerva,Cylon Punisher Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+cylon_punisher_tube_shield-0-90,Colonial Minerva,Cylon Punisher Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+cylon_punisher_tube_shield-0-180,Colonial Minerva,Cylon Punisher Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+cylon_punisher_tube_shield-0-270,Colonial Minerva,Cylon Punisher Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+cylon_punisher_tube_shield-0-45,Colonial Minerva,Cylon Punisher Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG Medium Shield Warhead,1,0
+cylon_saturation_xl_tube_hull-0-0,Colonial Minerva,Cylon Saturation XL Tube (Hull),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+cylon_saturation_xl_tube_hull-0-90,Colonial Minerva,Cylon Saturation XL Tube (Hull),90,241.836,-1.34247,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+cylon_saturation_xl_tube_hull-0-180,Colonial Minerva,Cylon Saturation XL Tube (Hull),180,1.34247,241.836,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+cylon_saturation_xl_tube_hull-0-270,Colonial Minerva,Cylon Saturation XL Tube (Hull),270,-241.836,1.34247,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+cylon_saturation_xl_tube_hull-0-45,Colonial Minerva,Cylon Saturation XL Tube (Hull),45,170.054,-171.953,0,1,3,41.5354,0,BSG XL Hull Warhead,1,0
+cylon_saturation_xl_tube_shield-0-0,Colonial Minerva,Cylon Saturation XL Tube (Shield),0,-1.34247,-241.836,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+cylon_saturation_xl_tube_shield-0-90,Colonial Minerva,Cylon Saturation XL Tube (Shield),90,241.836,-1.34247,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+cylon_saturation_xl_tube_shield-0-180,Colonial Minerva,Cylon Saturation XL Tube (Shield),180,1.34247,241.836,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+cylon_saturation_xl_tube_shield-0-270,Colonial Minerva,Cylon Saturation XL Tube (Shield),270,-241.836,1.34247,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+cylon_saturation_xl_tube_shield-0-45,Colonial Minerva,Cylon Saturation XL Tube (Shield),45,170.054,-171.953,0,1,3,41.5354,0,BSG XL Shield Warhead,1,0
+remos-0-0,BSG Colonial Ore Miner,BSG Industrial Torreta tractora de estiba Remos,0,0,0,28.9984,1,51,10000,0,,0,1
+remos-0-90,BSG Colonial Ore Miner,BSG Industrial Torreta tractora de estiba Remos,90,0,0,28.9984,1,51,10000,0,,0,1
+remos-0-180,BSG Colonial Ore Miner,BSG Industrial Torreta tractora de estiba Remos,180,0,0,28.9984,1,51,10000,0,,0,1
+remos-0-270,BSG Colonial Ore Miner,BSG Industrial Torreta tractora de estiba Remos,270,0,0,28.9984,1,51,10000,0,,0,1
+remos-0-45,BSG Colonial Ore Miner,BSG Industrial Torreta tractora de estiba Remos,45,0,0,28.9984,1,51,10000,0,,0,1
+remos-1-0,BSG Prospecting Skiff,BSG Industrial Torreta tractora de estiba Remos,0,0,0,28.9984,1,51,10000,0,,0,1
+remos-1-90,BSG Prospecting Skiff,BSG Industrial Torreta tractora de estiba Remos,90,0,0,28.9984,1,51,10000,0,,0,1
+remos-1-180,BSG Prospecting Skiff,BSG Industrial Torreta tractora de estiba Remos,180,0,0,28.9984,1,51,10000,0,,0,1
+remos-1-270,BSG Prospecting Skiff,BSG Industrial Torreta tractora de estiba Remos,270,0,0,28.9984,1,51,10000,0,,0,1
+remos-1-45,BSG Prospecting Skiff,BSG Industrial Torreta tractora de estiba Remos,45,0,0,28.9984,1,51,10000,0,,0,1
+impulsos-0-0,Colonial Rhino,BSG Colonial Proyector de Impulsos,0,-20.5776,-5.44675,0,1,3,10000,0,,0,0
+impulsos-0-90,Colonial Rhino,BSG Colonial Proyector de Impulsos,90,5.44675,-20.5776,0,1,3,10000,0,,0,0
+impulsos-0-180,Colonial Rhino,BSG Colonial Proyector de Impulsos,180,20.5776,5.44675,0,1,3,10000,0,,0,0
+impulsos-0-270,Colonial Rhino,BSG Colonial Proyector de Impulsos,270,-5.44675,20.5776,0,1,3,10000,0,,0,0
+impulsos-0-45,Colonial Rhino,BSG Colonial Proyector de Impulsos,45,-10.6991,-18.402,0,1,3,10000,0,,0,0
+fase-0-0,Cylon Marauder,BSG Cylon Emisor de Fase,0,-7,-14.5,0,1,3,10000,0,,0,0
+fase-0-90,Cylon Marauder,BSG Cylon Emisor de Fase,90,14.5,-7,0,1,3,10000,0,,0,0
+fase-0-180,Cylon Marauder,BSG Cylon Emisor de Fase,180,7,14.5,0,1,3,10000,0,,0,0
+fase-0-270,Cylon Marauder,BSG Cylon Emisor de Fase,270,-14.5,7,0,1,3,10000,0,,0,0
+fase-0-45,Cylon Marauder,BSG Cylon Emisor de Fase,45,5.3033,-15.2028,0,1,3,10000,0,,0,0
+control-0-0,Colonial Halberd,Proton Turret,0,-14.4075,-16.1212,9.60205,6,8,20.7509,0,,0,0
+control-0-90,Colonial Halberd,Proton Turret,90,16.1212,-14.4075,9.60205,6,8,20.7509,0,,0,0
+control-0-180,Colonial Halberd,Proton Turret,180,14.4075,16.1212,9.60205,6,8,20.7509,0,,0,0
+control-0-270,Colonial Halberd,Proton Turret,270,-16.1212,14.4075,9.60205,6,8,20.7509,0,,0,0
+control-0-45,Colonial Halberd,Proton Turret,45,1.21175,-21.587,9.60205,6,8,20.7509,0,,0,0
+control-1-0,Colonial Glaive,Proton Turret,0,0,-6.32993,9.60205,6,8,23.0712,0,,0,0
+control-1-90,Colonial Glaive,Proton Turret,90,6.32993,-3.87596e-16,9.60205,6,8,23.0712,0,,0,0
+control-1-180,Colonial Glaive,Proton Turret,180,7.75192e-16,6.32993,9.60205,6,8,23.0712,0,,0,0
+control-1-270,Colonial Glaive,Proton Turret,270,-6.32993,1.16279e-15,9.60205,6,8,23.0712,0,,0,0
+control-1-45,Colonial Glaive,Proton Turret,45,4.47593,-4.47593,9.60205,6,8,23.0712,0,,0,0

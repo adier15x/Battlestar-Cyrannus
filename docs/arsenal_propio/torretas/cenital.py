@@ -1,5 +1,9 @@
 """Dibujo cenital en coordenadas de la textura 1x, independiente de la cámara de tienda."""
 from PIL import Image, ImageDraw
+if __package__:
+    from .septima.piezas import SEPTIMA, FICHAS, vuelo as vuelo_final
+else:  # Láminas de las primeras series ejecutadas como scripts.
+    from septima.piezas import SEPTIMA, FICHAS, vuelo as vuelo_final
 
 PILOTOS = {'Falcon Medium Cannon Battery': 'falcon',
            'Jugulator Heavy Cannon Battery': 'jugulator',
@@ -35,7 +39,7 @@ SEXTA = {'Colonial HD-X40(M) Deluge Battery': 'deluge',
          'Colonial Pegasus Battery': 'pegasus',
          'Cylon Saturation XL Battery': 'saturation',
          'Cylon Basestar Battery': 'basestar'}
-CHASIS = {**PILOTOS, **SEGUNDA, **TERCERA, **CUARTA, **QUINTA, **SEXTA}
+CHASIS = {**PILOTOS, **SEGUNDA, **TERCERA, **CUARTA, **QUINTA, **SEXTA, **SEPTIMA}
 
 
 def cuarta(modelo, placa, rect):
@@ -414,6 +418,8 @@ def exportar(repo, job, size):
     """El mismo maestro en ambos tamaños de tienda. Sin recomponer la vista de vuelo."""
     modelo = CHASIS[job['chassis']]
     if job['method'] == 'mount':
+        if job['chassis'] in SEPTIMA:
+            return vuelo_final(job['chassis'], size, job['offset'])
         if job['kind'] == 'missile':
             if size != (15, 15) or tuple(job['offset']) != (0, 0):
                 raise ValueError('Revisar pozo de lanzamiento de ' + modelo)
@@ -433,7 +439,10 @@ def exportar(repo, job, size):
         masters /= 'quinta'
     elif job['chassis'] in SEXTA:
         masters /= 'sexta'
-    if job['warhead']:
+    elif job['chassis'] in SEPTIMA:
+        masters /= 'septima/maestros'
+        stem = FICHAS[job['id']]
+    if job['warhead'] and job['chassis'] not in SEPTIMA:
         stem += '-' + job['warhead']
     with Image.open(masters/f'{stem}.png') as source:
         store = source.convert('RGBA').resize((360, 360), Image.Resampling.LANCZOS)
