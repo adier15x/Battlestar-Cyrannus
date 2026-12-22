@@ -1,0 +1,171 @@
+caso,tick_reposo,tick_giro,tick_disparo,tick_salida,x,y,grados_reposo,grados_giro,grados_disparo,vecino,error_boca
+Colonial Halberd-Cylon Medium Support Battery (Shield)-0,1,7,8,9,-14.1851,-16.3172,0.0,12.0026,14.4031,20.7509,0.0
+Colonial Halberd-Cylon Medium Support Battery (Shield)-90,1,7,8,9,16.3172,-14.1851,90.0,102.003,104.403,20.7509,0.0
+Colonial Halberd-Cylon Medium Support Battery (Shield)-180,1,7,8,9,14.1851,16.3172,-180.0,-167.997,-165.597,20.7509,0.0
+Colonial Halberd-Cylon Medium Support Battery (Shield)-270,1,7,8,9,-16.3172,14.1851,-90.0,-77.9974,-75.5969,20.7509,0.0
+Colonial Halberd-Cylon Medium Support Battery (Shield)-45,1,7,8,9,1.50758,-21.5684,45.0,57.0026,59.4031,20.7509,0.0
+Colonial Halberd-Cylon Medium Support Battery (Hull)-0,1,7,8,9,-14.1851,-16.3172,0.0,12.0026,14.4031,20.7509,0.0
+Colonial Halberd-Cylon Medium Support Battery (Hull)-90,1,7,8,9,16.3172,-14.1851,90.0,102.003,104.403,20.7509,0.0
+Colonial Halberd-Cylon Medium Support Battery (Hull)-180,1,7,8,9,14.1851,16.3172,-180.0,-167.997,-165.597,20.7509,0.0
+Colonial Halberd-Cylon Medium Support Battery (Hull)-270,1,7,8,9,-16.3172,14.1851,-90.0,-77.9974,-75.5969,20.7509,0.0
+Colonial Halberd-Cylon Medium Support Battery (Hull)-45,1,7,8,9,1.50758,-21.5684,45.0,57.0026,59.4031,20.7509,0.0
+Colonial Halberd-Proton Turret-0,1,7,10,11,-14.4075,-16.1212,0.0,12.0026,19.2041,20.7509,0.0
+Colonial Halberd-Proton Turret-90,1,7,10,11,16.1212,-14.4075,90.0,102.003,109.204,20.7509,0.0
+Colonial Halberd-Proton Turret-180,1,7,10,11,14.4075,16.1212,-180.0,-167.997,-160.796,20.7509,0.0
+Colonial Halberd-Proton Turret-270,1,7,10,11,-16.1212,14.4075,-90.0,-77.9974,-70.7959,20.7509,0.0
+Colonial Halberd-Proton Turret-45,1,7,10,11,1.21175,-21.587,45.0,57.0026,64.2041,20.7509,0.0
+Colonial Glaive-Cylon Medium Support Battery (Shield)-0,1,7,8,9,0.0,-6.32993,0.0,12.0026,14.4031,23.0712,0.0
+Colonial Glaive-Cylon Medium Support Battery (Shield)-90,1,7,8,9,6.32993,-3.87596e-16,90.0,102.003,104.403,23.0712,0.0
+Colonial Glaive-Cylon Medium Support Battery (Shield)-180,1,7,8,9,7.75192e-16,6.32993,-180.0,-167.997,-165.597,23.0712,0.0
+Colonial Glaive-Cylon Medium Support Battery (Shield)-270,1,7,8,9,-6.32993,1.16279e-15,-90.0,-77.9974,-75.5969,23.0712,0.0
+Colonial Glaive-Cylon Medium Support Battery (Shield)-45,1,7,8,9,4.47593,-4.47593,45.0,57.0026,59.4031,23.0712,0.0
+Colonial Glaive-Cylon Medium Support Battery (Hull)-0,1,7,8,9,0.0,-6.32993,0.0,12.0026,14.4031,23.0712,0.0
+Colonial Glaive-Cylon Medium Support Battery (Hull)-90,1,7,8,9,6.32993,-3.87596e-16,90.0,102.003,104.403,23.0712,0.0
+Colonial Glaive-Cylon Medium Support Battery (Hull)-180,1,7,8,9,7.75192e-16,6.32993,-180.0,-167.997,-165.597,23.0712,0.0
+Colonial Glaive-Cylon Medium Support Battery (Hull)-270,1,7,8,9,-6.32993,1.16279e-15,-90.0,-77.9974,-75.5969,23.0712,0.0
+Colonial Glaive-Cylon Medium Support Battery (Hull)-45,1,7,8,9,4.47593,-4.47593,45.0,57.0026,59.4031,23.0712,0.0
+Colonial Glaive-Proton Turret-0,1,7,10,11,0.0,-6.32993,0.0,12.0026,19.2041,23.0712,0.0
+Colonial Glaive-Proton Turret-90,1,7,10,11,6.32993,-3.87596e-16,90.0,102.003,109.204,23.0712,0.0
+Colonial Glaive-Proton Turret-180,1,7,10,11,7.75192e-16,6.32993,-180.0,-167.997,-160.796,23.0712,0.0
+Colonial Glaive-Proton Turret-270,1,7,10,11,-6.32993,1.16279e-15,-90.0,-77.9974,-70.7959,23.0712,0.0
+Colonial Glaive-Proton Turret-45,1,7,10,11,4.47593,-4.47593,45.0,57.0026,64.2041,23.0712,0.0
+Cylon Jormung-Cylon Medium Support Battery (Shield)-0,1,7,8,9,0.0,-124.55,0.0,12.0026,14.4031,73.845,0.0
+Cylon Jormung-Cylon Medium Support Battery (Shield)-90,1,7,8,9,124.55,-7.62649e-15,90.0,102.003,104.403,73.845,0.0
+Cylon Jormung-Cylon Medium Support Battery (Shield)-180,1,7,8,9,1.5253e-14,124.55,-180.0,-167.997,-165.597,73.845,0.0
+Cylon Jormung-Cylon Medium Support Battery (Shield)-270,1,7,8,9,-124.55,2.28795e-14,-90.0,-77.9974,-75.5969,73.845,0.0
+Cylon Jormung-Cylon Medium Support Battery (Shield)-45,1,7,8,9,88.0701,-88.0701,45.0,57.0026,59.4031,73.845,0.0
+Cylon Jormung-Cylon Heavy Missile Battery (Shield)-0,1,9,10,11,0.0,-124.55,0.0,10.4974,11.9971,73.845,0.0
+Cylon Jormung-Cylon Heavy Missile Battery (Shield)-90,1,9,10,11,124.55,-7.62649e-15,90.0,100.497,101.997,73.845,0.0
+Cylon Jormung-Cylon Heavy Missile Battery (Shield)-180,1,9,10,11,1.5253e-14,124.55,-180.0,-169.503,-168.003,73.845,0.0
+Cylon Jormung-Cylon Heavy Missile Battery (Shield)-270,1,9,10,11,-124.55,2.28795e-14,-90.0,-79.5026,-78.0029,73.845,0.0
+Cylon Jormung-Cylon Heavy Missile Battery (Shield)-45,1,9,10,11,88.0701,-88.0701,45.0,55.4974,56.9971,73.845,0.0
+Cylon Jormung-Cylon Eviscerator Battery (Shield)-0,1,9,10,11,0.0,-124.55,0.0,10.4974,11.9971,73.845,0.0
+Cylon Jormung-Cylon Eviscerator Battery (Shield)-90,1,9,10,11,124.55,-7.62649e-15,90.0,100.497,101.997,73.845,0.0
+Cylon Jormung-Cylon Eviscerator Battery (Shield)-180,1,9,10,11,1.5253e-14,124.55,-180.0,-169.503,-168.003,73.845,0.0
+Cylon Jormung-Cylon Eviscerator Battery (Shield)-270,1,9,10,11,-124.55,2.28795e-14,-90.0,-79.5026,-78.0029,73.845,0.0
+Cylon Jormung-Cylon Eviscerator Battery (Shield)-45,1,9,10,11,88.0701,-88.0701,45.0,55.4974,56.9971,73.845,0.0
+Cylon Jormung-Cylon Medium Support Battery (Hull)-0,1,7,8,9,0.0,-124.55,0.0,12.0026,14.4031,73.845,0.0
+Cylon Jormung-Cylon Medium Support Battery (Hull)-90,1,7,8,9,124.55,-7.62649e-15,90.0,102.003,104.403,73.845,0.0
+Cylon Jormung-Cylon Medium Support Battery (Hull)-180,1,7,8,9,1.5253e-14,124.55,-180.0,-167.997,-165.597,73.845,0.0
+Cylon Jormung-Cylon Medium Support Battery (Hull)-270,1,7,8,9,-124.55,2.28795e-14,-90.0,-77.9974,-75.5969,73.845,0.0
+Cylon Jormung-Cylon Medium Support Battery (Hull)-45,1,7,8,9,88.0701,-88.0701,45.0,57.0026,59.4031,73.845,0.0
+Cylon Jormung-Cylon Heavy Missile Battery (Hull)-0,1,9,10,11,0.0,-124.55,0.0,10.4974,11.9971,73.845,0.0
+Cylon Jormung-Cylon Heavy Missile Battery (Hull)-90,1,9,10,11,124.55,-7.62649e-15,90.0,100.497,101.997,73.845,0.0
+Cylon Jormung-Cylon Heavy Missile Battery (Hull)-180,1,9,10,11,1.5253e-14,124.55,-180.0,-169.503,-168.003,73.845,0.0
+Cylon Jormung-Cylon Heavy Missile Battery (Hull)-270,1,9,10,11,-124.55,2.28795e-14,-90.0,-79.5026,-78.0029,73.845,0.0
+Cylon Jormung-Cylon Heavy Missile Battery (Hull)-45,1,9,10,11,88.0701,-88.0701,45.0,55.4974,56.9971,73.845,0.0
+Cylon Jormung-Cylon Eviscerator Battery (Hull)-0,1,9,10,11,0.0,-124.55,0.0,10.4974,11.9971,73.845,0.0
+Cylon Jormung-Cylon Eviscerator Battery (Hull)-90,1,9,10,11,124.55,-7.62649e-15,90.0,100.497,101.997,73.845,0.0
+Cylon Jormung-Cylon Eviscerator Battery (Hull)-180,1,9,10,11,1.5253e-14,124.55,-180.0,-169.503,-168.003,73.845,0.0
+Cylon Jormung-Cylon Eviscerator Battery (Hull)-270,1,9,10,11,-124.55,2.28795e-14,-90.0,-79.5026,-78.0029,73.845,0.0
+Cylon Jormung-Cylon Eviscerator Battery (Hull)-45,1,9,10,11,88.0701,-88.0701,45.0,55.4974,56.9971,73.845,0.0
+Colonial Aesir-Colonial Heavy Missile Battery (Shield)-0,1,9,10,11,1.01411,-109.977,0.0,10.4974,11.9971,43.5356,0.0
+Colonial Aesir-Colonial Heavy Missile Battery (Shield)-90,1,9,10,11,109.977,1.01411,90.0,100.497,101.997,43.5356,0.0
+Colonial Aesir-Colonial Heavy Missile Battery (Shield)-180,1,9,10,11,-1.01411,109.977,-180.0,-169.503,-168.003,43.5356,0.0
+Colonial Aesir-Colonial Heavy Missile Battery (Shield)-270,1,9,10,11,-109.977,-1.01411,-90.0,-79.5026,-78.0029,43.5356,0.0
+Colonial Aesir-Colonial Heavy Missile Battery (Shield)-45,1,9,10,11,78.4823,-77.0481,45.0,55.4974,56.9971,43.5356,0.0
+Colonial Aesir-Colonial Trebuchet Battery (Shield)-0,1,9,10,11,0.993026,-109.977,0.0,10.4974,11.9971,43.5356,0.0
+Colonial Aesir-Colonial Trebuchet Battery (Shield)-90,1,9,10,11,109.977,0.993026,90.0,100.497,101.997,43.5356,0.0
+Colonial Aesir-Colonial Trebuchet Battery (Shield)-180,1,9,10,11,-0.993026,109.977,-180.0,-169.503,-168.003,43.5356,0.0
+Colonial Aesir-Colonial Trebuchet Battery (Shield)-270,1,9,10,11,-109.977,-0.993026,-90.0,-79.5026,-78.0029,43.5356,0.0
+Colonial Aesir-Colonial Trebuchet Battery (Shield)-45,1,9,10,11,78.4675,-77.0631,45.0,55.4974,56.9971,43.5356,0.0
+Colonial Aesir-Cylon Medium Support Battery (Shield)-0,1,7,8,9,1.01411,-109.977,0.0,12.0026,14.4031,43.5356,0.0
+Colonial Aesir-Cylon Medium Support Battery (Shield)-90,1,7,8,9,109.977,1.01411,90.0,102.003,104.403,43.5356,0.0
+Colonial Aesir-Cylon Medium Support Battery (Shield)-180,1,7,8,9,-1.01411,109.977,-180.0,-167.997,-165.597,43.5356,0.0
+Colonial Aesir-Cylon Medium Support Battery (Shield)-270,1,7,8,9,-109.977,-1.01411,-90.0,-77.9974,-75.5969,43.5356,0.0
+Colonial Aesir-Cylon Medium Support Battery (Shield)-45,1,7,8,9,78.4823,-77.0481,45.0,57.0026,59.4031,43.5356,0.0
+Colonial Aesir-Cylon Heavy Missile Battery (Shield)-0,1,9,10,11,1.01411,-109.977,0.0,10.4974,11.9971,43.5356,0.0
+Colonial Aesir-Cylon Heavy Missile Battery (Shield)-90,1,9,10,11,109.977,1.01411,90.0,100.497,101.997,43.5356,0.0
+Colonial Aesir-Cylon Heavy Missile Battery (Shield)-180,1,9,10,11,-1.01411,109.977,-180.0,-169.503,-168.003,43.5356,0.0
+Colonial Aesir-Cylon Heavy Missile Battery (Shield)-270,1,9,10,11,-109.977,-1.01411,-90.0,-79.5026,-78.0029,43.5356,0.0
+Colonial Aesir-Cylon Heavy Missile Battery (Shield)-45,1,9,10,11,78.4823,-77.0481,45.0,55.4974,56.9971,43.5356,0.0
+Colonial Aesir-Cylon Eviscerator Battery (Shield)-0,1,9,10,11,0.993026,-109.977,0.0,10.4974,11.9971,43.5356,0.0
+Colonial Aesir-Cylon Eviscerator Battery (Shield)-90,1,9,10,11,109.977,0.993026,90.0,100.497,101.997,43.5356,0.0
+Colonial Aesir-Cylon Eviscerator Battery (Shield)-180,1,9,10,11,-0.993026,109.977,-180.0,-169.503,-168.003,43.5356,0.0
+Colonial Aesir-Cylon Eviscerator Battery (Shield)-270,1,9,10,11,-109.977,-0.993026,-90.0,-79.5026,-78.0029,43.5356,0.0
+Colonial Aesir-Cylon Eviscerator Battery (Shield)-45,1,9,10,11,78.4675,-77.0631,45.0,55.4974,56.9971,43.5356,0.0
+Colonial Aesir-Colonial Heavy Missile Battery (Hull)-0,1,9,10,11,1.01411,-109.977,0.0,10.4974,11.9971,43.5356,0.0
+Colonial Aesir-Colonial Heavy Missile Battery (Hull)-90,1,9,10,11,109.977,1.01411,90.0,100.497,101.997,43.5356,0.0
+Colonial Aesir-Colonial Heavy Missile Battery (Hull)-180,1,9,10,11,-1.01411,109.977,-180.0,-169.503,-168.003,43.5356,0.0
+Colonial Aesir-Colonial Heavy Missile Battery (Hull)-270,1,9,10,11,-109.977,-1.01411,-90.0,-79.5026,-78.0029,43.5356,0.0
+Colonial Aesir-Colonial Heavy Missile Battery (Hull)-45,1,9,10,11,78.4823,-77.0481,45.0,55.4974,56.9971,43.5356,0.0
+Colonial Aesir-Colonial Trebuchet Battery (Hull)-0,1,9,10,11,0.993026,-109.977,0.0,10.4974,11.9971,43.5356,0.0
+Colonial Aesir-Colonial Trebuchet Battery (Hull)-90,1,9,10,11,109.977,0.993026,90.0,100.497,101.997,43.5356,0.0
+Colonial Aesir-Colonial Trebuchet Battery (Hull)-180,1,9,10,11,-0.993026,109.977,-180.0,-169.503,-168.003,43.5356,0.0
+Colonial Aesir-Colonial Trebuchet Battery (Hull)-270,1,9,10,11,-109.977,-0.993026,-90.0,-79.5026,-78.0029,43.5356,0.0
+Colonial Aesir-Colonial Trebuchet Battery (Hull)-45,1,9,10,11,78.4675,-77.0631,45.0,55.4974,56.9971,43.5356,0.0
+Colonial Aesir-Cylon Medium Support Battery (Hull)-0,1,7,8,9,1.01411,-109.977,0.0,12.0026,14.4031,43.5356,0.0
+Colonial Aesir-Cylon Medium Support Battery (Hull)-90,1,7,8,9,109.977,1.01411,90.0,102.003,104.403,43.5356,0.0
+Colonial Aesir-Cylon Medium Support Battery (Hull)-180,1,7,8,9,-1.01411,109.977,-180.0,-167.997,-165.597,43.5356,0.0
+Colonial Aesir-Cylon Medium Support Battery (Hull)-270,1,7,8,9,-109.977,-1.01411,-90.0,-77.9974,-75.5969,43.5356,0.0
+Colonial Aesir-Cylon Medium Support Battery (Hull)-45,1,7,8,9,78.4823,-77.0481,45.0,57.0026,59.4031,43.5356,0.0
+Colonial Aesir-Cylon Heavy Missile Battery (Hull)-0,1,9,10,11,1.01411,-109.977,0.0,10.4974,11.9971,43.5356,0.0
+Colonial Aesir-Cylon Heavy Missile Battery (Hull)-90,1,9,10,11,109.977,1.01411,90.0,100.497,101.997,43.5356,0.0
+Colonial Aesir-Cylon Heavy Missile Battery (Hull)-180,1,9,10,11,-1.01411,109.977,-180.0,-169.503,-168.003,43.5356,0.0
+Colonial Aesir-Cylon Heavy Missile Battery (Hull)-270,1,9,10,11,-109.977,-1.01411,-90.0,-79.5026,-78.0029,43.5356,0.0
+Colonial Aesir-Cylon Heavy Missile Battery (Hull)-45,1,9,10,11,78.4823,-77.0481,45.0,55.4974,56.9971,43.5356,0.0
+Colonial Aesir-Cylon Eviscerator Battery (Hull)-0,1,9,10,11,0.993026,-109.977,0.0,10.4974,11.9971,43.5356,0.0
+Colonial Aesir-Cylon Eviscerator Battery (Hull)-90,1,9,10,11,109.977,0.993026,90.0,100.497,101.997,43.5356,0.0
+Colonial Aesir-Cylon Eviscerator Battery (Hull)-180,1,9,10,11,-0.993026,109.977,-180.0,-169.503,-168.003,43.5356,0.0
+Colonial Aesir-Cylon Eviscerator Battery (Hull)-270,1,9,10,11,-109.977,-0.993026,-90.0,-79.5026,-78.0029,43.5356,0.0
+Colonial Aesir-Cylon Eviscerator Battery (Hull)-45,1,9,10,11,78.4675,-77.0631,45.0,55.4974,56.9971,43.5356,0.0
+Colonial Aesir-Proton Turret-0,1,7,10,11,1.11955,-109.976,0.0,12.0026,19.2041,43.5356,0.0
+Colonial Aesir-Proton Turret-90,1,7,10,11,109.976,1.11955,90.0,102.003,109.204,43.5356,0.0
+Colonial Aesir-Proton Turret-180,1,7,10,11,-1.11955,109.976,-180.0,-167.997,-160.796,43.5356,0.0
+Colonial Aesir-Proton Turret-270,1,7,10,11,-109.976,-1.11955,-90.0,-77.9974,-70.7959,43.5356,0.0
+Colonial Aesir-Proton Turret-45,1,7,10,11,78.5561,-76.9728,45.0,57.0026,64.2041,43.5356,0.0
+Colonial Vanir-Colonial Heavy Missile Battery (Shield)-0,1,9,10,11,-27.1031,-118.804,0.0,10.4974,11.9971,17.4757,0.0
+Colonial Vanir-Colonial Heavy Missile Battery (Shield)-90,1,9,10,11,118.804,-27.1031,90.0,100.497,101.997,17.4757,0.0
+Colonial Vanir-Colonial Heavy Missile Battery (Shield)-180,1,9,10,11,27.1031,118.804,-180.0,-169.503,-168.003,17.4757,0.0
+Colonial Vanir-Colonial Heavy Missile Battery (Shield)-270,1,9,10,11,-118.804,27.1031,-90.0,-79.5026,-78.0029,17.4757,0.0
+Colonial Vanir-Colonial Heavy Missile Battery (Shield)-45,1,9,10,11,64.8421,-103.172,45.0,55.4974,56.9971,17.4757,0.0
+Colonial Vanir-Colonial Trebuchet Battery (Shield)-0,1,9,10,11,-26.5675,-118.925,0.0,10.4974,11.9971,17.4757,0.0
+Colonial Vanir-Colonial Trebuchet Battery (Shield)-90,1,9,10,11,118.925,-26.5675,90.0,100.497,101.997,17.4757,0.0
+Colonial Vanir-Colonial Trebuchet Battery (Shield)-180,1,9,10,11,26.5675,118.925,-180.0,-169.503,-168.003,17.4757,0.0
+Colonial Vanir-Colonial Trebuchet Battery (Shield)-270,1,9,10,11,-118.925,26.5675,-90.0,-79.5026,-78.0029,17.4757,0.0
+Colonial Vanir-Colonial Trebuchet Battery (Shield)-45,1,9,10,11,65.3063,-102.878,45.0,55.4974,56.9971,17.4757,0.0
+Colonial Vanir-Cylon Medium Support Battery (Shield)-0,1,7,8,9,-27.2853,-118.762,0.0,12.0026,14.4031,17.4757,0.0
+Colonial Vanir-Cylon Medium Support Battery (Shield)-90,1,7,8,9,118.762,-27.2853,90.0,102.003,104.403,17.4757,0.0
+Colonial Vanir-Cylon Medium Support Battery (Shield)-180,1,7,8,9,27.2853,118.762,-180.0,-167.997,-165.597,17.4757,0.0
+Colonial Vanir-Cylon Medium Support Battery (Shield)-270,1,7,8,9,-118.762,27.2853,-90.0,-77.9974,-75.5969,17.4757,0.0
+Colonial Vanir-Cylon Medium Support Battery (Shield)-45,1,7,8,9,64.6837,-103.271,45.0,57.0026,59.4031,17.4757,0.0
+Colonial Vanir-Cylon Heavy Missile Battery (Shield)-0,1,9,10,11,-27.1031,-118.804,0.0,10.4974,11.9971,17.4757,0.0
+Colonial Vanir-Cylon Heavy Missile Battery (Shield)-90,1,9,10,11,118.804,-27.1031,90.0,100.497,101.997,17.4757,0.0
+Colonial Vanir-Cylon Heavy Missile Battery (Shield)-180,1,9,10,11,27.1031,118.804,-180.0,-169.503,-168.003,17.4757,0.0
+Colonial Vanir-Cylon Heavy Missile Battery (Shield)-270,1,9,10,11,-118.804,27.1031,-90.0,-79.5026,-78.0029,17.4757,0.0
+Colonial Vanir-Cylon Heavy Missile Battery (Shield)-45,1,9,10,11,64.8421,-103.172,45.0,55.4974,56.9971,17.4757,0.0
+Colonial Vanir-Cylon Eviscerator Battery (Shield)-0,1,9,10,11,-26.5675,-118.925,0.0,10.4974,11.9971,17.4757,0.0
+Colonial Vanir-Cylon Eviscerator Battery (Shield)-90,1,9,10,11,118.925,-26.5675,90.0,100.497,101.997,17.4757,0.0
+Colonial Vanir-Cylon Eviscerator Battery (Shield)-180,1,9,10,11,26.5675,118.925,-180.0,-169.503,-168.003,17.4757,0.0
+Colonial Vanir-Cylon Eviscerator Battery (Shield)-270,1,9,10,11,-118.925,26.5675,-90.0,-79.5026,-78.0029,17.4757,0.0
+Colonial Vanir-Cylon Eviscerator Battery (Shield)-45,1,9,10,11,65.3063,-102.878,45.0,55.4974,56.9971,17.4757,0.0
+Colonial Vanir-Colonial Heavy Missile Battery (Hull)-0,1,9,10,11,-27.1031,-118.804,0.0,10.4974,11.9971,17.4757,0.0
+Colonial Vanir-Colonial Heavy Missile Battery (Hull)-90,1,9,10,11,118.804,-27.1031,90.0,100.497,101.997,17.4757,0.0
+Colonial Vanir-Colonial Heavy Missile Battery (Hull)-180,1,9,10,11,27.1031,118.804,-180.0,-169.503,-168.003,17.4757,0.0
+Colonial Vanir-Colonial Heavy Missile Battery (Hull)-270,1,9,10,11,-118.804,27.1031,-90.0,-79.5026,-78.0029,17.4757,0.0
+Colonial Vanir-Colonial Heavy Missile Battery (Hull)-45,1,9,10,11,64.8421,-103.172,45.0,55.4974,56.9971,17.4757,0.0
+Colonial Vanir-Colonial Trebuchet Battery (Hull)-0,1,9,10,11,-26.5675,-118.925,0.0,10.4974,11.9971,17.4757,0.0
+Colonial Vanir-Colonial Trebuchet Battery (Hull)-90,1,9,10,11,118.925,-26.5675,90.0,100.497,101.997,17.4757,0.0
+Colonial Vanir-Colonial Trebuchet Battery (Hull)-180,1,9,10,11,26.5675,118.925,-180.0,-169.503,-168.003,17.4757,0.0
+Colonial Vanir-Colonial Trebuchet Battery (Hull)-270,1,9,10,11,-118.925,26.5675,-90.0,-79.5026,-78.0029,17.4757,0.0
+Colonial Vanir-Colonial Trebuchet Battery (Hull)-45,1,9,10,11,65.3063,-102.878,45.0,55.4974,56.9971,17.4757,0.0
+Colonial Vanir-Cylon Medium Support Battery (Hull)-0,1,7,8,9,-27.2853,-118.762,0.0,12.0026,14.4031,17.4757,0.0
+Colonial Vanir-Cylon Medium Support Battery (Hull)-90,1,7,8,9,118.762,-27.2853,90.0,102.003,104.403,17.4757,0.0
+Colonial Vanir-Cylon Medium Support Battery (Hull)-180,1,7,8,9,27.2853,118.762,-180.0,-167.997,-165.597,17.4757,0.0
+Colonial Vanir-Cylon Medium Support Battery (Hull)-270,1,7,8,9,-118.762,27.2853,-90.0,-77.9974,-75.5969,17.4757,0.0
+Colonial Vanir-Cylon Medium Support Battery (Hull)-45,1,7,8,9,64.6837,-103.271,45.0,57.0026,59.4031,17.4757,0.0
+Colonial Vanir-Cylon Heavy Missile Battery (Hull)-0,1,9,10,11,-27.1031,-118.804,0.0,10.4974,11.9971,17.4757,0.0
+Colonial Vanir-Cylon Heavy Missile Battery (Hull)-90,1,9,10,11,118.804,-27.1031,90.0,100.497,101.997,17.4757,0.0
+Colonial Vanir-Cylon Heavy Missile Battery (Hull)-180,1,9,10,11,27.1031,118.804,-180.0,-169.503,-168.003,17.4757,0.0
+Colonial Vanir-Cylon Heavy Missile Battery (Hull)-270,1,9,10,11,-118.804,27.1031,-90.0,-79.5026,-78.0029,17.4757,0.0
+Colonial Vanir-Cylon Heavy Missile Battery (Hull)-45,1,9,10,11,64.8421,-103.172,45.0,55.4974,56.9971,17.4757,0.0
+Colonial Vanir-Cylon Eviscerator Battery (Hull)-0,1,9,10,11,-26.5675,-118.925,0.0,10.4974,11.9971,17.4757,0.0
+Colonial Vanir-Cylon Eviscerator Battery (Hull)-90,1,9,10,11,118.925,-26.5675,90.0,100.497,101.997,17.4757,0.0
+Colonial Vanir-Cylon Eviscerator Battery (Hull)-180,1,9,10,11,26.5675,118.925,-180.0,-169.503,-168.003,17.4757,0.0
+Colonial Vanir-Cylon Eviscerator Battery (Hull)-270,1,9,10,11,-118.925,26.5675,-90.0,-79.5026,-78.0029,17.4757,0.0
+Colonial Vanir-Cylon Eviscerator Battery (Hull)-45,1,9,10,11,65.3063,-102.878,45.0,55.4974,56.9971,17.4757,0.0
+Colonial Vanir-Proton Turret-0,1,7,10,11,-30.2256,-118.048,0.0,12.0026,19.2041,17.4757,0.0
+Colonial Vanir-Proton Turret-90,1,7,10,11,118.048,-30.2256,90.0,102.003,109.204,17.4757,0.0
+Colonial Vanir-Proton Turret-180,1,7,10,11,30.2256,118.048,-180.0,-167.997,-160.796,17.4757,0.0
+Colonial Vanir-Proton Turret-270,1,7,10,11,-118.048,30.2256,-90.0,-77.9974,-70.7959,17.4757,0.0
+Colonial Vanir-Proton Turret-45,1,7,10,11,62.0997,-104.845,45.0,57.0026,64.2041,17.4757,0.0

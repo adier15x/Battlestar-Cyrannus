@@ -89,7 +89,7 @@
 "outfit" "Archive Breach Carbine"
 	"category" "Hand to Hand"
 	"cost" "190000"
-	"thumbnail" "outfit/laser rifle"
+	"thumbnail" "outfit/cyrannus_arsenal/archive_breach_carbine"
 	"capture attack" "2.6"
 	"capture defense" "1.55"
 	"unplunderable" "1"

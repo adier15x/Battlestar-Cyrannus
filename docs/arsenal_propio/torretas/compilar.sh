@@ -13,7 +13,7 @@ find "$src" -name '*.cpp' ! -name main.cpp ! -path '*/windows/*' -print0 |
     name=${file#"$src/"}
     g++ -std=c++20 -O0 -DNDEBUG -fPIC -I"$src" -c "$file" -o "$obj/${name//\//_}.o"
   ' _
-g++ -std=c++20 -O0 -DNDEBUG -fPIC -I"$src" -fno-access-control -c "$here/banco.cpp" -o "$obj/banco.o"
+g++ -std=c++20 -O0 -DNDEBUG -fPIC -I"$src" -fno-access-control -c "${4:-$here/banco.cpp}" -o "$obj/banco.o"
 g++ -o "$out" "$obj"/*.o -L"$lib" -Wl,-rpath-link,"$lib" -pthread \
   -l:libSDL2-2.0.so.0 -l:libGL.so.1 -l:libGLEW.so.2.2 -l:libopenal.so.1 \
   -l:libFLAC++.so.11 -l:libFLAC.so.14 -l:libmad.so.0 -l:libavif.so.16 \

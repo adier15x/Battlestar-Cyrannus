@@ -1,0 +1,52 @@
+FICHA,1,Archive Breach Carbine
+FICHA,1,Undertow Extraction Turret
+PUERTO,Undertow Husk,-14.5455,-25.0505
+PUERTO,Undertow Husk,15.3535,39.596
+FABRICA,Undertow Husk,0,18.2,88
+PUERTO,Undertow Maw,-27.2956,-50.6918
+PUERTO,Undertow Maw,27.2956,-50.6918
+PUERTO,Undertow Maw,-21.4465,41.9182
+PUERTO,Undertow Maw,23.3962,37.044
+FABRICA,Undertow Maw,0,44,88
+PUERTO,Undertow Eclipse,0,-167.556
+PUERTO,Undertow Eclipse,-150.222,-92.4444
+PUERTO,Undertow Eclipse,150.222,-92.4444
+PUERTO,Undertow Eclipse,-150.222,92.4444
+PUERTO,Undertow Eclipse,150.222,92.4444
+PUERTO,Undertow Eclipse,0,176.222
+FABRICA,Undertow Eclipse,15,18044,88
+CASO,undertow-0-0,Colonial Halberd,Undertow Extraction Turret,0,-14.3456,-16.1763,9.60205,6,8,20.7509,0,,0,0
+CASO,undertow-0-90,Colonial Halberd,Undertow Extraction Turret,90,16.1763,-14.3456,9.60205,6,8,20.7509,0,,0,0
+CASO,undertow-0-180,Colonial Halberd,Undertow Extraction Turret,180,14.3456,16.1763,9.60205,6,8,20.7509,0,,0,0
+CASO,undertow-0-270,Colonial Halberd,Undertow Extraction Turret,270,-16.1763,14.3456,9.60205,6,8,20.7509,0,,0,0
+CASO,undertow-0-45,Colonial Halberd,Undertow Extraction Turret,45,1.29453,-21.5822,9.60205,6,8,20.7509,0,,0,0
+CASO,undertow-1-0,Colonial Glaive,Undertow Extraction Turret,0,0,-6.32993,9.60205,6,8,23.0712,0,,0,0
+CASO,undertow-1-90,Colonial Glaive,Undertow Extraction Turret,90,6.32993,-3.87596e-16,9.60205,6,8,23.0712,0,,0,0
+CASO,undertow-1-180,Colonial Glaive,Undertow Extraction Turret,180,7.75192e-16,6.32993,9.60205,6,8,23.0712,0,,0,0
+CASO,undertow-1-270,Colonial Glaive,Undertow Extraction Turret,270,-6.32993,1.16279e-15,9.60205,6,8,23.0712,0,,0,0
+CASO,undertow-1-45,Colonial Glaive,Undertow Extraction Turret,45,4.47593,-4.47593,9.60205,6,8,23.0712,0,,0,0
+CASO,undertow-2-0,Undertow Husk,Undertow Extraction Turret,0,-15.0278,-24.7641,9.60205,6,8,71.2258,0,,0,0
+CASO,undertow-2-90,Undertow Husk,Undertow Extraction Turret,90,24.7641,-15.0278,9.60205,6,8,71.2258,0,,0,0
+CASO,undertow-2-180,Undertow Husk,Undertow Extraction Turret,180,15.0278,24.7641,9.60205,6,8,71.2258,0,,0,0
+CASO,undertow-2-270,Undertow Husk,Undertow Extraction Turret,270,-24.7641,15.0278,9.60205,6,8,71.2258,0,,0,0
+CASO,undertow-2-45,Undertow Husk,Undertow Extraction Turret,45,6.8846,-28.1372,9.60205,6,8,71.2258,0,,0,0
+CASO,undertow-3-0,Undertow Maw,Undertow Extraction Turret,0,-29.1239,-49.664,9.60205,6,8,54.5912,0,,0,0
+CASO,undertow-3-90,Undertow Maw,Undertow Extraction Turret,90,49.664,-29.1239,9.60205,6,8,54.5912,0,,0,0
+CASO,undertow-3-180,Undertow Maw,Undertow Extraction Turret,180,29.1239,49.664,9.60205,6,8,54.5912,0,,0,0
+CASO,undertow-3-270,Undertow Maw,Undertow Extraction Turret,270,-49.664,29.1239,9.60205,6,8,54.5912,0,,0,0
+CASO,undertow-3-45,Undertow Maw,Undertow Extraction Turret,45,14.524,-55.7114,9.60205,6,8,54.5912,0,,0,0
+CASO,undertow-4-0,Undertow Eclipse,Undertow Extraction Turret,0,0,-167.556,9.60205,6,8,167.954,0,,0,0
+CASO,undertow-4-90,Undertow Eclipse,Undertow Extraction Turret,90,167.556,-1.02598e-14,9.60205,6,8,167.954,0,,0,0
+CASO,undertow-4-180,Undertow Eclipse,Undertow Extraction Turret,180,2.05196e-14,167.556,9.60205,6,8,167.954,0,,0,0
+CASO,undertow-4-270,Undertow Eclipse,Undertow Extraction Turret,270,-167.556,3.07795e-14,9.60205,6,8,167.954,0,,0,0
+CASO,undertow-4-45,Undertow Eclipse,Undertow Extraction Turret,45,118.48,-118.48,9.60205,6,8,167.954,0,,0,0
+CASO,control-0-0,Colonial Halberd,Proton Turret,0,-14.4075,-16.1212,9.60205,6,8,20.7509,0,,0,0
+CASO,control-0-90,Colonial Halberd,Proton Turret,90,16.1212,-14.4075,9.60205,6,8,20.7509,0,,0,0
+CASO,control-0-180,Colonial Halberd,Proton Turret,180,14.4075,16.1212,9.60205,6,8,20.7509,0,,0,0
+CASO,control-0-270,Colonial Halberd,Proton Turret,270,-16.1212,14.4075,9.60205,6,8,20.7509,0,,0,0
+CASO,control-0-45,Colonial Halberd,Proton Turret,45,1.21175,-21.587,9.60205,6,8,20.7509,0,,0,0
+CASO,control-1-0,Colonial Glaive,Proton Turret,0,0,-6.32993,9.60205,6,8,23.0712,0,,0,0
+CASO,control-1-90,Colonial Glaive,Proton Turret,90,6.32993,-3.87596e-16,9.60205,6,8,23.0712,0,,0,0
+CASO,control-1-180,Colonial Glaive,Proton Turret,180,7.75192e-16,6.32993,9.60205,6,8,23.0712,0,,0,0
+CASO,control-1-270,Colonial Glaive,Proton Turret,270,-6.32993,1.16279e-15,9.60205,6,8,23.0712,0,,0,0
+CASO,control-1-45,Colonial Glaive,Proton Turret,45,4.47593,-4.47593,9.60205,6,8,23.0712,0,,0,0
