@@ -1,20 +1,26 @@
 """Diagnóstico de textura. Sin capturas ni escritura de arte de referencia."""
-import sys
+import argparse
 from pathlib import Path
 
 import numpy as np
 from PIL import Image
 
-from cenital import PILOTOS, SEGUNDA
+from cenital import PILOTOS, SEGUNDA, TERCERA
 
-if len(sys.argv) not in (3, 7):
-    sys.exit('Uso: medir.py BASE PROPUESTA [ES RUMSKIB ZOURA PIRATE]')
-base, new = map(Path, sys.argv[1:3])
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--tercera', action='store_true')
+parser.add_argument('base', type=Path)
+parser.add_argument('propuesta', type=Path)
+parser.add_argument('referencias', nargs='*', type=Path)
+args = parser.parse_args()
+base, new = args.base, args.propuesta
 cases = []
-models = SEGUNDA
-if len(sys.argv) == 7:
+models = TERCERA if args.tercera else SEGUNDA
+if args.referencias:
+    if len(args.referencias) != 4 or args.tercera:
+        parser.error('La primera serie requiere ES RUMSKIB ZOURA PIRATE sin --tercera')
     models = PILOTOS
-    es, rum, zoura, pirate = map(Path, sys.argv[3:])
+    es, rum, zoura, pirate = args.referencias
     cases = [(es, n+' turret') for n in ('proton','heavy laser','quad blaster','mining laser')]
     cases += [(rum,'gat turret single'),(rum,'gat turret triple'),(es,'gat turret hardpoint'),
               (zoura,'covalent proton turret'), (pirate,'javelin turret'), (pirate,'barrage turret')]

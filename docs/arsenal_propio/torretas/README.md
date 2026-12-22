@@ -1,6 +1,6 @@
 # Tres torretas para revisión visual
 
-Este informe describe la primera serie de la PR #30. La [segunda serie](segunda/README.md) añade Claw, Tempest, Biter, Crippler y Augur. Entre ambas se han renovado ocho chasis con catorce miniaturas de tienda.
+Este informe describe la primera serie de la PR #30. La [segunda serie](segunda/README.md) añade Claw, Tempest, Biter, Crippler y Augur. La [tercera serie](tercera/README.md) incorpora Hurricane, Eagle, Slicer, Blitzer y Mole. En total son trece chasis y veintitrés miniaturas de tienda.
 
 **Propongo retrasar la caja y dejar el tubo por delante del blindaje.** La Falcon gana dos filas libres y duplica el ancho visible del tubo. Jugulator conserva un perfil curvo aun sin rojo. En Honey Badger los resguardos amarillos enmarcan las guías de retroceso. La decisión pendiente es si las tres familias se leen bien a escala de juego antes de extender el método.
 
