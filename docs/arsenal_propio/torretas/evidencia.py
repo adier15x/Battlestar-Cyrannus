@@ -1,16 +1,27 @@
 """Lee dos ensayos. Conserva en local las imágenes que contienen la Proton de referencia."""
 from math import dist
 from pathlib import Path
-import sys
+import argparse
 from PIL import Image, ImageDraw, ImageFont
 
-OUT = Path(__file__).resolve().parent / 'pruebas'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('antes', type=Path)
+parser.add_argument('despues', type=Path)
+parser.add_argument('--segunda', action='store_true')
+args = parser.parse_args()
+HERE = Path(__file__).resolve().parent
+OUT = (HERE/'segunda' if args.segunda else HERE) / 'pruebas'
 OUT.mkdir(exist_ok=True)
-before, after = map(Path, sys.argv[1:])
+before, after = args.antes, args.despues
 blue, bright, gray = '#80d6ea', '#f1f3ef', '#b4c3d1'
 F, J, H = 'Falcon Medium Cannon Battery', 'Jugulator Heavy Cannon Battery', 'Honey Badger Industrial Heavy Cannon Battery'
 names = {F: 'Falcon', J: 'Jugulator', H: 'Honey Badger', F.replace('Falcon', 'Falcon-P'): 'Falcon-P',
          J.replace('Jugulator', 'Jugulator-P'): 'Jugulator-P'}
+cylons = [J]
+if args.segunda:
+    catalog = [row.split('\t') for row in (HERE/'segunda/catalogo.tsv').read_text().splitlines()]
+    names = {model: model.split()[0] for family, model in catalog}
+    cylons = [model for family, model in catalog if family in ('cylon', 'mineria')]
 angles = (0, 90, 180, 270, 45)
 
 
@@ -39,7 +50,7 @@ for row in trace:
         origins[data[0]] = float(data[1])
     else:
         ores.append(','.join(data))
-assert len(origins) == 65 and max(origins.values()) < .001
+assert len(origins) == (2*(len(names)+1)+len(cylons))*len(angles) and max(origins.values()) < .001
 assert len(mounts) == 4*len(origins)
 table = ['caso,tick_reposo,tick_giro,tick_disparo,tick_salida,x,y,grados_reposo,grados_giro,grados_disparo,vecino,error_boca']
 for key, error in origins.items():
@@ -73,7 +84,7 @@ for i, name in enumerate(names.values(), 1):
             frame.save(OUT/f'{era}-{name.replace(" ", "-")}.png', optimize=True)
 
 for hull, short in [('Colonial Halberd','Halberd'), ('Colonial Glaive','Glaive'), ('Cylon Jormung','Jormung')]:
-    ids = (J,) if short == 'Jormung' else names
+    ids = cylons if short == 'Jormung' else names
     height = 376 if short == 'Jormung' else 212
     panel = page(1110, 94+height*len(ids))
     label(panel, 18, 12, hull, bright, 23, True)
