@@ -4,6 +4,7 @@
 #include "../auditoria/motor.cpp"
 #undef main
 #include "image/MaskManager.h"
+#include <SDL2/SDL.h>
 
 namespace {
 const std::string falcon = "Falcon Medium Cannon Battery";
@@ -13,7 +14,52 @@ const std::string proton = "Proton Turret";
 const std::string halberd = "Colonial Halberd";
 const std::string glaive = "Colonial Glaive";
 
-void Tienda(const System &system)
+struct Catalogo {
+	std::vector<std::string> tienda;
+	std::vector<std::string> cylon;
+	std::string minera;
+	std::size_t indiceControl = 0;
+	bool xl = false;
+};
+
+Catalogo Seleccion()
+{
+	const auto *archivo = std::getenv("TORRETAS_TSV");
+	if(!archivo || !*archivo)
+		return {{falcon, jugulator, honey, "Falcon-P Medium Cannon Battery",
+			"Jugulator-P Heavy Cannon Battery"}, {jugulator}, honey, 3};
+
+	Catalogo serie;
+	std::ifstream entrada(archivo);
+	for(std::string linea; std::getline(entrada, linea); )
+	{
+		auto tab = linea.find('\t');
+		Require(tab != std::string::npos, "Fila sin familia");
+		auto grupo = linea.substr(0, tab);
+		auto id = linea.substr(tab + 1);
+		Require(GameData::Outfits().Find(id), "ID de prueba desconocido " + id);
+		serie.tienda.push_back(id);
+		if(grupo == "mineria")
+			serie.minera = id;
+		if(grupo == "cylon" || grupo == "mineria")
+			serie.cylon.push_back(id);
+	}
+	Require(!serie.tienda.empty(), "Catálogo vacío");
+	serie.xl = GameData::Outfits().Find(serie.tienda.front())->Get("bsg xl ordnance mounts") < 0.;
+	if(serie.xl)
+		for(const auto &id : serie.tienda)
+			Require(GameData::Outfits().Find(id)->Get("bsg xl ordnance mounts") < 0.,
+				"Se esperaba una batería XL");
+	else if(serie.minera.empty())
+		for(const auto &id : serie.tienda)
+			Require(GameData::Outfits().Find(id)->Get("bsg heavy ordnance mounts") < 0.
+				|| GameData::Outfits().Find(id)->Get("bsg medium ordnance mounts") < 0.,
+				"Se esperaba un lanzador mediano o pesado");
+	serie.indiceControl = serie.tienda.size();
+	return serie;
+}
+
+void Tienda(const System &system, const Catalogo &serie)
 {
 	PlayerInfo player;
 	player.New(GameData::StartOptions().front(), PilotProfile::GetProfile("Estudio"));
@@ -23,7 +69,7 @@ void Tienda(const System &system)
 	player.Accounts().AddCredits(1000000);
 	player.SetSystem(system);
 	player.SetPlanet(nullptr);
-	ShipOf(player, system, halberd);
+	ShipOf(player, system, serie.xl ? "Colonial Battlestar" : serie.minera.empty() ? "Colonial Aesir" : halberd);
 	const auto &planet = *GameData::Planets().Find("Arsenal Puerto de Ensayo");
 	Dock(player, planet);
 	UI ui;
@@ -32,8 +78,7 @@ void Tienda(const System &system)
 	ui.StepAll();
 	shop->showInstalled = false;
 	int n = 0;
-	for(auto &id : {falcon, jugulator, honey, std::string("Falcon-P Medium Cannon Battery"),
-			std::string("Jugulator-P Heavy Cannon Battery")})
+	for(const auto &id : serie.tienda)
 	{
 		shop->selectedOutfit = GameData::Outfits().Find(id);
 		glClearColor(0, 0, 0, 1);
@@ -59,6 +104,16 @@ void Vuelo(const System &system, const std::string &hull, const std::string &id,
 	auto *outfit = GameData::Outfits().Find(id);
 	Isolate(*ship, *outfit);
 	const auto &weapon = *outfit->GetWeapon();
+	const Outfit *ammo = weapon.Ammo();
+	const int burst = outfit->Get("bsg xl ordnance mounts") < 0. ? weapon.BurstCount() : 1;
+	const int rounds = burst * weapon.AmmoUsage();
+	if(ammo)
+	{
+		Require(rounds > 0 && ship->Attributes().CanAdd(*ammo, rounds) == rounds,
+			"Sin capacidad para " + ammo->TrueName());
+		Require(ship->AddOutfit(ammo, rounds) == rounds, "No se pudo cargar " + id);
+		player.ToggleAnySecondary(outfit);
+	}
 	auto &ports = ship->Weapons();
 	auto it = std::find_if(ports.begin(), ports.end(), [&](auto &p) { return p.GetOutfit() == outfit; });
 	auto anchor = it->GetPoint();
@@ -86,14 +141,16 @@ void Vuelo(const System &system, const std::string &hull, const std::string &id,
 	target->SetGovernment(GameData::Governments().Find("Pirate"));
 	target->SetSystem(&system);
 	target->SetIsSpecial();
-	target->Place(heading.Rotate(anchor) + Angle(rumbo + 38.).Unit()*130., {}, Angle(), false);
+	target->Place(heading.Rotate(anchor) + Angle(rumbo + 38.).Unit()*(burst > 1 ? 520. : 130.), {}, Angle(), false);
 	target->Recharge();
 	engine.ships.push_back(target);
 	ship->SetTargetShip(target);
 	bool moved = false;
+	int fired = 0;
 	for(int i = 0; i < 160; ++i)
 	{
-		Tick(engine, Command::PRIMARY);
+		// El lanzador guiado puede disparar antes de girar. Esperar al giro real.
+		Tick(engine, ammo ? (moved ? Command::SECONDARY : Command{}) : Command::PRIMARY);
 		if(!moved && std::abs((ship->Facing()+it->GetAngle()-Angle(double(rumbo))).Degrees()) >= 10. && !NewShots(engine, weapon))
 		{
 			trace("giro");
@@ -101,31 +158,48 @@ void Vuelo(const System &system, const std::string &hull, const std::string &id,
 		}
 		if(moved && NewShots(engine, weapon))
 		{
+			++fired;
 			const Point muzzle = ship->Position() + ship->Facing().Rotate(anchor)
 				+ (ship->Facing()+it->GetAngle()).Rotate(weapon.HardpointOffset());
 			for(auto &p : engine.projectiles)
 				if(&p.GetWeapon() == &weapon && p.distanceTraveled == 0.)
 				{
 					double error = muzzle.Distance(p.Position() + .5 * ship->Velocity());
-					std::cout << "BOCA," << label << ',' << error << '\n';
+					if(burst > 1)
+						std::cout << "SALVA," << label << ',' << fired << ',' << engine.step << ','
+							<< ship->OutfitCount(ammo) << ',' << error << '\n';
+					if(fired == 1)
+						std::cout << "BOCA," << label << ',' << error << '\n';
 					Require(error < .001, "Desfase de boca");
 				}
-			trace("disparo");
-			Tick(engine);
-			trace("salida");
+			if(ammo)
+			{
+				Require(ship->OutfitCount(ammo) == rounds - fired * weapon.AmmoUsage(),
+					"Consumo inesperado en " + label);
+				if(fired == burst)
+					std::cout << "CARGA," << label << ',' << ammo->TrueName() << ',' << rounds << ",0\n";
+			}
+			if(fired == 1)
+			{
+				trace("disparo");
+				Tick(engine);
+				trace("salida");
+			}
+			if(fired < burst)
+				continue;
 			return;
 		}
 	}
 	throw std::runtime_error("Sin giro o disparo " + label);
 }
 
-void Extraccion(const System &system)
+void Extraccion(const System &system, const std::string &minera)
 {
 	Random::Seed(42);
 	PlayerInfo player;
 	player.SetSystem(system);
 	auto ship = ShipOf(player, system, halberd);
-	Isolate(*ship, *GameData::Outfits().Find(honey));
+	Isolate(*ship, *GameData::Outfits().Find(minera));
 	Engine engine(player);
 	engine.zoom.base = 1.;
 	engine.zoom.modifier = 1.;
@@ -191,14 +265,40 @@ int main(int, char **argv)
 		const auto *system = GameData::Systems().Find("Arsenal Campo de Ensayo");
 		Require(system, "Falta campo.txt");
 		std::cout << std::unitbuf << "GL," << glGetString(GL_RENDERER) << ',' << glGetString(GL_VERSION) << '\n';
-		Tienda(*system);
-		for(auto &hull : {halberd, glaive, std::string("Cylon Jormung")})
-			for(auto &id : {falcon, jugulator, honey, proton, std::string("Falcon-P Medium Cannon Battery"),
-					std::string("Jugulator-P Heavy Cannon Battery")})
-				if(hull != "Cylon Jormung" || id == jugulator)
-					for(int rumbo : {0, 90, 180, 270, 45})
-						Vuelo(*system, hull, id, rumbo);
-		Extraccion(*system);
+		auto serie = Seleccion();
+		// Reservar espacio para las dos categorías de la tienda de la cuarta serie.
+		auto resize = [](int w, int h) {
+			SDL_SetWindowSize(SDL_GL_GetCurrentWindow(), w, h);
+			SDL_PumpEvents();
+			GameWindow::AdjustViewport();
+			GameWindow::Step();
+			Require(GameWindow::DrawWidth() == w && GameWindow::DrawHeight() == h,
+				"Resolución inesperada en el banco");
+		};
+		if(serie.tienda.size() > 10)
+			resize(1880, 1110);
+		Tienda(*system, serie);
+		if(serie.tienda.size() > 10)
+			resize(1320, 800);
+		// Se conserva el orden del registro de vuelo de la primera serie.
+		serie.tienda.insert(serie.tienda.begin() + serie.indiceControl, proton);
+		// Los dos cascos de escolta carecen de puertos de munición pesada.
+		std::vector<std::string> cascos = {halberd, glaive, "Cylon Jormung"};
+		if(serie.xl)
+			cascos = {"Colonial Battlestar", "Colonial Minerva", "Cylon Basestar"};
+		else if(serie.minera.empty())
+			cascos.insert(cascos.end(), {"Colonial Aesir", "Colonial Vanir"});
+		for(const auto &hull : cascos)
+			for(const auto &id : (hull == "Cylon Jormung" || hull == "Cylon Basestar") ? serie.cylon : serie.tienda)
+			{
+				if((hull == halberd || hull == glaive)
+					&& GameData::Outfits().Find(id)->Get("bsg heavy ordnance mounts") < 0.)
+					continue;
+				for(int rumbo : {0, 90, 180, 270, 45})
+					Vuelo(*system, hull, id, rumbo);
+			}
+		if(!serie.minera.empty())
+			Extraccion(*system, serie.minera);
 		GameWindow::Quit();
 	}
 	catch(const std::exception &e)

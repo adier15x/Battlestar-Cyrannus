@@ -1,0 +1,126 @@
+caso,tick_reposo,tick_giro,tick_disparo,tick_salida,x,y,grados_reposo,grados_giro,grados_disparo,vecino,error_boca
+Colonial Halberd-Hurricane Medium Cannon Battery-0,1,6,26,27,-14.48,-16.0561,0.0,12.8101,36.7657,20.7509,0.0
+Colonial Halberd-Hurricane Medium Cannon Battery-90,1,6,26,27,16.0561,-14.48,90.0,102.81,126.766,20.7509,0.0
+Colonial Halberd-Hurricane Medium Cannon Battery-180,1,6,26,27,14.48,16.0561,-180.0,-167.19,-143.234,20.7509,0.0
+Colonial Halberd-Hurricane Medium Cannon Battery-270,1,6,26,27,-16.0561,14.48,-90.0,-77.1899,-53.2123,20.7509,0.0
+Colonial Halberd-Hurricane Medium Cannon Battery-45,1,6,26,27,1.11446,-21.5923,45.0,57.8101,81.7657,20.7509,0.0
+Colonial Halberd-Eagle Heavy Cannon Battery-0,1,16,62,63,-14.2585,-16.2531,0.0,10.5359,36.2933,20.7509,0.0
+Colonial Halberd-Eagle Heavy Cannon Battery-90,1,16,62,63,16.2531,-14.2585,90.0,100.536,126.332,20.7509,0.0
+Colonial Halberd-Eagle Heavy Cannon Battery-180,1,16,62,63,14.2585,16.2531,-180.0,-169.464,-143.668,20.7509,0.0
+Colonial Halberd-Eagle Heavy Cannon Battery-270,1,16,62,63,-16.2531,14.2585,-90.0,-79.4641,-53.6572,20.7509,0.0
+Colonial Halberd-Eagle Heavy Cannon Battery-45,1,16,62,63,1.41038,-21.575,45.0,55.5359,81.3428,20.7509,0.0
+Colonial Halberd-Slicer Medium Cannon Battery-0,1,6,26,27,-14.3347,-16.1859,0.0,12.8101,36.7657,20.7509,0.0
+Colonial Halberd-Slicer Medium Cannon Battery-90,1,6,26,27,16.1859,-14.3347,90.0,102.81,126.766,20.7509,0.0
+Colonial Halberd-Slicer Medium Cannon Battery-180,1,6,26,27,14.3347,16.1859,-180.0,-167.19,-143.234,20.7509,0.0
+Colonial Halberd-Slicer Medium Cannon Battery-270,1,6,26,27,-16.1859,14.3347,-90.0,-77.1899,-53.2123,20.7509,0.0
+Colonial Halberd-Slicer Medium Cannon Battery-45,1,6,26,27,1.30901,-21.5813,45.0,57.8101,81.7657,20.7509,0.0
+Colonial Halberd-Blitzer Heavy Cannon Battery-0,1,16,62,63,-14.358,-16.1653,0.0,10.5359,36.2933,20.7509,0.0
+Colonial Halberd-Blitzer Heavy Cannon Battery-90,1,16,62,63,16.1653,-14.358,90.0,100.536,126.332,20.7509,0.0
+Colonial Halberd-Blitzer Heavy Cannon Battery-180,1,16,62,63,14.358,16.1653,-180.0,-169.464,-143.668,20.7509,0.0
+Colonial Halberd-Blitzer Heavy Cannon Battery-270,1,16,62,63,-16.1653,14.358,-90.0,-79.4641,-53.6572,20.7509,0.0
+Colonial Halberd-Blitzer Heavy Cannon Battery-45,1,16,62,63,1.27797,-21.5832,45.0,55.5359,81.3428,20.7509,0.0
+Colonial Halberd-Mole Industrial Medium Cannon Battery-0,1,6,14,15,-14.7079,-15.8476,0.0,12.8101,37.2711,20.7509,0.0
+Colonial Halberd-Mole Industrial Medium Cannon Battery-90,1,6,14,15,15.8476,-14.7079,90.0,102.81,127.271,20.7509,0.0
+Colonial Halberd-Mole Industrial Medium Cannon Battery-180,1,6,14,15,14.7079,15.8476,-180.0,-167.19,-142.729,20.7509,0.0
+Colonial Halberd-Mole Industrial Medium Cannon Battery-270,1,6,14,15,-15.8476,14.7079,-90.0,-77.1899,-52.7069,20.7509,0.0
+Colonial Halberd-Mole Industrial Medium Cannon Battery-45,1,6,14,15,0.805912,-21.606,45.0,57.8101,82.2711,20.7509,0.0
+Colonial Halberd-Hurricane-P Medium Cannon Battery-0,1,6,26,27,-14.48,-16.0561,0.0,12.8101,36.7657,20.7509,0.0
+Colonial Halberd-Hurricane-P Medium Cannon Battery-90,1,6,26,27,16.0561,-14.48,90.0,102.81,126.766,20.7509,0.0
+Colonial Halberd-Hurricane-P Medium Cannon Battery-180,1,6,26,27,14.48,16.0561,-180.0,-167.19,-143.234,20.7509,0.0
+Colonial Halberd-Hurricane-P Medium Cannon Battery-270,1,6,26,27,-16.0561,14.48,-90.0,-77.1899,-53.2123,20.7509,0.0
+Colonial Halberd-Hurricane-P Medium Cannon Battery-45,1,6,26,27,1.11446,-21.5923,45.0,57.8101,81.7657,20.7509,0.0
+Colonial Halberd-Eagle-P Heavy Cannon Battery-0,1,16,62,63,-14.2585,-16.2531,0.0,10.5359,36.2933,20.7509,0.0
+Colonial Halberd-Eagle-P Heavy Cannon Battery-90,1,16,62,63,16.2531,-14.2585,90.0,100.536,126.332,20.7509,0.0
+Colonial Halberd-Eagle-P Heavy Cannon Battery-180,1,16,62,63,14.2585,16.2531,-180.0,-169.464,-143.668,20.7509,0.0
+Colonial Halberd-Eagle-P Heavy Cannon Battery-270,1,16,62,63,-16.2531,14.2585,-90.0,-79.4641,-53.6572,20.7509,0.0
+Colonial Halberd-Eagle-P Heavy Cannon Battery-45,1,16,62,63,1.41038,-21.575,45.0,55.5359,81.3428,20.7509,0.0
+Colonial Halberd-Slicer-P Medium Cannon Battery-0,1,6,26,27,-14.3347,-16.1859,0.0,12.8101,36.7657,20.7509,0.0
+Colonial Halberd-Slicer-P Medium Cannon Battery-90,1,6,26,27,16.1859,-14.3347,90.0,102.81,126.766,20.7509,0.0
+Colonial Halberd-Slicer-P Medium Cannon Battery-180,1,6,26,27,14.3347,16.1859,-180.0,-167.19,-143.234,20.7509,0.0
+Colonial Halberd-Slicer-P Medium Cannon Battery-270,1,6,26,27,-16.1859,14.3347,-90.0,-77.1899,-53.2123,20.7509,0.0
+Colonial Halberd-Slicer-P Medium Cannon Battery-45,1,6,26,27,1.30901,-21.5813,45.0,57.8101,81.7657,20.7509,0.0
+Colonial Halberd-Blitzer-P Heavy Cannon Battery-0,1,16,62,63,-14.358,-16.1653,0.0,10.5359,36.2933,20.7509,0.0
+Colonial Halberd-Blitzer-P Heavy Cannon Battery-90,1,16,62,63,16.1653,-14.358,90.0,100.536,126.332,20.7509,0.0
+Colonial Halberd-Blitzer-P Heavy Cannon Battery-180,1,16,62,63,14.358,16.1653,-180.0,-169.464,-143.668,20.7509,0.0
+Colonial Halberd-Blitzer-P Heavy Cannon Battery-270,1,16,62,63,-16.1653,14.358,-90.0,-79.4641,-53.6572,20.7509,0.0
+Colonial Halberd-Blitzer-P Heavy Cannon Battery-45,1,16,62,63,1.27797,-21.5832,45.0,55.5359,81.3428,20.7509,0.0
+Colonial Halberd-Proton Turret-0,1,7,10,11,-14.4075,-16.1212,0.0,12.0026,19.2041,20.7509,0.0
+Colonial Halberd-Proton Turret-90,1,7,10,11,16.1212,-14.4075,90.0,102.003,109.204,20.7509,0.0
+Colonial Halberd-Proton Turret-180,1,7,10,11,14.4075,16.1212,-180.0,-167.997,-160.796,20.7509,0.0
+Colonial Halberd-Proton Turret-270,1,7,10,11,-16.1212,14.4075,-90.0,-77.9974,-70.7959,20.7509,0.0
+Colonial Halberd-Proton Turret-45,1,7,10,11,1.21175,-21.587,45.0,57.0026,64.2041,20.7509,0.0
+Colonial Glaive-Hurricane Medium Cannon Battery-0,1,6,26,27,0.0,-6.32993,0.0,12.8101,36.7657,23.0712,0.0
+Colonial Glaive-Hurricane Medium Cannon Battery-90,1,6,26,27,6.32993,-3.87596e-16,90.0,102.81,126.766,23.0712,0.0
+Colonial Glaive-Hurricane Medium Cannon Battery-180,1,6,26,27,7.75192e-16,6.32993,-180.0,-167.19,-143.234,23.0712,0.0
+Colonial Glaive-Hurricane Medium Cannon Battery-270,1,6,26,27,-6.32993,1.16279e-15,-90.0,-77.1899,-53.2123,23.0712,0.0
+Colonial Glaive-Hurricane Medium Cannon Battery-45,1,6,26,27,4.47593,-4.47593,45.0,57.8101,81.7657,23.0712,0.0
+Colonial Glaive-Eagle Heavy Cannon Battery-0,1,16,62,63,0.0,-6.32993,0.0,10.5359,36.2933,23.0712,0.0
+Colonial Glaive-Eagle Heavy Cannon Battery-90,1,16,62,63,6.32993,-3.87596e-16,90.0,100.536,126.332,23.0712,0.0
+Colonial Glaive-Eagle Heavy Cannon Battery-180,1,16,62,63,7.75192e-16,6.32993,-180.0,-169.464,-143.668,23.0712,0.0
+Colonial Glaive-Eagle Heavy Cannon Battery-270,1,16,62,63,-6.32993,1.16279e-15,-90.0,-79.4641,-53.6572,23.0712,0.0
+Colonial Glaive-Eagle Heavy Cannon Battery-45,1,16,62,63,4.47593,-4.47593,45.0,55.5359,81.3428,23.0712,0.0
+Colonial Glaive-Slicer Medium Cannon Battery-0,1,6,26,27,0.0,-6.32993,0.0,12.8101,36.7657,23.0712,0.0
+Colonial Glaive-Slicer Medium Cannon Battery-90,1,6,26,27,6.32993,-3.87596e-16,90.0,102.81,126.766,23.0712,0.0
+Colonial Glaive-Slicer Medium Cannon Battery-180,1,6,26,27,7.75192e-16,6.32993,-180.0,-167.19,-143.234,23.0712,0.0
+Colonial Glaive-Slicer Medium Cannon Battery-270,1,6,26,27,-6.32993,1.16279e-15,-90.0,-77.1899,-53.2123,23.0712,0.0
+Colonial Glaive-Slicer Medium Cannon Battery-45,1,6,26,27,4.47593,-4.47593,45.0,57.8101,81.7657,23.0712,0.0
+Colonial Glaive-Blitzer Heavy Cannon Battery-0,1,16,62,63,0.0,-6.32993,0.0,10.5359,36.2933,23.0712,0.0
+Colonial Glaive-Blitzer Heavy Cannon Battery-90,1,16,62,63,6.32993,-3.87596e-16,90.0,100.536,126.332,23.0712,0.0
+Colonial Glaive-Blitzer Heavy Cannon Battery-180,1,16,62,63,7.75192e-16,6.32993,-180.0,-169.464,-143.668,23.0712,0.0
+Colonial Glaive-Blitzer Heavy Cannon Battery-270,1,16,62,63,-6.32993,1.16279e-15,-90.0,-79.4641,-53.6572,23.0712,0.0
+Colonial Glaive-Blitzer Heavy Cannon Battery-45,1,16,62,63,4.47593,-4.47593,45.0,55.5359,81.3428,23.0712,0.0
+Colonial Glaive-Mole Industrial Medium Cannon Battery-0,1,6,14,15,0.0,-6.32993,0.0,12.8101,37.2711,23.0712,0.0
+Colonial Glaive-Mole Industrial Medium Cannon Battery-90,1,6,14,15,6.32993,-3.87596e-16,90.0,102.81,127.271,23.0712,0.0
+Colonial Glaive-Mole Industrial Medium Cannon Battery-180,1,6,14,15,7.75192e-16,6.32993,-180.0,-167.19,-142.729,23.0712,0.0
+Colonial Glaive-Mole Industrial Medium Cannon Battery-270,1,6,14,15,-6.32993,1.16279e-15,-90.0,-77.1899,-52.7069,23.0712,0.0
+Colonial Glaive-Mole Industrial Medium Cannon Battery-45,1,6,14,15,4.47593,-4.47593,45.0,57.8101,82.2711,23.0712,0.0
+Colonial Glaive-Hurricane-P Medium Cannon Battery-0,1,6,26,27,0.0,-6.32993,0.0,12.8101,36.7657,23.0712,0.0
+Colonial Glaive-Hurricane-P Medium Cannon Battery-90,1,6,26,27,6.32993,-3.87596e-16,90.0,102.81,126.766,23.0712,0.0
+Colonial Glaive-Hurricane-P Medium Cannon Battery-180,1,6,26,27,7.75192e-16,6.32993,-180.0,-167.19,-143.234,23.0712,0.0
+Colonial Glaive-Hurricane-P Medium Cannon Battery-270,1,6,26,27,-6.32993,1.16279e-15,-90.0,-77.1899,-53.2123,23.0712,0.0
+Colonial Glaive-Hurricane-P Medium Cannon Battery-45,1,6,26,27,4.47593,-4.47593,45.0,57.8101,81.7657,23.0712,0.0
+Colonial Glaive-Eagle-P Heavy Cannon Battery-0,1,16,62,63,0.0,-6.32993,0.0,10.5359,36.2933,23.0712,0.0
+Colonial Glaive-Eagle-P Heavy Cannon Battery-90,1,16,62,63,6.32993,-3.87596e-16,90.0,100.536,126.332,23.0712,0.0
+Colonial Glaive-Eagle-P Heavy Cannon Battery-180,1,16,62,63,7.75192e-16,6.32993,-180.0,-169.464,-143.668,23.0712,0.0
+Colonial Glaive-Eagle-P Heavy Cannon Battery-270,1,16,62,63,-6.32993,1.16279e-15,-90.0,-79.4641,-53.6572,23.0712,0.0
+Colonial Glaive-Eagle-P Heavy Cannon Battery-45,1,16,62,63,4.47593,-4.47593,45.0,55.5359,81.3428,23.0712,0.0
+Colonial Glaive-Slicer-P Medium Cannon Battery-0,1,6,26,27,0.0,-6.32993,0.0,12.8101,36.7657,23.0712,0.0
+Colonial Glaive-Slicer-P Medium Cannon Battery-90,1,6,26,27,6.32993,-3.87596e-16,90.0,102.81,126.766,23.0712,0.0
+Colonial Glaive-Slicer-P Medium Cannon Battery-180,1,6,26,27,7.75192e-16,6.32993,-180.0,-167.19,-143.234,23.0712,0.0
+Colonial Glaive-Slicer-P Medium Cannon Battery-270,1,6,26,27,-6.32993,1.16279e-15,-90.0,-77.1899,-53.2123,23.0712,0.0
+Colonial Glaive-Slicer-P Medium Cannon Battery-45,1,6,26,27,4.47593,-4.47593,45.0,57.8101,81.7657,23.0712,0.0
+Colonial Glaive-Blitzer-P Heavy Cannon Battery-0,1,16,62,63,0.0,-6.32993,0.0,10.5359,36.2933,23.0712,0.0
+Colonial Glaive-Blitzer-P Heavy Cannon Battery-90,1,16,62,63,6.32993,-3.87596e-16,90.0,100.536,126.332,23.0712,0.0
+Colonial Glaive-Blitzer-P Heavy Cannon Battery-180,1,16,62,63,7.75192e-16,6.32993,-180.0,-169.464,-143.668,23.0712,0.0
+Colonial Glaive-Blitzer-P Heavy Cannon Battery-270,1,16,62,63,-6.32993,1.16279e-15,-90.0,-79.4641,-53.6572,23.0712,0.0
+Colonial Glaive-Blitzer-P Heavy Cannon Battery-45,1,16,62,63,4.47593,-4.47593,45.0,55.5359,81.3428,23.0712,0.0
+Colonial Glaive-Proton Turret-0,1,7,10,11,0.0,-6.32993,0.0,12.0026,19.2041,23.0712,0.0
+Colonial Glaive-Proton Turret-90,1,7,10,11,6.32993,-3.87596e-16,90.0,102.003,109.204,23.0712,0.0
+Colonial Glaive-Proton Turret-180,1,7,10,11,7.75192e-16,6.32993,-180.0,-167.997,-160.796,23.0712,0.0
+Colonial Glaive-Proton Turret-270,1,7,10,11,-6.32993,1.16279e-15,-90.0,-77.9974,-70.7959,23.0712,0.0
+Colonial Glaive-Proton Turret-45,1,7,10,11,4.47593,-4.47593,45.0,57.0026,64.2041,23.0712,0.0
+Cylon Jormung-Slicer Medium Cannon Battery-0,1,6,26,27,0.0,-124.55,0.0,12.8101,36.7657,73.845,0.0
+Cylon Jormung-Slicer Medium Cannon Battery-90,1,6,26,27,124.55,-7.62649e-15,90.0,102.81,126.766,73.845,0.0
+Cylon Jormung-Slicer Medium Cannon Battery-180,1,6,26,27,1.5253e-14,124.55,-180.0,-167.19,-143.234,73.845,0.0
+Cylon Jormung-Slicer Medium Cannon Battery-270,1,6,26,27,-124.55,2.28795e-14,-90.0,-77.1899,-53.2123,73.845,0.0
+Cylon Jormung-Slicer Medium Cannon Battery-45,1,6,26,27,88.0701,-88.0701,45.0,57.8101,81.7657,73.845,0.0
+Cylon Jormung-Blitzer Heavy Cannon Battery-0,1,16,62,63,0.0,-124.55,0.0,10.5359,36.2933,73.845,0.0
+Cylon Jormung-Blitzer Heavy Cannon Battery-90,1,16,62,63,124.55,-7.62649e-15,90.0,100.536,126.332,73.845,0.0
+Cylon Jormung-Blitzer Heavy Cannon Battery-180,1,16,62,63,1.5253e-14,124.55,-180.0,-169.464,-143.668,73.845,0.0
+Cylon Jormung-Blitzer Heavy Cannon Battery-270,1,16,62,63,-124.55,2.28795e-14,-90.0,-79.4641,-53.6572,73.845,0.0
+Cylon Jormung-Blitzer Heavy Cannon Battery-45,1,16,62,63,88.0701,-88.0701,45.0,55.5359,81.3428,73.845,0.0
+Cylon Jormung-Mole Industrial Medium Cannon Battery-0,1,6,14,15,0.0,-124.55,0.0,12.8101,37.2711,73.845,0.0
+Cylon Jormung-Mole Industrial Medium Cannon Battery-90,1,6,14,15,124.55,-7.62649e-15,90.0,102.81,127.271,73.845,0.0
+Cylon Jormung-Mole Industrial Medium Cannon Battery-180,1,6,14,15,1.5253e-14,124.55,-180.0,-167.19,-142.729,73.845,0.0
+Cylon Jormung-Mole Industrial Medium Cannon Battery-270,1,6,14,15,-124.55,2.28795e-14,-90.0,-77.1899,-52.7069,73.845,0.0
+Cylon Jormung-Mole Industrial Medium Cannon Battery-45,1,6,14,15,88.0701,-88.0701,45.0,57.8101,82.2711,73.845,0.0
+Cylon Jormung-Slicer-P Medium Cannon Battery-0,1,6,26,27,0.0,-124.55,0.0,12.8101,36.7657,73.845,0.0
+Cylon Jormung-Slicer-P Medium Cannon Battery-90,1,6,26,27,124.55,-7.62649e-15,90.0,102.81,126.766,73.845,0.0
+Cylon Jormung-Slicer-P Medium Cannon Battery-180,1,6,26,27,1.5253e-14,124.55,-180.0,-167.19,-143.234,73.845,0.0
+Cylon Jormung-Slicer-P Medium Cannon Battery-270,1,6,26,27,-124.55,2.28795e-14,-90.0,-77.1899,-53.2123,73.845,0.0
+Cylon Jormung-Slicer-P Medium Cannon Battery-45,1,6,26,27,88.0701,-88.0701,45.0,57.8101,81.7657,73.845,0.0
+Cylon Jormung-Blitzer-P Heavy Cannon Battery-0,1,16,62,63,0.0,-124.55,0.0,10.5359,36.2933,73.845,0.0
+Cylon Jormung-Blitzer-P Heavy Cannon Battery-90,1,16,62,63,124.55,-7.62649e-15,90.0,100.536,126.332,73.845,0.0
+Cylon Jormung-Blitzer-P Heavy Cannon Battery-180,1,16,62,63,1.5253e-14,124.55,-180.0,-169.464,-143.668,73.845,0.0
+Cylon Jormung-Blitzer-P Heavy Cannon Battery-270,1,16,62,63,-124.55,2.28795e-14,-90.0,-79.4641,-53.6572,73.845,0.0
+Cylon Jormung-Blitzer-P Heavy Cannon Battery-45,1,16,62,63,88.0701,-88.0701,45.0,55.5359,81.3428,73.845,0.0

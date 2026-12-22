@@ -36,6 +36,15 @@ def main(installer, source):
         del missing[p]
         must_fail(pkg.select, missing, base, retired)
         must_fail(pkg.select, {**current, p: "alterado"}, base, retired)
+    # Una mezcla de la primera serie y las posteriores debe fallar incluso
+    # si el PNG anterior existe y tiene las mismas dimensiones.
+    for p in ("images/outfit/cyrannus_arsenal/g2dual_laser_turret.png",
+              "images/outfit/cyrannus_arsenal/bsg_heavy_hull_magazine@2x.png",
+              "images/outfit/cyrannus_arsenal/cylon_punisher_tube_hull.png"):
+        previous = pkg.git("rev-parse", "aa9c43afab216a139a301c1c662f3a48e04a56bd:" + p).decode().strip()
+        if previous == selected[p]:
+            raise AssertionError(f"Imagen anterior en el instalador: {p}")
+        must_fail(pkg.select, {**current, p: previous}, base, retired)
     must_fail(pkg.portable, ["a/b", "A/B"])
     must_fail(pkg.portable, ["a/../b"])
     must_fail(pkg.portable, ["a/NUL.txt"])
@@ -56,15 +65,15 @@ def main(installer, source):
 
     # Suma de cargas DEFLATE por categoría en el instalador revisado.
     limits = {
-        "data": 563839,
-        "docs": 13567,
+        "data": 563859,
+        "docs": 13819,
         "images/_menu": 8983442,
         "images/effect": 8187877,
-        "images/hardpoint": 52952,
+        "images/hardpoint": 36988,
         "images/haze": 17302971,
         "images/icon": 12232,
         "images/land": 2576642,
-        "images/outfit": 30149800,
+        "images/outfit": 28301760,
         "images/planet": 8203920,
         "images/portart": 1080568,
         "images/portrait": 637411,
@@ -72,7 +81,7 @@ def main(installer, source):
         "images/scene": 6055160,
         "images/ship": 46845172,
         "images/thumbnail": 4579250,
-        "raíz": 240657,
+        "raíz": 240804,
         "sounds": 1353878,
     }
     for cat, size in sorted(totals.items()):

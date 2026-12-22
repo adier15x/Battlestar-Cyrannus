@@ -11,7 +11,7 @@ import zipfile
 from collections import Counter
 from pathlib import Path
 
-BASE = "dde6bbcd40f51d06a17e74864ae20a95c3ed72e7"
+BASE = "4fc5e5934e7ffc3a0c573cb53dbde15c3d81720c"
 ROOT = "Battlestar-Cyrannus"
 CREDITS = {
     "docs/arsenal_propio/CREDITOS.md",

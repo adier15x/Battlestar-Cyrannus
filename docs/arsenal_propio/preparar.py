@@ -9,6 +9,7 @@ import runpy
 import unicodedata
 
 from PIL import Image, PngImagePlugin
+from torretas.octava.piezas import CARABINA, TORRE, SIZE as UNDERTOW_SIZE
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
@@ -116,7 +117,9 @@ def manufacture(name, weapon, source):
         faction = 'Colonial'
     else:
         faction = 'Independiente'
-    if not weapon:
+    if name == CARABINA:
+        kind = 'boarding'
+    elif not weapon:
         kind = 'magazine' if 'magazine' in lower or 'storage rack' in lower else 'warhead'
     elif 'ballistic' in source:
         kind = 'ballistic'
@@ -150,6 +153,7 @@ class Plan:
         self.res = Resources(game, base)
         self.jobs = {}
         self.edits = defaultdict(dict)
+        self.insertions = defaultdict(dict)
         self.clones = {}
         self.inventory = []
         self.audio = []
@@ -204,7 +208,7 @@ class Plan:
         self.edits[path][line] = value
 
     def record(self, spec, node, kind, old, new, status, note=''):
-        origin, evidence = self.res.origin(old)
+        origin, evidence = self.res.origin(old) if old else ('sin imagen previa', node.site)
         self.inventory.append({
             'id': spec['id'], 'faccion': spec['faction'], 'familia': spec['kind'],
             'variante': spec['warhead'] or ('-P' if spec['premium'] else 'base'),
@@ -221,7 +225,10 @@ class Plan:
             if self.jobs[route]['old'] != previous:
                 raise ValueError(f'Colisión entre recursos en {route}')
             return
-        frames = self.res.frames(previous)
+        if method == 'mount' and spec['id'] == TORRE and not previous:
+            frames = [{'retina': False, 'index': 0, 'suffix': '', 'size': UNDERTOW_SIZE}]
+        else:
+            frames = self.res.frames(previous)
         if method == 'mount' and previous in LASER_SIZES:
             for frame in frames:
                 scale = 2 if frame['retina'] else 1
@@ -252,6 +259,17 @@ class Plan:
         self.job(new, old, spec, method)
         self.edit(node, new)
         self.record(spec, node, key, old, new, 'sustituido')
+
+    def undertow_mount(self, spec, node):
+        # La base histórica solo declaraba el proyectil. Insertar la imagen en
+        # el mismo bloque sin tocar desplazamiento, alcance ni giro.
+        route = f"{NAMESPACES['hardpoint sprite']}/{slug(TORRE)}"
+        path, line = line_site(node)
+        if not node.local or spec['offset'] != (0, 0):
+            raise ValueError('Revisar el montaje de Undertow')
+        self.insertions[path][line] = route
+        self.job(route, '', spec, 'mount')
+        self.record(spec, node, 'hardpoint sprite', '', route, 'añadido', 'Boca centrada en el pivote')
 
     def effect(self, spec, node):
         effect = node.t[1]
@@ -298,10 +316,13 @@ class Plan:
             weapons = sum(data['weapon'].values(), [])
             source = self.sources.get(name, self.history[name][-1].site.split(':', 1)[0])
             is_ammo = ('missile_arsenal' in source or name in AMMO) and not weapons
-            if not weapons and not is_ammo:
+            if not weapons and not is_ammo and name != CARABINA:
                 continue
             spec = manufacture(name, next((b for f in reversed(self.history[name])
                                for b in f.children if b.t[0] == 'weapon'), None), source)
+            if name == TORRE and 'hardpoint sprite' not in data['weapon']:
+                spec['fixed'] = False
+                self.undertow_mount(spec, data['weapon']['sprite'][0])
             for node in [*root.get('thumbnail', []), *weapons]:
                 key = node.t[0]
                 if len(node.t) < 2:
@@ -342,6 +363,11 @@ class Plan:
         lines = raw.decode('utf-8-sig').splitlines(keepends=True)
         for idx, (_, old, new) in self.edits[relative].items():
             lines[idx] = replace_token(lines[idx], 1, old, new)
+        for idx, route in sorted(self.insertions.get(relative, {}).items(), reverse=True):
+            line = lines[idx]
+            indent = line[:len(line)-len(line.lstrip())]
+            end = line[len(line.rstrip('\r\n')):]
+            lines.insert(idx, f'{indent}"hardpoint sprite" "{route}"{end}')
         return bom + ''.join(lines).encode()
 
     def clone_text(self):
@@ -386,11 +412,11 @@ def render(route, job, repo):
     from arte import tile, fit_mount, fit_store
     from montajes import LASER_SIZES, laser, mining
 
-    from torretas.cenital import PILOTOS, exportar
+    from torretas.cenital import CHASIS, exportar
 
     method = job['method']
     equipment = method in {'store', 'mount'}
-    prototype = equipment and job['chassis'] in PILOTOS
+    prototype = equipment and job['chassis'] in CHASIS
     generated = tile(repo, job['chassis']) if equipment and not prototype else None
     render_store = None
     for frame in reversed(job['output']):

@@ -9,6 +9,8 @@ Complemento de aficionados de Battlestar Galactica para Endless Sky 0.11.4. Esta
 3. Cierra el juego y mueve fuera de `plugins` las instalaciones anteriores, incluidos otros ZIP del complemento. Conserva tus partidas. Extrae el ZIP verificado en la carpeta de complementos del usuario. Debe quedar **plugins/Battlestar-Cyrannus/plugin.txt** sin otra carpeta intermedia.
 4. Activa Battlestar Cyrannus en Preferencias y reinicia el juego. Puedes elegir Piloto Colonial o Piloto Cylon. Para probar una partida anterior usa una copia.
 
+Para reconocer la actualización del arsenal en la tienda, busca **G2Dual Laser Turret**. Tiene dos emisores con anillos verdes. Si todavía ves un cañón gris, confirma que el ZIP procede de la revisión con las ocho series. Las ediciones anteriores también indican 1.2.16. Comprueba que solo haya una copia activa del complemento.
+
 La carpeta de complementos suele estar en `~/.local/share/endless-sky/plugins` en Linux, `%APPDATA%\endless-sky\plugins` en Windows o `~/Library/Application Support/endless-sky/plugins` en macOS. Si tu instalación cambia la ubicación, ábrela desde el juego.
 
 **Code → Download ZIP** descarga el árbol de la rama con un sufijo en la carpeta. Usa preferentemente el instalador identificado por versión y huella. La descarga de código puede tener otra estructura o compresión. Para trabajar con las fuentes y herramientas usa un clon Git.
