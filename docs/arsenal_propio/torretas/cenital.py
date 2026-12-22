@@ -16,7 +16,132 @@ TERCERA = {'Hurricane Medium Cannon Battery': 'hurricane',
            'Slicer Medium Cannon Battery': 'slicer',
            'Blitzer Heavy Cannon Battery': 'blitzer',
            'Mole Industrial Medium Cannon Battery': 'mole'}
-CHASIS = {**PILOTOS, **SEGUNDA, **TERCERA}
+CUARTA = {'Saber Medium Cannon Battery': 'saber',
+          'Talon Heavy Cannon Battery': 'talon',
+          'Cyclone Heavy Cannon Battery': 'cyclone',
+          'Mauler Medium Cannon Battery': 'mauler',
+          'Shredder Medium Cannon Battery': 'shredder',
+          'Eradicator Heavy Cannon Battery': 'eradicator',
+          'Gutter Industrial Medium Cannon Battery': 'gutter',
+          'Colonial HD-M50 Thunderbolt Battery': 'thunderbolt',
+          'Colonial Mangonel Battery': 'mangonel',
+          'Cylon Punisher Battery': 'punisher'}
+CHASIS = {**PILOTOS, **SEGUNDA, **TERCERA, **CUARTA}
+
+
+def cuarta(modelo, placa, rect):
+    ink, steel, pale = '#0a0d18', '#526580', '#fff4db'
+    red, silver, hot = '#b92523', '#f2f8ff', '#ff261c'
+    if modelo == 'saber':
+        rect(ink, 10,21,6,4)
+        rect(steel, 10.6,22,4.8,2.4)
+        rect(silver, 11.5,22,2,2.4)
+        rect(red, 11,25,4,1.3)
+        placa(ink, 0,29, 6,29, 8,31, 8,39, 6,41, 0,41)
+        placa(pale, 3,30, 6,30, 7,32, 7,38, 3,38)
+        for x in (6,16):
+            rect(red, x,32,4,2)
+        rect(steel, 10,29,6,11)
+        rect(pale, 11,29,4,7)
+        rect(ink, 3,35,8,6)
+        rect(pale, 4,36,6,4)
+        rect(red, 4,37,6,1.4)
+    elif modelo == 'talon':
+        rect(pale, 10,22,6,3)
+        rect(red, 10,22,6,1)
+        rect(ink, 12,21,2,2)
+        placa(ink, 0,29, 6,29, 6,26, 11,31, 12,39, 10,43, 0,42)
+        placa(pale, 6,28, 10,32, 11,39, 8,42, 5,40)
+        placa(red, 6,34, 10,32, 10,34, 6,36)
+        placa(steel, 0,29, 4,30, 4,39, 0,41)
+        rect(pale, 10,31,6,7)
+        rect(red, 10,36,6,2)
+    elif modelo == 'cyclone':
+        rect(ink, 9,21,8,10)
+        for x in (10,14):
+            rect(silver, x,22,2,8)
+        rect(red, 9,24,8,1.5)
+        rect(steel, 9,28,8,1.25)
+        placa(ink, 0,31, 8,29, 11,30, 12,34, 12,40, 9,44, 5,43, 0,45)
+        placa(pale, 5,31, 9,30, 11,34, 11,40, 8,43, 5,41)
+        for x in (2,18):
+            rect(red, x,36,6,2)
+        rect(steel, 9,31,8,12)
+        rect(pale, 10,32,6,10)
+        for y in (36,38,40):
+            rect(ink, 11,y,4,1)
+    elif modelo == 'mauler':
+        rect(hot, 10.5,25,5,1.3)
+        placa(ink, 0,29, 6,29, 10,33, 10,38, 7,41, 0,43)
+        placa(steel, 2,30, 7,31, 9,35, 8,39, 4,41, 0,42)
+        placa(silver, 3,30, 7,32, 9,36, 6,40, 6,36)
+        placa(hot, 0,34, 3,37, 2,39, 0,41)
+        rect(silver, 12,29,2,5)
+    elif modelo == 'shredder':
+        rect(ink, 10,22,6,9)
+        for x in (10.6,13.9):
+            rect(silver, x,23,1.55,7)
+        rect(hot, 12,24,2,4)
+        placa(ink, 0,30, 4,29, 10,33, 8,36, 9,40, 6,43, 0,44)
+        for j in range(3):
+            y=29+3.5*j
+            placa(silver, 2,y, 7-j,y+2, 10-j,y+6, 5-j,y+4)
+        placa(hot, 2,32, 4,36, 4,40, 2,38)
+        placa(steel, 0,29, 2,34, 1,42, 0,43)
+        rect(silver, 12,31,2,8)
+    elif modelo == 'eradicator':
+        rect(ink, 9,21,8,5)
+        rect(silver, 10,22,6,3)
+        rect(steel, 12,22,2,3)
+        rect(hot, 10,25,6,1.5)
+        placa(ink, 0,29, 5,29, 6,25, 11,31, 12,39, 9,43, 4,42, 0,45)
+        placa(steel, 3,30, 6,27, 10,32, 11,39, 7,42, 3,40)
+        placa(silver, 6,27, 10,33, 10,40, 7,37)
+        placa(hot, 4,32, 7,35, 8,40, 4,38)
+        placa(silver, 0,29, 2,32, 2,40, 0,43)
+        for y in (34,37):
+            rect(ink, 11,y,4,1)
+    elif modelo == 'gutter':
+        yellow = '#ffcf28'
+        rect(yellow, 10,24,6,2)
+        placa(ink, 0,29, 4,28, 9,30, 10,36, 8,41, 0,44)
+        placa(yellow, 5,28, 8,31, 9,36, 6,41, 2,42, 6,37)
+        placa(ink, 6,33, 9,35, 9,37, 6,35)
+        for x in (8,16):
+            rect('#ffaa40', x,29,2,10)
+        rect(yellow, 8,28,10,2)
+        rect(silver, 12,30,2,10)
+    else:
+        raise ValueError(modelo)
+
+
+def lanzador(modelo):
+    """Media silueta más el eje. El píxel central (7, 7) es la salida de los tres modelos."""
+    paleta = {'.': (0,0,0,0), 'x': '#090e19', 'g': '#41506a', 'm': '#97a6bf',
+              'b': '#fff1dc', 's': '#f5faff', 'r': '#c42a26', 'R': '#ff2317'}
+    trazos = {
+        # Misiles gemelos por delante de las abrazaderas, aletas rojas en la cola.
+        'thunderbolt': [
+            '....x...', '...xsx..', '...xbx..', '..xmbbx.', '..xgggx.',
+            '..xmbbx.', '..xsbbxg', '.xxsbbxx', '.xbbbbxg', 'xrrbbxxs',
+            'xbbbbxxb', 'xgbrrgxg', '.xxggxxg', '..xmmxxx', '..xxxx..'],
+        # Bocas frontales alternadas en dos contenedores articulados.
+        'mangonel': [
+            '........', '.xxxxx..', 'xbbbbbx.', 'xgxgxgxx', 'xbmbmbxs',
+            'xgxgxgxg', 'xsssssxm', 'xgggggxx', 'xbbbbbxg', 'xrrrrrxm',
+            'xbbbbbxg', 'xgggggxg', '.xxmxxxx', '...xxx..', '........'],
+        # Espina plateada entre dos pinzas curvas con una línea de luz interior.
+        'punisher': [
+            '.......x', '......xs', '..x...xs', '..mx.xms', '.xsx.xgs',
+            '.xsxxxms', 'xmsRxxss', 'xmsRxxgx', 'xmsRxxms', 'xmsRxxss',
+            'xgsRxxgg', '.xsxxmsg', '.xmx.gxx', '.xx..xx.', '.x......']
+    }
+    im = Image.new('RGBA',(15,15))
+    draw = ImageDraw.Draw(im)
+    for y, mitad in enumerate(trazos[modelo]):
+        for x, tono in enumerate(mitad + mitad[-2::-1]):
+            draw.point((x,y),paleta[tono])
+    return im
 
 
 def tercera(modelo, placa, rect):
@@ -183,7 +308,10 @@ def vuelo(modelo):
         rect('#f8fbff', 11.625, 22.8, 2.25, 6.2)
     # Los hombros de los chasis pesados arrancan en el eje de giro.
     dy = 0 if falcon else 2
-    if modelo in TERCERA.values():
+    if modelo in CUARTA.values():
+        dy = 0
+        cuarta(modelo, placa, rect)
+    elif modelo in TERCERA.values():
         dy = 0
         tercera(modelo, placa, rect)
     elif modelo in SEGUNDA.values():
@@ -232,6 +360,10 @@ def exportar(repo, job, size):
     """El mismo maestro en ambos tamaños de tienda. Sin recomponer la vista de vuelo."""
     modelo = CHASIS[job['chassis']]
     if job['method'] == 'mount':
+        if job['kind'] == 'missile':
+            if size != (15, 15) or tuple(job['offset']) != (0, 0):
+                raise ValueError('Revisar pozo de lanzamiento de ' + modelo)
+            return lanzador(modelo)
         if size != (26, 58) or tuple(job['offset']) != (0, 8):
             raise ValueError('Revisar pivote y boca para ' + modelo)
         return vuelo(modelo)
@@ -241,6 +373,10 @@ def exportar(repo, job, size):
         masters /= 'segunda'
     elif job['chassis'] in TERCERA:
         masters /= 'tercera'
+    elif job['chassis'] in CUARTA:
+        masters /= 'cuarta'
+        if job['warhead']:
+            stem += '-' + job['warhead']
     with Image.open(masters/f'{stem}.png') as source:
         store = source.convert('RGBA').resize((360, 360), Image.Resampling.LANCZOS)
     return store if size == store.size else store.resize(size, Image.Resampling.LANCZOS)
