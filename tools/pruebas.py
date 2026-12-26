@@ -36,6 +36,11 @@ def main(installer, source):
         del missing[p]
         must_fail(pkg.select, missing, base, retired)
         must_fail(pkg.select, {**current, p: "alterado"}, base, retired)
+    # Una copia anterior de cualquiera de los archivos dejaría armas sin energía.
+    for path in pkg.UNDERTOW:
+        must_fail(pkg.select, {**current, path: base[path]}, base, retired)
+        must_fail(pkg.select, {**current, path: "alterado"}, base, retired)
+        must_fail(pkg.select, {p: oid for p, oid in current.items() if p != path}, base, retired)
     # Una mezcla de la primera serie y las posteriores debe fallar incluso
     # si el PNG anterior existe y tiene las mismas dimensiones.
     for p in ("images/outfit/cyrannus_arsenal/g2dual_laser_turret.png",
@@ -65,7 +70,7 @@ def main(installer, source):
 
     # Suma de cargas DEFLATE por categoría en el instalador revisado.
     limits = {
-        "data": 563859,
+        "data": 563882,
         "docs": 13819,
         "images/_menu": 8983442,
         "images/effect": 8187877,

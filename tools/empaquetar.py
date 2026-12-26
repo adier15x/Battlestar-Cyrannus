@@ -12,6 +12,11 @@ from collections import Counter
 from pathlib import Path
 
 BASE = "4fc5e5934e7ffc3a0c573cb53dbde15c3d81720c"
+# Solo estos dos archivos de la referencia cambian por la reserva de los Zha'kor.
+UNDERTOW = {
+    "data/the_undertow.txt": "f4ae3199c1850f0421702b18cf8fd6e52f2fd027",
+    "data/undertow_prelude.txt": "58f6ee5200e7ef47ab9b301bfbf7967c2a5e33a9",
+}
 ROOT = "Battlestar-Cyrannus"
 CREDITS = {
     "docs/arsenal_propio/CREDITOS.md",
@@ -93,6 +98,7 @@ def select(files, base, retired):
     if unknown:
         raise ValueError(f"Sin clasificar: {sorted(unknown)}")
     expected = {p: oid for p, oid in base.items() if not p.startswith("docs/")}
+    expected.update(UNDERTOW)
     families = {family(p) for p in expected if p.startswith("images/")}
     if retired - families:
         raise ValueError("Familia desconocida en las retiradas")
