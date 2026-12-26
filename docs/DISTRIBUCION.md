@@ -24,7 +24,13 @@ La referencia histórica de la depuración es [dde6bbc](https://github.com/adier
 
 Para incorporar contenido nuevo, revisa primero los consumidores, las sustituciones, los créditos y las familias. Actualiza la referencia de control en `tools/empaquetar.py` a un commit de contenido ya verificado, ajusta el listado de bajas y su huella, clasifica las nuevas rutas y revisa los umbrales en `tools/pruebas.py`. Si cambia la selección, sincroniza `.gitattributes`. Una ruta nueva, un enlace simbólico o una dependencia de la referencia alterada bloquean el empaquetado hasta su revisión.
 
-Los originales de las torretas, registros de generación, auditorías y evidencias se conservan en Git. Los mapas históricos de la raíz documentan procedencia y los lee `preparar.py`. Para regenerar el arsenal sigue la [guía original](arsenal_propio/README.md) con el checkout de d80e31a como entrada. Los nombres antiguos en `montajes.py` son claves de tamaños. Las rutas de salida se obtienen del plan y `recursos.json`. El validador coteja ese plan y sus 741 PNG.
+Los originales de las torretas, registros de generación, auditorías y evidencias se conservan en Git. Los mapas históricos de la raíz documentan procedencia y los lee `preparar.py`. Para regenerar el arsenal sigue la [guía original](arsenal_propio/README.md) con el checkout de d80e31a como entrada. Los nombres antiguos en `montajes.py` son claves de tamaños. Las rutas de salida se obtienen del plan y `recursos.json`. El validador coteja ese plan y sus 783 PNG.
+
+### Montajes en vuelo
+
+El índice cerrado [vuelo3d.tsv](../tools/vuelo3d.tsv) sustituye exactamente los 42 montajes de la referencia y añade sus 42 pares de alta resolución. El empaquetador fija el identificador del índice en Git y comprueba el blob de cada PNG. Verifica también que los maestros se encuentran en el repositorio y los excluye del ZIP junto con el taller y el banco de pruebas. El archivo independiente bc_compact_battery.png conserva su protección original.
+
+El instalador contiene 1938 archivos. Las 84 texturas ocupan 329 780 bytes DEFLATE y la batería independiente añade 972. Si se modifica un modelo, repetir la [auditoría de vuelo](arsenal_propio/torretas/vuelo3d/README.md), actualizar sus identificadores en el índice y comprobar el nuevo identificador con `git hash-object tools/vuelo3d.tsv` antes de ajustar FLIGHT_BLOB y la medición de tamaño. Las demás categorías conservan sus controles.
 
 ## Evidencia de las retiradas
 

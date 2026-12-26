@@ -1,4 +1,8 @@
-# Tres torretas para revisión visual
+# Torretas de Cyrannus
+
+**[Catálogo actual · 42 montajes de vuelo en 3D](vuelo3d/README.md)** · [Fuentes de Blender](vuelo3d/taller.py) · [Exportador](vuelo3d/exportar42.py)
+
+## Primera muestra de tres torretas
 
 **[Serie 08 · Carabina de abordaje y Undertow](octava/README.md)** · [Miniatura y giro en vuelo](octava/muestra.png). La nueva torre eleva el total a 42 montajes y la carabina suma una ficha de abordaje a las 177 del arsenal de naves.
 

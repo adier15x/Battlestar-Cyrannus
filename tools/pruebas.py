@@ -45,6 +45,18 @@ def main(installer, source):
         if previous == selected[p]:
             raise AssertionError(f"Imagen anterior en el instalador: {p}")
         must_fail(pkg.select, {**current, p: previous}, base, retired)
+    # Rechazar versiones antiguas, pares incompletos y archivos de desarrollo
+    # aunque el nombre o la extensión parezcan correctos.
+    images, masters = pkg.flight_assets()
+    if not images.keys() <= selected.keys() or masters & selected.keys():
+        raise AssertionError("Selección incorrecta de texturas y maestros")
+    for path in images:
+        missing = current.copy()
+        del missing[path]
+        must_fail(pkg.select, missing, base, retired)
+        must_fail(pkg.select, {**current, path: base.get(path, "alterado")}, base, retired)
+    for path in (pkg.FLIGHT_INDEX, pkg.FLIGHT_DIR+"extra@2x.png", pkg.FLIGHT_DOCS+"extra.txt"):
+        must_fail(pkg.select, {**current, path: "alterado"}, base, retired)
     must_fail(pkg.portable, ["a/b", "A/B"])
     must_fail(pkg.portable, ["a/../b"])
     must_fail(pkg.portable, ["a/NUL.txt"])
@@ -69,7 +81,7 @@ def main(installer, source):
         "docs": 13819,
         "images/_menu": 8983442,
         "images/effect": 8187877,
-        "images/hardpoint": 36988,
+        "images/hardpoint": 330752,
         "images/haze": 17302971,
         "images/icon": 12232,
         "images/land": 2576642,
