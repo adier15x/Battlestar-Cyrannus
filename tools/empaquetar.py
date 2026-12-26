@@ -13,10 +13,33 @@ from functools import cache
 from pathlib import Path
 
 BASE = "4fc5e5934e7ffc3a0c573cb53dbde15c3d81720c"
-# Solo estos dos archivos de la referencia cambian por la reserva de los Zha'kor.
-UNDERTOW = {
+# Archivos auditados tras ajustar la reserva de energía y los montajes de vuelo.
+# Cada entrada sustituye el blob histórico sin abrir otras rutas del instalador.
+FLIGHT_DATA = {
+    "data/agffa_civilian36.txt": "55e44e9481d1e637f31423b552c37455faf9c391",
+    "data/agffa_recursos.txt": "1a5b78ac600f9ebfce505de5cb44d78b393f9ef3",
+    "data/bsgo_advanced_ships.txt": "e2c8cabd16f9192e7552b659c2e23478b591a549",
+    "data/bsgo_ballistic_arsenal.txt": "95bf52db83ebdf6edd2da01efa0ed19ab063bf57",
+    "data/bsgo_missile_arsenal.txt": "309490981416123a6ba26d3453a72a4ec5bcc44e",
+    "data/civilian_expansion35.txt": "431bbebaae681fefeace058bb703d441efcb7795",
+    "data/colonial_bsg_agffa.txt": "6037d6c2b09555c8d9615b3e80dffb59b6cb8139",
+    "data/deadlock_reinforcements.txt": "05e36c191d69c25ce581b26d546944d83b42e9bd",
+    "data/deadlock_second_wave.txt": "3bf0d9c9620c31f44d646ce8990255e9c35ab454",
+    "data/flight_trials32.txt": "cceda6057abebd52996645f373a417f01945ff59",
+    "data/flotas_bsgo.txt": "6b7316dfed2257be45f3275605542b94eed8e232",
+    "data/free_berths.txt": "622e12a65a5b0caf71161a19edcb381ade9b5410",
+    "data/frente_colonial_cylon.txt": "53479e2a19f9c3d9bec03aed12cb86dddc6e14c6",
+    "data/glaive_advanced.txt": "f439d52fe49c435f08868cbbfe10959583e695a4",
+    "data/halberd_advanced.txt": "d6c451c21d19579bc77bdd155735c2e318721130",
+    "data/laseres_de_faccion.txt": "809a33877c3547c8d285515464798b2ed6523cf5",
+    "data/legendary_battle_ships.txt": "a6ceba72183a0a5f658e357eb3cd36b93c579254",
+    "data/meridian_world.txt": "5d9e07b53a7d14b522b645d2b1ab335797fb8cd6",
+    "data/naves_de_los_astilleros.txt": "81f9170fdc974a612d5c29293d6979b5c1dcacdd",
+    "data/player_artillery_ships.txt": "e4786207d77ef563b7fe1f9c375c88e1671644cc",
     "data/the_undertow.txt": "f4ae3199c1850f0421702b18cf8fd6e52f2fd027",
-    "data/undertow_prelude.txt": "58f6ee5200e7ef47ab9b301bfbf7967c2a5e33a9",
+    "data/undertow_prelude.txt": "eaee5d6bc8f612fa694bb3a29935d82b75ec6b00",
+    "data/unidades_revived.txt": "f564254cb6f37b1d877b3f0fc3767ac61c9ec4d1",
+    "data/vault_nine.txt": "23fdbc5357e06baed80b4ecc34ab8fa56f64c55e",
 }
 ROOT = "Battlestar-Cyrannus"
 CREDITS = {
@@ -135,7 +158,7 @@ def select(files, base, retired):
     families = {family(p) for p in expected if p.startswith("images/")}
     if retired - families:
         raise ValueError("Familia desconocida en las retiradas")
-    expected.update(UNDERTOW)
+    expected.update(FLIGHT_DATA)
     for path, oid in list(expected.items()):
         if path.startswith("images/") and family(path) in retired:
             if path in files:

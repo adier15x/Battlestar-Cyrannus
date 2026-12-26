@@ -1,8 +1,10 @@
 """Controles negativos y comparación del instalador con git archive."""
 import csv
+import shlex
 import sys
 import zipfile
-from collections import Counter
+from collections import Counter, deque
+from decimal import Decimal
 from pathlib import Path
 
 import empaquetar as pkg
@@ -22,7 +24,51 @@ def index(archive):
     return set(paths)
 
 
+def check_mounts():
+    """Comprueba que el ajuste conserve los equipos, su orden y la boca relativa."""
+    reference = "66ebb35cf44dbe33e5f0cd294f58933892461fc7"
+    moved = scaled = 0
+    for path in pkg.FLIGHT_DATA:
+        original = pkg.git("show", reference + ":" + path).decode().splitlines()
+        actual = deque(pkg.git("show", "HEAD:" + path).decode().splitlines())
+        anchors = set()
+        factor = Decimal(1)
+        for line in original:
+            current = actual.popleft()
+            if line and not line[0].isspace():
+                anchors.clear()
+                factor = Decimal(1)
+            if current == line and '"hardpoint sprite" "hardpoint/cyrannus/' in line:
+                # Solo se admite una escala uniforme como hija del sprite.
+                if actual and actual[0].startswith('\t\t\t"scale" '):
+                    _, value = shlex.split(actual.popleft())
+                    factor = Decimal(value)
+                    if not Decimal("0.75") <= factor <= Decimal("1.25"):
+                        raise AssertionError(f"Escala fuera del intervalo revisado en {path}")
+                    scaled += 1
+                continue
+            if line.startswith('\t"turret" '):
+                before, after = shlex.split(line), shlex.split(current)
+                x, y = map(Decimal, after[1:3])
+                if (x, y) in anchors or after[0] != "turret" or before[3:] != after[3:]:
+                    raise AssertionError(f"Puerto duplicado o arma cambiada en {path}: {current}")
+                anchors.add((x, y))
+                moved += current != line
+            elif line.startswith('\t\t"hardpoint offset" ') and factor != 1:
+                expected = [Decimal(v) * factor for v in shlex.split(line)[1:]]
+                key, *values = shlex.split(current)
+                if key != "hardpoint offset" or list(map(Decimal, values)) != expected:
+                    raise AssertionError(f"Boca desalineada en {path}: {current}")
+            elif current != line:
+                raise AssertionError(f"Cambio ajeno a los montajes en {path}: {current}")
+        if actual:
+            raise AssertionError(f"Contenido adicional en {path}")
+    if (moved, scaled) != (405, 29):
+        raise AssertionError(f"Cobertura de anclajes o escalas incorrecta: {moved}, {scaled}")
+
+
 def main(installer, source):
+    check_mounts()
     base, current = pkg.tree(pkg.BASE), pkg.tree("HEAD")
     with open("tools/retiradas.tsv", encoding="utf-8") as f:
         retired = {row["familia"] for row in csv.DictReader(f, delimiter="\t")}
@@ -36,8 +82,8 @@ def main(installer, source):
         del missing[p]
         must_fail(pkg.select, missing, base, retired)
         must_fail(pkg.select, {**current, p: "alterado"}, base, retired)
-    # Una copia anterior de cualquiera de los archivos dejaría armas sin energía.
-    for path in pkg.UNDERTOW:
+    # Rechazar datos anteriores a los ajustes de energía y de montaje.
+    for path in pkg.FLIGHT_DATA:
         must_fail(pkg.select, {**current, path: base[path]}, base, retired)
         must_fail(pkg.select, {**current, path: "alterado"}, base, retired)
         must_fail(pkg.select, {p: oid for p, oid in current.items() if p != path}, base, retired)
