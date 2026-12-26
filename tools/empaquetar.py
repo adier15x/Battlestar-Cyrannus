@@ -13,10 +13,21 @@ from functools import cache
 from pathlib import Path
 
 BASE = "4fc5e5934e7ffc3a0c573cb53dbde15c3d81720c"
-# Solo estos dos archivos de la referencia cambian por la reserva de los Zha'kor.
-UNDERTOW = {
-    "data/the_undertow.txt": "f4ae3199c1850f0421702b18cf8fd6e52f2fd027",
+# Cambios revisados de energía, sensores y textos de la campaña española.
+CAMPAIGN_DATA = {
+    "data/campaign_development.txt": "8060c7c25f325cedac7aa554bdc611a0bdcd51ef",
+    "data/changing_front.txt": "f63614ffe87859267aa5cacf81fa25df1d3e2010",
+    "data/custody_salvage.txt": "8f6715118b907ebfb1b4395309673955a10126a7",
+    "data/industry_missions.txt": "ae2c27b8709dab9db1c445e7b6c81c2cbc332098",
+    "data/lost_routes.txt": "8a32bae65af02bf668c0b14c4bb545617cc27450",
+    "data/operation_meridian.txt": "b49ef565aad4a2fd46d5189733ccc343bf0b628e",
+    "data/siege_of_ragnar.txt": "7097227928227792e1de0eecdd32b81d12acfe3b",
+    "data/the_undertow.txt": "19a3dbf3d95139de9ce410a6242a7de2d6b73b9d",
+    "data/tylium_run.txt": "91465b58357137f3f13492e2c7d5964b553da7a7",
     "data/undertow_prelude.txt": "58f6ee5200e7ef47ab9b301bfbf7967c2a5e33a9",
+    "data/wayfarer_operations.txt": "01b3196637b30a7af7fa6b7291da4f6000e80474",
+    "data/zz_cyrannus_continuity10.txt": "eb03b86426d6a4f3e5cd1b11302d1e00c148818d",
+    "data/zz_cyrannus_licenses16.txt": "4f5c04831a677e9b33381a7a12e13730d77c2e9a",
 }
 ROOT = "Battlestar-Cyrannus"
 CREDITS = {
@@ -37,6 +48,9 @@ FLIGHT_INDEX = "tools/vuelo3d.tsv"
 FLIGHT_BLOB = "acd67f6fbef388d139b014faf571d1bc2b7c88b8"
 FLIGHT_DOCS = "docs/arsenal_propio/torretas/vuelo3d/"
 FLIGHT_DIR = "images/hardpoint/cyrannus/"
+DEV.update("docs/campaign_evolution/dificultad/" + name for name in (
+    "README.md", "campo.txt", "combate.cpp", "ruta.py", "sensores.tsv", "verificar.py", "resumen.tsv",
+))
 DEV.add(FLIGHT_INDEX)
 DEV.update(FLIGHT_DOCS + name for name in (
     "README.md", "PILOTO.md", "__init__.py", "banco42.py", "catalogo.tsv",
@@ -135,7 +149,7 @@ def select(files, base, retired):
     families = {family(p) for p in expected if p.startswith("images/")}
     if retired - families:
         raise ValueError("Familia desconocida en las retiradas")
-    expected.update(UNDERTOW)
+    expected.update(CAMPAIGN_DATA)
     for path, oid in list(expected.items()):
         if path.startswith("images/") and family(path) in retired:
             if path in files:
