@@ -17,7 +17,7 @@ BASE = "4fc5e5934e7ffc3a0c573cb53dbde15c3d81720c"
 CAMPAIGN_DATA = {
     "data/campaign_development.txt": "8060c7c25f325cedac7aa554bdc611a0bdcd51ef",
     "data/changing_front.txt": "f63614ffe87859267aa5cacf81fa25df1d3e2010",
-    "data/custody_salvage.txt": "8f6715118b907ebfb1b4395309673955a10126a7",
+    "data/custody_salvage.txt": "ab41230e018c17187d38d18db7c1ccacbea61c82",
     "data/industry_missions.txt": "ae2c27b8709dab9db1c445e7b6c81c2cbc332098",
     "data/lost_routes.txt": "8a32bae65af02bf668c0b14c4bb545617cc27450",
     "data/operation_meridian.txt": "b49ef565aad4a2fd46d5189733ccc343bf0b628e",

@@ -82,7 +82,7 @@ def main(installer, source):
 
     # Suma de cargas DEFLATE por categoría en el instalador revisado.
     limits = {
-        "data": 564734,
+        "data": 564789,
         "docs": 13819,
         "images/_menu": 8983442,
         "images/effect": 8187877,

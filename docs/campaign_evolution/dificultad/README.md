@@ -53,6 +53,16 @@ El banco usa movimiento, colisiones, armas, daños e IA del motor. Normaliza per
 
 Una ventaja no acredita la destrucción final de un objetivo, un abordaje, una reparación, un escaneo ni el regreso a puerto.
 
+## Salvamento y custodia en Wayfarer
+
+Estos encargos secundarios tienen una prueba independiente del recorrido principal. En la revisión anterior, el remolcador no se colocaba con las naves de la misión al despegar. Su aparición dependía de una condición que se activaba al entrar en Ragnar Belt. Además, la orden `staying` impedía seguir a la insignia hasta Wayfarer Hollow.
+
+En las dos rutas, el remolcador espera averiado en Ragnar Belt. Selecciónalo y usa la orden de abordaje para repararlo. Espera a que entre en Wayfarer Hollow antes de aterrizar en Wayfarer Anchorage. La facción del remolcador debe ser amistosa o neutral al contratar el rescate para que el abordaje cuente como asistencia. La recompensa sigue siendo de 100.000 créditos. Si ya tenías el encargo antiguo activo, cancélalo y vuelve a aceptarlo después del plazo de siete días de juego desde la aceptación original. El motor conserva en cada partida la definición de las misiones ya aceptadas.
+
+El modo `salvamento` del banco comprueba 36 casos en el motor. Se ejecutan entrega, pérdida y abandono para cada uno de los dos rescates y los diez intercambios. En los rescates se comprueban la aparición en Ragnar, la espera, la reparación mediante `Ship::Board`, los saltos del remolcador con la IA del juego, el pago, la liberación de la escuadrilla y el evento de reapertura. Se simulan el contacto de abordaje y los saltos de la insignia. El interceptor se retira de la prueba de navegación.
+
+En los intercambios se comprueban la reserva de un prisionero, su devolución en caso de pérdida o cancelación, el escaneo de carga obligatorio, el pago de 60.000 créditos y el estado del personal recuperado. Los eventos de escaneo y destrucción se inyectan directamente en la misión. Estas pruebas no reproducen los controles de vuelo ni el combate.
+
 ## Repetir las pruebas
 
 Desde la raíz del repositorio, definir BUILD con la compilación Ninja de Endless Sky 0.11.4 y RES con la carpeta de recursos de esa misma versión. Se necesita GCC o Clang con C++20. Solo la unidad del banco se compila con `-fno-access-control`.
@@ -67,6 +77,7 @@ cp "$D/campo.txt" "$OUT/config/plugins/ZZBanco/data/"
 python docs/arsenal_propio/auditoria/compilar.py "$BUILD" "$OUT/ensayo" --fuente "$D/combate.cpp"
 python "$D/ruta.py" "$OUT"
 export SDL_VIDEODRIVER=offscreen ALSOFT_DRIVERS=null LIBGL_ALWAYS_SOFTWARE=1
+echo salvamento | "$OUT/ensayo" -c "$OUT/config" -r "$RES" > "$OUT/salvamento.log"
 for grupo in Colonial Cylon sensores; do
     "$OUT/ensayo" -c "$OUT/config" -r "$RES" < "$OUT/$grupo.in" > "$OUT/$grupo.log"
 done
