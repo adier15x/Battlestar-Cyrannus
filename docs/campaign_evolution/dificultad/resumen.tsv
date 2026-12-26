@@ -1,0 +1,426 @@
+ruta	paso	id	variante	nave	serie	ventaja	insignia	perdida	blanco destruido	limite
+Colonial	1	BSG33 Colonial Initial Report	-	Colonial Viper	solo escala	-	-	-	-	-
+Colonial	2	BSG32 Colonial Flight 1	-	Colonial Viper	solo escala	-	-	-	-	-
+Colonial	3	BSG32 Colonial Flight 2	-	Colonial Viper	solo escala	-	-	-	-	-
+Colonial	4	BSG32 Colonial Flight 3	-	Colonial Viper	solo escala	-	-	-	-	-
+Colonial	5	BSG32 Colonial Flight 4	-	Colonial Viper	solo escala	-	-	-	-	-
+Colonial	6	BSG32 Colonial Flight 5	-	Colonial Viper	solo escala	-	-	-	-	-
+Colonial	7	BSG32 Colonial Flight 6	-	Colonial Viper	solo escala	-	-	-	-	-
+Colonial	8	BSG Operaciones 01 Reconocimiento	-	Colonial Viper	solo escala	-	-	-	-	-
+Colonial	9	BSG Operaciones 02 Correo	-	Colonial Viper	solo escala	-	-	-	-	-
+Colonial	10	BSG Operaciones 03 Interceptacion	1	Colonial Viper	etapa	0	5	0	0	0
+Colonial	10	BSG Operaciones 03 Interceptacion	1	Colonial Viper (Advanced)	comparación	0	5	0	0	0
+Colonial	10	BSG Operaciones 03 Interceptacion	2	Colonial Viper	etapa	5	0	0	0	0
+Colonial	10	BSG Operaciones 03 Interceptacion	2	Colonial Viper (Advanced)	comparación	5	0	0	0	0
+Colonial	11	BSG Colonial Development 04	1	Colonial Viper	etapa	2	0	2	0	1
+Colonial	11	BSG Colonial Development 04	1	Colonial Viper (Advanced)	comparación	4	0	1	0	0
+Colonial	11	BSG Colonial Development 04	2	Colonial Viper	etapa	5	0	0	0	0
+Colonial	11	BSG Colonial Development 04	2	Colonial Viper (Advanced)	comparación	5	0	0	0	0
+Colonial	12	BSG32 Colonial Light Assignment	-	Colonial Viper	solo escala	-	-	-	-	-
+Colonial	13	BSG33 Colonial Veteran 1	-	Colonial Viper (Advanced)	solo escala	-	-	-	-	-
+Colonial	14	BSG33 Colonial Veteran 2	1	Colonial Viper (Advanced)	etapa	5	0	0	0	0
+Colonial	14	BSG33 Colonial Veteran 2	1	Colonial Viper Mk VII (Advanced)	comparación	5	0	0	0	0
+Colonial	14	BSG33 Colonial Veteran 2	2	Colonial Viper (Advanced)	etapa	5	0	0	0	0
+Colonial	14	BSG33 Colonial Veteran 2	2	Colonial Viper Mk VII (Advanced)	comparación	5	0	0	0	0
+Colonial	15	BSG33 Colonial Veteran Assignment	-	Colonial Viper (Advanced)	solo escala	-	-	-	-	-
+Colonial	16	BSG33 Colonial Veteran 3	1	Colonial Viper Mk VII (Advanced)	etapa	0	5	0	0	0
+Colonial	16	BSG33 Colonial Veteran 3	1	Colonial Scythe	comparación	5	0	0	0	0
+Colonial	16	BSG33 Colonial Veteran 3	2	Colonial Viper Mk VII (Advanced)	etapa	5	0	0	0	0
+Colonial	16	BSG33 Colonial Veteran 3	2	Colonial Scythe	comparación	5	0	0	0	0
+Colonial	17	BSG33 Colonial Veteran 4	-	Colonial Viper Mk VII (Advanced)	solo escala	-	-	-	-	-
+Colonial	18	BSG33 Colonial Veteran 5	1	Colonial Viper Mk VII (Advanced)	etapa	0	0	5	0	0
+Colonial	18	BSG33 Colonial Veteran 5	1	Colonial Scythe	comparación	3	0	2	0	0
+Colonial	18	BSG33 Colonial Veteran 5	2	Colonial Viper Mk VII (Advanced)	etapa	3	0	2	0	0
+Colonial	18	BSG33 Colonial Veteran 5	2	Colonial Scythe	comparación	4	0	1	0	0
+Colonial	19	BSG33 Colonial Veteran 6	1	Colonial Viper Mk VII (Advanced)	etapa	3	0	2	0	0
+Colonial	19	BSG33 Colonial Veteran 6	1	Colonial Scythe	comparación	5	0	0	0	0
+Colonial	19	BSG33 Colonial Veteran 6	2	Colonial Viper Mk VII (Advanced)	etapa	5	0	0	0	0
+Colonial	19	BSG33 Colonial Veteran 6	2	Colonial Scythe	comparación	5	0	0	0	0
+Colonial	20	BSG33 Colonial Veteran 7	-	Colonial Viper Mk VII (Advanced)	solo escala	-	-	-	-	-
+Colonial	21	BSG33 Colonial Veteran 8	1	Colonial Viper Mk VII (Advanced)	etapa	5	0	0	0	0
+Colonial	21	BSG33 Colonial Veteran 8	1	Colonial Scythe	comparación	4	0	1	0	0
+Colonial	21	BSG33 Colonial Veteran 8	2	Colonial Viper Mk VII (Advanced)	etapa	4	0	1	0	0
+Colonial	21	BSG33 Colonial Veteran 8	2	Colonial Scythe	comparación	4	0	1	0	0
+Colonial	22	BSG32 Colonial Escort Assignment	-	Colonial Viper Mk VII (Advanced)	solo escala	-	-	-	-	-
+Colonial	23	BSG JU Colonial Archive	-	Colonial Scythe	solo escala	-	-	-	-	-
+Colonial	24	BSG Jano Colonial 01	-	Colonial Scythe	solo escala	-	-	-	-	-
+Colonial	25	BSG Jano Colonial 02	-	Colonial Scythe	solo escala	-	-	-	-	-
+Colonial	26	BSG Jano Colonial 03	-	Colonial Scythe	solo escala	-	-	-	-	-
+Colonial	27	BSG Jano Colonial 04	1	Colonial Scythe	etapa	5	0	0	0	0
+Colonial	27	BSG Jano Colonial 04	1	Colonial Aesir	comparación	5	0	0	0	0
+Colonial	28	BSG Jano Colonial 05	-	Colonial Scythe	solo escala	-	-	-	-	-
+Colonial	29	BSG Jano Colonial 06A	-	Colonial Scythe	solo escala	-	-	-	-	-
+Colonial	30	BSG Narrative Colonial Service 1	-	Colonial Scythe	solo escala	-	-	-	-	-
+Colonial	31	BSG Narrative Colonial Service 2	-	Colonial Scythe	solo escala	-	-	-	-	-
+Colonial	32	BSG Colonial Development 05	1	Colonial Scythe	etapa	2	0	3	0	0
+Colonial	32	BSG Colonial Development 05	1	Colonial Aesir	comparación	4	0	1	0	0
+Colonial	33	BSG Colonial Development 06	1	Colonial Scythe	etapa	5	0	0	0	0
+Colonial	33	BSG Colonial Development 06	1	Colonial Aesir	comparación	5	0	0	0	0
+Colonial	33	BSG Colonial Development 06	2	Colonial Scythe	etapa	5	0	0	0	0
+Colonial	33	BSG Colonial Development 06	2	Colonial Aesir	comparación	5	0	0	0	0
+Colonial	34	BSG32 Colonial Escort 1	-	Colonial Scythe	solo escala	-	-	-	-	-
+Colonial	35	BSG32 Colonial Escort 2	1	Colonial Scythe	etapa	5	0	0	0	0
+Colonial	35	BSG32 Colonial Escort 2	1	Colonial Aesir	comparación	5	0	0	0	0
+Colonial	36	BSG32 Colonial Escort 3	-	Colonial Scythe	solo escala	-	-	-	-	-
+Colonial	37	BSG32 Colonial Escort 4	1	Colonial Scythe	etapa	5	0	0	0	0
+Colonial	37	BSG32 Colonial Escort 4	1	Colonial Aesir	comparación	5	0	0	0	0
+Colonial	38	BSG Colonial Development 07	1	Colonial Scythe	etapa	0	9	11	0	0
+Colonial	38	BSG Colonial Development 07	1	Colonial Aesir	comparación	2	4	14	0	0
+Colonial	38	BSG Colonial Development 07	1	Colonial Scythe (Advanced)	comparación	1	6	13	0	0
+Colonial	38	BSG Colonial Development 07	2	Colonial Scythe	etapa	1	10	9	0	0
+Colonial	38	BSG Colonial Development 07	2	Colonial Aesir	comparación	4	6	10	0	0
+Colonial	38	BSG Colonial Development 07	2	Colonial Scythe (Advanced)	comparación	2	10	8	0	0
+Colonial	39	BSG14 Colonial Line Assignment	-	Colonial Scythe	solo escala	-	-	-	-	-
+Colonial	40	BSG JU Colonial Exposure	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	41	BSG JU Colonial Evacuation	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	42	BSG JU Colonial Recovery	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	42	BSG JU Colonial Recovery	1	Colonial Battlestar	comparación	0	0	0	5	0
+Colonial	43	BSG JU Colonial Settlement	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	44	BSG JU Colonial Rebuild	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	45	BSG Colonial Ghost 08	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	46	BSG Colonial Ghost 09	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	46	BSG Colonial Ghost 09	1	Colonial Battlestar	comparación	4	0	0	1	0
+Colonial	47	BSG Colonial Ghost 10	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	47	BSG Colonial Ghost 10	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	47	BSG Colonial Ghost 10	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	47	BSG Colonial Ghost 10	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	48	BSG Colonial Ghost 11	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	48	BSG Colonial Ghost 11	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	48	BSG Colonial Ghost 11	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	48	BSG Colonial Ghost 11	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	48	BSG Colonial Ghost 11	3	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	48	BSG Colonial Ghost 11	3	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	48	BSG Colonial Ghost 11	4	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	48	BSG Colonial Ghost 11	4	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	49	BSG Colonial Siege 12	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	50	BSG Colonial Siege 13	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	50	BSG Colonial Siege 13	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	50	BSG Colonial Siege 13	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	50	BSG Colonial Siege 13	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	51	BSG Colonial Siege 14	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	51	BSG Colonial Siege 14	1	Colonial Battlestar	comparación	3	0	0	2	0
+Colonial	51	BSG Colonial Siege 14	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	51	BSG Colonial Siege 14	2	Colonial Battlestar	comparación	0	0	0	5	0
+Colonial	51	BSG Colonial Siege 14	3	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	51	BSG Colonial Siege 14	3	Colonial Battlestar	comparación	3	0	0	2	0
+Colonial	51	BSG Colonial Siege 14	4	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	51	BSG Colonial Siege 14	4	Colonial Battlestar	comparación	1	0	0	4	0
+Colonial	52	BSG Colonial Siege 15	1	Colonial Aesir	etapa	0	13	7	0	0
+Colonial	52	BSG Colonial Siege 15	1	Colonial Battlestar	comparación	9	0	11	0	0
+Colonial	52	BSG Colonial Siege 15	2	Colonial Aesir	etapa	1	11	8	0	0
+Colonial	52	BSG Colonial Siege 15	2	Colonial Battlestar	comparación	13	0	7	0	0
+Colonial	52	BSG Colonial Siege 15	3	Colonial Aesir	etapa	2	12	6	0	0
+Colonial	52	BSG Colonial Siege 15	3	Colonial Battlestar	comparación	10	0	10	0	0
+Colonial	52	BSG Colonial Siege 15	4	Colonial Aesir	etapa	5	10	5	0	0
+Colonial	52	BSG Colonial Siege 15	4	Colonial Battlestar	comparación	13	0	7	0	0
+Colonial	53	BSG Colonial Siege 16	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	53	BSG Colonial Siege 16	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	53	BSG Colonial Siege 16	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	53	BSG Colonial Siege 16	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	54	BSG Colonial Lost Routes 17	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	54	BSG Colonial Lost Routes 17	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	54	BSG Colonial Lost Routes 17	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	54	BSG Colonial Lost Routes 17	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	55	BSG Colonial Lost Routes 18	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	55	BSG Colonial Lost Routes 18	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	56	BSG Colonial Lost Routes 19	1	Colonial Aesir	etapa	4	0	1	0	0
+Colonial	56	BSG Colonial Lost Routes 19	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	57	BSG Colonial Lost Routes 20	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	57	BSG Colonial Lost Routes 20	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	57	BSG Colonial Lost Routes 20	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	57	BSG Colonial Lost Routes 20	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	58	BSG Colonial Lost Routes 21	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	59	BSG Colonial Vault Nine Plans	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	60	BSG Colonial Archive Approach	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	60	BSG Colonial Archive Approach	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	61	BSG Colonial Archive Recovery	1	Colonial Aesir	etapa	2	3	0	0	0
+Colonial	61	BSG Colonial Archive Recovery	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	62	BSG Colonial Undertow Prelude 1	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	63	BSG Colonial Undertow Prelude 2	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	63	BSG Colonial Undertow Prelude 2	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	64	BSG Colonial Undertow Prelude 3	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	65	BSG Colonial Front 1	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	65	BSG Colonial Front 1	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	66	BSG Colonial Front 2	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	66	BSG Colonial Front 2	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	66	BSG Colonial Front 2	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	66	BSG Colonial Front 2	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	67	BSG Colonial Front 3	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	67	BSG Colonial Front 3	1	Colonial Battlestar	comparación	2	0	0	3	0
+Colonial	68	BSG Colonial Front 4	1	Colonial Aesir	etapa	3	2	0	0	0
+Colonial	68	BSG Colonial Front 4	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	68	BSG Colonial Front 4	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	68	BSG Colonial Front 4	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	68	BSG Colonial Front 4	3	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	68	BSG Colonial Front 4	3	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	68	BSG Colonial Front 4	4	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	68	BSG Colonial Front 4	4	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	69	BSG Colonial Changing Front 1	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	70	BSG Colonial Changing Front 2	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	70	BSG Colonial Changing Front 2	1	Colonial Battlestar	comparación	2	0	0	3	0
+Colonial	70	BSG Colonial Changing Front 2	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	70	BSG Colonial Changing Front 2	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	70	BSG Colonial Changing Front 2	3	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	70	BSG Colonial Changing Front 2	3	Colonial Battlestar	comparación	2	0	0	3	0
+Colonial	70	BSG Colonial Changing Front 2	4	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	70	BSG Colonial Changing Front 2	4	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	71	BSG Colonial Changing Front 3	1	Colonial Aesir	etapa	1	4	0	0	0
+Colonial	71	BSG Colonial Changing Front 3	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	71	BSG Colonial Changing Front 3	2	Colonial Aesir	etapa	2	3	0	0	0
+Colonial	71	BSG Colonial Changing Front 3	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	72	BSG Colonial Changing Front 4	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	72	BSG Colonial Changing Front 4	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	72	BSG Colonial Changing Front 4	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	72	BSG Colonial Changing Front 4	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	73	BSG Colonial Changing Front 5	1	Colonial Aesir	etapa	2	3	0	0	0
+Colonial	73	BSG Colonial Changing Front 5	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	73	BSG Colonial Changing Front 5	2	Colonial Aesir	etapa	3	1	0	1	0
+Colonial	73	BSG Colonial Changing Front 5	2	Colonial Battlestar	comparación	3	0	0	2	0
+Colonial	74	BSG Colonial Three Lights Save Bridge	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	75	BSG ZK Colonial Rupture	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	76	BSG Colonial Undertow 22	1	Colonial Aesir	etapa	2	0	3	0	0
+Colonial	76	BSG Colonial Undertow 22	1	Colonial Battlestar	comparación	3	0	2	0	0
+Colonial	77	BSG ZK Colonial Evacuation	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	78	BSG Colonial Undertow 23	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	78	BSG Colonial Undertow 23	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	78	BSG Colonial Undertow 23	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	78	BSG Colonial Undertow 23	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	78	BSG Colonial Undertow 23	3	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	78	BSG Colonial Undertow 23	3	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	78	BSG Colonial Undertow 23	4	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	78	BSG Colonial Undertow 23	4	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	79	BSG Colonial Undertow 24	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	79	BSG Colonial Undertow 24	1	Colonial Battlestar	comparación	4	0	0	1	0
+Colonial	79	BSG Colonial Undertow 24	2	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	79	BSG Colonial Undertow 24	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	80	BSG Colonial Vault Sortie 1	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	80	BSG Colonial Vault Sortie 1	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	81	BSG Colonial Vault Sortie 2	1	Colonial Aesir	etapa	5	0	0	0	0
+Colonial	81	BSG Colonial Vault Sortie 2	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	82	BSG ZK Reopen Study	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	83	BSG ZK Colonial Other Shore	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	84	BSG Colonial Undertow 25	1	Colonial Aesir	etapa	4	1	0	0	0
+Colonial	84	BSG Colonial Undertow 25	1	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	84	BSG Colonial Undertow 25	2	Colonial Aesir	etapa	4	1	0	0	0
+Colonial	84	BSG Colonial Undertow 25	2	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	84	BSG Colonial Undertow 25	3	Colonial Aesir	etapa	4	1	0	0	0
+Colonial	84	BSG Colonial Undertow 25	3	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	84	BSG Colonial Undertow 25	4	Colonial Aesir	etapa	4	1	0	0	0
+Colonial	84	BSG Colonial Undertow 25	4	Colonial Battlestar	comparación	5	0	0	0	0
+Colonial	85	BSG ZK Contain Expedition	-	Colonial Aesir	solo escala	-	-	-	-	-
+Colonial	86	BSG ZK Close Crossing	-	Colonial Aesir	solo escala	-	-	-	-	-
+Cylon	1	BSG33 Cylon Initial Report	-	Cylon Raider	solo escala	-	-	-	-	-
+Cylon	2	BSG32 Cylon Flight 1	-	Cylon Raider	solo escala	-	-	-	-	-
+Cylon	3	BSG32 Cylon Flight 2	-	Cylon Raider	solo escala	-	-	-	-	-
+Cylon	4	BSG32 Cylon Flight 3	-	Cylon Raider	solo escala	-	-	-	-	-
+Cylon	5	BSG32 Cylon Flight 4	-	Cylon Raider	solo escala	-	-	-	-	-
+Cylon	6	BSG32 Cylon Flight 5	-	Cylon Raider	solo escala	-	-	-	-	-
+Cylon	7	BSG32 Cylon Flight 6	-	Cylon Raider	solo escala	-	-	-	-	-
+Cylon	8	BSG Cylon 01 Reconnaissance	-	Cylon Raider	solo escala	-	-	-	-	-
+Cylon	9	BSG Cylon 02 Sabotage	-	Cylon Raider	solo escala	-	-	-	-	-
+Cylon	10	BSG Cylon 03 Assault	1	Cylon Raider	etapa	4	1	0	0	0
+Cylon	10	BSG Cylon 03 Assault	1	Cylon Raider (Advanced)	comparación	5	0	0	0	0
+Cylon	10	BSG Cylon 03 Assault	2	Cylon Raider	etapa	4	1	0	0	0
+Cylon	10	BSG Cylon 03 Assault	2	Cylon Raider (Advanced)	comparación	5	0	0	0	0
+Cylon	11	BSG Cylon Development 04	1	Cylon Raider	etapa	0	1	2	0	2
+Cylon	11	BSG Cylon Development 04	1	Cylon Raider (Advanced)	comparación	0	0	3	0	2
+Cylon	11	BSG Cylon Development 04	2	Cylon Raider	etapa	5	0	0	0	0
+Cylon	11	BSG Cylon Development 04	2	Cylon Raider (Advanced)	comparación	5	0	0	0	0
+Cylon	12	BSG32 Cylon Light Assignment	-	Cylon Raider	solo escala	-	-	-	-	-
+Cylon	13	BSG33 Cylon Veteran 1	-	Cylon Raider (Advanced)	solo escala	-	-	-	-	-
+Cylon	14	BSG33 Cylon Veteran 2	1	Cylon Raider (Advanced)	etapa	5	0	0	0	0
+Cylon	14	BSG33 Cylon Veteran 2	1	Cylon War Raider (Advanced)	comparación	5	0	0	0	0
+Cylon	14	BSG33 Cylon Veteran 2	2	Cylon Raider (Advanced)	etapa	5	0	0	0	0
+Cylon	14	BSG33 Cylon Veteran 2	2	Cylon War Raider (Advanced)	comparación	5	0	0	0	0
+Cylon	15	BSG33 Cylon Veteran Assignment	-	Cylon Raider (Advanced)	solo escala	-	-	-	-	-
+Cylon	16	BSG33 Cylon Veteran 3	1	Cylon War Raider (Advanced)	etapa	0	5	0	0	0
+Cylon	16	BSG33 Cylon Veteran 3	1	Cylon Banshee	comparación	5	0	0	0	0
+Cylon	16	BSG33 Cylon Veteran 3	2	Cylon War Raider (Advanced)	etapa	5	0	0	0	0
+Cylon	16	BSG33 Cylon Veteran 3	2	Cylon Banshee	comparación	5	0	0	0	0
+Cylon	17	BSG33 Cylon Veteran 4	-	Cylon War Raider (Advanced)	solo escala	-	-	-	-	-
+Cylon	18	BSG33 Cylon Veteran 5	1	Cylon War Raider (Advanced)	etapa	1	4	0	0	0
+Cylon	18	BSG33 Cylon Veteran 5	1	Cylon Banshee	comparación	4	0	1	0	0
+Cylon	18	BSG33 Cylon Veteran 5	2	Cylon War Raider (Advanced)	etapa	4	0	1	0	0
+Cylon	18	BSG33 Cylon Veteran 5	2	Cylon Banshee	comparación	5	0	0	0	0
+Cylon	19	BSG33 Cylon Veteran 6	1	Cylon War Raider (Advanced)	etapa	3	2	0	0	0
+Cylon	19	BSG33 Cylon Veteran 6	1	Cylon Banshee	comparación	5	0	0	0	0
+Cylon	19	BSG33 Cylon Veteran 6	2	Cylon War Raider (Advanced)	etapa	5	0	0	0	0
+Cylon	19	BSG33 Cylon Veteran 6	2	Cylon Banshee	comparación	4	0	0	1	0
+Cylon	20	BSG33 Cylon Veteran 7	-	Cylon War Raider (Advanced)	solo escala	-	-	-	-	-
+Cylon	21	BSG33 Cylon Veteran 8	1	Cylon War Raider (Advanced)	etapa	4	0	1	0	0
+Cylon	21	BSG33 Cylon Veteran 8	1	Cylon Banshee	comparación	5	0	0	0	0
+Cylon	21	BSG33 Cylon Veteran 8	2	Cylon War Raider (Advanced)	etapa	5	0	0	0	0
+Cylon	21	BSG33 Cylon Veteran 8	2	Cylon Banshee	comparación	4	0	1	0	0
+Cylon	22	BSG32 Cylon Escort Assignment	-	Cylon War Raider (Advanced)	solo escala	-	-	-	-	-
+Cylon	23	BSG JU Cylon Archive	-	Cylon Banshee	solo escala	-	-	-	-	-
+Cylon	24	BSG Jano Cylon 01	-	Cylon Banshee	solo escala	-	-	-	-	-
+Cylon	25	BSG Jano Cylon 02	1	Cylon Banshee	etapa	5	0	0	0	0
+Cylon	25	BSG Jano Cylon 02	1	Cylon Fenrir	comparación	5	0	0	0	0
+Cylon	26	BSG Jano Cylon 03	-	Cylon Banshee	solo escala	-	-	-	-	-
+Cylon	27	BSG Jano Cylon 04	-	Cylon Banshee	solo escala	-	-	-	-	-
+Cylon	28	BSG Jano Cylon 05	1	Cylon Banshee	etapa	5	0	0	0	0
+Cylon	28	BSG Jano Cylon 05	1	Cylon Fenrir	comparación	5	0	0	0	0
+Cylon	29	BSG Jano Cylon 06A	-	Cylon Banshee	solo escala	-	-	-	-	-
+Cylon	30	BSG Narrative Cylon Service 1	-	Cylon Banshee	solo escala	-	-	-	-	-
+Cylon	31	BSG Narrative Cylon Service 2	-	Cylon Banshee	solo escala	-	-	-	-	-
+Cylon	32	BSG Cylon Development 05	1	Cylon Banshee	etapa	5	0	0	0	0
+Cylon	32	BSG Cylon Development 05	1	Cylon Fenrir	comparación	5	0	0	0	0
+Cylon	33	BSG Cylon Development 06	1	Cylon Banshee	etapa	5	0	0	0	0
+Cylon	33	BSG Cylon Development 06	1	Cylon Fenrir	comparación	5	0	0	0	0
+Cylon	33	BSG Cylon Development 06	2	Cylon Banshee	etapa	5	0	0	0	0
+Cylon	33	BSG Cylon Development 06	2	Cylon Fenrir	comparación	5	0	0	0	0
+Cylon	34	BSG32 Cylon Escort 1	-	Cylon Banshee	solo escala	-	-	-	-	-
+Cylon	35	BSG32 Cylon Escort 2	1	Cylon Banshee	etapa	5	0	0	0	0
+Cylon	35	BSG32 Cylon Escort 2	1	Cylon Fenrir	comparación	5	0	0	0	0
+Cylon	36	BSG32 Cylon Escort 3	-	Cylon Banshee	solo escala	-	-	-	-	-
+Cylon	37	BSG32 Cylon Escort 4	1	Cylon Banshee	etapa	5	0	0	0	0
+Cylon	37	BSG32 Cylon Escort 4	1	Cylon Fenrir	comparación	5	0	0	0	0
+Cylon	38	BSG Cylon Development 07	1	Cylon Banshee	etapa	1	9	10	0	0
+Cylon	38	BSG Cylon Development 07	1	Cylon Fenrir	comparación	7	7	6	0	0
+Cylon	38	BSG Cylon Development 07	1	Cylon Banshee (Advanced)	comparación	2	9	9	0	0
+Cylon	38	BSG Cylon Development 07	2	Cylon Banshee	etapa	2	11	7	0	0
+Cylon	38	BSG Cylon Development 07	2	Cylon Fenrir	comparación	3	8	9	0	0
+Cylon	38	BSG Cylon Development 07	2	Cylon Banshee (Advanced)	comparación	1	12	7	0	0
+Cylon	39	BSG14 Cylon Line Assignment	-	Cylon Banshee	solo escala	-	-	-	-	-
+Cylon	40	BSG JU Cylon Exposure	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	41	BSG JU Cylon Custody	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	42	BSG JU Cylon Recovery	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	43	BSG JU Cylon Settlement	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	43	BSG JU Cylon Settlement	1	Cylon Basestar	comparación	2	0	0	3	0
+Cylon	44	BSG JU Cylon Rebuild	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	45	BSG Cylon Ghost 08	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	46	BSG Cylon Ghost 09	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	46	BSG Cylon Ghost 09	1	Cylon Basestar	comparación	3	0	0	2	0
+Cylon	47	BSG Cylon Ghost 10	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	47	BSG Cylon Ghost 10	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	47	BSG Cylon Ghost 10	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	47	BSG Cylon Ghost 10	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	48	BSG Cylon Ghost 11	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	48	BSG Cylon Ghost 11	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	48	BSG Cylon Ghost 11	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	48	BSG Cylon Ghost 11	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	48	BSG Cylon Ghost 11	3	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	48	BSG Cylon Ghost 11	3	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	48	BSG Cylon Ghost 11	4	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	48	BSG Cylon Ghost 11	4	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	49	BSG Cylon Siege 12	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	50	BSG Cylon Siege 13	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	50	BSG Cylon Siege 13	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	50	BSG Cylon Siege 13	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	50	BSG Cylon Siege 13	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	50	BSG Cylon Siege 13	3	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	50	BSG Cylon Siege 13	3	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	50	BSG Cylon Siege 13	4	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	50	BSG Cylon Siege 13	4	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	51	BSG Cylon Siege 14	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	51	BSG Cylon Siege 14	1	Cylon Basestar	comparación	3	0	0	2	0
+Cylon	51	BSG Cylon Siege 14	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	51	BSG Cylon Siege 14	2	Cylon Basestar	comparación	4	0	0	1	0
+Cylon	51	BSG Cylon Siege 14	3	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	51	BSG Cylon Siege 14	3	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	51	BSG Cylon Siege 14	4	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	51	BSG Cylon Siege 14	4	Cylon Basestar	comparación	2	0	0	3	0
+Cylon	52	BSG Cylon Siege 15	1	Cylon Fenrir	etapa	1	13	6	0	0
+Cylon	52	BSG Cylon Siege 15	1	Cylon Basestar	comparación	13	0	7	0	0
+Cylon	52	BSG Cylon Siege 15	2	Cylon Fenrir	etapa	0	14	6	0	0
+Cylon	52	BSG Cylon Siege 15	2	Cylon Basestar	comparación	14	0	6	0	0
+Cylon	52	BSG Cylon Siege 15	3	Cylon Fenrir	etapa	3	13	4	0	0
+Cylon	52	BSG Cylon Siege 15	3	Cylon Basestar	comparación	15	0	5	0	0
+Cylon	52	BSG Cylon Siege 15	4	Cylon Fenrir	etapa	10	6	4	0	0
+Cylon	52	BSG Cylon Siege 15	4	Cylon Basestar	comparación	16	0	4	0	0
+Cylon	53	BSG Cylon Siege 16	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	53	BSG Cylon Siege 16	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	53	BSG Cylon Siege 16	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	53	BSG Cylon Siege 16	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	54	BSG Cylon Lost Routes 17	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	54	BSG Cylon Lost Routes 17	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	54	BSG Cylon Lost Routes 17	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	54	BSG Cylon Lost Routes 17	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	55	BSG Cylon Lost Routes 18	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	55	BSG Cylon Lost Routes 18	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	56	BSG Cylon Lost Routes 19	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	56	BSG Cylon Lost Routes 19	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	57	BSG Cylon Lost Routes 20	1	Cylon Fenrir	etapa	0	5	0	0	0
+Cylon	57	BSG Cylon Lost Routes 20	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	57	BSG Cylon Lost Routes 20	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	57	BSG Cylon Lost Routes 20	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	58	BSG Cylon Lost Routes 21	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	59	BSG Cylon Vault Nine Plans	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	60	BSG Cylon Archive Approach	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	60	BSG Cylon Archive Approach	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	61	BSG Cylon Archive Recovery	1	Cylon Fenrir	etapa	3	2	0	0	0
+Cylon	61	BSG Cylon Archive Recovery	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	62	BSG Cylon Undertow Prelude 1	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	63	BSG Cylon Undertow Prelude 2	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	63	BSG Cylon Undertow Prelude 2	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	64	BSG Cylon Undertow Prelude 3	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	65	BSG Cylon Front 1	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	65	BSG Cylon Front 1	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	66	BSG Cylon Front 2	1	Cylon Fenrir	etapa	2	3	0	0	0
+Cylon	66	BSG Cylon Front 2	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	66	BSG Cylon Front 2	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	66	BSG Cylon Front 2	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	67	BSG Cylon Front 3	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	67	BSG Cylon Front 3	1	Cylon Basestar	comparación	2	0	0	3	0
+Cylon	68	BSG Cylon Front 4	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	68	BSG Cylon Front 4	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	68	BSG Cylon Front 4	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	68	BSG Cylon Front 4	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	68	BSG Cylon Front 4	3	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	68	BSG Cylon Front 4	3	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	68	BSG Cylon Front 4	4	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	68	BSG Cylon Front 4	4	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	69	BSG Cylon Changing Front 1	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	70	BSG Cylon Changing Front 2	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	70	BSG Cylon Changing Front 2	1	Cylon Basestar	comparación	2	0	0	3	0
+Cylon	70	BSG Cylon Changing Front 2	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	70	BSG Cylon Changing Front 2	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	70	BSG Cylon Changing Front 2	3	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	70	BSG Cylon Changing Front 2	3	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	70	BSG Cylon Changing Front 2	4	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	70	BSG Cylon Changing Front 2	4	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	71	BSG Cylon Changing Front 3	1	Cylon Fenrir	etapa	3	2	0	0	0
+Cylon	71	BSG Cylon Changing Front 3	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	71	BSG Cylon Changing Front 3	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	71	BSG Cylon Changing Front 3	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	72	BSG Cylon Changing Front 4	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	72	BSG Cylon Changing Front 4	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	72	BSG Cylon Changing Front 4	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	72	BSG Cylon Changing Front 4	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	73	BSG Cylon Changing Front 5	1	Cylon Fenrir	etapa	2	3	0	0	0
+Cylon	73	BSG Cylon Changing Front 5	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	73	BSG Cylon Changing Front 5	2	Cylon Fenrir	etapa	0	4	0	1	0
+Cylon	73	BSG Cylon Changing Front 5	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	74	BSG Cylon Three Lights Save Bridge	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	75	BSG ZK Cylon Rupture	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	76	BSG Cylon Undertow 22	1	Cylon Fenrir	etapa	3	0	2	0	0
+Cylon	76	BSG Cylon Undertow 22	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	77	BSG ZK Cylon Separation	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	78	BSG Cylon Undertow 23	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	78	BSG Cylon Undertow 23	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	78	BSG Cylon Undertow 23	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	78	BSG Cylon Undertow 23	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	78	BSG Cylon Undertow 23	3	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	78	BSG Cylon Undertow 23	3	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	78	BSG Cylon Undertow 23	4	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	78	BSG Cylon Undertow 23	4	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	79	BSG Cylon Undertow 24	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	79	BSG Cylon Undertow 24	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	79	BSG Cylon Undertow 24	2	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	79	BSG Cylon Undertow 24	2	Cylon Basestar	comparación	4	0	0	1	0
+Cylon	80	BSG Cylon Vault Sortie 1	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	80	BSG Cylon Vault Sortie 1	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	81	BSG Cylon Vault Sortie 2	1	Cylon Fenrir	etapa	5	0	0	0	0
+Cylon	81	BSG Cylon Vault Sortie 2	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	82	BSG ZK Reopen Study	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	83	BSG ZK Cylon Other Shore	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	84	BSG Cylon Undertow 25	1	Cylon Fenrir	etapa	3	2	0	0	0
+Cylon	84	BSG Cylon Undertow 25	1	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	84	BSG Cylon Undertow 25	2	Cylon Fenrir	etapa	4	1	0	0	0
+Cylon	84	BSG Cylon Undertow 25	2	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	84	BSG Cylon Undertow 25	3	Cylon Fenrir	etapa	3	2	0	0	0
+Cylon	84	BSG Cylon Undertow 25	3	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	84	BSG Cylon Undertow 25	4	Cylon Fenrir	etapa	4	1	0	0	0
+Cylon	84	BSG Cylon Undertow 25	4	Cylon Basestar	comparación	5	0	0	0	0
+Cylon	85	BSG ZK Contain Expedition	-	Cylon Fenrir	solo escala	-	-	-	-	-
+Cylon	86	BSG ZK Close Crossing	-	Cylon Fenrir	solo escala	-	-	-	-	-
