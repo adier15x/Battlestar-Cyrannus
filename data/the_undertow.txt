@@ -35,6 +35,7 @@
 		"mass" "320"
 		"drag" "4.8"
 		"heat dissipation" ".62"
+		"energy capacity" "100"
 		"fuel capacity" "600"
 		"cargo space" "12"
 		"outfit space" "360"

@@ -52,7 +52,28 @@ START_AND_DEPART = """		input
 			key Return
 """
 
+# El escudo se recupera entre impactos ligeros. La lanza y la extractora
+# superan las 165 unidades de un solo golpe con el equipo de fábrica.
+TARGET = """ship "Blanco de prueba"
+	sprite "ship/shuttle"
+	attributes
+		category "Transport"
+		"mass" 200
+		"drag" 4
+		"shields" 165
+		"shield generation" 12
+		"hull" 10
+		"hull repair rate" 3
+		"energy generation" 50
+		"energy capacity" 500
+		"required crew" 1
+		"bunks" 1
+		"heat dissipation" 1
+"""
+UNDERTOW = ("Echo", "Husk", "Maw")
+
 ASSAYS = (
+    *((model, f"Undertow {model}", "Blanco de prueba") for model in UNDERTOW),
     ("interceptors", "Colonial Viper", "Cylon Raider"),
     ("escorts", "Colonial Glaive", "Cylon Liche"),
     ("line", "Colonial Vanir", "Cylon Hel"),
@@ -92,7 +113,7 @@ def starting(ship_lines):
 
 
 def duel(left, right, name):
-    return PORT + starting(["Star Barge"]) + PULSE + f"""
+    scenario = PORT + starting(["Star Barge"]) + PULSE + f"""
 mission "CE Trial"
 	name "Cease fire after a disable"
 	landing
@@ -126,7 +147,20 @@ test "CE {name}"
 			"CE Trial: active" == 1
 		input
 			key d
-		label "watch"
+"""
+    if name in UNDERTOW:
+        return scenario + f"""		label "watch"
+		apply
+			"CE attempts" ++
+		branch "watch"
+			not "CE red disabled"
+			"CE attempts" < 1500
+		assert
+			has "CE red disabled"
+		debug "CE_COMBAT_{name}_BLUE"
+
+{TARGET}"""
+    return scenario + f"""		label "watch"
 		branch "blue"
 			has "CE blue disabled"
 		branch "red"
@@ -202,6 +236,8 @@ def run(test, fixture, repo, engine, resources, source, output, graphical=False)
         env = {**os.environ, "SDL_VIDEODRIVER": "offscreen", "ALSOFT_DRIVERS": "null",
                "LIBGL_ALWAYS_SOFTWARE": "1", "XDG_CACHE_HOME": str(config / "cache")}
         cmd = [str(engine), "-r", str(resources), "-c", str(config), "--test", test]
+        if test in {f"CE {model}" for model in UNDERTOW}:
+            cmd.extend(["--rng-seed", "42", "--tq-threads", "2"])
         if graphical:
             cmd.append("--debug")
         with output.open("w", encoding="utf-8") as results:
