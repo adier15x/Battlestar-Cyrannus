@@ -98,10 +98,10 @@ def select(files, base, retired):
     if unknown:
         raise ValueError(f"Sin clasificar: {sorted(unknown)}")
     expected = {p: oid for p, oid in base.items() if not p.startswith("docs/")}
-    expected.update(UNDERTOW)
     families = {family(p) for p in expected if p.startswith("images/")}
     if retired - families:
         raise ValueError("Familia desconocida en las retiradas")
+    expected.update(UNDERTOW)
     for path, oid in list(expected.items()):
         if path.startswith("images/") and family(path) in retired:
             if path in files:
