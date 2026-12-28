@@ -67,8 +67,50 @@ def check_mounts():
         raise AssertionError(f"Cobertura de anclajes o escalas incorrecta: {moved}, {scaled}")
 
 
+def check_engines():
+    """Valida el archivo de superposición y limita su alcance a efectos y anclajes."""
+    styles = {f"effect/cyrannus/motores/{style}" for style in pkg.ENGINE_STYLES}
+    definition = pkg.git("show", "HEAD:" + pkg.ENGINE_DATA).decode()
+    ships = {}
+    for line in definition.splitlines():
+        parts = shlex.split(line, comments=True)
+        if not parts:
+            continue
+        key, *values = parts
+        if key == "ship":
+            name, = values
+            assert name not in ships
+            ships[name] = points = Counter()
+            positions = set()
+            continue
+        points[key] += 1
+        if key in {"engine", "reverse engine", "steering engine"}:
+            x, y, zoom = map(Decimal, values)
+            assert zoom > 0 and (x, y) not in positions, (name, line)
+            positions.add((x, y))
+        elif key in {"flare sprite", "reverse flare sprite", "steering flare sprite"}:
+            assert len(values) == 1 and values[0] in styles
+        elif key in {"frame rate", "scale"}:
+            assert len(values) == (2 if key == "scale" else 1)
+            assert all(Decimal(v) > 0 for v in values)
+        elif key == "angle":
+            assert values in (["-90"], ["90"])
+        else:
+            assert key in {"left", "right", "attributes"} and not values
+    for name, points in ships.items():
+        assert points["attributes"] == points["flare sprite"] == points["steering flare sprite"] == 1
+        assert points["engine"] > 0 and points["steering engine"] == points["angle"] == 4
+        assert points["left"] == points["right"] == 2
+        assert points["scale"] == points["frame rate"] == 2 + points["reverse flare sprite"]
+        spare = int(name in {"Colonial Defender", "Colonial Valkyrie"})
+        assert points["reverse engine"] == 2 * (points["reverse flare sprite"] + spare)
+    assert len(ships) == 199 and sum(p["engine"] for p in ships.values()) == 516
+    assert sum(p["reverse flare sprite"] for p in ships.values()) == 10
+
+
 def main(installer, source):
     check_mounts()
+    check_engines()
     base, current = pkg.tree(pkg.BASE), pkg.tree("HEAD")
     with open("tools/retiradas.tsv", encoding="utf-8") as f:
         retired = {row["familia"] for row in csv.DictReader(f, delimiter="\t")}
@@ -101,12 +143,12 @@ def main(installer, source):
     images, masters = pkg.flight_assets()
     if not images.keys() <= selected.keys() or masters & selected.keys():
         raise AssertionError("Selección incorrecta de texturas y maestros")
-    for path in images:
+    for path in images.keys() | pkg.engine_assets().keys():
         missing = current.copy()
         del missing[path]
         must_fail(pkg.select, missing, base, retired)
         must_fail(pkg.select, {**current, path: base.get(path, "alterado")}, base, retired)
-    for path in (pkg.FLIGHT_INDEX, pkg.FLIGHT_DIR+"extra@2x.png", pkg.FLIGHT_DOCS+"extra.txt"):
+    for path in (pkg.ENGINE_DIR+"colonial+8.png", pkg.FLIGHT_INDEX, pkg.FLIGHT_DIR+"extra@2x.png", pkg.FLIGHT_DOCS+"extra.txt"):
         must_fail(pkg.select, {**current, path: "alterado"}, base, retired)
     must_fail(pkg.portable, ["a/b", "A/B"])
     must_fail(pkg.portable, ["a/../b"])
@@ -128,10 +170,10 @@ def main(installer, source):
 
     # Suma de cargas DEFLATE por categoría en el instalador revisado.
     limits = {
-        "data": 563882,
+        "data": 575048,
         "docs": 13819,
         "images/_menu": 8983442,
-        "images/effect": 8187877,
+        "images/effect": 9670531,
         "images/hardpoint": 330752,
         "images/haze": 17302971,
         "images/icon": 12232,
@@ -144,7 +186,7 @@ def main(installer, source):
         "images/scene": 6055160,
         "images/ship": 46845172,
         "images/thumbnail": 4579250,
-        "raíz": 240804,
+        "raíz": 241100,
         "sounds": 1353878,
     }
     for cat, size in sorted(totals.items()):

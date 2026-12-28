@@ -60,7 +60,12 @@ FLIGHT_INDEX = "tools/vuelo3d.tsv"
 FLIGHT_BLOB = "acd67f6fbef388d139b014faf571d1bc2b7c88b8"
 FLIGHT_DOCS = "docs/arsenal_propio/torretas/vuelo3d/"
 FLIGHT_DIR = "images/hardpoint/cyrannus/"
-DEV.add(FLIGHT_INDEX)
+ENGINE_DATA = "data/zzzz_propulsores.txt"
+ENGINE_BLOB = "5d9b1c86a35febe5e82c81cbd9d820b3890211cb"
+ENGINE_DIR = "images/effect/cyrannus/motores/"
+ENGINE_TREE = "25ca06d475027e3be02ac7a65ff9726413980a17"
+ENGINE_STYLES = ("colonial", "cylon", "civil", "independiente", "archivo", "zhakor")
+DEV.update({FLIGHT_INDEX, "tools/propulsores.cpp", "docs/PROPULSORES.md"})
 DEV.update(FLIGHT_DOCS + name for name in (
     "README.md", "PILOTO.md", "__init__.py", "banco42.py", "catalogo.tsv",
     "cañones.tsv", "comparar.py", "ensayo.py", "exportar42.py", "galeria.html",
@@ -141,6 +146,15 @@ def flight_assets():
     return images, masters
 
 
+@cache
+def engine_assets():
+    # El árbol fija tanto los nombres como los bytes de las seis secuencias.
+    frames = tree(ENGINE_TREE)
+    if frames.keys() != {f"{name}+{i}.png" for name in ENGINE_STYLES for i in range(8)}:
+        raise ValueError("Secuencias de propulsión incompletas")
+    return {ENGINE_DATA: ENGINE_BLOB, **{ENGINE_DIR + p: oid for p, oid in frames.items()}}
+
+
 def select(files, base, retired):
     if files.get(FLIGHT_INDEX) != FLIGHT_BLOB:
         raise ValueError("Falta o cambió el índice auditado de montajes")
@@ -150,11 +164,13 @@ def select(files, base, retired):
     if {p for p in base if p.startswith(FLIGHT_DIR)} != {p for p in images if not p.endswith("@2x.png")}:
         raise ValueError("Los montajes no corresponden a las 42 familias originales")
     # Inventario cerrado. Una ruta nueva exige una decisión incluso dentro de docs.
-    unknown = files.keys() - base.keys() - DEV - CREDITS - images.keys() - masters
+    engines = engine_assets()
+    unknown = files.keys() - base.keys() - DEV - CREDITS - images.keys() - masters - engines.keys()
     if unknown:
         raise ValueError(f"Sin clasificar: {sorted(unknown)}")
     expected = {p: oid for p, oid in base.items() if not p.startswith("docs/")}
     expected.update(images)
+    expected.update(engines)
     families = {family(p) for p in expected if p.startswith("images/")}
     if retired - families:
         raise ValueError("Familia desconocida en las retiradas")
