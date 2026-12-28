@@ -1,0 +1,57 @@
+Cascos y miniaturas UNSC y Covenant aportados en images.zip. Avisos originales de Halo HomeSystems.
+# Halo HomeSystems
+
+## Description
+Most recent release details a partial remaster of the UNSC faction, with the Covenant and Ancients to be done later down the track.
+
+Adds 3 factions: the UNSC, the Covenant, and the Ancients from the Halo franchise (not to be confused with Halo Dynamis).
+
+## Compatibility
+- Requires Nexerelin.
+- Requires LazyLib, GraphicsLib, LunaLib, and MagicLib
+
+- NOT COMPATIBLE WITH ORIGINAL OR EXPANDED UNSC MOD.
+
+- Supports Combat Chatter, not required.
+
+## Known Issues
+- Backup AI Captains can't cycle right now, and has a placeholder Gamma Core description.
+
+## Credits
+- Assets taken from UNSC mod by AppleMarineXX and expansion by StargazerRJL mainly for weapons and some Covenant ships.
+- Sprites taken from Halo wiki and free-to-access artworks on Artstation by Jared Harris (most sprites from here).
+- Tartiflette for system background assets.
+- Other sprites made using AI (since I can't art).
+
+## Other
+[GraphicsLib]: https://fractalsoftworks.com/forum/index.php?topic=10982.0
+[MagicLib]: https://github.com/MagicLibStarsector/MagicLib/
+[LazyLib]: https://github.com/LazyWizard/lazylib/
+[LunaLib]: https://github.com/Lukas22041/LunaLib/
+[Nexelerin]: https://github.com/Histidine91/Nexerelin/
+
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or
+distribute this software, either in source code form or as a compiled
+binary, for any purpose, commercial or non-commercial, and by any
+means.
+
+In jurisdictions that recognize copyright laws, the author or authors
+of this software dedicate any and all copyright interest in the
+software to the public domain. We make this dedication for the benefit
+of the public at large and to the detriment of our heirs and
+successors. We intend this dedication to be an overt act of
+relinquishment in perpetuity of all present and future rights to this
+software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <http://unlicense.org/>
+Adaptación para Cyrannus ES a partir del kit del usuario. Se generaron miniaturas y se limpiaron píxeles aislados de las máscaras de colisión. La licencia del software de origen no acredita por sí sola permisos sobre las ilustraciones de terceros ni sobre Halo. Verificar los derechos antes de publicar.

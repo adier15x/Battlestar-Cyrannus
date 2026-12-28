@@ -30,7 +30,7 @@ def main(installer, source):
     for p in ("tools/registro.log", "docs/ensayo.txt", "images/ship/copia.png",
               "data/backup.txt", "dist/salida.zip", "sounds/.cache/audio.wav"):
         must_fail(pkg.select, {**current, p: "nuevo"}, base, retired)
-    for p in ("images/ship/bsg_user_glaive@sw@2x.png", "images/_menu/haze-sarifa+3.jpg",
+    for p in (pkg.FLEET_INDEX, *pkg.fleet_assets(), "images/ship/bsg_user_glaive@sw@2x.png", "images/_menu/haze-sarifa+3.jpg",
               "data/test_start.txt", "sounds/bc_col_laser.wav", "license_boss_loot.txt"):
         missing = current.copy()
         del missing[p]
@@ -82,7 +82,7 @@ def main(installer, source):
 
     # Suma de cargas DEFLATE por categoría en el instalador revisado.
     limits = {
-        "data": 563882,
+        "data": 571630,
         "docs": 13819,
         "images/_menu": 8983442,
         "images/effect": 8187877,
@@ -96,9 +96,9 @@ def main(installer, source):
         "images/portrait": 637411,
         "images/projectile": 656343,
         "images/scene": 6055160,
-        "images/ship": 46845172,
-        "images/thumbnail": 4579250,
-        "raíz": 240804,
+        "images/ship": 58565954,
+        "images/thumbnail": 5048006,
+        "raíz": 242371,
         "sounds": 1353878,
     }
     for cat, size in sorted(totals.items()):
