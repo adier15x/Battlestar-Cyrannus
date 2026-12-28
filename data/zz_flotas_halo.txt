@@ -2071,3 +2071,97 @@ outfitter "BSG Test All Equipment"
 		"clear" "bsg test exercise active"
 	"on" "visit"
 		"dialog" "Observa sin abrir fuego. Cuando todas las naves de un bando queden inutilizadas o destruidas, vuelve a Skirmish Control. Si intervienes, se anulará la ronda."
+
+# Refuerzos de campaña. Cada formación conserva el gobierno de su flota.
+
+fleet "BSG Patrulla Colonial"
+	add variant 1
+		"Colonial Scythe"
+		"UNSC Paris"
+	add variant 1
+		"Colonial Maul"
+		"UNSC Charon"
+	add variant 1
+		"Colonial Scythe"
+		"UNSC Strident"
+
+fleet "BSG Colonial Deadlock Patrol"
+	add variant 1
+		"Colonial Adamant"
+		"UNSC Noryang"
+		"UNSC Broadsword"
+		"UNSC Longsword"
+
+fleet "BSG Colonial Deadlock Logistics Patrol"
+	add variant 1
+		"Colonial Orion"
+		"UNSC Atlas"
+
+fleet "BSG Colonial Deadlock Missile Patrol"
+	add variant 1
+		"Colonial Scythe"
+		"UNSC Halberd"
+		"UNSC Scholte"
+
+fleet "BSG Colonial Deadlock Capital Patrol"
+	add variant 1
+		"Colonial Janus"
+		"UNSC Infinity"
+		"UNSC Pelican"
+		"UNSC Longsword"
+		"UNSC Broadsword"
+		"UNSC Shortsword"
+	add variant 1
+		"Colonial Maul"
+		"UNSC Epoch"
+		"UNSC Marathon"
+		"UNSC Pelican"
+		"UNSC Shortsword"
+
+fleet "BSG Cylon Raid"
+	add variant 1
+		"Cylon Banshee"
+		"Covenant Ceudar"
+	add variant 1
+		"Cylon Wraith"
+		"Covenant Makar"
+	add variant 1
+		"Cylon Intruder"
+		"Covenant Ester"
+
+fleet "BSG Cylon Deadlock Patrol"
+	add variant 1
+		"Cylon Cerastes"
+		"Covenant Vindraon"
+		"Covenant Banshee"
+		"Covenant Seraph"
+
+fleet "BSG Cylon Deadlock Logistics Patrol"
+	add variant 1
+		"Cylon Hydra"
+		"Covenant Zanar"
+		"Covenant Maugen"
+
+fleet "BSG Cylon Deadlock Missile Patrol"
+	add variant 1
+		"Cylon Wraith"
+		"Covenant Sinaris"
+		"Covenant Ket"
+
+fleet "BSG Cylon Deadlock Capital Patrol"
+	add variant 1
+		"Cylon Intruder"
+		"Covenant Yerus"
+		"Covenant Phantom"
+		"Covenant Spirit"
+		"Covenant Banshee"
+		"Covenant Seraph"
+	add variant 1
+		"Cylon Intruder"
+		"Covenant Kerel"
+		"Covenant Onura"
+		"Covenant Phantom"
+		"Covenant Spirit"
+	add variant 1
+		"Cylon Cerastes"
+		"Covenant Varric"

@@ -34,7 +34,7 @@ DEV = {".gitattributes", ".gitignore", ".github/workflows/paquete.yml",
        "tools/empaquetar.py", "tools/retiradas.tsv", "tools/pruebas.py",
        "docs/DISTRIBUCION.md"}
 FLEET_INDEX = "tools/flotas.tsv"
-FLEET_BLOB = "5f0c2ead08cb39ea06e136e724e27923f024c637"
+FLEET_BLOB = "475a6b0829dd44051fd234ab575991d9636f7e5f"
 DEV.update({FLEET_INDEX, "docs/FLOTAS.md"})
 
 
