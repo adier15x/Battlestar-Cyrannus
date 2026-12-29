@@ -1,0 +1,12 @@
+system "Campo de dificultad"
+	pos 53810 51810
+	government Republic
+	habitable 0
+
+government "Banco Azul"
+	"attitude toward"
+		"Banco Rojo" -1
+
+government "Banco Rojo"
+	"attitude toward"
+		"Banco Azul" -1

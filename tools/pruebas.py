@@ -36,8 +36,8 @@ def main(installer, source):
         del missing[p]
         must_fail(pkg.select, missing, base, retired)
         must_fail(pkg.select, {**current, p: "alterado"}, base, retired)
-    # Una copia anterior de cualquiera de los archivos dejaría armas sin energía.
-    for path in pkg.UNDERTOW:
+    # Detectar datos anteriores a las correcciones de energía y de campaña.
+    for path in pkg.CAMPAIGN_DATA:
         must_fail(pkg.select, {**current, path: base[path]}, base, retired)
         must_fail(pkg.select, {**current, path: "alterado"}, base, retired)
         must_fail(pkg.select, {p: oid for p, oid in current.items() if p != path}, base, retired)
@@ -82,7 +82,7 @@ def main(installer, source):
 
     # Suma de cargas DEFLATE por categoría en el instalador revisado.
     limits = {
-        "data": 563882,
+        "data": 564789,
         "docs": 13819,
         "images/_menu": 8983442,
         "images/effect": 8187877,
