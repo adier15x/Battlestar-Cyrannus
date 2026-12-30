@@ -41,7 +41,8 @@ outfit "BC col Mining Laser Turret"
 		sprite "projectile/cyrannus/colonial_mining_laser_mining"
 			"frame rate" 1
 		"hardpoint sprite" "hardpoint/cyrannus/bc_col_mining_laser_turret"
-		"hardpoint offset" 0.5 5.
+			"scale" "0.78"
+		"hardpoint offset" "0.39" "3.9"
 		sound "mining laser"
 		"hit effect" "Cyrannus arsenal Colonial beam laser impact"
 		"inaccuracy" .35

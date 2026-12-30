@@ -71,7 +71,7 @@
 		"engine capacity" "100"
 		"bsg light ordnance mounts" "1"
 		"energy capacity" "1800"
-	"turret" "-5.174145" "-150.050204" "R2Dual Laser Turret"
+	"turret" "-5" "-121" "R2Dual Laser Turret"
 	"outfits"
 		"R2Dual Laser Turret" "1"
 		"Hyperdrive" "1"
