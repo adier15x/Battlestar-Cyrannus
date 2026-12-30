@@ -30,7 +30,7 @@ def main(installer, source):
     for p in ("tools/registro.log", "docs/ensayo.txt", "images/ship/copia.png",
               "data/backup.txt", "dist/salida.zip", "sounds/.cache/audio.wav"):
         must_fail(pkg.select, {**current, p: "nuevo"}, base, retired)
-    for p in ("images/ship/bsg_user_glaive@sw@2x.png", "images/_menu/haze-sarifa+3.jpg",
+    for p in (pkg.FLEET_INDEX, *pkg.fleet_assets(), "images/ship/bsg_user_glaive@sw@2x.png", "images/_menu/haze-sarifa+3.jpg",
               "data/test_start.txt", "sounds/bc_col_laser.wav", "license_boss_loot.txt"):
         missing = current.copy()
         del missing[p]
@@ -101,6 +101,12 @@ def main(installer, source):
         "raíz": 240804,
         "sounds": 1353878,
     }
+    # Incrementos medidos para las 92 rutas de flotas, independientes de los
+    # límites de la campaña, los montajes y los efectos de propulsión.
+    limits["data"] += 8063
+    limits["raíz"] += 1567
+    limits["images/ship"] += 11720782
+    limits["images/thumbnail"] += 468756
     for cat, size in sorted(totals.items()):
         if size > limits.get(cat, 0):
             print(f"::warning::Aumento en {cat}: {limits.get(cat, 0)} → {size} bytes")

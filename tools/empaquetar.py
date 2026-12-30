@@ -44,6 +44,20 @@ CREDITS = {
 DEV = {".gitattributes", ".gitignore", ".github/workflows/paquete.yml",
        "tools/empaquetar.py", "tools/retiradas.tsv", "tools/pruebas.py",
        "docs/DISTRIBUCION.md"}
+FLEET_INDEX = "tools/flotas.tsv"
+FLEET_BLOB = "475a6b0829dd44051fd234ab575991d9636f7e5f"
+DEV.update({FLEET_INDEX, "docs/FLOTAS.md"})
+
+
+@cache
+def fleet_assets():
+    lines = git("cat-file", "blob", FLEET_BLOB).decode().splitlines()
+    assets = {path: oid for oid, path in (line.split("\t") for line in lines)}
+    if len(assets) != 92:
+        raise ValueError("Inventario de flotas incompleto")
+    return assets
+
+
 FLIGHT_INDEX = "tools/vuelo3d.tsv"
 FLIGHT_BLOB = "acd67f6fbef388d139b014faf571d1bc2b7c88b8"
 FLIGHT_DOCS = "docs/arsenal_propio/torretas/vuelo3d/"
@@ -138,6 +152,14 @@ def select(files, base, retired):
     images, masters = flight_assets()
     if masters - files.keys():
         raise ValueError("Falta un maestro de vuelo")
+    if files.get(FLEET_INDEX) != FLEET_BLOB:
+        raise ValueError("Falta o cambió el inventario de las flotas")
+    fleet = fleet_assets()
+    if fleet.keys() & (base.keys() | images.keys()):
+        raise ValueError("Colisión con una ruta protegida")
+    # Ampliar solo la copia local del inventario. Los extras pasan por las
+    # mismas comprobaciones de rutas, retiradas y contenido que la referencia.
+    base = base | fleet
     if {p for p in base if p.startswith(FLIGHT_DIR)} != {p for p in images if not p.endswith("@2x.png")}:
         raise ValueError("Los montajes no corresponden a las 42 familias originales")
     # Inventario cerrado. Una ruta nueva exige una decisión incluso dentro de docs.

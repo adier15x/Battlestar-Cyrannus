@@ -1,0 +1,2167 @@
+ship "UNSC Infinity"
+	plural "UNSC Infinity"
+	sprite "ship/unsc infinity"
+	thumbnail "thumbnail/unsc infinity"
+	swizzle 0
+	"attributes"
+		"energy consumption" "2.2"
+		"shield generation multiplier" "-0.12"
+		"turn multiplier" "-0.075"
+		"bsg computer capacity" "2"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Superheavy"
+		"cost" "44880000"
+		"shields" "42940"
+		"hull" "80514"
+		"required crew" "40"
+		"bunks" "200"
+		"mass" "4025"
+		"drag" "22.4"
+		"heat dissipation" "0.44"
+		"fuel capacity" "1450"
+		"cargo space" "380"
+		"outfit space" "897"
+		"weapon capacity" "355"
+		"engine capacity" "202"
+		"shield generation" "1.25"
+		"hull repair rate" "0.65"
+		"bsg light ordnance mounts" "8"
+		"bsg medium ordnance mounts" "8"
+		"bsg heavy ordnance mounts" "8"
+		"bsg nuclear ordnance mounts" "2"
+		"bsg xl ordnance mounts" "8"
+	engine -26.16 357.33
+		zoom 0.82
+	engine 0 366
+		zoom 0.82
+	engine 26.16 357.67
+		zoom 0.82
+	turret -39 -192 "Tempest Heavy Cannon Battery"
+	turret 39 -192 "Tempest Heavy Cannon Battery"
+	turret -39 -89 "Tempest Heavy Cannon Battery"
+	turret 39 -89 "Tempest Heavy Cannon Battery"
+	turret -39 15 "Colonial HD-X40(M) Deluge Battery (Shield)"
+	turret 39 15 "Colonial HD-X40(M) Deluge Battery (Hull)"
+	turret -39 118 "Heavy Anti-Missile Turret"
+	turret 39 118 "Heavy Anti-Missile Turret"
+	bay Fighter -39 -15 back
+	bay Fighter 39 -15 back
+	bay Fighter -39 41 back
+	bay Fighter 39 41 back
+	bay Fighter -39 96 back
+	bay Fighter 39 96 back
+	bay Fighter -39 152 back
+	bay Fighter 39 152 back
+	bay Fighter -39 207 back
+	bay Fighter 39 207 back
+	outfits
+		"BSG Colonial Control de Cubierta" 1
+		"Tempest Heavy Cannon Battery" 4
+		"Heavy Anti-Missile Turret" 2
+		"Double Plasma Core" 2
+		"A520 Atomic Thruster" 1
+		"A525 Atomic Steering" 1
+		"Large Heat Shunt" 3
+		"Hyperdrive" 1
+		"Large Battery Module" 1
+		"Colonial HD-X40(M) Deluge Battery (Shield)" 1
+		"Colonial HD-X40(M) Deluge Battery (Hull)" 1
+		"BSG XL Shield Warhead" 12
+		"BSG XL Hull Warhead" 12
+	"explode" "tiny explosion" "14"
+	"explode" "small explosion" "20"
+	"explode" "medium explosion" "20"
+	"explode" "large explosion" "20"
+	"explode" "huge explosion" "12"
+	"final explode" "final explosion large"
+	description "Buque insignia · UNSC. Dispone de 10 plazas para cazas."
+
+ship "UNSC Epoch"
+	plural "UNSC Epoch"
+	sprite "ship/unsc epoch"
+	thumbnail "thumbnail/unsc epoch"
+	swizzle 0
+	"attributes"
+		"bsg computer capacity" "2"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Superheavy"
+		"cost" "29400000"
+		"shields" "36480"
+		"hull" "75600"
+		"required crew" "40"
+		"bunks" "200"
+		"mass" "3150"
+		"drag" "17.0"
+		"heat dissipation" "0.5"
+		"fuel capacity" "1400"
+		"cargo space" "220"
+		"outfit space" "1450"
+		"weapon capacity" "560"
+		"engine capacity" "240"
+		"shield generation" "1"
+		"hull repair rate" "0.4"
+		"bsg light ordnance mounts" "14"
+		"bsg medium ordnance mounts" "14"
+		"bsg heavy ordnance mounts" "14"
+		"bsg nuclear ordnance mounts" "2"
+		"bsg xl ordnance mounts" "14"
+	engine -20.97 283.67
+		zoom 0.71
+	engine -7.47 284
+		zoom 0.71
+	engine 7.73 284
+		zoom 0.71
+	engine 21.49 283.67
+		zoom 0.71
+	gun -19 -200 "Colonial HD-X40(M) Deluge Tube (Hull)"
+	gun 19 -200 "Colonial HD-X40(M) Deluge Tube (Shield)"
+	gun -19 -165 "Colonial HD-X40(M) Deluge Tube (Hull)"
+	gun 19 -165 "Colonial HD-X40(M) Deluge Tube (Shield)"
+	turret -30 -148 "Tempest Heavy Cannon Battery"
+	turret 30 -148 "Tempest Heavy Cannon Battery"
+	turret -30 -88 "Tempest Heavy Cannon Battery"
+	turret 30 -88 "Tempest Heavy Cannon Battery"
+	turret -30 -29 "Tempest Heavy Cannon Battery"
+	turret 30 -29 "Tempest Heavy Cannon Battery"
+	turret -30 31 "Tempest Heavy Cannon Battery"
+	turret 30 31 "Tempest Heavy Cannon Battery"
+	turret -30 91 "Heavy Anti-Missile Turret"
+	turret 30 91 "Heavy Anti-Missile Turret"
+	bay Fighter -30 -11 back
+	bay Fighter 30 -11 back
+	bay Fighter -30 17 back
+	bay Fighter 30 17 back
+	bay Fighter -30 46 back
+	bay Fighter 30 46 back
+	bay Fighter -30 74 back
+	bay Fighter 30 74 back
+	bay Fighter -30 103 back
+	bay Fighter 30 103 back
+	bay Fighter -30 131 back
+	bay Fighter 30 131 back
+	bay Fighter -30 160 back
+	bay Fighter 30 160 back
+	outfits
+		"BSG Colonial Control de Cubierta" 1
+		"Fusion Reactor" 3
+		"A860 Atomic Thruster" 1
+		"A865 Atomic Steering" 1
+		"Liquid Helium Cooler" 4
+		"LP288a Battery Pack" 1
+		"Hyperdrive" 1
+		"Tempest Heavy Cannon Battery" 8
+		"Heavy Anti-Missile Turret" 2
+		"Colonial HD-X40(M) Deluge Tube (Hull)" 2
+		"Colonial HD-X40(M) Deluge Tube (Shield)" 2
+		"BSG XL Hull Warhead" 24
+		"BSG XL Shield Warhead" 24
+	"explode" "tiny explosion" "14"
+	"explode" "small explosion" "20"
+	"explode" "medium explosion" "20"
+	"explode" "large explosion" "20"
+	"explode" "huge explosion" "12"
+	"final explode" "final explosion large"
+	description "Portaaviones pesado · UNSC. Dispone de 14 plazas para cazas."
+
+ship "UNSC Noryang"
+	plural "UNSC Noryang"
+	sprite "ship/unsc noryang"
+	thumbnail "thumbnail/unsc noryang"
+	swizzle 0
+	"attributes"
+		"bsg computer capacity" "2"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "6300000"
+		"shields" "9880"
+		"hull" "21420"
+		"required crew" "18"
+		"bunks" "64"
+		"mass" "651"
+		"drag" "7.4"
+		"heat dissipation" "0.45"
+		"fuel capacity" "800"
+		"cargo space" "75"
+		"outfit space" "700"
+		"weapon capacity" "220"
+		"engine capacity" "110"
+		"shield generation" "0.4"
+		"bsg light ordnance mounts" "6"
+		"bsg medium ordnance mounts" "6"
+	engine -17.12 189.33
+		zoom 1
+	engine 17.3 189.33
+		zoom 1
+	turret -21 -101 "Hurricane Medium Cannon Battery"
+	turret 20 -101 "Hurricane Medium Cannon Battery"
+	turret -21 -19 "Hurricane Medium Cannon Battery"
+	turret 21 -19 "Hurricane Medium Cannon Battery"
+	turret -21 62 "Heavy Anti-Missile Turret"
+	turret 21 62 "Heavy Anti-Missile Turret"
+	bay Fighter -21 -8 back
+	bay Fighter 21 -8 back
+	bay Fighter -21 50 back
+	bay Fighter 21 50 back
+	bay Fighter -21 109 back
+	bay Fighter 21 109 back
+	outfits
+		"BSG Colonial Control de Cubierta" 1
+		"Fission Reactor" 3
+		"LP144a Battery Pack" 1
+		"A370 Atomic Thruster" 1
+		"A375 Atomic Steering" 1
+		"Liquid Helium Cooler" 2
+		"Hyperdrive" 1
+		"Hurricane Medium Cannon Battery" 4
+		"Heavy Anti-Missile Turret" 2
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Portaaviones ligero · UNSC. Dispone de 6 plazas para cazas."
+
+ship "UNSC Marathon"
+	plural "UNSC Marathon"
+	sprite "ship/unsc marathon"
+	thumbnail "thumbnail/unsc marathon"
+	swizzle 0
+	"attributes"
+		"energy consumption" "1.4"
+		"turn multiplier" "0.04"
+		"bsg computer capacity" "4"
+		"bsg ew sensor channel" "1"
+		"bsg ew defense channel" "1"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"bsg ew emitter channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Heavy Warship"
+		"cost" "11550000"
+		"shields" "16720"
+		"hull" "25200"
+		"required crew" "18"
+		"bunks" "90"
+		"mass" "966"
+		"drag" "9.2"
+		"heat dissipation" "0.42"
+		"fuel capacity" "1000"
+		"cargo space" "155"
+		"outfit space" "772"
+		"weapon capacity" "300"
+		"engine capacity" "151"
+		"shield generation" "0.6"
+		"hull repair rate" "0.271429"
+		"gun ports" "0"
+		"turret mounts" "8"
+		"bsg light ordnance mounts" "8"
+		"bsg medium ordnance mounts" "8"
+		"bsg heavy ordnance mounts" "8"
+		"bsg nuclear ordnance mounts" "1"
+	engine -13.61 227.33
+		zoom 1
+	engine 14.04 227.33
+		zoom 1
+	turret -25 -120 "Cyclone Heavy Cannon Battery"
+	turret 25 -120 "Cyclone Heavy Cannon Battery"
+	turret -25 -55 "Cyclone Heavy Cannon Battery"
+	turret 25 -55 "Cyclone Heavy Cannon Battery"
+	turret -25 9 "Cyclone Heavy Cannon Battery"
+	turret 25 9 "Cyclone Heavy Cannon Battery"
+	turret -25 74 "Heavy Anti-Missile Turret"
+	turret 25 74 "Heavy Anti-Missile Turret"
+	outfits
+		"BSG Colonial DRADIS Pasivo" 1
+		"BSG Colonial Auxiliary Power Module" 1
+		"Fusion Reactor" 2
+		"A370 Atomic Thruster" 1
+		"A375 Atomic Steering" 1
+		"Large Heat Shunt" 3
+		"Hyperdrive" 1
+		"Large Battery Module" 1
+		"Cyclone Heavy Cannon Battery" 6
+		"Heavy Anti-Missile Turret" 2
+	"explode" "tiny explosion" "10"
+	"explode" "small explosion" "14"
+	"explode" "medium explosion" "14"
+	"explode" "large explosion" "10"
+	"explode" "huge explosion" "4"
+	"final explode" "final explosion large"
+	description "Crucero pesado · UNSC. Su blindaje protege los sistemas de combate."
+
+ship "UNSC Atlas"
+	plural "UNSC Atlas"
+	sprite "ship/unsc atlas"
+	thumbnail "thumbnail/unsc atlas"
+	swizzle 0
+	"attributes"
+		"bsg computer capacity" "2"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Light Freighter"
+		"cost" "3360000"
+		"shields" "6080"
+		"hull" "17640"
+		"required crew" "8"
+		"bunks" "42"
+		"mass" "399"
+		"drag" "5.8"
+		"heat dissipation" "0.5"
+		"fuel capacity" "2600"
+		"cargo space" "800"
+		"outfit space" "440"
+		"weapon capacity" "70"
+		"engine capacity" "90"
+		"shield generation" "2"
+		"hull repair rate" "2"
+		"bsg light ordnance mounts" "2"
+	engine -18.17 153
+		zoom 0.82
+	engine 0.17 154.67
+		zoom 0.82
+	engine 18.34 153
+		zoom 0.82
+	turret -23 -83 "Heavy Anti-Missile Turret"
+	turret 23 -83 "Heavy Anti-Missile Turret"
+	outfits
+		"BSG Colonial Control de Cubierta" 1
+		"Fission Reactor" 2
+		"A250 Atomic Thruster" 1
+		"A255 Atomic Steering" 1
+		"Liquid Helium Cooler" 1
+		"LP144a Battery Pack" 1
+		"Hyperdrive" 1
+		"Heavy Anti-Missile Turret" 2
+	"explode" "tiny explosion" "4"
+	"explode" "small explosion" "8"
+	"explode" "medium explosion" "6"
+	"explode" "large explosion" "2"
+	"final explode" "final explosion medium"
+	description "Abastecedor · UNSC. Transporta suministros y combustible para la flota."
+
+ship "UNSC Halberd"
+	plural "UNSC Halberd"
+	sprite "ship/unsc halberd"
+	thumbnail "thumbnail/unsc halberd"
+	swizzle 0
+	"attributes"
+		"turn multiplier" "0.04"
+		"bsg computer capacity" "2"
+		"bsg ew sensor channel" "1"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "4882500"
+		"shields" "5928"
+		"hull" "8316"
+		"required crew" "6"
+		"bunks" "28"
+		"mass" "299"
+		"drag" "4.1"
+		"heat dissipation" "0.42"
+		"fuel capacity" "700"
+		"cargo space" "50"
+		"outfit space" "512"
+		"weapon capacity" "183"
+		"engine capacity" "119"
+		"shield generation" "0.18"
+		"hull repair rate" "0.126923"
+		"gun ports" "2"
+		"turret mounts" "5"
+		"bsg light ordnance mounts" "7"
+		"bsg medium ordnance mounts" "7"
+	engine -30.84 155
+		zoom 1
+	engine 31.13 155
+		zoom 1
+	gun -11 -111 "Colonial HD-M50 Thunderbolt Tube (Hull)"
+	gun 11 -111 "Colonial HD-M50 Thunderbolt Tube (Shield)"
+	turret -17 -81 "Falcon Medium Cannon Battery"
+	turret 16 -82 "Falcon Medium Cannon Battery"
+	turret -17 -16 "Falcon Medium Cannon Battery"
+	turret 17 -16 "Falcon Medium Cannon Battery"
+	turret -17 51 "Anti-Missile Turret"
+	outfits
+		"Fission Reactor" 2
+		"A250 Atomic Thruster" 1
+		"A255 Atomic Steering" 1
+		"Large Heat Shunt" 3
+		"Hyperdrive" 1
+		"Large Battery Module" 1
+		"Falcon Medium Cannon Battery" 4
+		"Anti-Missile Turret" 1
+		"Colonial HD-M50 Thunderbolt Tube (Hull)" 1
+		"Colonial HD-M50 Thunderbolt Tube (Shield)" 1
+		"BSG Medium Hull Warhead" 16
+		"BSG Medium Shield Warhead" 16
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Destructor · UNSC. Su blindaje protege los sistemas de combate."
+
+ship "UNSC Paris"
+	plural "UNSC Paris"
+	sprite "ship/unsc paris"
+	thumbnail "thumbnail/unsc paris"
+	swizzle 0
+	"attributes"
+		"bsg computer capacity" "2"
+		"bsg ew sensor channel" "1"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "6405000"
+		"shields" "12008"
+		"hull" "22176"
+		"required crew" "18"
+		"bunks" "64"
+		"mass" "651"
+		"drag" "7.4"
+		"heat dissipation" "0.45"
+		"fuel capacity" "800"
+		"cargo space" "75"
+		"outfit space" "700"
+		"weapon capacity" "220"
+		"engine capacity" "110"
+		"shield generation" "0.4"
+		"bsg light ordnance mounts" "6"
+		"bsg medium ordnance mounts" "6"
+	engine -28.28 121
+		zoom 1
+	engine 28.64 121
+		zoom 1
+	turret -15 -61 "Hurricane Medium Cannon Battery"
+	turret 15 -61 "Hurricane Medium Cannon Battery"
+	turret -15 -12 "Hurricane Medium Cannon Battery"
+	turret 15 -12 "Hurricane Medium Cannon Battery"
+	turret -9 38 "Heavy Anti-Missile Turret"
+	turret 8 38 "Heavy Anti-Missile Turret"
+	outfits
+		"Fission Reactor" 3
+		"LP144a Battery Pack" 1
+		"A370 Atomic Thruster" 1
+		"A375 Atomic Steering" 1
+		"Liquid Helium Cooler" 2
+		"Hyperdrive" 1
+		"Hurricane Medium Cannon Battery" 4
+		"Heavy Anti-Missile Turret" 2
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Fragata pesada · UNSC. Su blindaje protege los sistemas de combate."
+
+ship "UNSC Strident"
+	plural "UNSC Strident"
+	sprite "ship/unsc strident"
+	thumbnail "thumbnail/unsc strident"
+	swizzle 0
+	"attributes"
+		"turn multiplier" "0.05"
+		"bsg computer capacity" "1"
+		"bsg ew control channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "3675000"
+		"shields" "5396"
+		"hull" "7182"
+		"required crew" "5"
+		"bunks" "22"
+		"mass" "262"
+		"drag" "3.4"
+		"heat dissipation" "0.42"
+		"fuel capacity" "550"
+		"cargo space" "35"
+		"outfit space" "452"
+		"weapon capacity" "123"
+		"engine capacity" "119"
+		"shield generation" "0.18"
+		"hull repair rate" "0.079393"
+		"gun ports" "0"
+		"turret mounts" "5"
+		"bsg light ordnance mounts" "5"
+		"bsg medium ordnance mounts" "5"
+	engine -10.2 124.67
+		zoom 1
+	engine 10.31 124.67
+		zoom 1
+	turret -9 -66 "Hurricane Medium Cannon Battery"
+	turret 8 -66 "Hurricane Medium Cannon Battery"
+	turret -13 -13 "Hurricane Medium Cannon Battery"
+	turret 13 -13 "Hurricane Medium Cannon Battery"
+	turret -13 40 "Anti-Missile Turret"
+	outfits
+		"Fission Reactor" 2
+		"A250 Atomic Thruster" 1
+		"A255 Atomic Steering" 1
+		"Large Heat Shunt" 3
+		"Hyperdrive" 1
+		"Large Battery Module" 1
+		"Hurricane Medium Cannon Battery" 4
+		"Anti-Missile Turret" 1
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Fragata de avanzada · UNSC. Su blindaje protege los sistemas de combate."
+
+ship "UNSC Charon"
+	plural "UNSC Charon"
+	sprite "ship/unsc charon"
+	thumbnail "thumbnail/unsc charon"
+	swizzle 0
+	"attributes"
+		"bsg computer capacity" "2"
+		"bsg ew sensor channel" "1"
+		"bsg ew control channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "3727500"
+		"shields" "5624"
+		"hull" "10206"
+		"required crew" "7"
+		"bunks" "35"
+		"mass" "410"
+		"drag" "5.6"
+		"heat dissipation" "0.42"
+		"fuel capacity" "650"
+		"cargo space" "45"
+		"outfit space" "520"
+		"weapon capacity" "191"
+		"engine capacity" "119"
+		"shield generation" "0.18"
+		"hull repair rate" "0.11125"
+		"gun ports" "0"
+		"turret mounts" "4"
+		"bsg light ordnance mounts" "4"
+		"bsg medium ordnance mounts" "4"
+	engine -24.58 109.33
+		zoom 1
+	engine 24.79 109.33
+		zoom 1
+	turret -12 -58 "Saber Medium Cannon Battery"
+	turret 12 -58 "Saber Medium Cannon Battery"
+	turret -12 36 "Saber Medium Cannon Battery"
+	turret 12 36 "Saber Medium Cannon Battery"
+	outfits
+		"BSG Colonial DRADIS Pasivo" 1
+		"Fission Reactor" 2
+		"A250 Atomic Thruster" 1
+		"A255 Atomic Steering" 1
+		"Large Heat Shunt" 3
+		"Hyperdrive" 1
+		"Large Battery Module" 1
+		"Saber Medium Cannon Battery" 4
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Fragata ligera · UNSC. Su blindaje protege los sistemas de combate."
+
+ship "UNSC Scholte"
+	plural "UNSC Scholte"
+	sprite "ship/unsc scholte"
+	thumbnail "thumbnail/unsc scholte"
+	swizzle 0
+	"attributes"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "8610000"
+		"shields" "15200"
+		"hull" "35280"
+		"required crew" "20"
+		"bunks" "72"
+		"mass" "998"
+		"drag" "9.0"
+		"heat dissipation" "0.5"
+		"fuel capacity" "1000"
+		"cargo space" "75"
+		"outfit space" "840"
+		"weapon capacity" "310"
+		"engine capacity" "155"
+		"shield generation" "0.6"
+		"hull repair rate" "0.15"
+		"bsg light ordnance mounts" "8"
+		"bsg medium ordnance mounts" "8"
+	engine -14.17 82.67
+		zoom 1
+	engine 14.26 82.67
+		zoom 1
+	gun -6 -65 "Colonial HD-M50 Thunderbolt Tube (Hull)"
+	gun 6 -65 "Colonial HD-M50 Thunderbolt Tube (Shield)"
+	gun -6 -54 "Colonial HD-M50 Thunderbolt Tube (Hull)"
+	gun 6 -54 "Colonial HD-M50 Thunderbolt Tube (Shield)"
+	turret -10 -48 "Eagle Heavy Cannon Battery"
+	turret 10 -48 "Eagle Heavy Cannon Battery"
+	turret -10 27 "Heavy Anti-Missile Turret"
+	turret 10 27 "Heavy Anti-Missile Turret"
+	outfits
+		"Fission Reactor" 3
+		"A520 Atomic Thruster" 1
+		"A525 Atomic Steering" 1
+		"Liquid Helium Cooler" 2
+		"LP144a Battery Pack" 1
+		"Hyperdrive" 1
+		"Eagle Heavy Cannon Battery" 2
+		"Heavy Anti-Missile Turret" 2
+		"Colonial HD-M50 Thunderbolt Tube (Hull)" 2
+		"Colonial HD-M50 Thunderbolt Tube (Shield)" 2
+		"BSG Medium Hull Warhead" 32
+		"BSG Medium Shield Warhead" 32
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Corbeta misilera · UNSC. Su blindaje protege los sistemas de combate."
+
+ship "UNSC Broadsword"
+	plural "UNSC Broadsword"
+	sprite "ship/unsc broadsword"
+	thumbnail "thumbnail/unsc broadsword"
+	swizzle 0
+	"attributes"
+		"turn multiplier" "0.04"
+		"bsg computer capacity" "1"
+		"bsg ew control channel" "1"
+		"category" "Fighter"
+		"cost" "1312500"
+		"shields" "1596"
+		"hull" "2016"
+		"required crew" "1"
+		"bunks" "4"
+		"mass" "86"
+		"drag" "1.02"
+		"heat dissipation" "0.74"
+		"fuel capacity" "100"
+		"cargo space" "0"
+		"outfit space" "226"
+		"weapon capacity" "65"
+		"engine capacity" "79"
+		"shield generation" "0.18"
+		"hull repair rate" "0.030769"
+		"gun ports" "4"
+		"turret mounts" "0"
+		"bsg light ordnance mounts" "4"
+		"thrust" "8"
+		"turn" "60"
+		"thrusting energy" "0.55"
+		"thrusting heat" "1.1"
+		"turning energy" "0.08"
+		"turning heat" "0.2"
+	engine -4.42 29.33
+		zoom 1
+	engine 4.42 29.33
+		zoom 1
+	gun -4 -22 "Storm Light Autocannon"
+	gun 3 -22 "Storm Light Autocannon"
+	gun -5 -18 "Storm Light Autocannon"
+	gun 5 -17 "Storm Light Autocannon"
+	outfits
+		"BSG Compact Reactor" 1
+		"A120 Atomic Thruster" 1
+		"A125 Atomic Steering" 1
+		"Small Heat Shunt" 3
+		"Storm Light Autocannon" 4
+	"explode" "tiny explosion" "3"
+	"explode" "small explosion" "5"
+	"explode" "medium explosion" "2"
+	"final explode" "final explosion small"
+	description "Caza de ataque · UNSC. Necesita un hangar para saltar entre sistemas."
+
+ship "UNSC Longsword"
+	plural "UNSC Longsword"
+	sprite "ship/unsc longsword"
+	thumbnail "thumbnail/unsc longsword"
+	swizzle 0
+	"attributes"
+		"turn multiplier" "-0.09"
+		"category" "Fighter"
+		"cost" "911400"
+		"shields" "1642"
+		"hull" "2293"
+		"required crew" "1"
+		"bunks" "4"
+		"mass" "74"
+		"drag" "1.1542"
+		"heat dissipation" "0.68"
+		"fuel capacity" "100"
+		"cargo space" "0"
+		"outfit space" "218"
+		"weapon capacity" "55"
+		"engine capacity" "79"
+		"shield generation" "0.18"
+		"hull repair rate" "0.034999"
+		"gun ports" "4"
+		"turret mounts" "0"
+		"energy capacity" "550.0"
+		"thrust" "11.182527"
+		"turn" "57.980769"
+		"thrusting energy" "0.718364"
+		"thrusting heat" "1.396818"
+		"turning energy" "0.086538"
+		"turning heat" "0.211538"
+		"bsg light ordnance mounts" "4"
+	engine -17.09 21.33
+		zoom 0.5
+	engine -15.29 21.67
+		zoom 0.5
+	engine -13.42 21.67
+		zoom 0.5
+	engine -11.62 21.67
+		zoom 0.5
+	engine 11.69 21.67
+		zoom 0.5
+	engine 13.42 21.67
+		zoom 0.5
+	engine 15.29 21.67
+		zoom 0.5
+	engine 17.09 21.67
+		zoom 0.5
+	gun -9 -20 "Tornado Light Autocannon"
+	gun 9 -20 "Tornado Light Autocannon"
+	gun -9 -14 "Tornado Light Autocannon"
+	gun 9 -14 "Tornado Light Autocannon"
+	outfits
+		"BSG Compact Reactor" 1
+		"A120 Atomic Thruster" 1
+		"A125 Atomic Steering" 1
+		"Small Heat Shunt" 3
+		"Tornado Light Autocannon" 4
+	"explode" "tiny explosion" "3"
+	"explode" "small explosion" "5"
+	"explode" "medium explosion" "2"
+	"final explode" "final explosion small"
+	description "Interceptor pesado · UNSC. Necesita un hangar para saltar entre sistemas."
+
+ship "UNSC Shortsword"
+	plural "UNSC Shortsword"
+	sprite "ship/unsc shortsword"
+	thumbnail "thumbnail/unsc shortsword"
+	swizzle 0
+	"attributes"
+		"turn multiplier" "-0.04"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Fighter"
+		"cost" "1155000"
+		"shields" "1900"
+		"hull" "2533"
+		"required crew" "1"
+		"bunks" "3"
+		"mass" "110"
+		"drag" "1.45"
+		"heat dissipation" "0.68"
+		"fuel capacity" "580"
+		"cargo space" "10"
+		"outfit space" "211"
+		"weapon capacity" "65"
+		"engine capacity" "63"
+		"shield generation" "0.18"
+		"hull repair rate" "0.036538"
+		"gun ports" "4"
+		"turret mounts" "0"
+		"bsg light ordnance mounts" "4"
+		"bsg37 autonomy reserve" "200"
+	engine -9.96 7
+		zoom 1
+	engine 9.96 7
+		zoom 1
+	gun -10 -17 "Colonial HD-96 Nova Launcher (Hull)"
+	gun 10 -17 "Tornado Light Autocannon"
+	gun -10 -13 "Tornado Light Autocannon"
+	gun 10 -13 "Tornado Light Autocannon"
+	outfits
+		"BSG Compact Reactor" 1
+		"A120 Atomic Thruster" 1
+		"A125 Atomic Steering" 1
+		"Small Heat Shunt" 3
+		"Tornado Light Autocannon" 3
+		"Colonial HD-96 Nova Launcher (Hull)" 1
+		"BSG Light Hull Warhead" 12
+	"explode" "tiny explosion" "3"
+	"explode" "small explosion" "5"
+	"explode" "medium explosion" "2"
+	"final explode" "final explosion small"
+	description "Bombardero · UNSC. Necesita un hangar para saltar entre sistemas."
+
+ship "UNSC Pelican"
+	plural "UNSC Pelican"
+	sprite "ship/unsc pelican"
+	thumbnail "thumbnail/unsc pelican"
+	swizzle 0
+	"attributes"
+		"turn multiplier" "0.04"
+		"bsg computer capacity" "1"
+		"bsg ew sensor channel" "1"
+		"bsg ew control channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Fighter"
+		"cost" "892500"
+		"shields" "1824"
+		"hull" "2268"
+		"required crew" "2"
+		"bunks" "20"
+		"mass" "100"
+		"drag" "1.65"
+		"heat dissipation" "0.68"
+		"fuel capacity" "500"
+		"cargo space" "42"
+		"outfit space" "197"
+		"weapon capacity" "51"
+		"engine capacity" "63"
+		"shield generation" "0.18"
+		"hull repair rate" "0.027"
+		"gun ports" "3"
+		"turret mounts" "1"
+		"bsg light ordnance mounts" "4"
+	engine -10.33 43
+		zoom 1
+	engine 10.39 43
+		zoom 1
+	gun -7 -31 "Colonial SIW-9M Wasp Launcher (Shield)"
+	gun 7 -31 "Hawk Light Autocannon"
+	gun -7 -26 "Hawk Light Autocannon"
+	turret -11 -23 "Anti-Missile Turret"
+	outfits
+		"BSG Colonial DRADIS Pasivo" 1
+		"BSG Compact Reactor" 1
+		"A120 Atomic Thruster" 1
+		"A125 Atomic Steering" 1
+		"Small Heat Shunt" 3
+		"Hawk Light Autocannon" 2
+		"Anti-Missile Turret" 1
+		"Colonial SIW-9M Wasp Launcher (Shield)" 1
+		"BSG Light Shield Warhead" 12
+	"explode" "tiny explosion" "3"
+	"explode" "small explosion" "5"
+	"explode" "medium explosion" "2"
+	"final explode" "final explosion small"
+	description "Transporte táctico · UNSC. Necesita un hangar para saltar entre sistemas."
+
+ship "Covenant Yerus"
+	plural "Covenant Yerus"
+	sprite "ship/cov yerus"
+	thumbnail "thumbnail/cov yerus"
+	swizzle 0
+	"attributes"
+		"energy consumption" "1.75"
+		"shield generation multiplier" "-0.17"
+		"turn multiplier" "-0.115"
+		"bsg computer capacity" "2"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Superheavy"
+		"cost" "44880000"
+		"shields" "86535"
+		"hull" "43680"
+		"required crew" "40"
+		"bunks" "200"
+		"mass" "4025"
+		"drag" "24.64"
+		"heat dissipation" "0.41"
+		"fuel capacity" "1450"
+		"cargo space" "380"
+		"outfit space" "897"
+		"weapon capacity" "355"
+		"engine capacity" "202"
+		"shield generation" "1.25"
+		"hull repair rate" "0.65"
+		"bsg light ordnance mounts" "8"
+		"bsg medium ordnance mounts" "8"
+		"bsg heavy ordnance mounts" "8"
+		"bsg nuclear ordnance mounts" "2"
+		"bsg xl ordnance mounts" "8"
+	engine 0.19 365.67
+		zoom 1.41
+	turret -53 -182 "BC Cylon Dual Laser Turret"
+	turret 51 -188 "Jugulator Heavy Cannon Battery"
+	turret -75 -81 "BC Cylon Dual Laser Turret"
+	turret 73 -83 "Jugulator Heavy Cannon Battery"
+	turret -84 15 "Cylon Saturation XL Battery (Shield)"
+	turret 84 15 "Cylon Saturation XL Battery (Hull)"
+	turret -84 118 "Heavy Anti-Missile Turret"
+	turret 84 118 "Heavy Anti-Missile Turret"
+	bay Fighter -84 -15 back
+	bay Fighter 84 -15 back
+	bay Fighter -84 41 back
+	bay Fighter 84 41 back
+	bay Fighter -84 96 back
+	bay Fighter 84 96 back
+	bay Fighter -84 152 back
+	bay Fighter 84 152 back
+	bay Fighter -82 202 back
+	bay Fighter 80 204 back
+	outfits
+		"BSG Cylon Mantenimiento Grav" 1
+		"Jugulator Heavy Cannon Battery" 2
+		"Heavy Anti-Missile Turret" 2
+		"Double Plasma Core" 2
+		"A520 Atomic Thruster" 1
+		"A525 Atomic Steering" 1
+		"Large Heat Shunt" 3
+		"Hyperdrive" 1
+		"Large Battery Module" 1
+		"Cylon Saturation XL Battery (Shield)" 1
+		"Cylon Saturation XL Battery (Hull)" 1
+		"BSG XL Shield Warhead" 12
+		"BSG XL Hull Warhead" 12
+		"BC Cylon Dual Laser Turret" 2
+	"explode" "tiny explosion" "14"
+	"explode" "small explosion" "20"
+	"explode" "medium explosion" "20"
+	"explode" "large explosion" "20"
+	"explode" "huge explosion" "12"
+	"final explode" "final explosion large"
+	description "Buque insignia · Covenant. Dispone de 10 plazas para cazas."
+
+ship "Covenant Kerel"
+	plural "Covenant Kerel"
+	sprite "ship/cov kerel"
+	thumbnail "thumbnail/cov kerel"
+	swizzle 0
+	"attributes"
+		"bsg computer capacity" "2"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Superheavy"
+		"cost" "31290000"
+		"shields" "83700"
+		"hull" "39000"
+		"required crew" "32"
+		"bunks" "180"
+		"mass" "3024"
+		"drag" "17.1"
+		"heat dissipation" "0.5"
+		"fuel capacity" "1400"
+		"cargo space" "240"
+		"outfit space" "1450"
+		"weapon capacity" "560"
+		"engine capacity" "240"
+		"shield generation" "1"
+		"hull repair rate" "0.4"
+		"bsg light ordnance mounts" "12"
+		"bsg medium ordnance mounts" "12"
+		"bsg heavy ordnance mounts" "12"
+		"bsg nuclear ordnance mounts" "2"
+		"bsg xl ordnance mounts" "12"
+	engine 0.15 284
+		zoom 1.41
+	gun -51 -213 "Cylon Saturation XL Tube (Hull)"
+	gun 49 -212 "Cylon Saturation XL Tube (Shield)"
+	gun -40 -165 "Cylon Saturation XL Tube (Hull)"
+	gun 39 -165 "Cylon Saturation XL Tube (Shield)"
+	gun -44 -122 "Cylon Saturation XL Tube (Hull)"
+	gun 43 -123 "Cylon Saturation XL Tube (Shield)"
+	turret -41 -143 "BC Cylon Dual Laser Turret"
+	turret 40 -144 "Jugulator Heavy Cannon Battery"
+	turret -68 -29 "BC Cylon Dual Laser Turret"
+	turret 68 -29 "Jugulator Heavy Cannon Battery"
+	turret -68 91 "Heavy Anti-Missile Turret"
+	turret 68 91 "Heavy Anti-Missile Turret"
+	bay Fighter -68 -11 back
+	bay Fighter 68 -11 back
+	bay Fighter -68 17 back
+	bay Fighter 68 17 back
+	bay Fighter -68 46 back
+	bay Fighter 68 46 back
+	bay Fighter -68 74 back
+	bay Fighter 68 74 back
+	bay Fighter -68 103 back
+	bay Fighter 68 103 back
+	bay Fighter -68 131 back
+	bay Fighter 68 131 back
+	bay Fighter -64 153 back
+	bay Fighter 63 152 back
+	outfits
+		"BSG Cylon Mantenimiento Grav" 1
+		"Fusion Reactor" 3
+		"A860 Atomic Thruster" 1
+		"A865 Atomic Steering" 1
+		"Liquid Helium Cooler" 4
+		"LP288a Battery Pack" 1
+		"Hyperdrive" 1
+		"Jugulator Heavy Cannon Battery" 2
+		"Heavy Anti-Missile Turret" 2
+		"Cylon Saturation XL Tube (Hull)" 3
+		"Cylon Saturation XL Tube (Shield)" 3
+		"BSG XL Hull Warhead" 36
+		"BSG XL Shield Warhead" 36
+		"BC Cylon Dual Laser Turret" 2
+	"explode" "tiny explosion" "14"
+	"explode" "small explosion" "20"
+	"explode" "medium explosion" "20"
+	"explode" "large explosion" "20"
+	"explode" "huge explosion" "12"
+	"final explode" "final explosion large"
+	description "Portaaviones de asalto · Covenant. Dispone de 14 plazas para cazas."
+
+ship "Covenant Vindraon"
+	plural "Covenant Vindraon"
+	sprite "ship/cov vindraon"
+	thumbnail "thumbnail/cov vindraon"
+	swizzle 0
+	"attributes"
+		"bsg computer capacity" "2"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "12075000"
+		"shields" "32400"
+		"hull" "15600"
+		"required crew" "16"
+		"bunks" "64"
+		"mass" "864"
+		"drag" "8.36"
+		"heat dissipation" "0.5"
+		"fuel capacity" "1000"
+		"cargo space" "80"
+		"outfit space" "870"
+		"weapon capacity" "310"
+		"engine capacity" "155"
+		"shield generation" "0.6"
+		"hull repair rate" "0.15"
+		"bsg light ordnance mounts" "8"
+		"bsg medium ordnance mounts" "8"
+	engine -69.25 233
+		zoom 1
+	engine 69.54 233
+		zoom 1
+	gun -80 -85 "Cylon Medium Support Tube (Hull)"
+	gun 80 -85 "Cylon Medium Support Tube (Shield)"
+	gun -80 -57 "Cylon Medium Support Tube (Hull)"
+	gun 80 -57 "Cylon Medium Support Tube (Shield)"
+	turret -81 -115 "BC Cylon Dual Laser Turret"
+	turret 81 -115 "Crippler Heavy Cannon Battery"
+	turret -80 76 "Heavy Anti-Missile Turret"
+	turret 80 76 "Heavy Anti-Missile Turret"
+	bay Fighter -80 -9 back
+	bay Fighter 80 -9 back
+	bay Fighter -80 61 back
+	bay Fighter 80 61 back
+	bay Fighter -80 132 back
+	bay Fighter 80 132 back
+	outfits
+		"BSG Cylon Mantenimiento Grav" 1
+		"Fission Reactor" 3
+		"A520 Atomic Thruster" 1
+		"A525 Atomic Steering" 1
+		"Liquid Helium Cooler" 2
+		"LP144a Battery Pack" 1
+		"Hyperdrive" 1
+		"Crippler Heavy Cannon Battery" 1
+		"Heavy Anti-Missile Turret" 2
+		"Cargo Scanner" 1
+		"Outfit Scanner" 1
+		"Cylon Medium Support Tube (Hull)" 2
+		"Cylon Medium Support Tube (Shield)" 2
+		"BSG Medium Hull Warhead" 32
+		"BSG Medium Shield Warhead" 32
+		"BC Cylon Dual Laser Turret" 1
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Portaaviones de batalla · Covenant. Dispone de 6 plazas para cazas."
+
+ship "Covenant Onura"
+	plural "Covenant Onura"
+	sprite "ship/cov onura"
+	thumbnail "thumbnail/cov onura"
+	swizzle 0
+	"attributes"
+		"energy consumption" "1.15"
+		"turn multiplier" "-0.02"
+		"bsg computer capacity" "4"
+		"bsg ew sensor channel" "1"
+		"bsg ew defense channel" "1"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"bsg ew emitter channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Heavy Warship"
+		"cost" "11550000"
+		"shields" "29700"
+		"hull" "15600"
+		"required crew" "18"
+		"bunks" "90"
+		"mass" "883"
+		"drag" "8.5025"
+		"heat dissipation" "0.42"
+		"fuel capacity" "1000"
+		"cargo space" "155"
+		"outfit space" "772"
+		"weapon capacity" "300"
+		"engine capacity" "151"
+		"shield generation" "0.6"
+		"hull repair rate" "0.271429"
+		"gun ports" "0"
+		"turret mounts" "8"
+		"bsg light ordnance mounts" "8"
+		"bsg medium ordnance mounts" "8"
+		"bsg heavy ordnance mounts" "8"
+		"bsg nuclear ordnance mounts" "1"
+	engine -0.12 229
+		zoom 1.41
+	turret -33 -120 "Heavy Anti-Missile Turret"
+	turret 33 -120 "Heavy Anti-Missile Turret"
+	turret -33 -55 "BC Cylon Dual Laser Turret"
+	turret 33 -55 "Blitzer Heavy Cannon Battery"
+	turret -33 9 "BC Cylon Dual Laser Turret"
+	turret 33 9 "Blitzer Heavy Cannon Battery"
+	turret -33 74 "BC Cylon Dual Laser Turret"
+	turret 33 74 "Blitzer Heavy Cannon Battery"
+	outfits
+		"BSG Cylon DRADIS Integrado" 1
+		"BSG Cylon Reserva de Nodo" 1
+		"Fusion Reactor" 2
+		"A370 Atomic Thruster" 1
+		"A375 Atomic Steering" 1
+		"Large Heat Shunt" 3
+		"Hyperdrive" 1
+		"Large Battery Module" 1
+		"Blitzer Heavy Cannon Battery" 3
+		"Heavy Anti-Missile Turret" 2
+		"BC Cylon Dual Laser Turret" 3
+	"explode" "tiny explosion" "10"
+	"explode" "small explosion" "14"
+	"explode" "medium explosion" "14"
+	"explode" "large explosion" "10"
+	"explode" "huge explosion" "4"
+	"final explode" "final explosion large"
+	description "Supercrucero · Covenant. Prioriza los escudos y la movilidad."
+
+ship "Covenant Varric"
+	plural "Covenant Varric"
+	sprite "ship/cov varric"
+	thumbnail "thumbnail/cov varric"
+	swizzle 0
+	"attributes"
+		"turn multiplier" "-0.025"
+		"acceleration multiplier" "0.06"
+		"bsg computer capacity" "1"
+		"bsg ew control channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Heavy Warship"
+		"cost" "10080000"
+		"shields" "25650"
+		"hull" "12870"
+		"required crew" "15"
+		"bunks" "68"
+		"mass" "730"
+		"drag" "7.41"
+		"heat dissipation" "0.42"
+		"fuel capacity" "900"
+		"cargo space" "100"
+		"outfit space" "751"
+		"weapon capacity" "350"
+		"engine capacity" "151"
+		"shield generation" "0.6"
+		"hull repair rate" "0.317308"
+		"gun ports" "0"
+		"turret mounts" "9"
+		"bsg light ordnance mounts" "9"
+		"bsg medium ordnance mounts" "9"
+		"bsg heavy ordnance mounts" "9"
+		"bsg nuclear ordnance mounts" "1"
+	engine -0.41 201.67
+		zoom 1.41
+	turret -26 -106 "Heavy Anti-Missile Turret"
+	turret 26 -106 "Jugulator Heavy Cannon Battery"
+	turret -25 -63 "BC Cylon Dual Laser Turret"
+	turret 24 -63 "Jugulator Heavy Cannon Battery"
+	turret -28 -22 "BC Cylon Dual Laser Turret"
+	turret 27 -23 "Jugulator Heavy Cannon Battery"
+	turret -26 22 "BC Cylon Dual Laser Turret"
+	turret 26 22 "Jugulator Heavy Cannon Battery"
+	turret -26 65 "BC Cylon Dual Laser Turret"
+	outfits
+		"Fusion Reactor" 2
+		"A370 Atomic Thruster" 1
+		"A375 Atomic Steering" 1
+		"Large Heat Shunt" 3
+		"Hyperdrive" 1
+		"Large Battery Module" 1
+		"Jugulator Heavy Cannon Battery" 4
+		"Heavy Anti-Missile Turret" 1
+		"BC Cylon Dual Laser Turret" 4
+	"explode" "tiny explosion" "10"
+	"explode" "small explosion" "14"
+	"explode" "medium explosion" "14"
+	"explode" "large explosion" "10"
+	"explode" "huge explosion" "4"
+	"final explode" "final explosion large"
+	description "Crucero de batalla pesado · Covenant. Prioriza los escudos y la movilidad."
+
+ship "Covenant Ket"
+	plural "Covenant Ket"
+	sprite "ship/cov ket"
+	thumbnail "thumbnail/cov ket"
+	swizzle 0
+	"attributes"
+		"acceleration multiplier" "0.035"
+		"bsg computer capacity" "2"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"bsg ew emitter channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Heavy Warship"
+		"cost" "14175000"
+		"shields" "32400"
+		"hull" "19890"
+		"required crew" "20"
+		"bunks" "100"
+		"mass" "1152"
+		"drag" "11.21"
+		"heat dissipation" "0.42"
+		"fuel capacity" "1000"
+		"cargo space" "120"
+		"outfit space" "838"
+		"weapon capacity" "357"
+		"engine capacity" "151"
+		"shield generation" "0.6"
+		"hull repair rate" "0.2975"
+		"gun ports" "0"
+		"turret mounts" "7"
+		"bsg light ordnance mounts" "7"
+		"bsg medium ordnance mounts" "7"
+		"bsg heavy ordnance mounts" "7"
+		"bsg nuclear ordnance mounts" "1"
+	engine 0 170
+		zoom 1.41
+	turret -20 -104 "Heavy Anti-Missile Turret"
+	turret 19 -104 "Eradicator Heavy Cannon Battery"
+	turret -39 -40 "BC Cylon Dual Laser Turret"
+	turret 38 -40 "Eradicator Heavy Cannon Battery"
+	turret -41 7 "BC Cylon Dual Laser Turret"
+	turret 41 7 "Eradicator Heavy Cannon Battery"
+	turret -41 56 "BC Cylon Dual Laser Turret"
+	outfits
+		"Fusion Reactor" 2
+		"A370 Atomic Thruster" 1
+		"A375 Atomic Steering" 1
+		"Large Heat Shunt" 3
+		"Hyperdrive" 1
+		"Large Battery Module" 1
+		"Eradicator Heavy Cannon Battery" 3
+		"Heavy Anti-Missile Turret" 1
+		"BC Cylon Dual Laser Turret" 3
+	"explode" "tiny explosion" "10"
+	"explode" "small explosion" "14"
+	"explode" "medium explosion" "14"
+	"explode" "large explosion" "10"
+	"explode" "huge explosion" "4"
+	"final explode" "final explosion large"
+	description "Crucero de batalla · Covenant. Prioriza los escudos y la movilidad."
+
+ship "Covenant Maugen"
+	plural "Covenant Maugen"
+	sprite "ship/cov maugen"
+	thumbnail "thumbnail/cov maugen"
+	swizzle 0
+	"attributes"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "7665000"
+		"shields" "24030"
+		"hull" "14664"
+		"required crew" "10"
+		"bunks" "48"
+		"mass" "518"
+		"drag" "6.27"
+		"heat dissipation" "0.45"
+		"fuel capacity" "800"
+		"cargo space" "36"
+		"outfit space" "700"
+		"weapon capacity" "220"
+		"engine capacity" "110"
+		"shield generation" "0.4"
+		"bsg light ordnance mounts" "8"
+		"bsg medium ordnance mounts" "8"
+	engine -0.09 143.33
+		zoom 1.41
+	turret -25 -82 "BC Cylon Dual Laser Turret"
+	turret 25 -82 "Biter Medium Cannon Battery"
+	turret -25 -38 "BC Cylon Dual Laser Turret"
+	turret 25 -38 "Biter Medium Cannon Battery"
+	turret -25 6 "BC Cylon Dual Laser Turret"
+	turret 25 6 "Biter Medium Cannon Battery"
+	turret -25 50 "Heavy Anti-Missile Turret"
+	turret 25 50 "Heavy Anti-Missile Turret"
+	outfits
+		"Fission Reactor" 3
+		"LP144a Battery Pack" 1
+		"A370 Atomic Thruster" 1
+		"A375 Atomic Steering" 1
+		"Liquid Helium Cooler" 2
+		"Hyperdrive" 1
+		"Biter Medium Cannon Battery" 3
+		"Heavy Anti-Missile Turret" 2
+		"BC Cylon Dual Laser Turret" 3
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Crucero blindado · Covenant. Prioriza los escudos y la movilidad."
+
+ship "Covenant Zanar"
+	plural "Covenant Zanar"
+	sprite "ship/cov zanar"
+	thumbnail "thumbnail/cov zanar"
+	swizzle 0
+	"attributes"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "6300000"
+		"shields" "22275"
+		"hull" "12090"
+		"required crew" "10"
+		"bunks" "48"
+		"mass" "518"
+		"drag" "6.27"
+		"heat dissipation" "0.45"
+		"fuel capacity" "800"
+		"cargo space" "60"
+		"outfit space" "700"
+		"weapon capacity" "220"
+		"engine capacity" "110"
+		"shield generation" "0.4"
+		"bsg light ordnance mounts" "8"
+		"bsg medium ordnance mounts" "8"
+	engine -0.06 102.67
+		zoom 1.41
+	turret -12 -58 "BC Cylon Dual Laser Turret"
+	turret 11 -60 "Biter Medium Cannon Battery"
+	turret -17 -27 "BC Cylon Dual Laser Turret"
+	turret 17 -27 "Biter Medium Cannon Battery"
+	turret -17 4 "BC Cylon Dual Laser Turret"
+	turret 17 4 "Biter Medium Cannon Battery"
+	turret -17 36 "Heavy Anti-Missile Turret"
+	turret 17 36 "Heavy Anti-Missile Turret"
+	outfits
+		"Fission Reactor" 3
+		"LP144a Battery Pack" 1
+		"A370 Atomic Thruster" 1
+		"A375 Atomic Steering" 1
+		"Liquid Helium Cooler" 2
+		"Hyperdrive" 1
+		"Biter Medium Cannon Battery" 3
+		"Heavy Anti-Missile Turret" 2
+		"BC Cylon Dual Laser Turret" 3
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Crucero ligero · Covenant. Prioriza los escudos y la movilidad."
+
+ship "Covenant Sinaris"
+	plural "Covenant Sinaris"
+	sprite "ship/cov sinaris"
+	thumbnail "thumbnail/cov sinaris"
+	swizzle 0
+	"attributes"
+		"turn multiplier" "-0.02"
+		"acceleration multiplier" "0.05"
+		"bsg computer capacity" "2"
+		"bsg ew sensor channel" "1"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "4882500"
+		"shields" "10530"
+		"hull" "5148"
+		"required crew" "6"
+		"bunks" "28"
+		"mass" "274"
+		"drag" "3.895"
+		"heat dissipation" "0.42"
+		"fuel capacity" "700"
+		"cargo space" "50"
+		"outfit space" "512"
+		"weapon capacity" "183"
+		"engine capacity" "119"
+		"shield generation" "0.18"
+		"hull repair rate" "0.126923"
+		"gun ports" "2"
+		"turret mounts" "5"
+		"bsg light ordnance mounts" "7"
+		"bsg medium ordnance mounts" "7"
+	engine -23.89 105
+		zoom 1
+	engine 23.89 105
+		zoom 1
+	gun -26 -95 "Cylon Medium Support Tube (Hull)"
+	gun 26 -95 "Cylon Medium Support Tube (Shield)"
+	turret -41 -67 "Anti-Missile Turret"
+	turret 41 -67 "Slicer Medium Cannon Battery"
+	turret -25 -15 "BC Cylon Dual Laser Turret"
+	turret 25 -16 "Slicer Medium Cannon Battery"
+	turret -41 44 "BC Cylon Dual Laser Turret"
+	outfits
+		"Fission Reactor" 2
+		"A250 Atomic Thruster" 1
+		"A255 Atomic Steering" 1
+		"Large Heat Shunt" 3
+		"Hyperdrive" 1
+		"Large Battery Module" 1
+		"Slicer Medium Cannon Battery" 2
+		"Anti-Missile Turret" 1
+		"Cylon Medium Support Tube (Hull)" 1
+		"Cylon Medium Support Tube (Shield)" 1
+		"BSG Medium Hull Warhead" 16
+		"BSG Medium Shield Warhead" 16
+		"BC Cylon Dual Laser Turret" 2
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Destructor pesado · Covenant. Prioriza los escudos y la movilidad."
+
+ship "Covenant Ester"
+	plural "Covenant Ester"
+	sprite "ship/cov ester"
+	thumbnail "thumbnail/cov ester"
+	swizzle 0
+	"attributes"
+		"energy consumption" "0.95"
+		"turn multiplier" "-0.035"
+		"bsg computer capacity" "5"
+		"bsg ew sensor channel" "1"
+		"bsg ew defense channel" "1"
+		"bsg ew control channel" "1"
+		"bsg ew power channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "5040000"
+		"shields" "7830"
+		"hull" "6630"
+		"required crew" "5"
+		"bunks" "25"
+		"mass" "269"
+		"fuel capacity" "600"
+		"cargo space" "35"
+		"outfit space" "900"
+		"weapon capacity" "400"
+		"engine capacity" "350"
+		"drag" "2.7075"
+		"heat dissipation" ".95"
+		"gun ports" "0"
+		"turret mounts" "8"
+		"hull repair rate" "0.1875"
+		"bsg light ordnance mounts" "8"
+		"bsg medium ordnance mounts" "8"
+	engine 0 112
+		zoom 1.41
+	turret -15 -60 "Anti-Missile Turret"
+	turret 14 -60 "Anti-Missile Turret"
+	turret -20 -28 "BC Cylon Dual Laser Turret"
+	turret 20 -28 "Biter Medium Cannon Battery"
+	turret -20 5 "BC Cylon Dual Laser Turret"
+	turret 20 5 "Biter Medium Cannon Battery"
+	turret -20 37 "BC Cylon Dual Laser Turret"
+	turret 20 37 "Biter Medium Cannon Battery"
+	outfits
+		"BSG Cylon DRADIS Integrado" 1
+		"Hyperdrive" 1
+		"LP072a Battery Pack" 1
+		"Fission Reactor" 1
+		"A250 Atomic Thruster" 1
+		"A255 Atomic Steering" 1
+		"D23-QP Shield Generator" 1
+		"Liquid Nitrogen Cooler" 1
+		"Biter Medium Cannon Battery" 3
+		"Anti-Missile Turret" 2
+		"BC Cylon Dual Laser Turret" 3
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Destructor de línea · Covenant. Prioriza los escudos y la movilidad."
+
+ship "Covenant Ceudar"
+	plural "Covenant Ceudar"
+	sprite "ship/cov ceudar"
+	thumbnail "thumbnail/cov ceudar"
+	swizzle 0
+	"attributes"
+		"bsg computer capacity" "2"
+		"bsg ew sensor channel" "1"
+		"bsg ew defense channel" "1"
+		"bsg ew emitter channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "5460000"
+		"shields" "18765"
+		"hull" "9594"
+		"required crew" "10"
+		"bunks" "48"
+		"mass" "446"
+		"drag" "6.27"
+		"heat dissipation" "0.45"
+		"fuel capacity" "800"
+		"cargo space" "60"
+		"outfit space" "700"
+		"weapon capacity" "220"
+		"engine capacity" "110"
+		"shield generation" "0.4"
+		"bsg light ordnance mounts" "8"
+		"bsg medium ordnance mounts" "8"
+	engine -0.05 95
+		zoom 1.41
+	turret -12 -50 "BC Cylon Dual Laser Turret"
+	turret 12 -50 "Biter Medium Cannon Battery"
+	turret -12 -23 "BC Cylon Dual Laser Turret"
+	turret 11 -25 "Biter Medium Cannon Battery"
+	turret -12 4 "BC Cylon Dual Laser Turret"
+	turret 12 4 "Biter Medium Cannon Battery"
+	turret -12 31 "Heavy Anti-Missile Turret"
+	turret 12 31 "Heavy Anti-Missile Turret"
+	outfits
+		"BSG Cylon DRADIS Integrado" 1
+		"Fission Reactor" 3
+		"LP144a Battery Pack" 1
+		"A370 Atomic Thruster" 1
+		"A375 Atomic Steering" 1
+		"Liquid Helium Cooler" 2
+		"Hyperdrive" 1
+		"Biter Medium Cannon Battery" 3
+		"Heavy Anti-Missile Turret" 2
+		"BC Cylon Dual Laser Turret" 3
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Corbeta pesada · Covenant. Prioriza los escudos y la movilidad."
+
+ship "Covenant Makar"
+	plural "Covenant Makar"
+	sprite "ship/cov makar"
+	thumbnail "thumbnail/cov makar"
+	swizzle 0
+	"attributes"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Medium Warship"
+		"cost" "4305000"
+		"shields" "11745"
+		"hull" "6474"
+		"required crew" "7"
+		"bunks" "35"
+		"mass" "374"
+		"drag" "5.32"
+		"heat dissipation" "0.42"
+		"fuel capacity" "650"
+		"cargo space" "45"
+		"outfit space" "520"
+		"weapon capacity" "191"
+		"engine capacity" "119"
+		"shield generation" "0.18"
+		"hull repair rate" "0.11125"
+		"gun ports" "0"
+		"turret mounts" "4"
+		"bsg light ordnance mounts" "4"
+		"bsg medium ordnance mounts" "4"
+	engine 0.05 82
+		zoom 1.41
+	turret -15 -43 "BC Cylon Dual Laser Turret"
+	turret 15 -43 "Mauler Medium Cannon Battery"
+	turret -15 27 "BC Cylon Dual Laser Turret"
+	turret 15 27 "Mauler Medium Cannon Battery"
+	outfits
+		"Fission Reactor" 2
+		"A250 Atomic Thruster" 1
+		"A255 Atomic Steering" 1
+		"Large Heat Shunt" 3
+		"Hyperdrive" 1
+		"Large Battery Module" 1
+		"Mauler Medium Cannon Battery" 2
+		"BC Cylon Dual Laser Turret" 2
+	"explode" "tiny explosion" "6"
+	"explode" "small explosion" "10"
+	"explode" "medium explosion" "8"
+	"explode" "large explosion" "4"
+	"final explode" "final explosion medium"
+	description "Corbeta ligera · Covenant. Prioriza los escudos y la movilidad."
+
+ship "Covenant Banshee"
+	plural "Covenant Banshee"
+	sprite "ship/cov banshee"
+	thumbnail "thumbnail/cov banshee"
+	swizzle 0
+	"attributes"
+		"turn multiplier" "-0.03"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Fighter"
+		"cost" "724500"
+		"shields" "2430"
+		"hull" "1092"
+		"required crew" "1"
+		"bunks" "4"
+		"mass" "67"
+		"drag" "0.8122"
+		"heat dissipation" "0.68"
+		"fuel capacity" "300"
+		"cargo space" "8"
+		"outfit space" "201"
+		"weapon capacity" "55"
+		"engine capacity" "63"
+		"shield generation" "0.18"
+		"hull repair rate" "0.019444"
+		"gun ports" "3"
+		"turret mounts" "0"
+		"bsg light ordnance mounts" "3"
+	engine -0.05 22.67
+		zoom 1.41
+	gun -6 -8 "GI1 Laser Cannon"
+	gun 6 -8 "GI1 Laser Cannon"
+	gun -6 -5 "GI1 Laser Cannon"
+	outfits
+		"BSG Compact Reactor" 1
+		"A120 Atomic Thruster" 1
+		"A125 Atomic Steering" 1
+		"Small Heat Shunt" 3
+		"GI1 Laser Cannon" 3
+	"explode" "tiny explosion" "3"
+	"explode" "small explosion" "5"
+	"explode" "medium explosion" "2"
+	"final explode" "final explosion small"
+	description "Interceptor espacial · Covenant. Necesita un hangar para saltar entre sistemas."
+
+ship "Covenant Seraph"
+	plural "Covenant Seraph"
+	sprite "ship/cov seraph"
+	thumbnail "thumbnail/cov seraph"
+	swizzle 0
+	"attributes"
+		"acceleration multiplier" "0.045"
+		"bsg computer capacity" "1"
+		"bsg ew control channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Fighter"
+		"cost" "1312500"
+		"shields" "2835"
+		"hull" "1248"
+		"required crew" "1"
+		"bunks" "4"
+		"mass" "79"
+		"drag" "0.969"
+		"heat dissipation" "0.74"
+		"fuel capacity" "550"
+		"cargo space" "8"
+		"outfit space" "226"
+		"weapon capacity" "65"
+		"engine capacity" "79"
+		"shield generation" "0.18"
+		"hull repair rate" "0.030769"
+		"gun ports" "4"
+		"turret mounts" "0"
+		"bsg light ordnance mounts" "4"
+		"thrust" "8"
+		"turn" "60"
+		"thrusting energy" "0.55"
+		"thrusting heat" "1.1"
+		"turning energy" "0.08"
+		"turning heat" "0.2"
+		"bsg37 autonomy reserve" "200"
+	engine -2.63 37.67
+		zoom 1
+	engine 2.59 37.67
+		zoom 1
+	gun -4 -27 "GI1 Laser Cannon"
+	gun 4 -27 "Ravager Light Autocannon"
+	gun -4 -22 "GI1 Laser Cannon"
+	gun 4 -22 "Ravager Light Autocannon"
+	outfits
+		"BSG Compact Reactor" 1
+		"A120 Atomic Thruster" 1
+		"A125 Atomic Steering" 1
+		"Small Heat Shunt" 3
+		"Ravager Light Autocannon" 2
+		"GI1 Laser Cannon" 2
+	"explode" "tiny explosion" "3"
+	"explode" "small explosion" "5"
+	"explode" "medium explosion" "2"
+	"final explode" "final explosion small"
+	description "Caza pesado · Covenant. Necesita un hangar para saltar entre sistemas."
+
+ship "Covenant Phantom"
+	plural "Covenant Phantom"
+	sprite "ship/cov phantom"
+	thumbnail "thumbnail/cov phantom"
+	swizzle 0
+	"attributes"
+		"turn multiplier" "-0.025"
+		"acceleration multiplier" "0.04"
+		"bsg computer capacity" "1"
+		"bsg ew sensor channel" "1"
+		"bsg ew control channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Fighter"
+		"cost" "892500"
+		"shields" "3240"
+		"hull" "1404"
+		"required crew" "2"
+		"bunks" "20"
+		"mass" "91"
+		"drag" "1.5675"
+		"heat dissipation" "0.68"
+		"fuel capacity" "500"
+		"cargo space" "42"
+		"outfit space" "197"
+		"weapon capacity" "51"
+		"engine capacity" "63"
+		"shield generation" "0.18"
+		"hull repair rate" "0.027"
+		"gun ports" "3"
+		"turret mounts" "1"
+		"bsg light ordnance mounts" "4"
+	engine -10.34 24
+		zoom 1
+	engine 10.34 24
+		zoom 1
+	gun -6 -33 "Cylon Type-12B Wyvern Launcher (Shield)"
+	gun 6 -33 "Disabler Light Autocannon"
+	gun -6 -27 "GI1 Laser Cannon"
+	turret -10 -24 "Anti-Missile Turret"
+	outfits
+		"BSG Cylon DRADIS Integrado" 1
+		"BSG Compact Reactor" 1
+		"A120 Atomic Thruster" 1
+		"A125 Atomic Steering" 1
+		"Small Heat Shunt" 3
+		"Disabler Light Autocannon" 1
+		"Anti-Missile Turret" 1
+		"Cylon Type-12B Wyvern Launcher (Shield)" 1
+		"BSG Light Shield Warhead" 12
+		"GI1 Laser Cannon" 1
+	"explode" "tiny explosion" "3"
+	"explode" "small explosion" "5"
+	"explode" "medium explosion" "2"
+	"final explode" "final explosion small"
+	description "Transporte de asalto · Covenant. Necesita un hangar para saltar entre sistemas."
+
+ship "Covenant Spirit"
+	plural "Covenant Spirit"
+	sprite "ship/cov spirit"
+	thumbnail "thumbnail/cov spirit"
+	swizzle 0
+	"attributes"
+		"turn multiplier" "-0.025"
+		"bsg computer capacity" "1"
+		"bsg ew control channel" "1"
+		"hyperdrive in sound" "bc_legends_ftl_arrival"
+		"hyperdrive out sound" "bc_legends_ftl_departure"
+		"hyperdrive sound" "bc_legends_ftl_departure"
+		"category" "Fighter"
+		"cost" "588000"
+		"shields" "2430"
+		"hull" "1092"
+		"required crew" "1"
+		"bunks" "16"
+		"mass" "67"
+		"drag" "0.8265"
+		"heat dissipation" "0.68"
+		"fuel capacity" "100"
+		"cargo space" "0"
+		"outfit space" "201"
+		"weapon capacity" "55"
+		"engine capacity" "63"
+		"shield generation" "0.18"
+		"hull repair rate" "0.019444"
+		"gun ports" "3"
+		"turret mounts" "0"
+		"bsg light ordnance mounts" "3"
+	engine -14.08 20.67
+		zoom 1
+	engine 14.08 20.67
+		zoom 1
+	gun -13 -23 "GI1 Laser Cannon"
+	gun 13 -23 "GI1 Laser Cannon"
+	gun -13 -18 "GI1 Laser Cannon"
+	outfits
+		"BSG Compact Reactor" 1
+		"A120 Atomic Thruster" 1
+		"A125 Atomic Steering" 1
+		"Small Heat Shunt" 3
+		"GI1 Laser Cannon" 3
+	"explode" "tiny explosion" "3"
+	"explode" "small explosion" "5"
+	"explode" "medium explosion" "2"
+	"final explode" "final explosion small"
+	description "Transporte de tropas · Covenant. Necesita un hangar para saltar entre sistemas."
+
+shipyard "BSG Test All Ships"
+	"UNSC Infinity"
+	"UNSC Epoch"
+	"UNSC Noryang"
+	"UNSC Marathon"
+	"UNSC Atlas"
+	"UNSC Halberd"
+	"UNSC Paris"
+	"UNSC Strident"
+	"UNSC Charon"
+	"UNSC Scholte"
+	"UNSC Broadsword"
+	"UNSC Longsword"
+	"UNSC Shortsword"
+	"UNSC Pelican"
+	"Covenant Yerus"
+	"Covenant Kerel"
+	"Covenant Vindraon"
+	"Covenant Onura"
+	"Covenant Varric"
+	"Covenant Ket"
+	"Covenant Maugen"
+	"Covenant Zanar"
+	"Covenant Sinaris"
+	"Covenant Ester"
+	"Covenant Ceudar"
+	"Covenant Makar"
+	"Covenant Banshee"
+	"Covenant Seraph"
+	"Covenant Phantom"
+	"Covenant Spirit"
+
+outfitter "BSG Test All Equipment"
+	"A120 Atomic Thruster"
+	"A125 Atomic Steering"
+	"A250 Atomic Thruster"
+	"A255 Atomic Steering"
+	"A370 Atomic Thruster"
+	"A375 Atomic Steering"
+	"A520 Atomic Thruster"
+	"A525 Atomic Steering"
+	"A860 Atomic Thruster"
+	"A865 Atomic Steering"
+	"Anti-Missile Turret"
+	"BC Cylon Dual Laser Turret"
+	"BSG Colonial Auxiliary Power Module"
+	"BSG Colonial Control de Cubierta"
+	"BSG Colonial DRADIS Pasivo"
+	"BSG Compact Reactor"
+	"BSG Cylon DRADIS Integrado"
+	"BSG Cylon Mantenimiento Grav"
+	"BSG Cylon Reserva de Nodo"
+	"BSG Light Hull Warhead"
+	"BSG Light Shield Warhead"
+	"BSG Medium Hull Warhead"
+	"BSG Medium Shield Warhead"
+	"BSG XL Hull Warhead"
+	"BSG XL Shield Warhead"
+	"Biter Medium Cannon Battery"
+	"Blitzer Heavy Cannon Battery"
+	"Cargo Scanner"
+	"Colonial HD-96 Nova Launcher (Hull)"
+	"Colonial HD-M50 Thunderbolt Tube (Hull)"
+	"Colonial HD-M50 Thunderbolt Tube (Shield)"
+	"Colonial HD-X40(M) Deluge Battery (Hull)"
+	"Colonial HD-X40(M) Deluge Battery (Shield)"
+	"Colonial HD-X40(M) Deluge Tube (Hull)"
+	"Colonial HD-X40(M) Deluge Tube (Shield)"
+	"Colonial SIW-9M Wasp Launcher (Shield)"
+	"Crippler Heavy Cannon Battery"
+	"Cyclone Heavy Cannon Battery"
+	"Cylon Medium Support Tube (Hull)"
+	"Cylon Medium Support Tube (Shield)"
+	"Cylon Saturation XL Battery (Hull)"
+	"Cylon Saturation XL Battery (Shield)"
+	"Cylon Saturation XL Tube (Hull)"
+	"Cylon Saturation XL Tube (Shield)"
+	"Cylon Type-12B Wyvern Launcher (Shield)"
+	"D23-QP Shield Generator"
+	"Disabler Light Autocannon"
+	"Double Plasma Core"
+	"Eagle Heavy Cannon Battery"
+	"Eradicator Heavy Cannon Battery"
+	"Falcon Medium Cannon Battery"
+	"Fission Reactor"
+	"Fusion Reactor"
+	"GI1 Laser Cannon"
+	"Hawk Light Autocannon"
+	"Heavy Anti-Missile Turret"
+	"Hurricane Medium Cannon Battery"
+	"Hyperdrive"
+	"Jugulator Heavy Cannon Battery"
+	"LP072a Battery Pack"
+	"LP144a Battery Pack"
+	"LP288a Battery Pack"
+	"Large Battery Module"
+	"Large Heat Shunt"
+	"Liquid Helium Cooler"
+	"Liquid Nitrogen Cooler"
+	"Mauler Medium Cannon Battery"
+	"Outfit Scanner"
+	"Ravager Light Autocannon"
+	"Saber Medium Cannon Battery"
+	"Slicer Medium Cannon Battery"
+	"Small Heat Shunt"
+	"Storm Light Autocannon"
+	"Tempest Heavy Cannon Battery"
+	"Tornado Light Autocannon"
+
+"mission" "BSG Trial Halo"
+	"name" "Observar - UNSC contra Covenant"
+	"description" "Observa sin abrir fuego. Cuando todas las naves de un bando queden inutilizadas o destruidas, vuelve a Skirmish Control. Si intervienes, se anulará la ronda."
+	"job"
+	"repeat"
+	"source" "Skirmish Control"
+	"destination" "Skirmish Control"
+	"to" "offer"
+		"has" "bsg start test"
+		"not" "bsg test exercise active"
+	"to" "accept"
+		"has" "bsg start test"
+		"not" "bsg test exercise active"
+	"to" "complete"
+		"or"
+			"has" "bsg trial halo colonial lost"
+			"has" "bsg trial halo cylon lost"
+	"on" "accept"
+		"set" "bsg test exercise active"
+		"clear" "bsg trial halo colonial lost"
+		"clear" "bsg trial halo cylon lost"
+		"clear" "bsg trial interference"
+		"conversation"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
+			"Ambas formaciones se desplegaran juntas en el momento del despegue. Mantén tu flota a distancia y evita disparar. No hay refuerzos ni recompensas de campana. Vuelve a este muelle cuando un bando quede fuera de combate. Puedes cancelar la prueba en cualquier momento."
+	"npc"
+		"government" "BSG Trial Colonials"
+		"system" "Cyrannus Skirmish Range"
+		"personality" "staying" "heroic"
+		"on" "kill"
+			"set" "bsg trial halo colonial lost"
+		"on" "disable"
+			"set" "bsg trial halo colonial lost"
+		"on" "provoke"
+			"set" "bsg trial interference"
+		ship "UNSC Noryang" "UNSC Noryang"
+		ship "UNSC Paris" "UNSC Paris"
+		ship "UNSC Broadsword" "UNSC Broadsword"
+		ship "UNSC Longsword" "UNSC Longsword"
+	"npc"
+		"government" "BSG Trial Cylons"
+		"system" "Cyrannus Skirmish Range"
+		"personality" "staying" "heroic"
+		"on" "kill"
+			"set" "bsg trial halo cylon lost"
+		"on" "disable"
+			"set" "bsg trial halo cylon lost"
+		"on" "provoke"
+			"set" "bsg trial interference"
+		ship "Covenant Vindraon" "Covenant Vindraon"
+		ship "Covenant Zanar" "Covenant Zanar"
+		ship "Covenant Banshee" "Covenant Banshee"
+		ship "Covenant Seraph" "Covenant Seraph"
+	"on" "complete"
+		"clear" "bsg test exercise active"
+		"conversation"
+			"scene" "scene/living_ports/scene_lv_colonial_command"
+			"branch" "excluded" "checkdraw"
+				"has" "bsg trial interference"
+			"label" "checkdraw"
+			"branch" "draw" "checkwinner"
+				"has" "bsg trial halo colonial lost"
+				"has" "bsg trial halo cylon lost"
+			"label" "checkwinner"
+			"branch" "colonial" "cylon"
+				"has" "bsg trial halo cylon lost"
+			"label" "excluded"
+			"action"
+				"bsg trial halo excluded rounds" "+=" "1"
+				"log" "UNSC contra Covenant: intervencion del observador: resultado excluido."
+			"UNSC contra Covenant: intervencion del observador: resultado excluido. El resultado ha sido registrado en su libro de registro. Una ronda es solo una muestra. Repita las pruebas antes de juzgar la fuerza de la flota."
+				"accept"
+			"label" "draw"
+			"action"
+				"bsg trial halo draw rounds" "+=" "1"
+				"log" "UNSC contra Covenant: Empate: ambas formaciones fuera de combate."
+			"UNSC contra Covenant: Empate: ambas formaciones fuera de combate. El resultado ha sido registrado en su libro de registro. Una ronda es solo una muestra. Repita las pruebas antes de juzgar la fuerza de la flota."
+				"accept"
+			"label" "colonial"
+			"action"
+				"bsg trial halo colonial rounds" "+=" "1"
+				"log" "UNSC contra Covenant: victoria de la UNSC."
+			"UNSC contra Covenant: victoria de la UNSC. El resultado ha sido registrado en su libro de registro. Una ronda es solo una muestra. Repita las pruebas antes de juzgar la fuerza de la flota."
+				"accept"
+			"label" "cylon"
+			"action"
+				"bsg trial halo cylon rounds" "+=" "1"
+				"log" "UNSC contra Covenant: victoria del Covenant."
+			"UNSC contra Covenant: victoria del Covenant. El resultado ha sido registrado en su libro de registro. Una ronda es solo una muestra. Repita las pruebas antes de juzgar la fuerza de la flota."
+				"accept"
+	"on" "abort"
+		"clear" "bsg test exercise active"
+	"on" "fail"
+		"clear" "bsg test exercise active"
+	"on" "visit"
+		"dialog" "Observa sin abrir fuego. Cuando todas las naves de un bando queden inutilizadas o destruidas, vuelve a Skirmish Control. Si intervienes, se anulará la ronda."
+
+# Refuerzos de campaña. Cada formación conserva el gobierno de su flota.
+
+fleet "BSG Patrulla Colonial"
+	add variant 1
+		"Colonial Scythe"
+		"UNSC Paris"
+	add variant 1
+		"Colonial Maul"
+		"UNSC Charon"
+	add variant 1
+		"Colonial Scythe"
+		"UNSC Strident"
+
+fleet "BSG Colonial Deadlock Patrol"
+	add variant 1
+		"Colonial Adamant"
+		"UNSC Noryang"
+		"UNSC Broadsword"
+		"UNSC Longsword"
+
+fleet "BSG Colonial Deadlock Logistics Patrol"
+	add variant 1
+		"Colonial Orion"
+		"UNSC Atlas"
+
+fleet "BSG Colonial Deadlock Missile Patrol"
+	add variant 1
+		"Colonial Scythe"
+		"UNSC Halberd"
+		"UNSC Scholte"
+
+fleet "BSG Colonial Deadlock Capital Patrol"
+	add variant 1
+		"Colonial Janus"
+		"UNSC Infinity"
+		"UNSC Pelican"
+		"UNSC Longsword"
+		"UNSC Broadsword"
+		"UNSC Shortsword"
+	add variant 1
+		"Colonial Maul"
+		"UNSC Epoch"
+		"UNSC Marathon"
+		"UNSC Pelican"
+		"UNSC Shortsword"
+
+fleet "BSG Cylon Raid"
+	add variant 1
+		"Cylon Banshee"
+		"Covenant Ceudar"
+	add variant 1
+		"Cylon Wraith"
+		"Covenant Makar"
+	add variant 1
+		"Cylon Intruder"
+		"Covenant Ester"
+
+fleet "BSG Cylon Deadlock Patrol"
+	add variant 1
+		"Cylon Cerastes"
+		"Covenant Vindraon"
+		"Covenant Banshee"
+		"Covenant Seraph"
+
+fleet "BSG Cylon Deadlock Logistics Patrol"
+	add variant 1
+		"Cylon Hydra"
+		"Covenant Zanar"
+		"Covenant Maugen"
+
+fleet "BSG Cylon Deadlock Missile Patrol"
+	add variant 1
+		"Cylon Wraith"
+		"Covenant Sinaris"
+		"Covenant Ket"
+
+fleet "BSG Cylon Deadlock Capital Patrol"
+	add variant 1
+		"Cylon Intruder"
+		"Covenant Yerus"
+		"Covenant Phantom"
+		"Covenant Spirit"
+		"Covenant Banshee"
+		"Covenant Seraph"
+	add variant 1
+		"Cylon Intruder"
+		"Covenant Kerel"
+		"Covenant Onura"
+		"Covenant Phantom"
+		"Covenant Spirit"
+	add variant 1
+		"Cylon Cerastes"
+		"Covenant Varric"
