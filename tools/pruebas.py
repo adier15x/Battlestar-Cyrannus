@@ -26,7 +26,7 @@ def index(archive):
 
 def check_mounts():
     """Comprueba que el ajuste conserve los equipos, su orden y la boca relativa."""
-    reference = "66ebb35cf44dbe33e5f0cd294f58933892461fc7"
+    reference = "953ad5befefe6221e77db1ade24914f56d4f566f"
     moved = scaled = 0
     for path in pkg.FLIGHT_DATA:
         original = pkg.git("show", reference + ":" + path).decode().splitlines()
@@ -82,8 +82,8 @@ def main(installer, source):
         del missing[p]
         must_fail(pkg.select, missing, base, retired)
         must_fail(pkg.select, {**current, p: "alterado"}, base, retired)
-    # Rechazar datos anteriores a los ajustes de energía y de montaje.
-    for path in pkg.FLIGHT_DATA:
+    # Verificar los datos de campaña y los de montaje sin perder ninguna protección.
+    for path in pkg.CAMPAIGN_DATA.keys() | pkg.FLIGHT_DATA.keys():
         must_fail(pkg.select, {**current, path: base[path]}, base, retired)
         must_fail(pkg.select, {**current, path: "alterado"}, base, retired)
         must_fail(pkg.select, {p: oid for p, oid in current.items() if p != path}, base, retired)
@@ -128,7 +128,7 @@ def main(installer, source):
 
     # Suma de cargas DEFLATE por categoría en el instalador revisado.
     limits = {
-        "data": 563882,
+        "data": 563361,
         "docs": 13819,
         "images/_menu": 8983442,
         "images/effect": 8187877,
