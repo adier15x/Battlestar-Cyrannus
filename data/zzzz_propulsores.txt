@@ -1,0 +1,4752 @@
+# Cyrannus · Geometría de vuelo en Endless Sky 0.11.4
+# Las variantes heredan la planta del modelo. Conservar juntos todos los puntos de cada nave.
+# La capa aditiva del casco acompaña a las llamas del equipo instalado.
+
+ship "Accord Engineering Tender"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.40458 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.1 1.15
+	engine -14.65228 120.6625 0.49135
+	engine 14.02878 119.4155 0.49135
+	"steering engine" 28.9928 -62.03825 0.06202
+		angle -90
+		left
+	"steering engine" -46.45084 62.66175 0.06202
+		angle 90
+		left
+	"steering engine" -28.3693 -62.03825 0.06202
+		angle 90
+		right
+	"steering engine" 47.07434 62.66175 0.06202
+		angle -90
+		right
+
+ship "Asterion Archive Dreadnought"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/archivo"
+			"frame rate" 10
+			scale 2.91171 1.80451
+		"steering flare sprite" "effect/cyrannus/motores/archivo"
+			"frame rate" 10
+			scale 1.1 1.15
+	engine -48.9796 435.69815 0.80954
+	engine 48.9796 438.49698 0.80954
+	"steering engine" 160.93298 -214.11082 0.14783
+		angle -90
+		left
+	"steering engine" -236.50151 236.5015 0.14783
+		angle 90
+		left
+	"steering engine" -158.13415 -214.11082 0.14783
+		angle 90
+		right
+	"steering engine" 239.30035 236.5015 0.14783
+		angle -90
+		right
+
+ship "BC Colonial Gas Collector"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.87617 1.18644
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -7.38277 134.07932 0.38896
+	engine 6.78009 134.07932 0.38896
+	"steering engine" 28.47639 -64.63695 0.06456
+		angle -90
+		left
+	"steering engine" -78.4984 64.93829 0.06456
+		angle 90
+		left
+	"steering engine" -27.87371 -64.63695 0.06456
+		angle 90
+		right
+	"steering engine" 79.10107 64.93829 0.06456
+		angle -90
+		right
+
+ship "BC DWU cisterna"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 0.88397 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -5.25 90.264 0.28582
+	engine 5.25 90.264 0.28582
+	"steering engine" 15.25 -43.75 0.044
+		angle -90
+		left
+	"steering engine" -15.25 44.25 0.044
+		angle 90
+		left
+	"steering engine" -15.25 -43.75 0.044
+		angle 90
+		right
+	"steering engine" 15.25 44.25 0.044
+		angle -90
+		right
+
+ship "BC DWU enlace"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.26025 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -6.25 76.41 0.22912
+	engine 5.75 76.41 0.22912
+	"steering engine" 12.25 -31.75 0.04348
+		angle -90
+		left
+	"steering engine" -21.25 39.25 0.04348
+		angle 90
+		left
+	"steering engine" -12.75 -31.75 0.04348
+		angle 90
+		right
+	"steering engine" 21.25 39.25 0.04348
+		angle -90
+		right
+
+ship "BC DWU granelero"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -0.25 108.13 0.33786
+	"steering engine" 36.25 -51.75 0.05201
+		angle -90
+		left
+	"steering engine" -41.25 52.75 0.05201
+		angle 90
+		left
+	"steering engine" -44.75 -51.75 0.05201
+		angle 90
+		right
+	"steering engine" 44.75 52.75 0.05201
+		angle -90
+		right
+
+ship "BC DWU paquetero"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -0.25 48.608 0.17722
+	"steering engine" 12.75 -23.25 0.04348
+		angle -90
+		left
+	"steering engine" -9.75 23.75 0.04348
+		angle 90
+		left
+	"steering engine" -12.75 -23.25 0.04348
+		angle 90
+		right
+	"steering engine" 10.25 23.75 0.04348
+		angle -90
+		right
+
+ship "BC DWU taller"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -0.25 69.44 0.21747
+	"steering engine" 63.03 -33.25 0.04348
+		angle -90
+		left
+	"steering engine" -18.03 33.75 0.04348
+		angle 90
+		left
+	"steering engine" -57.53 -33.25 0.04348
+		angle 90
+		right
+	"steering engine" 17.03 33.75 0.04348
+		angle -90
+		right
+
+ship "BC DWU transbordador"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.25895 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -12.25 65.934 0.2198
+	engine 0.25 69.434 0.23299
+	engine 11.75 67.434 0.2198
+	"steering engine" 20.75 -33.25 0.04348
+		angle -90
+		left
+	"steering engine" -15.25 34.25 0.04348
+		angle 90
+		left
+	"steering engine" -20.75 -33.25 0.04348
+		angle 90
+		right
+	"steering engine" 15.75 34.25 0.04348
+		angle -90
+		right
+
+ship "BSG Colonial Bulk Freighter"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.01801 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine 11.91072 143.38952 0.54674
+	engine -11.22024 142.69905 0.54674
+	"steering engine" 46.0893 -69.22024 0.06902
+		angle -90
+		left
+	"steering engine" -46.43454 69.56548 0.06902
+		angle 90
+		left
+	"steering engine" -46.43454 -69.22024 0.06902
+		angle 90
+		right
+	"steering engine" 46.0893 69.56548 0.06902
+		angle -90
+		right
+
+ship "BSG Colonial Heavy Miner"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.58411 0.93018
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -4.92172 71.65442 0.38092
+	engine 4.32515 71.65442 0.38092
+	"steering engine" 26.39831 -80.08997 0.04957
+		angle -90
+		left
+	"steering engine" -20.73088 19.23949 0.04957
+		angle 90
+		left
+	"steering engine" -26.10002 -80.08997 0.04957
+		angle 90
+		right
+	"steering engine" 20.73088 19.23949 0.04957
+		angle -90
+		right
+
+ship "BSG Colonial Ore Miner"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -14.39285 72.478 0.42156
+	engine 14.39285 72.478 0.42156
+	"steering engine" 33.38713 -36.53571 0.04348
+		angle -90
+		left
+	"steering engine" -26.74428 36.53571 0.04348
+		angle 90
+		left
+	"steering engine" -33.38713 -34.32143 0.04348
+		angle 90
+		right
+	"steering engine" 33.38713 36.53571 0.04348
+		angle -90
+		right
+
+ship "BSG Container Carrier"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -16.89745 161.87723 0.50577
+	engine 16.17068 161.87723 0.50577
+	"steering engine" 51.41912 -77.94644 0.07786
+		angle -90
+		left
+	"steering engine" -51.78251 78.30983 0.07786
+		angle 90
+		left
+	"steering engine" -51.41912 -77.94644 0.07786
+		angle 90
+		right
+	"steering engine" 52.50928 78.30983 0.07786
+		angle -90
+		right
+
+ship "BSG Cylon Extraction Ship"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -18.55263 83.80105 0.47782
+	engine 18.55263 83.80105 0.47782
+	"steering engine" 39.86842 -39.86842 0.04348
+		angle -90
+		left
+	"steering engine" -54.86842 40.65789 0.04348
+		angle 90
+		left
+	"steering engine" -39.86842 -39.86842 0.04348
+		angle 90
+		right
+	"steering engine" 54.86842 40.65789 0.04348
+		angle -90
+		right
+
+ship "BSG Cylon Heavy Harvester"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.58411 0.62617
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine 10.92 136.65333 0.63056
+	engine -10.92 136.65333 0.63056
+	engine 26.22667 135.53333 0.63056
+	engine -26.22667 135.53333 0.63056
+	"steering engine" 57.77333 -61.13333 0.06423
+		angle -90
+		left
+	"steering engine" -68.22667 67.85333 0.06423
+		angle 90
+		left
+	"steering engine" -57.77333 -61.13333 0.06423
+		angle 90
+		right
+	"steering engine" 68.22667 67.85333 0.06423
+		angle -90
+		right
+
+ship "BSG Cylon Logistics Carrier"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.17367 154.68533 0.58954
+	"steering engine" 117.91938 -74.503 0.07442
+		angle -90
+		left
+	"steering engine" -61.65152 74.85033 0.07442
+		angle 90
+		left
+	"steering engine" -117.57205 -74.503 0.07442
+		angle 90
+		right
+	"steering engine" 63.04085 74.85033 0.07442
+		angle -90
+		right
+
+ship "BSG Evacuation Freighter"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 0.87617 1.53901
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -25.97739 166.99934 0.26369
+	engine -14.98901 166.14587 0.25936
+	engine -5.38751 166.99934 0.25936
+	engine 4.85409 166.99934 0.26103
+	engine 15.20237 166.99934 0.26202
+	"steering engine" 30.24472 -81.13256 0.08051
+		angle -90
+		left
+	"steering engine" -40.27296 80.38578 0.08051
+		angle 90
+		left
+	"steering engine" -40.27296 -81.13256 0.08051
+		angle 90
+		right
+	"steering engine" 30.56478 80.38578 0.08051
+		angle -90
+		right
+
+ship "BSG Fleet Supply Tanker"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 0.87617 1.26519
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -17.43451 125.0919 0.27496
+	engine 17.43451 125.43714 0.27496
+	engine -7.42261 143.38952 0.27496
+	engine 7.07738 143.38952 0.27496
+	"steering engine" 50.23211 -69.22024 0.06902
+		angle -90
+		left
+	"steering engine" -49.54163 69.56548 0.06902
+		angle 90
+		left
+	"steering engine" -50.23211 -69.22024 0.06902
+		angle 90
+		right
+	"steering engine" 50.23211 69.56548 0.06902
+		angle -90
+		right
+
+ship "BSG Fleet Tanker"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 0.87617 1.17347
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -24.23696 174.25827 0.36906
+	engine 24.23696 174.73821 0.36906
+	engine -10.79865 199.69512 0.36906
+	engine 9.83877 199.69512 0.36906
+	"steering engine" 69.83125 -96.22807 0.09595
+		angle -90
+		left
+	"steering engine" -68.87137 96.70801 0.09595
+		angle 90
+		left
+	"steering engine" -69.83125 -96.22807 0.09595
+		angle 90
+		right
+	"steering engine" 69.83125 96.70801 0.09595
+		angle -90
+		right
+
+ship "BSG Fuel Transport"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.12376 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -9.79346 134.07932 0.41941
+	engine 9.79346 134.07932 0.41941
+	"steering engine" 21.24428 -64.63695 0.06456
+		angle -90
+		left
+	"steering engine" -16.42288 64.93829 0.06456
+		angle 90
+		left
+	"steering engine" -21.84695 -64.63695 0.06456
+		angle 90
+		right
+	"steering engine" 16.12155 64.93829 0.06456
+		angle -90
+		right
+
+ship "BSG Harbor Tug"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 0.98457 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -8.58051 80.12746 0.41941
+	engine 8.58051 80.12746 0.41941
+	"steering engine" 40.61442 -42.52119 0.04348
+		angle -90
+		left
+	"steering engine" -36.4195 44.04661 0.04348
+		angle 90
+		left
+	"steering engine" -40.61442 -42.52119 0.04348
+		angle 90
+		right
+	"steering engine" 36.03815 43.66526 0.04348
+		angle -90
+		right
+
+ship "BSG Intercolonial Passenger Liner"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 0.87617 1.07469
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -14.58333 148.24667 0.38906
+	engine 14.58333 148.24667 0.38906
+	engine -0.41667 148.24667 0.41241
+	"steering engine" 25.41667 -71.25 0.07134
+		angle -90
+		left
+	"steering engine" -16.25 72.08333 0.07134
+		angle 90
+		left
+	"steering engine" -28.75 -71.25 0.07134
+		angle 90
+		right
+	"steering engine" 14.58333 72.08333 0.07134
+		angle -90
+		right
+
+ship "BSG Modular Cargo Transport"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -15.4574 137.75543 0.43083
+	engine 15.4574 137.75543 0.43083
+	"steering engine" 34.88956 -65.80458 0.06632
+		angle -90
+		left
+	"steering engine" -31.35644 58.73832 0.06632
+		angle 90
+		left
+	"steering engine" -36.65612 -65.80458 0.06632
+		angle 90
+		right
+	"steering engine" 29.58988 58.73832 0.06632
+		angle -90
+		right
+
+ship "BSG Passenger Liner"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 0.93706 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -30.11788 88.12424 0.40351
+	engine 30.11788 88.12424 0.40351
+	engine -11.78526 135.26531 0.39469
+	engine 14.40421 128.28145 0.39469
+	"steering engine" 24.00701 -72.02108 0.07223
+		angle -90
+		left
+	"steering engine" -42.33963 72.89406 0.07223
+		angle 90
+		left
+	"steering engine" -26.62596 -72.02108 0.07223
+		angle 90
+		right
+	"steering engine" 39.72069 72.89406 0.07223
+		angle -90
+		right
+
+ship "BSG Passenger Shuttle"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -21.66 -6.01616 0.2325
+	engine 21.66 -6.01616 0.2325
+	engine -45.98 9.18384 0.2325
+	engine 45.98 9.18384 0.2325
+	"steering engine" 42.94 -39.14 0.04348
+		angle -90
+		left
+	"steering engine" -12.54 39.9 0.04348
+		angle 90
+		left
+	"steering engine" -42.94 -39.14 0.04348
+		angle 90
+		right
+	"steering engine" 12.54 39.9 0.04348
+		angle -90
+		right
+
+ship "BSG Prospecting Skiff"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -1.02273 40.58182 0.22194
+	"steering engine" 25.5682 -19.43182 0.04348
+		angle -90
+		left
+	"steering engine" -15.34092 21.47727 0.04348
+		angle 90
+		left
+	"steering engine" -25.5682 -19.43182 0.04348
+		angle 90
+		right
+	"steering engine" 15.34092 21.47727 0.04348
+		angle -90
+		right
+
+ship "BSG Relief Transport"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.22842 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine -14.25502 173.03947 0.55846
+	engine 14.25502 172.55625 0.55846
+	"steering engine" 40.83218 -86.73812 0.08597
+		angle -90
+		left
+	"steering engine" -49.53016 86.2549 0.08597
+		angle 90
+		left
+	"steering engine" -40.83218 -86.73812 0.08597
+		angle 90
+		right
+	"steering engine" 50.01338 86.2549 0.08597
+		angle -90
+		right
+
+ship "BSG Rescue Shuttle"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/civil"
+			"frame rate" 14
+			scale 1.1 1.15
+	engine 18.93599 76.18816 0.2376
+	engine -18.93599 76.18816 0.2376
+	"steering engine" 25.35496 -36.16 0.04348
+		angle -90
+		left
+	"steering engine" -47.17949 37.44 0.04348
+		angle 90
+		left
+	"steering engine" -25.35496 -36.16 0.04348
+		angle 90
+		right
+	"steering engine" 47.17949 37.44 0.04348
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 1"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.78264 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.05696 31.15564 0.31096
+	engine 5.05696 31.15564 0.31096
+	"steering engine" 17.55061 -22.90506 0.04348
+		angle -90
+		left
+	"steering engine" -15.7658 22.31012 0.04348
+		angle 90
+		left
+	"steering engine" -17.55061 -22.90506 0.04348
+		angle 90
+		right
+	"steering engine" 15.7658 22.31012 0.04348
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 10"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.58781 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -47.7272 239.36198 0.69039
+	engine -0.23511 267.10491 0.7629
+	engine 48.19742 239.36198 0.69039
+	"steering engine" 111.20673 -149.76479 0.13527
+		angle -90
+		left
+	"steering engine" -100.86192 121.55165 0.13527
+		angle 90
+		left
+	"steering engine" -110.2663 -149.76479 0.13527
+		angle 90
+		right
+	"steering engine" 101.80236 121.55165 0.13527
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 11"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -66.80308 234.62101 0.72114
+	engine 1.57307 288.73462 0.77988
+	engine 67.85179 234.62101 0.72114
+	"steering engine" 110.01009 -135.80838 0.13828
+		angle -90
+		left
+	"steering engine" -91.97221 139.374 0.13828
+		angle 90
+		left
+	"steering engine" -110.42957 -136.01812 0.13828
+		angle 90
+		right
+	"steering engine" 91.13324 139.374 0.13828
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 12"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -34.64699 204.28475 0.54488
+	engine 36.13398 211.1249 0.54488
+	"steering engine" 42.67676 -102.75107 0.10241
+		angle -90
+		left
+	"steering engine" -44.46116 105.72505 0.10241
+		angle 90
+		left
+	"steering engine" -36.13398 -102.75107 0.10241
+		angle 90
+		right
+	"steering engine" 51.30133 105.72505 0.10241
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 2"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.76936 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.75 48.084 0.34404
+	engine 5.25 48.084 0.34404
+	"steering engine" 7.25 -24.75 0.04348
+		angle -90
+		left
+	"steering engine" -28.75 20.75 0.04348
+		angle 90
+		left
+	"steering engine" -7.25 -24.75 0.04348
+		angle 90
+		right
+	"steering engine" 28.75 20.75 0.04348
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 3"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -16.25 48.6 0.3308
+	engine 14.75 48.6 0.3308
+	"steering engine" 15.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -20.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -16.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 19.75 24.25 0.04348
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 4"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.78264 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.05696 31.15564 0.31096
+	engine 5.05696 31.15564 0.31096
+	"steering engine" 17.55061 -22.90506 0.04348
+		angle -90
+		left
+	"steering engine" -15.7658 22.31012 0.04348
+		angle 90
+		left
+	"steering engine" -17.55061 -22.90506 0.04348
+		angle 90
+		right
+	"steering engine" 15.7658 22.31012 0.04348
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 5"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.19764 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -14.06249 148.22755 0.56507
+	engine 14.06249 148.22755 0.56507
+	"steering engine" 19.17612 -71.16469 0.07133
+		angle -90
+		left
+	"steering engine" -23.43749 72.01696 0.07133
+		angle 90
+		left
+	"steering engine" -18.32385 -71.16469 0.07133
+		angle 90
+		right
+	"steering engine" 23.43749 72.01696 0.07133
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 6"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -51.77658 151.44154 0.60974
+	engine 50.45743 151.44154 0.60974
+	"steering engine" 48.47871 -76.84034 0.07697
+		angle -90
+		left
+	"steering engine" -72.22338 77.49992 0.07697
+		angle 90
+		left
+	"steering engine" -49.13828 -76.84034 0.07697
+		angle 90
+		right
+	"steering engine" 72.22338 77.49992 0.07697
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 7"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.477 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -67.7301 165.34632 0.53624
+	engine -34.81454 165.34632 0.53624
+	engine 34.81454 165.34632 0.53624
+	engine 68.57409 165.34632 0.53624
+	"steering engine" 95.58173 -77.01422 0.07871
+		angle -90
+		left
+	"steering engine" -58.44622 81.23418 0.07871
+		angle 90
+		left
+	"steering engine" -96.84771 -77.01422 0.07871
+		angle 90
+		right
+	"steering engine" 57.18024 81.23418 0.07871
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 8"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.87617 0.91979
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -50.41126 169.81557 0.5457
+	engine -29.06927 169.81557 0.5457
+	engine 28.33333 169.81557 0.5457
+	engine 48.20347 169.81557 0.5457
+	"steering engine" 20.2381 -81.32017 0.08166
+		angle -90
+		left
+	"steering engine" -62.92208 82.0561 0.08166
+		angle 90
+		left
+	"steering engine" -21.70996 -81.32017 0.08166
+		angle 90
+		right
+	"steering engine" 61.45022 82.0561 0.08166
+		angle -90
+		right
+
+ship "BSG32 Trial Colonial 9"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -65.82081 229.33146 0.66881
+	engine -0.72864 259.9345 0.7154
+	engine 66.79233 232.24604 0.66881
+	"steering engine" 100.30994 -130.42725 0.12685
+		angle -90
+		left
+	"steering engine" -69.22114 124.11234 0.12685
+		angle 90
+		left
+	"steering engine" -94.96655 -130.42725 0.12685
+		angle 90
+		right
+	"steering engine" 74.07877 124.11234 0.12685
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 1"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -8.97182 46.54315 0.31962
+	engine 8.97182 46.54315 0.31962
+	"steering engine" 19.91378 -22.77467 0.04348
+		angle -90
+		left
+	"steering engine" -30.95602 24.15496 0.04348
+		angle 90
+		left
+	"steering engine" -21.29406 -22.77467 0.04348
+		angle 90
+		right
+	"steering engine" 29.57574 24.15496 0.04348
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 10"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.89464 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -14.37837 147.40398 0.42239
+	engine 25.18918 147.40398 0.42239
+	"steering engine" 40.54053 -71.45929 0.07109
+		angle -90
+		left
+	"steering engine" -24.1081 71.24308 0.07109
+		angle 90
+		left
+	"steering engine" -29.29729 -71.45929 0.07109
+		angle 90
+		right
+	"steering engine" 35.35134 71.24308 0.07109
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 11"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.16822 2.31788
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -36.35933 307.18824 0.25974
+	engine 36.35933 307.60858 0.25974
+	engine -23.74916 307.60858 0.25974
+	engine 23.74916 307.60858 0.25974
+	"steering engine" 56.11527 -149.4304 0.14783
+		angle -90
+		left
+	"steering engine" -66.62375 148.16938 0.14783
+		angle 90
+		left
+	"steering engine" -55.69493 -149.4304 0.14783
+		angle 90
+		right
+	"steering engine" 66.62375 148.16938 0.14783
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 12"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.16822 1.52585
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.25974 267.65199 0.68052
+	engine -31.42855 267.65199 0.642
+	engine 31.42855 267.65199 0.642
+	"steering engine" 128.57132 -153.50681 0.14783
+		angle -90
+		left
+	"steering engine" -195.58426 154.02629 0.14783
+		angle 90
+		left
+	"steering engine" -128.57132 -153.50681 0.14783
+		angle 90
+		right
+	"steering engine" 195.58426 154.02629 0.14783
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 2"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -10.25 37.662 0.27953
+	engine 10.25 37.662 0.27953
+	"steering engine" 42.75 -20.25 0.04348
+		angle -90
+		left
+	"steering engine" -33.75 20.25 0.04348
+		angle 90
+		left
+	"steering engine" -43.25 -20.25 0.04348
+		angle 90
+		right
+	"steering engine" 33.25 20.25 0.04348
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 3"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.80352 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -16.75 35.6 0.28449
+	engine -7.25 35.1 0.28449
+	engine 7.25 35.1 0.28449
+	engine 16.75 35.6 0.28449
+	"steering engine" 30.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -38.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -30.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 38.75 24.25 0.04348
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 4"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -8.97182 46.54315 0.31962
+	engine 8.97182 46.54315 0.31962
+	"steering engine" 19.91378 -22.77467 0.04348
+		angle -90
+		left
+	"steering engine" -30.95602 24.15496 0.04348
+		angle 90
+		left
+	"steering engine" -21.29406 -22.77467 0.04348
+		angle 90
+		right
+	"steering engine" 29.57574 24.15496 0.04348
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 5"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99894 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -16.26507 142.21242 0.48756
+	engine 16.26507 142.21242 0.48756
+	engine -36.50605 129.20038 0.48756
+	engine 36.50605 128.47749 0.48756
+	"steering engine" 27.10845 -71.20476 0.07157
+		angle -90
+		left
+	"steering engine" -44.45786 71.92765 0.07157
+		angle 90
+		left
+	"steering engine" -25.66267 -71.20476 0.07157
+		angle 90
+		right
+	"steering engine" 45.90364 71.92765 0.07157
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 6"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.95591 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -24.31751 153.68477 0.56816
+	engine -0.1977 148.93987 0.62248
+	engine 23.13129 153.68477 0.56816
+	"steering engine" 33.01646 -74.13912 0.07413
+		angle -90
+		left
+	"steering engine" -38.15675 74.53453 0.07413
+		angle 90
+		left
+	"steering engine" -33.80727 -74.13912 0.07413
+		angle 90
+		right
+	"steering engine" 37.36593 74.53453 0.07413
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 7"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.23916 157.88469 0.60619
+	"steering engine" 18.89388 -76.77154 0.07652
+		angle -90
+		left
+	"steering engine" -41.3752 76.77154 0.07652
+		angle 90
+		left
+	"steering engine" -19.3722 -76.77154 0.07652
+		angle 90
+		right
+	"steering engine" 41.3752 76.77154 0.07652
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 8"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -24.25 91.58 0.65828
+	engine 23.75 92.08 0.65828
+	"steering engine" 27.75 -83.25 0.0831
+		angle -90
+		left
+	"steering engine" -38.25 83.25 0.0831
+		angle 90
+		left
+	"steering engine" -27.75 -83.25 0.0831
+		angle 90
+		right
+	"steering engine" 38.25 83.25 0.0831
+		angle -90
+		right
+
+ship "BSG32 Trial Cylon 9"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -88.0538 287.38051 0.73708
+	engine 88.0538 287.38051 0.73708
+	engine 1.01993 286.70055 0.78131
+	"steering engine" 76.49461 -139.73055 0.13853
+		angle -90
+		left
+	"steering engine" -64.25548 137.69069 0.13853
+		angle 90
+		left
+	"steering engine" -76.49461 -139.73055 0.13853
+		angle 90
+		right
+	"steering engine" 64.25548 137.69069 0.13853
+		angle -90
+		right
+
+ship "BSG33 Colonial Assault Advanced Flight"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -16.25 48.6 0.3308
+	engine 14.75 48.6 0.3308
+	"steering engine" 15.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -20.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -16.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 19.75 24.25 0.04348
+		angle -90
+		right
+
+ship "BSG33 Colonial Assault Flight"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -16.25 48.6 0.3308
+	engine 14.75 48.6 0.3308
+	"steering engine" 15.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -20.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -16.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 19.75 24.25 0.04348
+		angle -90
+		right
+
+ship "BSG33 Colonial Command Advanced Flight"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.78264 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.05696 31.15564 0.31096
+	engine 5.05696 31.15564 0.31096
+	"steering engine" 17.55061 -22.90506 0.04348
+		angle -90
+		left
+	"steering engine" -15.7658 22.31012 0.04348
+		angle 90
+		left
+	"steering engine" -17.55061 -22.90506 0.04348
+		angle 90
+		right
+	"steering engine" 15.7658 22.31012 0.04348
+		angle -90
+		right
+
+ship "BSG33 Colonial Command Flight"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.78264 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.05696 31.15564 0.31096
+	engine 5.05696 31.15564 0.31096
+	"steering engine" 17.55061 -22.90506 0.04348
+		angle -90
+		left
+	"steering engine" -15.7658 22.31012 0.04348
+		angle 90
+		left
+	"steering engine" -17.55061 -22.90506 0.04348
+		angle 90
+		right
+	"steering engine" 15.7658 22.31012 0.04348
+		angle -90
+		right
+
+ship "BSG33 Cylon Assault Advanced Flight"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.80352 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -16.75 35.6 0.28449
+	engine -7.25 35.1 0.28449
+	engine 7.25 35.1 0.28449
+	engine 16.75 35.6 0.28449
+	"steering engine" 30.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -38.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -30.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 38.75 24.25 0.04348
+		angle -90
+		right
+
+ship "BSG33 Cylon Assault Flight"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.80352 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -16.75 35.6 0.28449
+	engine -7.25 35.1 0.28449
+	engine 7.25 35.1 0.28449
+	engine 16.75 35.6 0.28449
+	"steering engine" 30.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -38.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -30.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 38.75 24.25 0.04348
+		angle -90
+		right
+
+ship "BSG33 Cylon Command Advanced Flight"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -8.97182 46.54315 0.31962
+	engine 8.97182 46.54315 0.31962
+	"steering engine" 19.91378 -22.77467 0.04348
+		angle -90
+		left
+	"steering engine" -30.95602 24.15496 0.04348
+		angle 90
+		left
+	"steering engine" -21.29406 -22.77467 0.04348
+		angle 90
+		right
+	"steering engine" 29.57574 24.15496 0.04348
+		angle -90
+		right
+
+ship "BSG33 Cylon Command Flight"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -8.97182 46.54315 0.31962
+	engine 8.97182 46.54315 0.31962
+	"steering engine" 19.91378 -22.77467 0.04348
+		angle -90
+		left
+	"steering engine" -30.95602 24.15496 0.04348
+		angle 90
+		left
+	"steering engine" -21.29406 -22.77467 0.04348
+		angle 90
+		right
+	"steering engine" 29.57574 24.15496 0.04348
+		angle -90
+		right
+
+ship "BSG34 Colonial Veteran Interceptor Flight"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.76936 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.75 48.084 0.34404
+	engine 5.25 48.084 0.34404
+	"steering engine" 7.25 -24.75 0.04348
+		angle -90
+		left
+	"steering engine" -28.75 20.75 0.04348
+		angle 90
+		left
+	"steering engine" -7.25 -24.75 0.04348
+		angle 90
+		right
+	"steering engine" 28.75 20.75 0.04348
+		angle -90
+		right
+
+ship "BSG34 Cylon Veteran Interceptor Flight"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -10.25 37.662 0.27953
+	engine 10.25 37.662 0.27953
+	"steering engine" 42.75 -20.25 0.04348
+		angle -90
+		left
+	"steering engine" -33.75 20.25 0.04348
+		angle 90
+		left
+	"steering engine" -43.25 -20.25 0.04348
+		angle 90
+		right
+	"steering engine" 33.25 20.25 0.04348
+		angle -90
+		right
+
+ship "Blackglass Interdictor"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 0.99894 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.1 1.15
+	engine -16.26507 142.21242 0.48756
+	engine 16.26507 142.21242 0.48756
+	engine -36.50605 129.20038 0.48756
+	engine 36.50605 128.47749 0.48756
+	"steering engine" 27.10845 -71.20476 0.07157
+		angle -90
+		left
+	"steering engine" -44.45786 71.92765 0.07157
+		angle 90
+		left
+	"steering engine" -25.66267 -71.20476 0.07157
+		angle 90
+		right
+	"steering engine" 45.90364 71.92765 0.07157
+		angle -90
+		right
+
+ship "Colonial Adamant"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -24.25 156.08 0.44754
+	engine 23.75 156.58 0.44754
+	"steering engine" 34.75 -75.25 0.07533
+		angle -90
+		left
+	"steering engine" -41.75 75.75 0.07533
+		angle 90
+		left
+	"steering engine" -35.75 -75.25 0.07533
+		angle 90
+		right
+	"steering engine" 41.75 75.75 0.07533
+		angle -90
+		right
+
+ship "Colonial Aesir"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -65.82081 229.33146 0.66881
+	engine -0.72864 259.9345 0.7154
+	engine 66.79233 232.24604 0.66881
+	"steering engine" 100.30994 -130.42725 0.12685
+		angle -90
+		left
+	"steering engine" -69.22114 124.11234 0.12685
+		angle 90
+		left
+	"steering engine" -94.96655 -130.42725 0.12685
+		angle 90
+		right
+	"steering engine" 74.07877 124.11234 0.12685
+		angle -90
+		right
+
+ship "Colonial Aesir (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -66.95574 233.30084 0.68034
+	engine -1.23535 264.43146 0.72773
+	engine 67.94402 236.26566 0.68034
+	"steering engine" 102.03956 -132.67573 0.12903
+		angle -90
+		left
+	"steering engine" -70.41471 126.25195 0.12903
+		angle 90
+		left
+	"steering engine" -96.60404 -132.67573 0.12903
+		angle 90
+		right
+	"steering engine" 75.35609 126.25195 0.12903
+		angle -90
+		right
+
+ship "Colonial Aesir Prototype"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -65.82081 229.33146 0.66881
+	engine -0.72864 259.9345 0.7154
+	engine 66.79233 232.24604 0.66881
+	"steering engine" 100.30994 -130.42725 0.12685
+		angle -90
+		left
+	"steering engine" -69.22114 124.11234 0.12685
+		angle 90
+		left
+	"steering engine" -94.96655 -130.42725 0.12685
+		angle 90
+		right
+	"steering engine" 74.07877 124.11234 0.12685
+		angle -90
+		right
+
+ship "Colonial Bastion Command Battleship"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.62733 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -34.41842 497.09168 1.01786
+	engine 34.41842 497.09168 1.01786
+	"steering engine" 138.04643 -255.83983 0.14783
+		angle -90
+		left
+	"steering engine" -97.04254 240.18378 0.14783
+		angle 90
+		left
+	"steering engine" -139.53748 -254.59729 0.14783
+		angle 90
+		right
+	"steering engine" 99.27911 239.93527 0.14783
+		angle -90
+		right
+
+ship "Colonial Bastion Command Battleship (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.62733 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -34.41842 497.09168 1.01786
+	engine 34.41842 497.09168 1.01786
+	"steering engine" 138.04643 -255.83983 0.14783
+		angle -90
+		left
+	"steering engine" -97.04254 240.18378 0.14783
+		angle 90
+		left
+	"steering engine" -139.53748 -254.59729 0.14783
+		angle 90
+		right
+	"steering engine" 99.27911 239.93527 0.14783
+		angle -90
+		right
+
+ship "Colonial Battlestar"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.88397 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -74.48565 438.45143 0.89571
+	engine 72.59994 438.45143 0.89571
+	"steering engine" 95.22849 -210.88571 0.14783
+		angle -90
+		left
+	"steering engine" -139.22845 202.71429 0.14783
+		angle 90
+		left
+	"steering engine" -97.74277 -210.88571 0.14783
+		angle 90
+		right
+	"steering engine" 138.59988 206.48571 0.14783
+		angle -90
+		right
+
+ship "Colonial Battlestar (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.88397 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -74.48565 438.45143 0.89571
+	engine 72.59994 438.45143 0.89571
+	"steering engine" 95.22849 -210.88571 0.14783
+		angle -90
+		left
+	"steering engine" -139.22845 202.71429 0.14783
+		angle 90
+		left
+	"steering engine" -97.74277 -210.88571 0.14783
+		angle 90
+		right
+	"steering engine" 138.59988 206.48571 0.14783
+		angle -90
+		right
+
+ship "Colonial Berzerk"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -23.76645 176.90858 0.5053
+	engine 23.20724 176.90858 0.5053
+	"steering engine" 15.37829 -85.27943 0.08505
+		angle -90
+		left
+	"steering engine" -41.66119 85.83864 0.08505
+		angle 90
+		left
+	"steering engine" -17.61514 -85.27943 0.08505
+		angle 90
+		right
+	"steering engine" 40.54277 85.83864 0.08505
+		angle -90
+		right
+
+ship "Colonial Celestra"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.88666 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -26.52924 187.78133 0.71798
+	engine 26.52924 187.78133 0.71798
+	engine -0.07308 185.44266 0.76106
+	"steering engine" 57.22422 -91.71966 0.09063
+		angle -90
+		left
+	"steering engine" -47.57723 96.98167 0.09063
+		angle 90
+		left
+	"steering engine" -57.22422 -91.71966 0.09063
+		angle 90
+		right
+	"steering engine" 47.57723 96.98167 0.09063
+		angle -90
+		right
+
+ship "Colonial Defender"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.46028 2.99814
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -97.32566 416.28896 0.36788
+	engine 97.32566 416.28896 0.36788
+	engine -75.00006 416.28896 0.36788
+	engine 75.00006 416.28896 0.36788
+	"reverse engine" -44.30236 -369.52714 0.42
+	"reverse engine" 49.18609 -368.13179 0.42
+	"steering engine" 85.46519 -202.67425 0.14783
+		angle -90
+		left
+	"steering engine" -99.41869 199.88356 0.14783
+		angle 90
+		left
+	"steering engine" -80.58146 -202.67425 0.14783
+		angle 90
+		right
+	"steering engine" 103.60474 199.88356 0.14783
+		angle -90
+		right
+
+ship "Colonial Freighter"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.87617 0.52981
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+		"reverse flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.15 1.1
+	engine -28.57142 144.53462 1.03234
+	engine 30.64934 144.53462 1.03234
+	"reverse engine" -86.75321 -156.64319 0.24
+	"reverse engine" 86.75321 -155.60423 0.24
+	"steering engine" 127.27268 -77.40263 0.07652
+		angle -90
+		left
+	"steering engine" -126.23372 76.36367 0.07652
+		angle 90
+		left
+	"steering engine" -127.27268 -77.40263 0.07652
+		angle 90
+		right
+	"steering engine" 127.27268 76.36367 0.07652
+		angle -90
+		right
+
+ship "Colonial Glaive"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.477 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -67.7301 165.34632 0.53624
+	engine -34.81454 165.34632 0.53624
+	engine 34.81454 165.34632 0.53624
+	engine 68.57409 165.34632 0.53624
+	"steering engine" 95.58173 -77.01422 0.07871
+		angle -90
+		left
+	"steering engine" -58.44622 81.23418 0.07871
+		angle 90
+		left
+	"steering engine" -96.84771 -77.01422 0.07871
+		angle 90
+		right
+	"steering engine" 57.18024 81.23418 0.07871
+		angle -90
+		right
+
+ship "Colonial Glaive (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -68.99608 164.92432 0.53624
+	engine -35.23653 165.34632 0.53624
+	engine 33.97055 164.92432 0.53624
+	engine 68.57409 164.92432 0.53624
+	"steering engine" 97.6917 -77.01422 0.07871
+		angle -90
+		left
+	"steering engine" -49.16235 80.81218 0.07871
+		angle 90
+		left
+	"steering engine" -98.11369 -77.01422 0.07871
+		angle 90
+		right
+	"steering engine" 48.31836 80.81218 0.07871
+		angle -90
+		right
+
+ship "Colonial Gungnir"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -34.64699 204.28475 0.54488
+	engine 36.13398 211.1249 0.54488
+	"steering engine" 42.67676 -102.75107 0.10241
+		angle -90
+		left
+	"steering engine" -44.46116 105.72505 0.10241
+		angle 90
+		left
+	"steering engine" -36.13398 -102.75107 0.10241
+		angle 90
+		right
+	"steering engine" 51.30133 105.72505 0.10241
+		angle -90
+		right
+
+ship "Colonial Gungnir (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -35.18832 207.49074 0.55339
+	engine 36.69855 214.43776 0.55339
+	"steering engine" 43.34355 -104.35639 0.10401
+		angle -90
+		left
+	"steering engine" -45.15583 107.37684 0.10401
+		angle 90
+		left
+	"steering engine" -36.69855 -104.35639 0.10401
+		angle 90
+		right
+	"steering engine" 52.10288 107.37684 0.10401
+		angle -90
+		right
+
+ship "Colonial Gungnir (Advanced, Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -35.18832 207.49074 0.55339
+	engine 36.69855 214.43776 0.55339
+	"steering engine" 43.34355 -104.35639 0.10401
+		angle -90
+		left
+	"steering engine" -45.15583 107.37684 0.10401
+		angle 90
+		left
+	"steering engine" -36.69855 -104.35639 0.10401
+		angle 90
+		right
+	"steering engine" 52.10288 107.37684 0.10401
+		angle -90
+		right
+
+ship "Colonial Gungnir (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -34.64699 204.28475 0.54488
+	engine 36.13398 211.1249 0.54488
+	"steering engine" 42.67676 -102.75107 0.10241
+		angle -90
+		left
+	"steering engine" -44.46116 105.72505 0.10241
+		angle 90
+		left
+	"steering engine" -36.13398 -102.75107 0.10241
+		angle 90
+		right
+	"steering engine" 51.30133 105.72505 0.10241
+		angle -90
+		right
+
+ship "Colonial Halberd"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.87617 0.93763
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -49.6753 172.75928 0.5457
+	engine -29.06925 173.49521 0.5457
+	engine 28.33332 173.49521 0.5457
+	engine 48.20344 168.34371 0.5457
+	"steering engine" 48.20344 -87.94354 0.08324
+		angle -90
+		left
+	"steering engine" -58.50646 84.26389 0.08324
+		angle 90
+		left
+	"steering engine" -48.93937 -87.94354 0.08324
+		angle 90
+		right
+	"steering engine" 59.24239 84.26389 0.08324
+		angle -90
+		right
+
+ship "Colonial Halberd (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.87617 0.93763
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -51.1364 177.8677 0.56175
+	engine -29.92426 178.62528 0.56175
+	engine 29.16668 178.62528 0.56175
+	engine 49.62124 173.32225 0.56175
+	"steering engine" 49.62124 -90.53021 0.08569
+		angle -90
+		left
+	"steering engine" -60.22731 86.74234 0.08569
+		angle 90
+		left
+	"steering engine" -50.37882 -90.53021 0.08569
+		angle 90
+		right
+	"steering engine" 60.98489 86.74234 0.08569
+		angle -90
+		right
+
+ship "Colonial Halberd (Advanced, Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.87617 0.93763
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -51.1364 177.8677 0.56175
+	engine -29.92426 178.62528 0.56175
+	engine 29.16668 178.62528 0.56175
+	engine 49.62124 173.32225 0.56175
+	"steering engine" 49.62124 -90.53021 0.08569
+		angle -90
+		left
+	"steering engine" -60.22731 86.74234 0.08569
+		angle 90
+		left
+	"steering engine" -50.37882 -90.53021 0.08569
+		angle 90
+		right
+	"steering engine" 60.98489 86.74234 0.08569
+		angle -90
+		right
+
+ship "Colonial Halberd (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.87617 0.93763
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -49.6753 172.75928 0.5457
+	engine -29.06925 173.49521 0.5457
+	engine 28.33332 173.49521 0.5457
+	engine 48.20344 168.34371 0.5457
+	"steering engine" 48.20344 -87.94354 0.08324
+		angle -90
+		left
+	"steering engine" -58.50646 84.26389 0.08324
+		angle 90
+		left
+	"steering engine" -48.93937 -87.94354 0.08324
+		angle 90
+		right
+	"steering engine" 59.24239 84.26389 0.08324
+		angle -90
+		right
+
+ship "Colonial Janus"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.81127 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine 58.42104 183.50136 0.36918
+	engine -57.78946 185.3961 0.36918
+	engine 30.63157 187.29084 0.36918
+	engine -28.10526 186.65926 0.36918
+	"steering engine" 35.05263 -90.00015 0.09032
+		angle -90
+		left
+	"steering engine" -59.6842 91.26331 0.09032
+		angle 90
+		left
+	"steering engine" -36.31578 -90.63173 0.09032
+		angle 90
+		right
+	"steering engine" 58.42104 91.26331 0.09032
+		angle -90
+		right
+
+ship "Colonial Janus (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.81127 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine 58.42104 183.50136 0.36918
+	engine -57.78946 185.3961 0.36918
+	engine 30.63157 187.29084 0.36918
+	engine -28.10526 186.65926 0.36918
+	"steering engine" 35.05263 -90.00015 0.09032
+		angle -90
+		left
+	"steering engine" -59.6842 91.26331 0.09032
+		angle 90
+		left
+	"steering engine" -36.31578 -90.63173 0.09032
+		angle 90
+		right
+	"steering engine" 58.42104 91.26331 0.09032
+		angle -90
+		right
+
+ship "Colonial Jotunn"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -66.80308 234.62101 0.72114
+	engine 1.57307 288.73462 0.77988
+	engine 67.85179 234.62101 0.72114
+	"steering engine" 110.01009 -135.80838 0.13828
+		angle -90
+		left
+	"steering engine" -91.97221 139.374 0.13828
+		angle 90
+		left
+	"steering engine" -110.42957 -136.01812 0.13828
+		angle 90
+		right
+	"steering engine" 91.13324 139.374 0.13828
+		angle -90
+		right
+
+ship "Colonial Jotunn (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -67.88063 238.4205 0.73278
+	engine 1.59844 293.40701 0.79246
+	engine 68.94626 238.4205 0.73278
+	"steering engine" 111.78458 -137.99909 0.14051
+		angle -90
+		left
+	"steering engine" -93.45574 141.62223 0.14051
+		angle 90
+		left
+	"steering engine" -112.21083 -138.21221 0.14051
+		angle 90
+		right
+	"steering engine" 92.60324 141.62223 0.14051
+		angle -90
+		right
+
+ship "Colonial Manticore"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.03047 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -30.25 106.64 0.35026
+	engine 29.75 106.64 0.35026
+	engine -6.25 82.64 0.35026
+	engine 8.75 82.14 0.35026
+	"steering engine" 18.75 -51.25 0.05141
+		angle -90
+		left
+	"steering engine" -39.25 51.75 0.05141
+		angle 90
+		left
+	"steering engine" -18.75 -51.25 0.05141
+		angle 90
+		right
+	"steering engine" 39.25 51.75 0.05141
+		angle -90
+		right
+
+ship "Colonial Maul"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -51.77658 151.44154 0.60974
+	engine 50.45743 151.44154 0.60974
+	"steering engine" 48.47871 -76.84034 0.07697
+		angle -90
+		left
+	"steering engine" -72.22338 77.49992 0.07697
+		angle 90
+		left
+	"steering engine" -49.13828 -76.84034 0.07697
+		angle 90
+		right
+	"steering engine" 72.22338 77.49992 0.07697
+		angle -90
+		right
+
+ship "Colonial Maul (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -53.44679 156.35692 0.62941
+	engine 52.08508 156.35692 0.62941
+	"steering engine" 50.04253 -79.31931 0.07945
+		angle -90
+		left
+	"steering engine" -74.55316 80.00016 0.07945
+		angle 90
+		left
+	"steering engine" -50.72338 -79.31931 0.07945
+		angle 90
+		right
+	"steering engine" 74.55316 80.00016 0.07945
+		angle -90
+		right
+
+ship "Colonial Miner"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.87617 1.44178
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+		"reverse flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.15 1.1
+	engine -6.2139 96.49762 0.3303
+	engine 5.813 96.49762 0.3303
+	"reverse engine" -23.05156 -163.72628 0.20897
+	"reverse engine" 22.65066 -164.12718 0.20897
+	"steering engine" 35.47936 -107.64046 0.06663
+		angle -90
+		left
+	"steering engine" -27.86232 25.85776 0.06663
+		angle 90
+		left
+	"steering engine" -35.07846 -107.64046 0.06663
+		angle 90
+		right
+	"steering engine" 27.86232 25.85776 0.06663
+		angle -90
+		right
+
+ship "Colonial Minerva"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 2.35143 1.80451
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -42.31961 431.48164 0.84047
+	engine 42.31961 428.92456 0.84047
+	"steering engine" 64.31047 -237.93597 0.14783
+		angle -90
+		left
+	"steering engine" -80.42005 237.68026 0.14783
+		angle 90
+		left
+	"steering engine" -63.79905 -237.93597 0.14783
+		angle 90
+		right
+	"steering engine" 82.21 237.68026 0.14783
+		angle -90
+		right
+
+ship "Colonial Minerva (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 2.35143 1.80451
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -42.31961 431.48164 0.84047
+	engine 42.31961 428.92456 0.84047
+	"steering engine" 64.31047 -237.93597 0.14783
+		angle -90
+		left
+	"steering engine" -80.42005 237.68026 0.14783
+		angle 90
+		left
+	"steering engine" -63.79905 -237.93597 0.14783
+		angle 90
+		right
+	"steering engine" 82.21 237.68026 0.14783
+		angle -90
+		right
+
+ship "Colonial Orion"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.94277 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -26.25 116.58 0.38285
+	engine 25.75 116.58 0.38285
+	engine -7.25 105.58 0.38285
+	engine 7.75 105.58 0.38285
+	"steering engine" 25.75 -56.25 0.0562
+		angle -90
+		left
+	"steering engine" -23.25 56.75 0.0562
+		angle 90
+		left
+	"steering engine" -27.25 -56.25 0.0562
+		angle 90
+		right
+	"steering engine" 21.25 56.75 0.0562
+		angle -90
+		right
+
+ship "Colonial Raptor"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.78264 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.05696 31.15564 0.31096
+	engine 5.05696 31.15564 0.31096
+	"steering engine" 17.55061 -22.90506 0.04348
+		angle -90
+		left
+	"steering engine" -15.7658 22.31012 0.04348
+		angle 90
+		left
+	"steering engine" -17.55061 -22.90506 0.04348
+		angle 90
+		right
+	"steering engine" 15.7658 22.31012 0.04348
+		angle -90
+		right
+
+ship "Colonial Raptor (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.78264 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.05696 31.15564 0.31096
+	engine 5.05696 31.15564 0.31096
+	"steering engine" 17.55061 -22.90506 0.04348
+		angle -90
+		left
+	"steering engine" -15.7658 22.31012 0.04348
+		angle 90
+		left
+	"steering engine" -17.55061 -22.90506 0.04348
+		angle 90
+		right
+	"steering engine" 15.7658 22.31012 0.04348
+		angle -90
+		right
+
+ship "Colonial Raptor (Advanced, Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.78264 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.05696 31.15564 0.31096
+	engine 5.05696 31.15564 0.31096
+	"steering engine" 17.55061 -22.90506 0.04348
+		angle -90
+		left
+	"steering engine" -15.7658 22.31012 0.04348
+		angle 90
+		left
+	"steering engine" -17.55061 -22.90506 0.04348
+		angle 90
+		right
+	"steering engine" 15.7658 22.31012 0.04348
+		angle -90
+		right
+
+ship "Colonial Raptor (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.78264 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.05696 31.15564 0.31096
+	engine 5.05696 31.15564 0.31096
+	"steering engine" 17.55061 -22.90506 0.04348
+		angle -90
+		left
+	"steering engine" -15.7658 22.31012 0.04348
+		angle 90
+		left
+	"steering engine" -17.55061 -22.90506 0.04348
+		angle 90
+		right
+	"steering engine" 15.7658 22.31012 0.04348
+		angle -90
+		right
+
+ship "Colonial Raptor (Embarcado)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.78264 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.05696 31.15564 0.31096
+	engine 5.05696 31.15564 0.31096
+	"steering engine" 17.55061 -22.90506 0.04348
+		angle -90
+		left
+	"steering engine" -15.7658 22.31012 0.04348
+		angle 90
+		left
+	"steering engine" -17.55061 -22.90506 0.04348
+		angle 90
+		right
+	"steering engine" 15.7658 22.31012 0.04348
+		angle -90
+		right
+
+ship "Colonial Rhino"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -16.25 48.6 0.3308
+	engine 14.75 48.6 0.3308
+	"steering engine" 15.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -20.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -16.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 19.75 24.25 0.04348
+		angle -90
+		right
+
+ship "Colonial Rhino (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -16.25 48.6 0.3308
+	engine 14.75 48.6 0.3308
+	"steering engine" 15.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -20.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -16.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 19.75 24.25 0.04348
+		angle -90
+		right
+
+ship "Colonial Rhino (Advanced, Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -16.25 48.6 0.3308
+	engine 14.75 48.6 0.3308
+	"steering engine" 15.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -20.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -16.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 19.75 24.25 0.04348
+		angle -90
+		right
+
+ship "Colonial Rhino (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -16.25 48.6 0.3308
+	engine 14.75 48.6 0.3308
+	"steering engine" 15.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -20.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -16.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 19.75 24.25 0.04348
+		angle -90
+		right
+
+ship "Colonial Rhino (Embarcado)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -16.25 48.6 0.3308
+	engine 14.75 48.6 0.3308
+	"steering engine" 15.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -20.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -16.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 19.75 24.25 0.04348
+		angle -90
+		right
+
+ship "Colonial Scythe"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.19764 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -14.06249 148.22755 0.56507
+	engine 14.06249 148.22755 0.56507
+	"steering engine" 19.17612 -71.16469 0.07133
+		angle -90
+		left
+	"steering engine" -23.43749 72.01696 0.07133
+		angle 90
+		left
+	"steering engine" -18.32385 -71.16469 0.07133
+		angle 90
+		right
+	"steering engine" 23.43749 72.01696 0.07133
+		angle -90
+		right
+
+ship "Colonial Scythe (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.12506 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -13.65057 153.19889 0.58391
+	engine 13.65057 153.19889 0.58391
+	"steering engine" 19.81534 -73.53673 0.07371
+		angle -90
+		left
+	"steering engine" -24.21875 74.4174 0.07371
+		angle 90
+		left
+	"steering engine" -18.93466 -73.53673 0.07371
+		angle 90
+		right
+	"steering engine" 24.21875 74.4174 0.07371
+		angle -90
+		right
+
+ship "Colonial Tiger"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.16822 1.98116
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+		"reverse flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.15 1.1
+	engine -27.56885 176.45418 0.18027
+	engine -18.23337 176.45418 0.18027
+	engine -9.48135 176.45418 0.18027
+	engine -0.14587 178.20458 0.18027
+	engine 9.48135 176.74591 0.18027
+	engine 18.23337 176.74591 0.18027
+	engine 27.56885 176.45418 0.18027
+	"reverse engine" -24.65151 -161.08882 0.26956
+	"reverse engine" 24.35978 -161.38055 0.26956
+	"steering engine" 43.32248 -86.79082 0.08595
+		angle -90
+		left
+	"steering engine" -32.52832 85.91562 0.08595
+		angle 90
+		left
+	"steering engine" -43.32248 -86.79082 0.08595
+		angle 90
+		right
+	"steering engine" 32.82006 85.91562 0.08595
+		angle -90
+		right
+
+ship "Colonial Valkyrie"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.46028 1.44983
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -76.11221 386.55934 0.71219
+	engine -31.96054 397.76197 0.72753
+	engine 29.32462 399.7389 0.72753
+	engine 73.47629 386.55934 0.71219
+	"reverse engine" -55.68382 -355.60837 0.42
+	"reverse engine" 53.0479 -357.5853 0.42
+	"steering engine" 88.63283 -192.09222 0.14783
+		angle -90
+		left
+	"steering engine" -151.23595 192.7512 0.14783
+		angle 90
+		left
+	"steering engine" -91.26875 -192.09222 0.14783
+		angle 90
+		right
+	"steering engine" 149.91799 192.7512 0.14783
+		angle -90
+		right
+
+ship "Colonial Vanir"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.58781 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -47.7272 239.36198 0.69039
+	engine -0.23511 267.10491 0.7629
+	engine 48.19742 239.36198 0.69039
+	"steering engine" 111.20673 -149.76479 0.13527
+		angle -90
+		left
+	"steering engine" -100.86192 121.55165 0.13527
+		angle 90
+		left
+	"steering engine" -110.2663 -149.76479 0.13527
+		angle 90
+		right
+	"steering engine" 101.80236 121.55165 0.13527
+		angle -90
+		right
+
+ship "Colonial Vanir (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.58781 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -48.52271 243.36718 0.7019
+	engine -0.23903 271.57255 0.77562
+	engine 49.00077 243.36718 0.7019
+	"steering engine" 113.0603 -152.26119 0.13752
+		angle -90
+		left
+	"steering engine" -102.54307 123.57776 0.13752
+		angle 90
+		left
+	"steering engine" -112.10419 -152.26119 0.13752
+		angle 90
+		right
+	"steering engine" 103.49918 123.57776 0.13752
+		angle -90
+		right
+
+ship "Colonial Vanir Pathfinder"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.58781 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -47.7272 239.36198 0.69039
+	engine -0.23511 267.10491 0.7629
+	engine 48.19742 239.36198 0.69039
+	"steering engine" 111.20673 -149.76479 0.13527
+		angle -90
+		left
+	"steering engine" -100.86192 121.55165 0.13527
+		angle 90
+		left
+	"steering engine" -110.2663 -149.76479 0.13527
+		angle 90
+		right
+	"steering engine" 101.80236 121.55165 0.13527
+		angle -90
+		right
+
+ship "Colonial Viper"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.63252 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -8.75 44.132 0.30434
+	engine -0.75 43.632 0.3226
+	engine 8.25 44.132 0.30434
+	"steering engine" 6.25 -21.75 0.04348
+		angle -90
+		left
+	"steering engine" -24.25 22.25 0.04348
+		angle 90
+		left
+	"steering engine" -6.25 -21.75 0.04348
+		angle 90
+		right
+	"steering engine" 24.25 22.25 0.04348
+		angle -90
+		right
+
+ship "Colonial Viper (Advanced Recon Flight)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.63252 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -8.75 44.132 0.30434
+	engine -0.75 43.632 0.3226
+	engine 8.25 44.132 0.30434
+	"steering engine" 6.25 -21.75 0.04348
+		angle -90
+		left
+	"steering engine" -24.25 22.25 0.04348
+		angle 90
+		left
+	"steering engine" -6.25 -21.75 0.04348
+		angle 90
+		right
+	"steering engine" 24.25 22.25 0.04348
+		angle -90
+		right
+
+ship "Colonial Viper (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.63252 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -8.75 44.132 0.30434
+	engine -0.75 43.632 0.3226
+	engine 8.25 44.132 0.30434
+	"steering engine" 6.25 -21.75 0.04348
+		angle -90
+		left
+	"steering engine" -24.25 22.25 0.04348
+		angle 90
+		left
+	"steering engine" -6.25 -21.75 0.04348
+		angle 90
+		right
+	"steering engine" 24.25 22.25 0.04348
+		angle -90
+		right
+
+ship "Colonial Viper (Recon Flight)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.63252 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -8.75 44.132 0.30434
+	engine -0.75 43.632 0.3226
+	engine 8.25 44.132 0.30434
+	"steering engine" 6.25 -21.75 0.04348
+		angle -90
+		left
+	"steering engine" -24.25 22.25 0.04348
+		angle 90
+		left
+	"steering engine" -6.25 -21.75 0.04348
+		angle 90
+		right
+	"steering engine" 24.25 22.25 0.04348
+		angle -90
+		right
+
+ship "Colonial Viper Mk VII"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.76936 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.75 48.084 0.34404
+	engine 5.25 48.084 0.34404
+	"steering engine" 7.25 -24.75 0.04348
+		angle -90
+		left
+	"steering engine" -28.75 20.75 0.04348
+		angle 90
+		left
+	"steering engine" -7.25 -24.75 0.04348
+		angle 90
+		right
+	"steering engine" 28.75 20.75 0.04348
+		angle -90
+		right
+
+ship "Colonial Viper Mk VII (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.76936 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.75 48.084 0.34404
+	engine 5.25 48.084 0.34404
+	"steering engine" 7.25 -24.75 0.04348
+		angle -90
+		left
+	"steering engine" -28.75 20.75 0.04348
+		angle 90
+		left
+	"steering engine" -7.25 -24.75 0.04348
+		angle 90
+		right
+	"steering engine" 28.75 20.75 0.04348
+		angle -90
+		right
+
+ship "Cylon Ananke Command Battleship"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 2.39317 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -101.67267 472.67212 1.01786
+	engine -0.44014 495.55948 1.07893
+	engine 101.67267 472.67212 1.01786
+	"steering engine" 132.48257 -241.63762 0.14783
+		angle -90
+		left
+	"steering engine" -111.35578 238.99677 0.14783
+		angle 90
+		left
+	"steering engine" -132.48257 -241.63762 0.14783
+		angle 90
+		right
+	"steering engine" 111.35578 238.99677 0.14783
+		angle -90
+		right
+
+ship "Cylon Ananke Command Battleship (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 2.39317 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -101.67267 472.67212 1.01786
+	engine -0.44014 495.55948 1.07893
+	engine 101.67267 472.67212 1.01786
+	"steering engine" 132.48257 -241.63762 0.14783
+		angle -90
+		left
+	"steering engine" -111.35578 238.99677 0.14783
+		angle 90
+		left
+	"steering engine" -132.48257 -241.63762 0.14783
+		angle 90
+		right
+	"steering engine" 111.35578 238.99677 0.14783
+		angle -90
+		right
+
+ship "Cylon Arachne"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 2.48684 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -31.20106 164.89109 0.37828
+	engine 25.258 164.89109 0.37828
+	"steering engine" 44.8701 -79.93402 0.07959
+		angle -90
+		left
+	"steering engine" -55.5676 79.33971 0.07959
+		angle 90
+		left
+	"steering engine" -44.27579 -79.93402 0.07959
+		angle 90
+		right
+	"steering engine" 54.37899 79.33971 0.07959
+		angle -90
+		right
+
+ship "Cylon Argos"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 2.98421 1.80451
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -125.23275 289.90516 0.82362
+	engine 125.23275 285.15699 0.82362
+	"steering engine" 39.76585 -233.25365 0.14783
+		angle -90
+		left
+	"steering engine" -164.40508 233.25365 0.14783
+		angle 90
+		left
+	"steering engine" -37.39177 -233.25365 0.14783
+		angle 90
+		right
+	"steering engine" 167.96621 232.06661 0.14783
+		angle -90
+		right
+
+ship "Cylon Argos (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 2.98421 1.80451
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -125.23275 289.90516 0.82362
+	engine 125.23275 285.15699 0.82362
+	"steering engine" 39.76585 -233.25365 0.14783
+		angle -90
+		left
+	"steering engine" -164.40508 233.25365 0.14783
+		angle 90
+		left
+	"steering engine" -37.39177 -233.25365 0.14783
+		angle 90
+		right
+	"steering engine" 167.96621 232.06661 0.14783
+		angle -90
+		right
+
+ship "Cylon Banshee"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.18072 151.61 0.57789
+	"steering engine" 34.15669 -73.19271 0.07295
+		angle -90
+		left
+	"steering engine" -34.87958 73.55416 0.07295
+		angle 90
+		left
+	"steering engine" -34.87958 -73.19271 0.07295
+		angle 90
+		right
+	"steering engine" 34.51813 73.55416 0.07295
+		angle -90
+		right
+
+ship "Cylon Banshee (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.18675 156.694 0.59715
+	"steering engine" 35.29516 -75.63231 0.07538
+		angle -90
+		left
+	"steering engine" -36.04215 76.0058 0.07538
+		angle 90
+		left
+	"steering engine" -36.04215 -75.63231 0.07538
+		angle 90
+		right
+	"steering engine" 35.66865 76.0058 0.07538
+		angle -90
+		right
+
+ship "Cylon Basestar"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.46028 2.04374
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -50.1023 137.61794 0.45435
+	engine 50.1023 145.0156 0.45435
+	engine -79.69291 182.00389 0.35439
+	engine 77.67537 185.36646 0.35439
+	"steering engine" 157.70454 -221.59346 0.14783
+		angle -90
+		left
+	"steering engine" -161.73963 219.57591 0.14783
+		angle 90
+		left
+	"steering engine" -161.73963 -221.59346 0.14783
+		angle 90
+		right
+	"steering engine" 157.70454 219.57591 0.14783
+		angle -90
+		right
+
+ship "Cylon Basestar (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.46028 2.04374
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -50.1023 137.61794 0.45435
+	engine 50.1023 145.0156 0.45435
+	engine -79.69291 182.00389 0.35439
+	engine 77.67537 185.36646 0.35439
+	"steering engine" 157.70454 -221.59346 0.14783
+		angle -90
+		left
+	"steering engine" -161.73963 219.57591 0.14783
+		angle 90
+		left
+	"steering engine" -161.73963 -221.59346 0.14783
+		angle 90
+		right
+	"steering engine" 157.70454 219.57591 0.14783
+		angle -90
+		right
+
+ship "Cylon Cerastes"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -63.58578 160.04556 0.40398
+	engine 66.25372 158.26694 0.40398
+	engine -26.23469 160.93488 0.41291
+	engine 28.90263 160.93488 0.41291
+	"steering engine" 35.12781 -81.37209 0.08081
+		angle -90
+		left
+	"steering engine" -72.4789 80.48278 0.08081
+		angle 90
+		left
+	"steering engine" -35.12781 -81.37209 0.08081
+		angle 90
+		right
+	"steering engine" 73.36821 80.48278 0.08081
+		angle -90
+		right
+
+ship "Cylon Cerberus"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 2.48684 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.25 129.08 0.39493
+	"steering engine" 23.25 -92.75 0.09278
+		angle -90
+		left
+	"steering engine" -84.25 93.25 0.09278
+		angle 90
+		left
+	"steering engine" -23.25 -92.75 0.09278
+		angle 90
+		right
+	"steering engine" 84.75 93.25 0.09278
+		angle -90
+		right
+
+ship "Cylon Fenrir"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -88.0538 287.38051 0.73708
+	engine 88.0538 287.38051 0.73708
+	engine 1.01993 286.70055 0.78131
+	"steering engine" 76.49461 -139.73055 0.13853
+		angle -90
+		left
+	"steering engine" -64.25548 137.69069 0.13853
+		angle 90
+		left
+	"steering engine" -76.49461 -139.73055 0.13853
+		angle 90
+		right
+	"steering engine" 64.25548 137.69069 0.13853
+		angle -90
+		right
+
+ship "Cylon Fenrir (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -89.57198 292.35057 0.74979
+	engine 89.57198 292.35057 0.74979
+	engine 1.03751 291.65889 0.79478
+	"steering engine" 77.8135 -142.13939 0.14092
+		angle -90
+		left
+	"steering engine" -65.36334 140.06436 0.14092
+		angle 90
+		left
+	"steering engine" -77.8135 -142.13939 0.14092
+		angle 90
+		right
+	"steering engine" 65.36334 140.06436 0.14092
+		angle -90
+		right
+
+ship "Cylon Fenrir Prototype"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -88.0538 287.38051 0.73708
+	engine 88.0538 287.38051 0.73708
+	engine 1.01993 286.70055 0.78131
+	"steering engine" 76.49461 -139.73055 0.13853
+		angle -90
+		left
+	"steering engine" -64.25548 137.69069 0.13853
+		angle 90
+		left
+	"steering engine" -76.49461 -139.73055 0.13853
+		angle 90
+		right
+	"steering engine" 64.25548 137.69069 0.13853
+		angle -90
+		right
+
+ship "Cylon Freighter"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.87617 1.19209
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+		"reverse flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.15 1.1
+	engine -22.58103 147.65704 0.39546
+	engine 21.9265 147.00251 0.39546
+	engine -7.52701 151.58418 0.38143
+	engine 7.52701 149.62061 0.38143
+	"reverse engine" -19.96294 -154.22776 0.24054
+	"reverse engine" 18.65389 -154.22776 0.24054
+	"steering engine" 50.07097 -76.90662 0.07669
+		angle -90
+		left
+	"steering engine" -50.72549 77.56114 0.07669
+		angle 90
+		left
+	"steering engine" -51.38002 -76.25209 0.07669
+		angle 90
+		right
+	"steering engine" 50.07097 77.56114 0.07669
+		angle -90
+		right
+
+ship "Cylon Heavy Raider"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -7.28622 36.05537 0.27287
+	engine 7.46952 36.33032 0.27287
+	"steering engine" 15.90137 -19.75072 0.04348
+		angle -90
+		left
+	"steering engine" -15.16817 19.84237 0.04348
+		angle 90
+		left
+	"steering engine" -15.90137 -19.75072 0.04348
+		angle 90
+		right
+	"steering engine" 15.16817 19.84237 0.04348
+		angle -90
+		right
+
+ship "Cylon Heavy Raider (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -7.28622 36.05537 0.27287
+	engine 7.46952 36.33032 0.27287
+	"steering engine" 15.90137 -19.75072 0.04348
+		angle -90
+		left
+	"steering engine" -15.16817 19.84237 0.04348
+		angle 90
+		left
+	"steering engine" -15.90137 -19.75072 0.04348
+		angle 90
+		right
+	"steering engine" 15.16817 19.84237 0.04348
+		angle -90
+		right
+
+ship "Cylon Heavy Raider (Advanced, Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -7.28622 36.05537 0.27287
+	engine 7.46952 36.33032 0.27287
+	"steering engine" 15.90137 -19.75072 0.04348
+		angle -90
+		left
+	"steering engine" -15.16817 19.84237 0.04348
+		angle 90
+		left
+	"steering engine" -15.90137 -19.75072 0.04348
+		angle 90
+		right
+	"steering engine" 15.16817 19.84237 0.04348
+		angle -90
+		right
+
+ship "Cylon Heavy Raider (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -7.28622 36.05537 0.27287
+	engine 7.46952 36.33032 0.27287
+	"steering engine" 15.90137 -19.75072 0.04348
+		angle -90
+		left
+	"steering engine" -15.16817 19.84237 0.04348
+		angle 90
+		left
+	"steering engine" -15.90137 -19.75072 0.04348
+		angle 90
+		right
+	"steering engine" 15.16817 19.84237 0.04348
+		angle -90
+		right
+
+ship "Cylon Heavy Raider (Embarcado)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -7.28622 36.05537 0.27287
+	engine 7.46952 36.33032 0.27287
+	"steering engine" 15.90137 -19.75072 0.04348
+		angle -90
+		left
+	"steering engine" -15.16817 19.84237 0.04348
+		angle 90
+		left
+	"steering engine" -15.90137 -19.75072 0.04348
+		angle 90
+		right
+	"steering engine" 15.16817 19.84237 0.04348
+		angle -90
+		right
+
+ship "Cylon Hel"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.89464 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -14.37837 147.40398 0.42239
+	engine 25.18918 147.40398 0.42239
+	"steering engine" 40.54053 -71.45929 0.07109
+		angle -90
+		left
+	"steering engine" -24.1081 71.24308 0.07109
+		angle 90
+		left
+	"steering engine" -29.29729 -71.45929 0.07109
+		angle 90
+		right
+	"steering engine" 35.35134 71.24308 0.07109
+		angle -90
+		right
+
+ship "Cylon Hel (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.89463 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -14.61802 149.87652 0.42943
+	engine 25.60902 149.87652 0.42943
+	"steering engine" 41.21623 -72.87033 0.07228
+		angle -90
+		left
+	"steering engine" -24.50992 72.21087 0.07228
+		angle 90
+		left
+	"steering engine" -29.78559 -72.87033 0.07228
+		angle 90
+		right
+	"steering engine" 35.94055 72.21087 0.07228
+		angle -90
+		right
+
+ship "Cylon Hel Pathfinder"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.89464 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -14.37837 147.40398 0.42239
+	engine 25.18918 147.40398 0.42239
+	"steering engine" 40.54053 -71.45929 0.07109
+		angle -90
+		left
+	"steering engine" -24.1081 71.24308 0.07109
+		angle 90
+		left
+	"steering engine" -29.29729 -71.45929 0.07109
+		angle 90
+		right
+	"steering engine" 35.35134 71.24308 0.07109
+		angle -90
+		right
+
+ship "Cylon Hydra"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.40829 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -20.91487 179.81628 0.68774
+	engine 19.33639 179.81628 0.68774
+	"steering engine" 44.59208 -87.21117 0.08682
+		angle -90
+		left
+	"steering engine" -44.59208 86.42193 0.08682
+		angle 90
+		left
+	"steering engine" -46.9598 -87.21117 0.08682
+		angle 90
+		right
+	"steering engine" 43.0136 86.42193 0.08682
+		angle -90
+		right
+
+ship "Cylon Intruder"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.16591 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -10.25 1.172 0.39213
+	engine 8.75 1.672 0.39213
+	"steering engine" 70.75 -49.25 0.0495
+		angle -90
+		left
+	"steering engine" -56.25 49.75 0.0495
+		angle 90
+		left
+	"steering engine" -70.75 -49.25 0.0495
+		angle 90
+		right
+	"steering engine" 56.75 49.75 0.0495
+		angle -90
+		right
+
+ship "Cylon Jormung"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.16822 2.31788
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -36.35933 307.18824 0.25974
+	engine 36.35933 307.60858 0.25974
+	engine -23.74916 307.60858 0.25974
+	engine 23.74916 307.60858 0.25974
+	"steering engine" 56.11527 -149.4304 0.14783
+		angle -90
+		left
+	"steering engine" -66.62375 148.16938 0.14783
+		angle 90
+		left
+	"steering engine" -55.69493 -149.4304 0.14783
+		angle 90
+		right
+	"steering engine" 66.62375 148.16938 0.14783
+		angle -90
+		right
+
+ship "Cylon Jormung (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.16822 2.35974
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -36.51867 312.15798 0.25513
+	engine 36.51867 312.5851 0.25513
+	engine -24.13222 312.5851 0.25513
+	engine 24.13222 312.5851 0.25513
+	"steering engine" 57.02039 -151.84069 0.14783
+		angle -90
+		left
+	"steering engine" -67.69836 150.55933 0.14783
+		angle 90
+		left
+	"steering engine" -56.59327 -151.84069 0.14783
+		angle 90
+		right
+	"steering engine" 67.69836 150.55933 0.14783
+		angle -90
+		right
+
+ship "Cylon Liche"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -24.25 91.58 0.65828
+	engine 23.75 92.08 0.65828
+	"steering engine" 27.75 -83.25 0.0831
+		angle -90
+		left
+	"steering engine" -38.25 83.25 0.0831
+		angle 90
+		left
+	"steering engine" -27.75 -83.25 0.0831
+		angle 90
+		right
+	"steering engine" 38.25 83.25 0.0831
+		angle -90
+		right
+
+ship "Cylon Liche (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -24.25 91.58 0.65828
+	engine 23.75 92.08 0.65828
+	"steering engine" 27.75 -83.25 0.0831
+		angle -90
+		left
+	"steering engine" -38.25 83.25 0.0831
+		angle 90
+		left
+	"steering engine" -27.75 -83.25 0.0831
+		angle 90
+		right
+	"steering engine" 38.25 83.25 0.0831
+		angle -90
+		right
+
+ship "Cylon Liche (Advanced, Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -24.25 91.58 0.65828
+	engine 23.75 92.08 0.65828
+	"steering engine" 27.75 -83.25 0.0831
+		angle -90
+		left
+	"steering engine" -38.25 83.25 0.0831
+		angle 90
+		left
+	"steering engine" -27.75 -83.25 0.0831
+		angle 90
+		right
+	"steering engine" 38.25 83.25 0.0831
+		angle -90
+		right
+
+ship "Cylon Liche (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -24.25 91.58 0.65828
+	engine 23.75 92.08 0.65828
+	"steering engine" 27.75 -83.25 0.0831
+		angle -90
+		left
+	"steering engine" -38.25 83.25 0.0831
+		angle 90
+		left
+	"steering engine" -27.75 -83.25 0.0831
+		angle 90
+		right
+	"steering engine" 38.25 83.25 0.0831
+		angle -90
+		right
+
+ship "Cylon Marauder"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.80352 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -16.75 35.6 0.28449
+	engine -7.25 35.1 0.28449
+	engine 7.25 35.1 0.28449
+	engine 16.75 35.6 0.28449
+	"steering engine" 30.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -38.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -30.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 38.75 24.25 0.04348
+		angle -90
+		right
+
+ship "Cylon Marauder (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.80352 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -16.75 35.6 0.28449
+	engine -7.25 35.1 0.28449
+	engine 7.25 35.1 0.28449
+	engine 16.75 35.6 0.28449
+	"steering engine" 30.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -38.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -30.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 38.75 24.25 0.04348
+		angle -90
+		right
+
+ship "Cylon Marauder (Advanced, Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.80352 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -16.75 35.6 0.28449
+	engine -7.25 35.1 0.28449
+	engine 7.25 35.1 0.28449
+	engine 16.75 35.6 0.28449
+	"steering engine" 30.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -38.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -30.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 38.75 24.25 0.04348
+		angle -90
+		right
+
+ship "Cylon Marauder (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.80352 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -16.75 35.6 0.28449
+	engine -7.25 35.1 0.28449
+	engine 7.25 35.1 0.28449
+	engine 16.75 35.6 0.28449
+	"steering engine" 30.25 -23.75 0.04348
+		angle -90
+		left
+	"steering engine" -38.75 24.25 0.04348
+		angle 90
+		left
+	"steering engine" -30.25 -23.75 0.04348
+		angle 90
+		right
+	"steering engine" 38.75 24.25 0.04348
+		angle -90
+		right
+
+ship "Cylon Miner"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.87617 0.52981
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+		"reverse flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.15 1.1
+	engine -47.40884 124.56159 0.99575
+	engine 46.60188 123.35116 0.99575
+	"reverse engine" -38.93577 -86.50772 0.2315
+	"reverse engine" 40.54968 -84.89381 0.2315
+	"steering engine" 27.63834 -101.07118 0.07381
+		angle -90
+		left
+	"steering engine" -112.77251 47.00516 0.07381
+		angle 90
+		left
+	"steering engine" -27.23486 -101.07118 0.07381
+		angle 90
+		right
+	"steering engine" 113.57947 47.00516 0.07381
+		angle -90
+		right
+
+ship "Cylon Nemesis Corvette"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.98947 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -18.24342 115.34316 0.333
+	engine 18.86184 115.34316 0.333
+	"steering engine" 33.7471 -52.25658 0.05605
+		angle -90
+		left
+	"steering engine" -31.27342 55.96711 0.05605
+		angle 90
+		left
+	"steering engine" -35.60236 -51.63816 0.05605
+		angle 90
+		right
+	"steering engine" 30.03657 55.96711 0.05605
+		angle -90
+		right
+
+ship "Cylon Nidhogg"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.16822 1.52585
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.25974 267.65199 0.68052
+	engine -31.42855 267.65199 0.642
+	engine 31.42855 267.65199 0.642
+	"steering engine" 128.57132 -153.50681 0.14783
+		angle -90
+		left
+	"steering engine" -195.58426 154.02629 0.14783
+		angle 90
+		left
+	"steering engine" -128.57132 -153.50681 0.14783
+		angle 90
+		right
+	"steering engine" 195.58426 154.02629 0.14783
+		angle -90
+		right
+
+ship "Cylon Nidhogg (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.16822 1.55171
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.2638 271.84755 0.67963
+	engine -31.39202 271.84755 0.64116
+	engine 31.39202 271.84755 0.64116
+	"steering engine" 130.58026 -155.90485 0.14783
+		angle -90
+		left
+	"steering engine" -198.64028 156.43245 0.14783
+		angle 90
+		left
+	"steering engine" -130.58026 -155.90485 0.14783
+		angle 90
+		right
+	"steering engine" 198.64028 156.43245 0.14783
+		angle -90
+		right
+
+ship "Cylon Nidhogg (Advanced, Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.16822 1.55171
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.2638 271.84755 0.67963
+	engine -31.39202 271.84755 0.64116
+	engine 31.39202 271.84755 0.64116
+	"steering engine" 130.58026 -155.90485 0.14783
+		angle -90
+		left
+	"steering engine" -198.64028 156.43245 0.14783
+		angle 90
+		left
+	"steering engine" -130.58026 -155.90485 0.14783
+		angle 90
+		right
+	"steering engine" 198.64028 156.43245 0.14783
+		angle -90
+		right
+
+ship "Cylon Nidhogg (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.16822 1.52585
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.25974 267.65199 0.68052
+	engine -31.42855 267.65199 0.642
+	engine 31.42855 267.65199 0.642
+	"steering engine" 128.57132 -153.50681 0.14783
+		angle -90
+		left
+	"steering engine" -195.58426 154.02629 0.14783
+		angle 90
+		left
+	"steering engine" -128.57132 -153.50681 0.14783
+		angle 90
+		right
+	"steering engine" 195.58426 154.02629 0.14783
+		angle -90
+		right
+
+ship "Cylon Phobos"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 2.48684 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -23.77445 178.027 0.40562
+	engine 24.28573 177.00445 0.40562
+	"steering engine" 41.6692 -85.12764 0.08534
+		angle -90
+		left
+	"steering engine" -55.47373 86.66148 0.08534
+		angle 90
+		left
+	"steering engine" -43.20304 -85.12764 0.08534
+		angle 90
+		right
+	"steering engine" 55.47373 86.66148 0.08534
+		angle -90
+		right
+
+ship "Cylon Phobos (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 2.48684 1.50376
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -23.77445 178.027 0.40562
+	engine 24.28573 177.00445 0.40562
+	"steering engine" 41.6692 -85.12764 0.08534
+		angle -90
+		left
+	"steering engine" -55.47373 86.66148 0.08534
+		angle 90
+		left
+	"steering engine" -43.20304 -85.12764 0.08534
+		angle 90
+		right
+	"steering engine" 55.47373 86.66148 0.08534
+		angle -90
+		right
+
+ship "Cylon Raider"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -6.5705 35.41562 0.27126
+	engine 8.14743 36.99254 0.27126
+	"steering engine" 22.0428 -19.71155 0.04348
+		angle -90
+		left
+	"steering engine" -26.24792 19.18591 0.04348
+		angle 90
+		left
+	"steering engine" -23.61972 -19.71155 0.04348
+		angle 90
+		right
+	"steering engine" 24.671 19.18591 0.04348
+		angle -90
+		right
+
+ship "Cylon Raider (Advanced Hangar)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -6.5705 35.41562 0.27126
+	engine 8.14743 36.99254 0.27126
+	"steering engine" 22.0428 -19.71155 0.04348
+		angle -90
+		left
+	"steering engine" -26.24792 19.18591 0.04348
+		angle 90
+		left
+	"steering engine" -23.61972 -19.71155 0.04348
+		angle 90
+		right
+	"steering engine" 24.671 19.18591 0.04348
+		angle -90
+		right
+
+ship "Cylon Raider (Advanced Recon Flight)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -6.5705 35.41562 0.27126
+	engine 8.14743 36.99254 0.27126
+	"steering engine" 22.0428 -19.71155 0.04348
+		angle -90
+		left
+	"steering engine" -26.24792 19.18591 0.04348
+		angle 90
+		left
+	"steering engine" -23.61972 -19.71155 0.04348
+		angle 90
+		right
+	"steering engine" 24.671 19.18591 0.04348
+		angle -90
+		right
+
+ship "Cylon Raider (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -6.5705 35.41562 0.27126
+	engine 8.14743 36.99254 0.27126
+	"steering engine" 22.0428 -19.71155 0.04348
+		angle -90
+		left
+	"steering engine" -26.24792 19.18591 0.04348
+		angle 90
+		left
+	"steering engine" -23.61972 -19.71155 0.04348
+		angle 90
+		right
+	"steering engine" 24.671 19.18591 0.04348
+		angle -90
+		right
+
+ship "Cylon Raider (Hangar)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -6.5705 35.41562 0.27126
+	engine 8.14743 36.99254 0.27126
+	"steering engine" 22.0428 -19.71155 0.04348
+		angle -90
+		left
+	"steering engine" -26.24792 19.18591 0.04348
+		angle 90
+		left
+	"steering engine" -23.61972 -19.71155 0.04348
+		angle 90
+		right
+	"steering engine" 24.671 19.18591 0.04348
+		angle -90
+		right
+
+ship "Cylon Raider (Recon Flight)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -6.5705 35.41562 0.27126
+	engine 8.14743 36.99254 0.27126
+	"steering engine" 22.0428 -19.71155 0.04348
+		angle -90
+		left
+	"steering engine" -26.24792 19.18591 0.04348
+		angle 90
+		left
+	"steering engine" -23.61972 -19.71155 0.04348
+		angle 90
+		right
+	"steering engine" 24.671 19.18591 0.04348
+		angle -90
+		right
+
+ship "Cylon Resurrection Ship"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.87617 1.57144
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+		"reverse flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.15 1.1
+	engine -4.625 160.71158 0.32089
+	engine 7.0592 162.17211 0.32089
+	"reverse engine" -8.03289 -125.85211 0.22127
+	"reverse engine" 9.00657 -124.87842 0.22127
+	"steering engine" 12.9013 -52.82237 0.07055
+		angle -90
+		left
+	"steering engine" -14.84867 88.36184 0.07055
+		angle 90
+		left
+	"steering engine" -12.9013 -52.82237 0.07055
+		angle 90
+		right
+	"steering engine" 17.28288 88.36184 0.07055
+		angle -90
+		right
+
+ship "Cylon Revenant"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.16822 1.63115
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -38.4307 173.81524 0.31891
+	engine 36.77182 174.3682 0.31891
+	engine -22.94783 175.47412 0.31891
+	engine 20.73599 175.47412 0.31891
+	"steering engine" 37.32478 -85.43226 0.08463
+		angle -90
+		left
+	"steering engine" -41.74846 84.8793 0.08463
+		angle 90
+		left
+	"steering engine" -36.21886 -85.43226 0.08463
+		angle 90
+		right
+	"steering engine" 42.30142 84.8793 0.08463
+		angle -90
+		right
+
+ship "Cylon Spectre"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.11958 156.21054 0.60121
+	"steering engine" 24.27511 -76.89113 0.07589
+		angle -90
+		left
+	"steering engine" -153.18429 75.45614 0.07589
+		angle 90
+		left
+	"steering engine" -20.92682 -76.89113 0.07589
+		angle 90
+		right
+	"steering engine" 156.77175 75.45614 0.07589
+		angle -90
+		right
+
+ship "Cylon Spectre (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.12332 161.12045 0.61999
+	"steering engine" 25.0337 -79.29376 0.07826
+		angle -90
+		left
+	"steering engine" -157.97128 77.81394 0.07826
+		angle 90
+		left
+	"steering engine" -21.58078 -79.29376 0.07826
+		angle 90
+		right
+	"steering engine" 161.67084 77.81394 0.07826
+		angle -90
+		right
+
+ship "Cylon Vespid"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine 9.34375 30.615 0.21502
+	engine -12.59375 28.1775 0.21502
+	engine -2.03125 30.615 0.22792
+	"steering engine" 37.78125 -15.03125 0.04348
+		angle -90
+		left
+	"steering engine" -34.53125 15.84375 0.04348
+		angle 90
+		left
+	"steering engine" -37.78125 -15.03125 0.04348
+		angle 90
+		right
+	"steering engine" 34.53125 15.84375 0.04348
+		angle -90
+		right
+
+ship "Cylon Vespid (Embarcado)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine 9.34375 30.615 0.21502
+	engine -12.59375 28.1775 0.21502
+	engine -2.03125 30.615 0.22792
+	"steering engine" 37.78125 -15.03125 0.04348
+		angle -90
+		left
+	"steering engine" -34.53125 15.84375 0.04348
+		angle 90
+		left
+	"steering engine" -37.78125 -15.03125 0.04348
+		angle 90
+		right
+	"steering engine" 34.53125 15.84375 0.04348
+		angle -90
+		right
+
+ship "Cylon War Raider"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -10.25 37.662 0.27953
+	engine 10.25 37.662 0.27953
+	"steering engine" 42.75 -20.25 0.04348
+		angle -90
+		left
+	"steering engine" -33.75 20.25 0.04348
+		angle 90
+		left
+	"steering engine" -43.25 -20.25 0.04348
+		angle 90
+		right
+	"steering engine" 33.25 20.25 0.04348
+		angle -90
+		right
+
+ship "Cylon War Raider (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -10.25 37.662 0.27953
+	engine 10.25 37.662 0.27953
+	"steering engine" 42.75 -20.25 0.04348
+		angle -90
+		left
+	"steering engine" -33.75 20.25 0.04348
+		angle 90
+		left
+	"steering engine" -43.25 -20.25 0.04348
+		angle 90
+		right
+	"steering engine" 33.25 20.25 0.04348
+		angle -90
+		right
+
+ship "Cylon War Raider (Embarcado)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -10.25 37.662 0.27953
+	engine 10.25 37.662 0.27953
+	"steering engine" 42.75 -20.25 0.04348
+		angle -90
+		left
+	"steering engine" -33.75 20.25 0.04348
+		angle 90
+		left
+	"steering engine" -43.25 -20.25 0.04348
+		angle 90
+		right
+	"steering engine" 33.25 20.25 0.04348
+		angle -90
+		right
+
+ship "Cylon Wraith"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.95591 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -24.31751 153.68477 0.56816
+	engine -0.1977 148.93987 0.62248
+	engine 23.13129 153.68477 0.56816
+	"steering engine" 33.01646 -74.13912 0.07413
+		angle -90
+		left
+	"steering engine" -38.15675 74.53453 0.07413
+		angle 90
+		left
+	"steering engine" -33.80727 -74.13912 0.07413
+		angle 90
+		right
+	"steering engine" 37.36593 74.53453 0.07413
+		angle -90
+		right
+
+ship "Cylon Wraith (Advanced)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 0.95592 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -25.51026 158.67151 0.58649
+	engine -0.20408 153.77356 0.64256
+	engine 23.8776 158.67151 0.58649
+	"steering engine" 34.08171 -76.53046 0.07652
+		angle -90
+		left
+	"steering engine" -39.38784 76.93862 0.07652
+		angle 90
+		left
+	"steering engine" -34.89804 -76.53046 0.07652
+		angle 90
+		right
+	"steering engine" 38.57151 76.93862 0.07652
+		angle -90
+		right
+
+ship "Free Berths Courier"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 0.87617 0.52981
+		"steering flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.1 1.15
+		"reverse flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.15 1.1
+	engine -15.2551 63.15344 0.48824
+	engine 15.2551 61.82691 0.48824
+	"reverse engine" -17.90817 -62.10691 0.115
+	"reverse engine" 17.90817 -52.8212 0.115
+	"steering engine" 44.43878 -29.84692 0.04348
+		angle -90
+		left
+	"steering engine" -47.09184 32.49998 0.04348
+		angle 90
+		left
+	"steering engine" -31.17347 -31.17346 0.04348
+		angle 90
+		right
+	"steering engine" 43.11225 32.49998 0.04348
+		angle -90
+		right
+
+ship "Free Berths Prospector"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 0.87617 0.52981
+		"steering flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.1 1.15
+		"reverse flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.15 1.1
+	engine -16.42858 68.01146 0.45165
+	engine 16.42858 66.58288 0.45165
+	"reverse engine" -17.85715 -68.33146 0.115
+	"reverse engine" 16.42858 -64.04574 0.115
+	"steering engine" 49.13716 -32.14287 0.04348
+		angle -90
+		left
+	"steering engine" -51.9943 35.00001 0.04348
+		angle 90
+		left
+	"steering engine" -34.85144 -33.57144 0.04348
+		angle 90
+		right
+	"steering engine" 47.70858 35.00001 0.04348
+		angle -90
+		right
+
+ship "Free Berths Watch Cutter"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.26554 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.1 1.15
+	engine -0.49815 133.58139 0.54216
+	engine -27.39852 132.58508 0.51147
+	engine 27.39852 133.58139 0.51147
+	"steering engine" 21.42066 -62.26916 0.06456
+		angle -90
+		left
+	"steering engine" -39.35424 65.25808 0.06456
+		angle 90
+		left
+	"steering engine" -22.41697 -61.27285 0.06456
+		angle 90
+		right
+	"steering engine" 40.35055 65.25808 0.06456
+		angle -90
+		right
+
+ship "Myrmidon Archive Dreadnought"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/archivo"
+			"frame rate" 10
+			scale 2.91416 1.80451
+		"steering flare sprite" "effect/cyrannus/motores/archivo"
+			"frame rate" 10
+			scale 1.1 1.15
+	engine -49.20498 475.0629 0.81258
+	engine 49.20498 475.0629 0.81258
+	"steering engine" 103.43088 -227.94962 0.14783
+		angle -90
+		left
+	"steering engine" -235.98308 231.96635 0.14783
+		angle 90
+		left
+	"steering engine" -103.43088 -227.94962 0.14783
+		angle 90
+		right
+	"steering engine" 235.98308 231.96635 0.14783
+		angle -90
+		right
+
+ship "T-65B X-Wing (Bay)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 0.29206 0.1766
+		"steering flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.1 1.15
+	engine -11.52381 41.56949 0.94429
+	engine 11.52381 41.56949 0.94429
+	"steering engine" 2.64 -16 0.04348
+		angle -90
+		left
+	"steering engine" -40.85714 21.99998 0.04348
+		angle 90
+		left
+	"steering engine" -5.4 -16 0.04348
+		angle 90
+		right
+	"steering engine" 38.7619 21.99998 0.04348
+		angle -90
+		right
+
+ship "T-65B X-Wing (Bay, Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 0.29206 0.1766
+		"steering flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.1 1.15
+	engine -11.52381 41.56949 0.94429
+	engine 11.52381 41.56949 0.94429
+	"steering engine" 2.64 -16 0.04348
+		angle -90
+		left
+	"steering engine" -40.85714 21.99998 0.04348
+		angle 90
+		left
+	"steering engine" -5.4 -16 0.04348
+		angle 90
+		right
+	"steering engine" 38.7619 21.99998 0.04348
+		angle -90
+		right
+
+ship "Undertow Anchor"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 2.36685 1.80451
+		"steering flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 1.1 1.15
+	engine -58.18975 497.64365 0.89782
+	engine 58.18975 497.64365 0.89782
+	"steering engine" 167.38534 -239.22435 0.14783
+		angle -90
+		left
+	"steering engine" -160.20142 226.2933 0.14783
+		angle 90
+		left
+	"steering engine" -167.38534 -239.22435 0.14783
+		angle 90
+		right
+	"steering engine" 160.20142 226.2933 0.14783
+		angle -90
+		right
+
+ship "Undertow Echo"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 1.1 1.15
+	engine -3.27511 134.01429 0.6024
+	"steering engine" 25.54584 -70.08723 0.07174
+		angle -90
+		left
+	"steering engine" -56.98689 72.70731 0.07174
+		angle 90
+		left
+	"steering engine" -25.54584 -70.08723 0.07174
+		angle 90
+		right
+	"steering engine" 56.98689 72.70731 0.07174
+		angle -90
+		right
+
+ship "Undertow Eclipse"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 1.47048 1.20301
+		"steering flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 1.1 1.15
+	engine -73.66665 495.96899 1.40261
+	engine 79.44443 467.08009 1.40261
+	"steering engine" 362.55547 -249.88894 0.14783
+		angle -90
+		left
+	"steering engine" -457.88879 229.66671 0.14783
+		angle 90
+		left
+	"steering engine" -339.44437 -267.22228 0.14783
+		angle 90
+		right
+	"steering engine" 457.88879 229.66671 0.14783
+		angle -90
+		right
+
+ship "Undertow Husk"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 1.27741 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 1.1 1.15
+	engine -16.96971 157.46368 0.63932
+	engine 16.96971 157.46368 0.63932
+	"steering engine" 31.51518 -76.7676 0.07614
+		angle -90
+		left
+	"steering engine" -47.6768 70.30296 0.07614
+		angle 90
+		left
+	"steering engine" -16.96971 -76.7676 0.07614
+		angle 90
+		right
+	"steering engine" 42.82832 76.7676 0.07614
+		angle -90
+		right
+
+ship "Undertow Leech"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 0.99474 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 1.1 1.15
+	engine -11.26531 47.61601 0.33663
+	engine 11.26531 47.61601 0.33663
+	"steering engine" 17.14287 -22.04082 0.04348
+		angle -90
+		left
+	"steering engine" -29.87757 23.02041 0.04348
+		angle 90
+		left
+	"steering engine" -13.2245 -22.04082 0.04348
+		angle 90
+		right
+	"steering engine" 28.89798 24 0.04348
+		angle -90
+		right
+
+ship "Undertow Maw"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 1.16822 1.3142
+		"steering flare sprite" "effect/cyrannus/motores/zhakor"
+			"frame rate" 12
+			scale 1.1 1.15
+	engine -18.52202 281.78469 0.76301
+	engine 18.52202 281.78469 0.76301
+	"steering engine" 51.66668 -147.20141 0.14779
+		angle -90
+		left
+	"steering engine" -65.31448 149.15109 0.14779
+		angle 90
+		left
+	"steering engine" -77.0126 -145.25172 0.14779
+		angle 90
+		right
+	"steering engine" 86.76103 149.15109 0.14779
+		angle -90
+		right
+
+ship "Viper Mk II"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.63252 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -8.75 44.132 0.30434
+	engine -0.75 43.632 0.3226
+	engine 8.25 44.132 0.30434
+	"steering engine" 6.25 -21.75 0.04348
+		angle -90
+		left
+	"steering engine" -24.25 22.25 0.04348
+		angle 90
+		left
+	"steering engine" -6.25 -21.75 0.04348
+		angle 90
+		right
+	"steering engine" 24.25 22.25 0.04348
+		angle -90
+		right
+
+ship "Viper Mk II (Advanced Hangar)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.63252 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -8.75 44.132 0.30434
+	engine -0.75 43.632 0.3226
+	engine 8.25 44.132 0.30434
+	"steering engine" 6.25 -21.75 0.04348
+		angle -90
+		left
+	"steering engine" -24.25 22.25 0.04348
+		angle 90
+		left
+	"steering engine" -6.25 -21.75 0.04348
+		angle 90
+		right
+	"steering engine" 24.25 22.25 0.04348
+		angle -90
+		right
+
+ship "Viper Mk VII (Advanced Hangar)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.76936 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.75 48.084 0.34404
+	engine 5.25 48.084 0.34404
+	"steering engine" 7.25 -24.75 0.04348
+		angle -90
+		left
+	"steering engine" -28.75 20.75 0.04348
+		angle 90
+		left
+	"steering engine" -7.25 -24.75 0.04348
+		angle 90
+		right
+	"steering engine" 28.75 20.75 0.04348
+		angle -90
+		right
+
+ship "Viper Mk VII (Hangar)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 0.76936 0.6015
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -5.75 48.084 0.34404
+	engine 5.25 48.084 0.34404
+	"steering engine" 7.25 -24.75 0.04348
+		angle -90
+		left
+	"steering engine" -28.75 20.75 0.04348
+		angle 90
+		left
+	"steering engine" -7.25 -24.75 0.04348
+		angle 90
+		right
+	"steering engine" 28.75 20.75 0.04348
+		angle -90
+		right
+
+ship "Wayfarer Command Glaive"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.477 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/colonial"
+			"frame rate" 17
+			scale 1.1 1.15
+	engine -67.7301 165.34632 0.53624
+	engine -34.81454 165.34632 0.53624
+	engine 34.81454 165.34632 0.53624
+	engine 68.57409 165.34632 0.53624
+	"steering engine" 95.58173 -77.01422 0.07871
+		angle -90
+		left
+	"steering engine" -58.44622 81.23418 0.07871
+		angle 90
+		left
+	"steering engine" -96.84771 -77.01422 0.07871
+		angle 90
+		right
+	"steering engine" 57.18024 81.23418 0.07871
+		angle -90
+		right
+
+ship "Wayfarer Command Spectre"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.49211 0.90226
+		"steering flare sprite" "effect/cyrannus/motores/cylon"
+			"frame rate" 21
+			scale 1.1 1.15
+	engine -0.11958 156.21054 0.60121
+	"steering engine" 24.27511 -76.89113 0.07589
+		angle -90
+		left
+	"steering engine" -153.18429 75.45614 0.07589
+		angle 90
+		left
+	"steering engine" -20.92682 -76.89113 0.07589
+		angle 90
+		right
+	"steering engine" 156.77175 75.45614 0.07589
+		angle -90
+		right
+
+ship "YT-1300 Light Freighter"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 0.87617 1.29941
+		"steering flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.1 1.15
+		"reverse flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.15 1.1
+	engine -21.88776 60.50038 0.1712
+	engine 23.21429 57.84732 0.1712
+	engine -15.2551 63.15344 0.1712
+	engine 15.2551 61.82691 0.1712
+	engine -9.94898 64.47997 0.1712
+	engine 9.94898 63.15344 0.1712
+	engine -3.31633 64.47997 0.1712
+	engine 3.31633 64.47997 0.1712
+	"reverse engine" -17.90817 -62.10691 0.115
+	"reverse engine" 17.90817 -52.8212 0.115
+	"steering engine" 44.43878 -29.84692 0.04348
+		angle -90
+		left
+	"steering engine" -47.09184 32.49998 0.04348
+		angle 90
+		left
+	"steering engine" -31.17347 -31.17346 0.04348
+		angle 90
+		right
+	"steering engine" 43.11225 32.49998 0.04348
+		angle -90
+		right
+
+ship "YT-1300 Light Freighter (Artillery)"
+	attributes
+		"flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 0.87617 1.29941
+		"steering flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.1 1.15
+		"reverse flare sprite" "effect/cyrannus/motores/independiente"
+			"frame rate" 16
+			scale 1.15 1.1
+	engine -21.88776 60.50038 0.1712
+	engine 23.21429 57.84732 0.1712
+	engine -15.2551 63.15344 0.1712
+	engine 15.2551 61.82691 0.1712
+	engine -9.94898 64.47997 0.1712
+	engine 9.94898 63.15344 0.1712
+	engine -3.31633 64.47997 0.1712
+	engine 3.31633 64.47997 0.1712
+	"reverse engine" -17.90817 -62.10691 0.115
+	"reverse engine" 17.90817 -52.8212 0.115
+	"steering engine" 44.43878 -29.84692 0.04348
+		angle -90
+		left
+	"steering engine" -47.09184 32.49998 0.04348
+		angle 90
+		left
+	"steering engine" -31.17347 -31.17346 0.04348
+		angle 90
+		right
+	"steering engine" 43.11225 32.49998 0.04348
+		angle -90
+		right
